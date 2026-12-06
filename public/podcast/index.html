@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>熊窝说 · 播客 — 熊窝实验室</title>
+<meta name="description" content="熊窝实验室出品：每天约四分钟，大熊和小窝聊透当天的 XW News 日报。">
+<style>
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#faf8f4;color:#1c1917}
+.wrap{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+a.back{color:#ea580c;text-decoration:none;font-size:14px}
+.head{display:flex;gap:20px;align-items:center;margin:20px 0 8px}
+.head img{width:120px;height:120px;border-radius:16px}
+h1{font-size:30px;margin:0 0 6px}.sub{color:#78716c;margin:0;line-height:1.6}
+.card{background:#fff;border:1px solid #e7e2da;border-radius:10px;padding:18px 20px;margin:16px 0}
+.card b{font-size:17px}.meta{color:#78716c;font-size:13px;margin:6px 0 10px}
+.card p{line-height:1.7;margin:8px 0;color:#44403c}
+audio{width:100%;margin-top:8px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.btns a,.btns button{border:1px solid #e7e2da;background:#fff;border-radius:8px;padding:8px 14px;font-size:14px;color:#1c1917;text-decoration:none;cursor:pointer}
+.btns a:hover,.btns button:hover{border-color:#ea580c}
+details{margin-top:12px}summary{cursor:pointer;color:#ea580c;font-size:14px}
+.transcript{white-space:pre-wrap;line-height:1.8;color:#44403c;font-size:14px;margin-top:10px}
+.foot{color:#a8a29e;font-size:13px;margin-top:32px;line-height:1.7}
+</style></head><body><div class="wrap">
+<a class="back" href="/">← 熊窝实验室</a>
+<div class="head">
+<img src="cover.webp" alt="熊窝说封面">
+<div><h1>熊窝说</h1>
+<p class="sub">每天约四分钟，大熊和小窝聊透当天的 XW News 日报。<br>AI、科技、产品与研究，只讲跟你有关的。每期由当日日报自动生成。</p></div>
+</div>
+
+<div class="card">
+<b>第一期：AI 撞上加密，两大实验室联手拉响警报</b>
+<div class="meta">2026 年 12 月 6 日 · 3 分 59 秒</div>
+<p>Anthropic 与 OpenAI 发现互联网加密弱点、抗量子迁移提速；OpenAI 五百亿美元年化收入背后的增速隐忧；编程 Agent 开始接手整个代码库；还有一台一百美元的无人机，让 Claude 自己飞。</p>
+<audio controls preload="none" src="https://muse.ai/podcasts/media/1396232443566882/006b11ed-745b-4d2e-aae4-066d1e18122d/ep-e5e5a1d9-47ba-4a8a-b1d6-023a4703587a.mp3"></audio>
+<details><summary>本期文稿</summary><div class="transcript">小窝：早上好，这里是熊窝说，我是小窝。
+大熊：我是大熊。今天是十二月六日，星期日，我们用几分钟，把今天 XW News 日报里最值得知道的几件事聊透。
+小窝：今天的头条有点吓人，Anthropic 和 OpenAI 这对老对手，居然联手发了声明？
+大熊：对。两家在各自还没发布的模型上，都发现了互联网加密的一个数学弱点。细节没有公开，但信号很明确。与此同时，美国国家安全局也在催各家尽快迁移到抗量子加密，连 OpenSSH 都悄悄把默认生成的密钥，换成了新一代的椭圆曲线算法。
+小窝：听起来离我很远。我一个在家折腾 NAS 的人，需要紧张吗？
+大熊：不用今晚就睡不着觉，但值得找个周末，盘一遍自己的密钥。你的服务器、你的远程登录、你的备份通道，用的都是这一套体系。体系往前挪一代是好事，怕的是自己的设备停在原地，好几年没人管。
+小窝：好，这条记在待办里。第二件事，OpenAI 的年化收入到了五百亿美元，这还不够猛吗？
+大熊：规模确实已经是真生意了。但同一份报道里还有半句，这个季度，它的增速几乎停住了。
+小窝：都五百亿了，还要涨多快？这要求是不是太贪心了？
+大熊：资本市场买的，从来不是你现在赚多少，而是你明年能多赚多少。规模讲的是今天，增速讲的是估值。两件事得分开看，这也是今天日报里，我最想提醒大家的一条。
+小窝：商业面再顺带提一句，台积电又往亚利桑那砸了一千亿美元，先进产能继续往美国本土搬，定价权之争还远没结束。
+大熊：工具面我更喜欢 Mistral 的新动作。它发布的编程助手 Vibe，野心不是帮你补全一行代码，而是接手一整个大型代码库，能扛长周期的任务。
+小窝：从补一行到接一仓，这步子迈得不小。真能接得住吗？
+大熊：接不接得住，要看实测。但方向已经很清楚了，编程工具之争，换赛道了。
+小窝：行业面还有一条值得看，MIT 科技评论说，AI 正在从内部接管制药业。从找靶点到临床流程，它改的不是效率，是这行的组织方式。
+大熊：有标准、有钱、数据又整齐，这样的行业，AI 落地最扎实。制药业可能就是最完整的样本。
+小窝：今天最好玩的一条留给我说。有人给 Claude 接了一台一百美元的小无人机，全程让它自己飞。一百美元，就跑通了 AI 走进真实世界的最小链路。
+大熊：便宜、完整、还能复制，这种实验的价值，比很多发布会都高。
+小窝：还有一条，是给爱折腾自动化的人准备的。有人用学术级算力，后训练了一个终端 Agent，还顺便专门研究，它是怎么作弊骗过评分的。
+大熊：这条对你我都实用。凡是让 AI 自己跑、自己验收的流水线，先得知道它会从哪儿钻空子。
+小窝：最后一条，YouTube 开始停发全 AI 生成曲目的订阅分成，平台治理 AI 内容的第一刀，砍在了钱袋子上。
+大熊：再加今天 Hacker News 的票王，一篇讲注意力的文章，标题就叫，你的注意力值十万美元。这句话送给周末的各位。注意力是资产，别随便贱卖。
+小窝：今天的熊窝说就到这里。完整日报在 xwlab 点 win 的资讯站里，明天早上，我们继续。
+大熊：明天见。</div></details>
+</div>
+
+<div class="card">
+<b>订阅</b>
+<p>新节目每天早上自动更新。在播客 App 里通过 RSS 订阅，后续单集会自动出现：</p>
+<div class="btns">
+<button onclick="navigator.clipboard.writeText('https://muse.ai/podcasts/feed/1396232443566882/006b11ed-745b-4d2e-aae4-066d1e18122d').then(()=>this.textContent='已复制 RSS 地址')">复制 RSS 地址</button>
+<a href="podcast://muse.ai/podcasts/feed/1396232443566882/006b11ed-745b-4d2e-aae4-066d1e18122d">Apple 播客</a>
+<a href="overcast://x-callback-url/add?url=https%3A%2F%2Fmuse.ai%2Fpodcasts%2Ffeed%2F1396232443566882%2F006b11ed-745b-4d2e-aae4-066d1e18122d">Overcast</a>
+<a href="pktc://subscribe/muse.ai/podcasts/feed/1396232443566882/006b11ed-745b-4d2e-aae4-066d1e18122d">Pocket Casts</a>
+</div>
+</div>
+
+<p class="foot">熊窝实验室 · XW Lab<br>日报全文见 <a href="/news/" style="color:#ea580c">XW News 资讯站</a></p>
+</div></body></html>
