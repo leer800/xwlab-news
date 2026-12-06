@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XW News · AI、科技，每天替你筛一遍</title>
+<meta name="description" content="每天从 Hacker News、Product Hunt、Hugging Face 论文、AI 实验室博客和科技媒体里捞一遍，筛掉噪音，写成中文要点和「熊窝解读」。每天早上，一期 XW 日报。">
+<link rel="alternate" type="application/rss+xml" title="XW News" href="feed.xml">
+<style>
+:root{
+  --bg:#faf8f4; --card:#fff; --ink:#1c1917; --muted:#78716c; --line:#e7e2da;
+  --accent:#ea580c; --teal:#0e7490; --take-bg:#f0f9fb; --chip:#f5f0e8;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+html[data-theme="dark"]{
+  --bg:#16130f; --card:#201c17; --ink:#ece7e0; --muted:#a39a8f; --line:#37312a;
+  --take-bg:#12262c; --chip:#2a251f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+header.top{border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:20}
+.top-in{display:flex;align-items:center;gap:22px;height:56px}
+.logo{font-weight:800;font-size:19px;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.logo em{font-style:normal;background:var(--teal);color:#fff;padding:1px 7px;border-radius:5px;margin-left:5px}
+nav.main{display:flex;gap:18px;font-size:14px;color:var(--muted);overflow-x:auto}
+nav.main a{text-decoration:none;white-space:nowrap}
+nav.main a:hover{color:var(--ink)}
+.top-in .sp{flex:1}
+#themeBtn{border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:5px 11px;cursor:pointer;font-size:14px}
+.hero{padding:38px 0 8px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--accent);margin:0 0 10px}
+h1{font-size:40px;line-height:1.25;margin:0 0 12px;font-weight:800}
+h1 .thin{display:block}
+.sub{color:var(--muted);max-width:760px;margin:0 0 18px;font-size:15px}
+.stats{display:flex;gap:34px;font-family:var(--mono);font-size:13px;color:var(--muted);padding-bottom:26px;border-bottom:1px solid var(--line)}
+.stats b{display:block;font-size:24px;color:var(--ink)}
+section.daily{padding:28px 0 6px}
+.sec-label{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--teal);margin:0 0 14px}
+.daily-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.daily h2{font-size:27px;margin:0 0 6px;line-height:1.35}
+.daily .d-date{font-family:var(--mono);color:var(--muted);font-size:13px;margin:0 0 12px}
+.daily .d-intro{color:var(--muted);font-size:15px;margin:0}
+ol.daily-list{list-style:none;margin:0;padding:0;counter-reset:d}
+ol.daily-list li{padding:9px 0;border-bottom:1px dashed var(--line)}
+ol.daily-list li:last-child{border-bottom:none}
+ol.daily-list a{text-decoration:none;display:flex;gap:12px}
+ol.daily-list .no{font-family:var(--mono);color:var(--accent);font-weight:700;font-size:15px;min-width:26px}
+ol.daily-list .dt{font-weight:600;font-size:15px}
+ol.daily-list .dc{color:var(--muted);font-size:13.5px;display:block}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;padding:26px 0 10px;align-items:start}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:5px 15px;cursor:pointer;font-size:14px}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.day-sep{font-family:var(--mono);color:var(--muted);font-size:13px;margin:20px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 14px}
+.card.hl{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--muted);font-family:var(--mono)}
+.cat{background:var(--chip);border-radius:4px;padding:1px 7px;color:var(--ink)}
+.hot{background:var(--accent);color:#fff;border-radius:4px;padding:1px 6px;font-weight:700}
+.card h3{margin:8px 0 6px;font-size:18.5px;line-height:1.45}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--accent)}
+.sum{margin:0 0 8px;font-size:14.5px}
+ul.pts{margin:0 0 10px;padding-left:18px;color:var(--muted);font-size:14px}
+ul.pts li{margin:2px 0}
+.take{border-left:3px solid var(--teal);background:var(--take-bg);padding:9px 13px;border-radius:0 8px 8px 0;font-size:14px;margin:0 0 10px}
+.take b{color:var(--teal)}
+.take .ai{font-family:var(--mono);font-size:11px;color:var(--muted);margin-left:6px}
+.also{font-size:13px;color:var(--muted);margin:0 0 8px}
+.also a{color:var(--teal)}
+.foot{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px}
+.foot a{text-decoration:none;color:var(--teal)}
+button.more{display:block;margin:8px auto 26px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:9px 34px;cursor:pointer;font-size:14.5px}
+aside .box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px 17px;margin:0 0 14px;font-size:14px}
+aside .box h4{margin:0 0 9px;font-size:13px;font-family:var(--mono);letter-spacing:.14em;color:var(--teal)}
+aside .box p{color:var(--muted);margin:0 0 8px}
+aside .box a{color:var(--teal);text-decoration:none}
+aside .arch a{display:block;padding:5px 0;color:var(--ink)}
+aside .arch a span{color:var(--muted);font-size:12.5px;display:block}
+.copybtn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:7px;padding:4px 12px;cursor:pointer;font-size:13px}
+footer.site{border-top:1px solid var(--line);margin-top:20px;padding:24px 0 40px;color:var(--muted);font-size:13px}
+footer.site nav{display:flex;gap:18px;margin-bottom:10px;flex-wrap:wrap}
+footer.site a{text-decoration:none}
+@media (max-width:860px){
+  .daily-grid,.layout{grid-template-columns:1fr}
+  h1{font-size:31px}
+  aside{order:2}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="/news/">XW<em>NEWS</em></a>
+  <nav class="main">
+    <a href="#daily">日报</a><a href="#feed">快讯</a>
+    <a href="https://xwlab.win/">熊窝实验室</a>
+    <a href="feed.xml">RSS</a>
+  </nav>
+  <div class="sp"></div>
+  <button id="themeBtn" title="切换白天 / 黑夜">☾</button>
+</div></header>
+
+<div class="wrap">
+  <div class="hero">
+    <p class="kicker">XW NEWS · DAILY</p>
+    <h1>AI、科技<span class="thin">每天替你<em style="font-style:normal;color:var(--accent)">筛一遍</em></span></h1>
+    <p class="sub">每天从 Hacker News、Product Hunt、Hugging Face 论文、AI 实验室博客、科技媒体和中文社区里捞一遍，先筛掉噪音，再写成中文要点和「熊窝解读」。每天早上，一期 XW 日报。</p>
+    <div class="stats">
+      <div><b id="stToday">–</b>今日精选</div>
+      <div><b id="stTotal">–</b>两周收录</div>
+      <div><b id="stSrc">–</b>个来源</div>
+      <div><b id="stUpd" style="font-size:15px;padding-top:6px">–</b>上次更新</div>
+    </div>
+  </div>
+
+  <section class="daily" id="daily">
+    <p class="sec-label">XW DAILY · 今日日报</p>
+    <div class="daily-grid">
+      <div>
+        <h2 id="dTitle">加载中…</h2>
+        <p class="d-date" id="dDate"></p>
+        <p class="d-intro" id="dIntro"></p>
+      </div>
+      <ol class="daily-list" id="dList"></ol>
+    </div>
+  </section>
+
+  <div class="layout">
+    <main id="feed">
+      <p class="sec-label">实时快讯</p>
+      <div class="tabs" id="tabs"></div>
+      <div id="cards"></div>
+      <button class="more" id="moreBtn" style="display:none">再看一批</button>
+    </main>
+    <aside>
+      <div class="box arch"><h4>ARCHIVE 往期日报</h4><div id="archive"></div></div>
+      <div class="box"><h4>RSS 订阅</h4>
+        <p>放进你常用的 RSS 阅读器：日报和快讯都在里面。</p>
+        <p style="word-break:break-all;font-family:var(--mono);font-size:12px">https://xwlab.win/news/feed.xml</p>
+        <button class="copybtn" id="copyRss">复制 RSS 地址</button>
+      </div>
+      <div class="box"><h4>APP 装到手机桌面</h4>
+        <p>Chrome：点地址栏右边的安装图标，或菜单 →「添加到主屏幕」；iPhone Safari：分享 →「添加到主屏幕」。装好以后像 App 一样打开。</p>
+      </div>
+      <div class="box"><h4>HOW 怎么做的</h4>
+        <p>每天抓一遍源 → 初筛，只留跟 AI、科技、产品、研究有关、有干货的 → 抓原文，写中文标题、一句话、要点和「熊窝解读」→ 同一件事合并成一条。</p>
+        <p>「熊窝解读」由 AI 生成，仅供参考。原文版权归原站，点标题直达原文。</p>
+        <p id="srcList"></p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="site"><div class="wrap">
+  <nav><a href="/news/">XW News</a><a href="https://xwlab.win/">熊窝实验室</a><a href="feed.xml">RSS</a></nav>
+  <p>XW News 只做标题、摘要和点评，原文版权归原站所有。「熊窝解读」由 AI 生成，可能有错，请以原文为准。</p>
+</div></footer>
+
+<script>
+const CATS = ["全部","AI","科技","产品与工具","研究","自我成长"];
+let DATA = null, curCat = "全部", shown = 12;
+const $ = s => document.querySelector(s);
+
+function relTime(iso){
+  const t = new Date(iso).getTime(), now = Date.now();
+  const m = Math.max(1, Math.round((now - t) / 60000));
+  if (m < 60) return m + " 分钟前";
+  const h = Math.round(m / 60);
+  if (h < 24) return h + " 小时前";
+  return Math.round(h / 24) + " 天前";
+}
+function dayLabel(iso){
+  const d = new Date(iso), now = new Date();
+  const same = (a,b)=>a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate();
+  if (same(d, now)) return "今天";
+  const y = new Date(now); y.setDate(y.getDate()-1);
+  if (same(d, y)) return "昨天";
+  return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+}
+function esc(s){return (s||"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+
+function renderTabs(){
+  $("#tabs").innerHTML = CATS.map(c =>
+    `<button data-cat="${c}" class="${c===curCat?'on':''}">${c}</button>`).join("");
+  document.querySelectorAll("#tabs button").forEach(b =>
+    b.onclick = ()=>{ curCat = b.dataset.cat; shown = 12; renderTabs(); renderCards(); });
+}
+function cardHTML(it){
+  const time = new Date(it.published).toLocaleTimeString("zh-CN",{hour:"2-digit",minute:"2-digit",hour12:false});
+  const pts = (it.points||[]).map(p=>`<li>${esc(p)}</li>`).join("");
+  const tags = (it.tags||[]).map(t=>`<span>#${esc(t)}</span>`).join(" ");
+  const also = (it.also&&it.also.length)
+    ? `<p class="also">同一件事的其它报道：${it.also.map(a=>`<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)} · ${esc(a.title)}</a>`).join("；")}</p>` : "";
+  const disc = it.discussion_url ? `<a href="${esc(it.discussion_url)}" target="_blank" rel="noopener">讨论 ${it.discussion||""}</a>` : "";
+  return `<article class="card" id="card-${it.id}">
+    <div class="meta"><span class="cat">${esc(it.category)}</span>${it.hot?'<span class="hot">HOT</span>':""}
+      <span>${time}</span><span>${esc(it.source)}</span>${tags}</div>
+    <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+    <p class="sum">${esc(it.summary)}</p>
+    ${pts?`<ul class="pts">${pts}</ul>`:""}
+    ${also}
+    ${it.take?`<div class="take"><b>熊窝解读</b><span class="ai">AI 生成</span><br>${esc(it.take)}</div>`:""}
+    <div class="foot">
+      <a href="${esc(it.url)}" target="_blank" rel="noopener">读原文 · ${esc(it.domain||"")}</a>
+      ${disc}
+      ${it.heat?`<span>热度 ${it.heat}</span>`:""}
+      <span>${relTime(it.published)}</span>
+    </div></article>`;
+}
+function renderCards(){
+  const items = DATA.items.filter(it => curCat==="全部" || it.category===curCat);
+  const slice = items.slice(0, shown);
+  let html = "", lastDay = "";
+  for (const it of slice){
+    const dl = dayLabel(it.published);
+    if (dl !== lastDay){ html += `<p class="day-sep">${dl}</p>`; lastDay = dl; }
+    html += cardHTML(it);
+  }
+  $("#cards").innerHTML = html || '<p style="color:var(--muted)">这个分类今天还没有条目。</p>';
+  $("#moreBtn").style.display = items.length > shown ? "block" : "none";
+  const target = new URLSearchParams(location.search).get("id");
+  if (target){
+    const el = document.getElementById("card-"+target);
+    if (el){ el.classList.add("hl"); el.scrollIntoView({block:"center"}); }
+  }
+}
+$("#moreBtn").onclick = ()=>{ shown += 12; renderCards(); };
+$("#themeBtn").onclick = ()=>{
+  const h = document.documentElement;
+  const next = h.dataset.theme === "dark" ? "" : "dark";
+  h.dataset.theme = next; localStorage.setItem("xwnews-theme", next);
+};
+if (localStorage.getItem("xwnews-theme") === "dark") document.documentElement.dataset.theme = "dark";
+$("#copyRss").onclick = async e=>{
+  try{ await navigator.clipboard.writeText("https://xwlab.win/news/feed.xml"); e.target.textContent = "已复制"; }
+  catch(_){ e.target.textContent = "复制失败，手动复制上面的地址"; }
+  setTimeout(()=>e.target.textContent="复制 RSS 地址", 2000);
+};
+
+fetch("data.json").then(r=>r.json()).then(d=>{
+  DATA = d;
+  $("#stToday").textContent = d.stats.today;
+  $("#stTotal").textContent = d.stats.total;
+  $("#stSrc").textContent = d.stats.sources;
+  $("#stUpd").textContent = relTime(d.generated_at);
+  $("#dTitle").textContent = d.daily.title;
+  $("#dDate").textContent = d.daily.date_text;
+  $("#dIntro").textContent = d.daily.intro;
+  $("#dList").innerHTML = d.daily.items.map((x,i)=>
+    `<li><a href="?id=${x.id}"><span class="no">${String(i+1).padStart(2,"0")}</span>
+     <span><span class="dt">${esc(x.title)}</span><span class="dc">${esc(x.comment)}</span></span></a></li>`).join("");
+  $("#archive").innerHTML = (d.archive||[]).map(a=>
+    `<a href="?date=${a.date}">${a.date} · ${a.count} 条<span>${esc(a.title)}</span></a>`).join("");
+  $("#srcList").textContent = "来源：" + d.sources.join("、");
+  renderTabs(); renderCards();
+}).catch(()=>{ $("#dTitle").textContent = "数据加载失败，请稍后刷新"; });
+</script>
+</body>
+</html>
