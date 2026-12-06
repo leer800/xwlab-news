@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""抓取各源候选资讯，输出 data/candidates.json（只抓取，不做编辑加工）。"""
+import json, re, sys, time, urllib.request, xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+
+UA = {"User-Agent": "Mozilla/5.0 (XWNewsBot; +https://xwlab.win/news/)"}
+def get(url, timeout=20):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+def rss(url, source, limit=15):
+    out = []
+    try:
+        root = ET.fromstring(get(url))
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        items = root.findall(".//item")
+        entries = root.findall(".//a:entry", ns)
+        if items:
+            for it in items[:limit]:
+                t = (it.findtext("title") or "").strip()
+                link = (it.findtext("link") or "").strip()
+                pub = (it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date") or "").strip()
+                desc = re.sub("<[^>]+>", "", it.findtext("description") or "").strip()[:300]
+                if t and link: out.append({"source": source, "title": t, "url": link, "time": pub, "desc": desc})
+        else:
+            for e in entries[:limit]:
+                t = (e.findtext("a:title", default="", namespaces=ns) or "").strip()
+                link = ""
+                for l in e.findall("a:link", ns):
+                    if l.get("rel") in (None, "alternate"): link = l.get("href", ""); break
+                pub = (e.findtext("a:published", default="", namespaces=ns) or e.findtext("a:updated", default="", namespaces=ns) or "").strip()
+                desc = re.sub("<[^>]+>", "", e.findtext("a:summary", default="", namespaces=ns) or "").strip()[:300]
+                if t and link: out.append({"source": source, "title": t, "url": link, "time": pub, "desc": desc})
+    except Exception as ex:
+        print(f"[warn] RSS {source} failed: {ex}", file=sys.stderr)
+    return out
+
+def hn(limit=30):
+    out = []
+    try:
+        ids = json.loads(get("https://hacker-news.firebaseio.com/v0/topstories.json"))[:60]
+        for i in ids:
+            try:
+                it = json.loads(get(f"https://hacker-news.firebaseio.com/v0/item/{i}.json", 10))
+            except Exception: continue
+            if not it or it.get("dead") or not it.get("title"): continue
+            out.append({"source": "Hacker News", "title": it["title"],
+                        "url": it.get("url") or f"https://news.ycombinator.com/item?id={i}",
+                        "time": datetime.fromtimestamp(it.get("time", 0), timezone.utc).isoformat(),
+                        "score": it.get("score", 0), "comments": it.get("descendants", 0),
+                        "hn_url": f"https://news.ycombinator.com/item?id={i}"})
+            if len(out) >= limit: break
+    except Exception as ex:
+        print(f"[warn] HN failed: {ex}", file=sys.stderr)
+    return out
+
+def hf_papers(limit=10):
+    out = []
+    try:
+        data = json.loads(get("https://huggingface.co/api/daily_papers"))
+        for d in data[:limit]:
+            p = d.get("paper", {})
+            out.append({"source": "Hugging Face Papers", "title": (p.get("title") or "").strip(),
+                        "url": f"https://huggingface.co/papers/{p.get('id','')}",
+                        "time": d.get("publishedAt", ""), "desc": (p.get("summary") or "")[:300],
+                        "score": p.get("upvotes", 0)})
+    except Exception as ex:
+        print(f"[warn] HF failed: {ex}", file=sys.stderr)
+    return out
+
+def v2ex(limit=10):
+    out = []
+    try:
+        data = json.loads(get("https://www.v2ex.com/api/topics/hot.json"))
+        for t in data[:limit]:
+            out.append({"source": "V2EX", "title": t.get("title", ""), "url": t.get("url", ""),
+                        "time": datetime.fromtimestamp(t.get("created", 0), timezone.utc).isoformat(),
+                        "desc": (t.get("content") or "")[:300], "comments": t.get("replies", 0)})
+    except Exception as ex:
+        print(f"[warn] V2EX failed: {ex}", file=sys.stderr)
+    return out
+
+all_items = []
+all_items += hn()
+all_items += hf_papers()
+all_items += v2ex()
+all_items += rss("https://techcrunch.com/category/artificial-intelligence/feed/", "TechCrunch AI")
+all_items += rss("https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "The Verge AI")
+all_items += rss("https://feeds.arstechnica.com/arstechnica/technology-lab", "Ars Technica")
+all_items += rss("https://simonwillison.net/atom/everything/", "Simon Willison", 8)
+all_items += rss("https://www.producthunt.com/feed", "Product Hunt", 10)
+all_items += rss("https://36kr.com/feed", "36氪", 12)
+all_items += rss("https://sspai.com/feed", "少数派", 8)
+all_items += rss("https://openai.com/news/rss.xml", "OpenAI", 8)
+all_items += rss("https://blog.google/technology/ai/rss/", "Google AI", 8)
+all_items += rss("https://www.technologyreview.com/feed/", "MIT Tech Review", 8)
+
+seen, uniq = set(), []
+for it in all_items:
+    if it["url"] and it["url"] not in seen and it["title"]:
+        seen.add(it["url"]); uniq.append(it)
+uniq.sort(key=lambda x: (x.get("score") or 0), reverse=True)
+path = sys.argv[1] if len(sys.argv) > 1 else "data/candidates.json"
+with open(path, "w", encoding="utf-8") as f:
+    json.dump({"fetched_at": datetime.now(timezone.utc).isoformat(), "count": len(uniq), "items": uniq}, f, ensure_ascii=False, indent=1)
+print(f"OK {len(uniq)} candidates -> {path}")
+from collections import Counter
+print(Counter(i["source"] for i in uniq))
