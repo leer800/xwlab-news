@@ -1,8 +1,18 @@
 // XW News — xwlab.win 根域名 Worker
-// 路由：/ -> 门户导航页；/news 与 /news/* -> 资讯站静态资源；其余 404
+// 路由：/ -> 门户导航页；/news 与 /news/* -> 资讯站静态资源；
+//       /ai-deals 与 /ai-deals/* -> AI 优惠情报站静态资源（路径即资产路径，不剥前缀）；其余 404
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    if (url.pathname === "/ai-deals") {
+      url.pathname = "/ai-deals/";
+      return Response.redirect(url.toString(), 301);
+    }
+
+    if (url.pathname.startsWith("/ai-deals/")) {
+      return env.ASSETS.fetch(request);
+    }
 
     if (url.pathname === "/news") {
       url.pathname = "/news/";
@@ -45,6 +55,7 @@ a.card:hover{border-color:#ea580c}
 </style></head><body><div class="wrap">
 <h1>熊窝实验室</h1><p class="sub">XW Lab · 在熊窝里折腾 AI 和未来科技</p>
 <a class="card" href="/news/"><b>XW News 资讯站</b><span>AI、科技，每天替你筛一遍 — 每日日报 + 实时快讯</span></a>
+<a class="card" href="/ai-deals/"><b>AI 优惠情报站</b><span>免费额度、限时活动与学生优惠，每天核对官网更新</span></a>
 <a class="card" href="https://pool.xwlab.win/"><b>股票池</b><span>ai-stock-pool 自托管</span></a>
 <a class="card" href="https://digger.xwlab.win/"><b>Super Digger</b><span>AI 投资分析</span></a>
 </div></body></html>`;
