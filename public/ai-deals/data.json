@@ -1,0 +1,395 @@
+{
+  "updated": "2026-12-06",
+  "stats": {
+    "total": 27,
+    "active": 11,
+    "limited": 11,
+    "api": 11,
+    "student": 5,
+    "totalSave": 5131
+  },
+  "deals": [
+    {
+      "title": "OpenRouter 匿名模型 Tinsel Alpha 免费开放",
+      "desc": "OpenRouter 12 月 4 日上架的匿名模型，主打高频编程与工具调用，约 100 万 Token 上下文，输入、输出目前全免费；通过 OpenRouter API（模型 ID stealth/tinsel-alpha）或 Vercel AI Gateway 调用。注意：OpenCode Zen 与 Kilo Code 的免费版在部分地区（含中国大陆）不可用；模型处于免费收集反馈的 stealth 期，官方未公布结束日期。已核验 2026-12-06；官方入口：OpenRouter 模型页 openrouter.ai/stealth/tinsel-alpha（写明 2026 年 12 月 4 日发布、输入输出 $0）。",
+      "cats": [
+        "api"
+      ],
+      "tags": [
+        "OpenRouter",
+        "Tinsel Alpha",
+        "免费模型"
+      ],
+      "value": 0,
+      "hue": 152
+    },
+    {
+      "title": "xAI「Grok for Builders」计划：入选者免费得 Ultra 会员",
+      "desc": "xAI 12 月 4 日上线开发者与开源维护者计划，提交自己的开源仓库或产品链接即可申请，入选后免费获得标价 $200/月的 Grok Ultra 会员（含 Grok Build、Grok API、Grok 与 Grok Bot，共用一份用量），另有新功能抢先体验与直连 Grok 团队的通道。注意：申请制、滚动评审，官方未公布入选标准、名额与会员持续时长。已核验 2026-12-06；官方入口：xAI 官方页面 grok.com/builders（写明入选者均得 Ultra）。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "Grok",
+        "xAI",
+        "开发者计划"
+      ],
+      "value": 0,
+      "hue": 244
+    },
+    {
+      "title": "TRAE 中国版新注册免费体验 MiniMax-M4",
+      "desc": "MiniMax 新旗舰模型 M4 已在 TRAE 中国版 Day 0 同步上线；即日起至 12 月 6 日 23:59，新注册用户可免费体验该模型，支持百万 Token 上下文与原生多模态。高峰期可能需要排队。已核验 2026-12-05；来源：TRAE 官方中文社区公告。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "TRAE",
+        "MiniMax",
+        "MiniMax-M4"
+      ],
+      "value": 0,
+      "hue": 176
+    },
+    {
+      "title": "TRAE 中国版匿名模型 Kuka-T 限免两周",
+      "desc": "TRAE 中国版独家上线匿名测试模型 Kuka-T，12 月 3 日 12:00 至 12 月 17 日 12:00 期间，个人版用户在每日限额内使用不扣积分、也不占套餐额度，新老用户、付费与否均可参与，企业版除外。高峰期免费排队很长，有用户排队四小时以上仍超时，需预留等待时间。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "TRAE",
+        "Kuka-T",
+        "免费模型"
+      ],
+      "value": 0,
+      "hue": 168
+    },
+    {
+      "title": "Perplexity Orchestrator API 两款 Flash 模型免费至 12 月 15 日",
+      "desc": "Perplexity 官方价目页确认，12 月 15 日前通过 Orchestrator API 调用 DeepSeek V4.1 Flash 与 GLM 5.3 Flash，输入、输出与缓存读取均按 0 元计费，每组织每模型限速每分钟 100 万 tokens、每小时 500 万 tokens。注意账户里须有自行购买的 API 余额，仅靠注册赠金无法开通 Orchestrator。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "Perplexity",
+        "DeepSeek",
+        "GLM",
+        "Orchestrator"
+      ],
+      "value": 0,
+      "hue": 210
+    },
+    {
+      "title": "Fish Audio Transcribe 2 Pro 语音转文字免费 API",
+      "desc": "Fish Audio 新一代语音转文字模型 Transcribe 2 Pro 已在 Vercel AI Gateway 与 OpenRouter 上架免费接口，支持 39 种语言与多说话人区分，适合整理录音、会议与通话文字稿。Vercel 渠道免费至 12 月 31 日。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "Fish Audio",
+        "语音转文字",
+        "Transcribe"
+      ],
+      "value": 0,
+      "hue": 188
+    },
+    {
+      "title": "Fish Audio S3 Pro 免费 API（s3-pro-free）",
+      "desc": "12月2日发布的新旗舰语音合成模型，API 调用时把模型名设为 s3-pro-free 即可 0 元使用，与每百万 UTF-8 字节 15 美元的付费版是同一模型，支持 68 种语言与上下文感知读音；免费版无延迟与数据保留保障，适合试用与开发、非实时场景；另在 Vercel AI Gateway 与 Pika 站内免费至 12 月 31 日。已核验 2026-12-03；官方入口：Fish Audio 博客 fish.audio/blog/fish-audio-s3-pro/。",
+      "cats": [
+        "api"
+      ],
+      "tags": [
+        "Fish Audio",
+        "S3 Pro",
+        "语音合成",
+        "免费 API"
+      ],
+      "value": 0,
+      "hue": 205
+    },
+    {
+      "title": "ScaleDown Toolcall 免费 API",
+      "desc": "ScaleDown 的工具调用专用模型 Toolcall 于 12 月 1 日上线 OpenRouter 免费端点，输入、输出均 0 元，上下文 1M；它只按你给的工具定义返回结构化工具调用、不生成正文，适合给智能体做函数调用路由，免费档有速率限制。已核验 2026-12-02；官方入口：OpenRouter。",
+      "cats": [
+        "api"
+      ],
+      "tags": [
+        "ScaleDown",
+        "Toolcall",
+        "OpenRouter",
+        "工具调用"
+      ],
+      "value": 0,
+      "hue": 199
+    },
+    {
+      "title": "百度搭子企业版 5 坐席 7 天免费体验",
+      "desc": "百度搭子企业版开放 5 坐席 7 天免费体验：官网领试用兑换码，手机号验证并补充企业信息后当场发码；到账 25,000 资源点（约等于标准版一席位月额度），可调用 DeepSeek Flash 等模型，电脑、网页、手机三端通用；7 天有效。已核验 2026-12-02；官方入口：百度智能云 DuMate 企业版。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "百度搭子",
+        "DuMate",
+        "企业版",
+        "试用"
+      ],
+      "value": 0,
+      "hue": 36
+    },
+    {
+      "title": "WorkBuddy 国际版：DeepSeek V4.1 Flash 免费两周",
+      "desc": "12 月 1 日至 12 月 14 日，在 WorkBuddy 国际版客户端内选中 DeepSeek V4.1 Flash，对话、写作、跑代码都不扣 credits，无需单独领券。免费额度有限，用完需等恢复；仅限国际版，国内版不参与。已核验 2026-12-01；官方入口：X @WorkBuddy_AI（x.com/WorkBuddy_AI）。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "DeepSeek",
+        "免费模型",
+        "限时"
+      ],
+      "value": 0,
+      "hue": 222
+    },
+    {
+      "title": "联想电脑预装 ChatGPT 送 Business 工作区额度",
+      "desc": "联想出厂预装 ChatGPT 的部分 Windows 商用电脑上，用预装的 ChatGPT 桌面应用登录已有 ChatGPT Business 工作区，可一次性获得 100 美元工作区额度；新建工作区则在创建后 90 天内，每购买一个席位得 100 美元。额度到账后 60 天内有效，只能用于工作区用量，不能抵扣订阅费、不能作 API 额度；两类奖励不可兼得。仅限出厂预装的设备，自行安装不符合资格；桌面应用需 26.1117.31558 或更高版本；具体机型与地区官方未公布。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "联想",
+        "企业"
+      ],
+      "value": 668,
+      "hue": 218
+    },
+    {
+      "title": "GitHub Copilot 学生免费（Student 版）",
+      "desc": "GitHub Education 认证后免费得 Copilot Student（非 Pro）：无限补全、每月少量 AI 额度、自动选模型；想要完整 Pro 需 $10/月。",
+      "cats": [
+        "student"
+      ],
+      "tags": [
+        "编程",
+        "学生"
+      ],
+      "value": 0,
+      "hue": 222
+    },
+    {
+      "title": "Cursor 学生 Pro 已停招",
+      "desc": "学生免费一年 Pro 已于 2026-06-25 停止新注册，现仅有免费版可用，学生优惠只剩不定期活动，留意官网公告。",
+      "cats": [
+        "student"
+      ],
+      "tags": [
+        "编程",
+        "学生"
+      ],
+      "value": 0,
+      "hue": 262
+    },
+    {
+      "title": "Google Gemini 学生计划（1 年免费）",
+      "desc": "美国学生 1 年免费 Google AI Pro（$19.99/月），140+ 市场为 AI Plus；需 SheerID 验证并绑卡，2026-12-31 前领取，到期自动续费；中国大陆/香港/澳门不在范围内。",
+      "cats": [
+        "student",
+        "limited"
+      ],
+      "tags": [
+        "学生",
+        "对话"
+      ],
+      "value": 1730,
+      "hue": 204
+    },
+    {
+      "title": "ChatGPT 免费版",
+      "desc": "注册账号即可免费使用 GPT 系列模型，日常问答、写作和翻译足够应付。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "对话",
+        "免费"
+      ],
+      "value": 0,
+      "hue": 160
+    },
+    {
+      "title": "Claude 免费版",
+      "desc": "注册即可使用，每天有免费额度，长文理解和写作表现都不错。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "对话",
+        "免费"
+      ],
+      "value": 0,
+      "hue": 24
+    },
+    {
+      "title": "DeepSeek 网页版免费",
+      "desc": "网页版免费使用，推理能力强；API 定价也很低，适合自己接入小工具。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "国产",
+        "对话"
+      ],
+      "value": 0,
+      "hue": 214
+    },
+    {
+      "title": "硅基流动新用户额度",
+      "desc": "注册送 ¥14 体验金（约 2,000 万 tokens），实名认证后再送 ¥16 代金券，活动到 2026-12-31；接口兼容 OpenAI 格式，换个地址就能跑通现有代码。",
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "tags": [
+        "API",
+        "国产"
+      ],
+      "value": 14,
+      "hue": 276
+    },
+    {
+      "title": "智谱开放平台新用户额度",
+      "desc": "新用户可领 2,000 万 tokens 长期免费额度，GLM-4.7-Flash 等模型可免费调用，国产模型里调试工具链比较齐全。",
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "tags": [
+        "API",
+        "国产"
+      ],
+      "value": 0,
+      "hue": 190
+    },
+    {
+      "title": "Kimi 免费使用",
+      "desc": "长文本处理免费使用，丢进去几十页文档做摘要和问答很省事。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "国产",
+        "长文本"
+      ],
+      "value": 0,
+      "hue": 330
+    },
+    {
+      "title": "Perplexity 学生半价",
+      "desc": "Education Pro 学生半价 $10/月（原价 $20/月），需通过 SheerID 学生验证、在官网结账；之前的免费 Pro 活动已结束。带来源引用的 AI 搜索查资料更靠谱。",
+      "cats": [
+        "student"
+      ],
+      "tags": [
+        "搜索",
+        "学生"
+      ],
+      "value": 860,
+      "hue": 174
+    },
+    {
+      "title": "Notion 教育版",
+      "desc": "用学校邮箱免费领教育版（Plus，一人）：无限页面、30 天历史记录；Notion AI 仅含有限试用次数，完整 AI 需 Business/Enterprise，不包含在内。",
+      "cats": [
+        "student"
+      ],
+      "tags": [
+        "笔记",
+        "学生"
+      ],
+      "value": 860,
+      "hue": 0
+    },
+    {
+      "title": "通义千问免费额度",
+      "desc": "阿里云百炼新用户可领 7,000 万+ tokens 免费额度，有效期 90 天，仅限华北 2（北京）地域、需实名认证，调用通义千问系列模型先跑通再说。",
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "tags": [
+        "API",
+        "国产"
+      ],
+      "value": 0,
+      "hue": 252
+    },
+    {
+      "title": "智谱 ZCode 每日免费额度",
+      "desc": "每天 19:00 起在 ZCode 客户端内领取当日 3 亿 GLM-5.3-Flash tokens，当晚 23:00 至次日 09:00 可用，过期清零不结转；仅 Flash 模型、仅 ZCode 内用、不能导出为 API key；周末偶有加场额度，以客户端当期公告为准。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "API",
+        "国产"
+      ],
+      "value": 0,
+      "hue": 196
+    },
+    {
+      "title": "天翼 AI：Xing4.1-Preview 10 亿 Tokens 资源包券",
+      "desc": "天翼 AI 开放平台限时发放 Xing4.1-Preview 10 亿 Tokens 资源包券，领券后在星辰 MaaS 平台把原价 999 元的资源包按 0 元开通。活动 11 月 27 日至 12 月 15 日，每账号限领一次，领券后 10 天内须核销；调用前需完成实名认证。",
+      "cats": [
+        "api",
+        "limited",
+        "claim"
+      ],
+      "tags": [
+        "免费API",
+        "限时",
+        "中国电信"
+      ],
+      "value": 999,
+      "hue": 208
+    },
+    {
+      "title": "Kimi for Science 科研支持计划",
+      "desc": "月之暗面面向自然科学、工程学及相关交叉学科的科研人员与团队开放申请，入选者最高可获 15 万元 Kimi API 调用额度（约 70 亿 tokens），具体额度由评审按研究需求确定，不是现金资助。首期申请截至 12 月 8 日，另有 Kimi 团队技术支持与新模型优先体验。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "科研",
+        "API额度",
+        "Kimi"
+      ],
+      "value": 0,
+      "hue": 238
+    },
+    {
+      "title": "Qoder 科研支持计划",
+      "desc": "阿里 Qoder 第一期科研支持计划开放申请，在读硕博、博士后、高校教职与科研机构人员用学校或机构邮箱注册 Qoder 国际版个人账号并填表申请，审核通过后可获 20,000 积分，用于在 Qoder 里调用顶级模型做数据分析、代码复现与科研工具开发。申请截至 12 月 20 日，积分 12 月 25 日到期。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "科研",
+        "编程",
+        "Qoder"
+      ],
+      "value": 0,
+      "hue": 286
+    }
+  ]
+}
