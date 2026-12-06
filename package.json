@@ -1,0 +1,1 @@
+{"description":"XW News — AI、科技资讯站 (xwlab.win/news)，日报 + 快讯，数据由 Muse 每日编辑","devDependencies":{"wrangler":"4.171.0"},"engines":{"node":">=22"},"name":"xwlab-news","private":true,"scripts":{"deploy":"wrangler deploy","dev":"wrangler dev"},"type":"module","version":"1.0.0"}

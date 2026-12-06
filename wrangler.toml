@@ -1,0 +1,14 @@
+name = "xwlab-news"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# 根域名路由：/ 给门户页，/news* 给资讯站。子域名（pool/digger 等）是独立主机名，不受影响。
+routes = [
+  { pattern = "xwlab.win/*", zone_name = "xwlab.win" }
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+# Worker 先行：否则静态资源会抢先返回，根路径 / 的门户页代码永远轮不到执行（2026-12-06 首部署实测）
+run_worker_first = true
