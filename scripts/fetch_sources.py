@@ -90,11 +90,20 @@ all_items += rss("https://www.theverge.com/rss/ai-artificial-intelligence/index.
 all_items += rss("https://feeds.arstechnica.com/arstechnica/technology-lab", "Ars Technica")
 all_items += rss("https://simonwillison.net/atom/everything/", "Simon Willison", 8)
 all_items += rss("https://www.producthunt.com/feed", "Product Hunt", 10)
-all_items += rss("https://36kr.com/feed", "36氪", 12)
+# 36氪必须带 www：裸域名 36kr.com/feed 返回的是反爬 HTML 页，不是 RSS（2026-12-06 实测）
+all_items += rss("https://www.36kr.com/feed", "36氪", 12)
 all_items += rss("https://sspai.com/feed", "少数派", 8)
 all_items += rss("https://openai.com/news/rss.xml", "OpenAI", 8)
 all_items += rss("https://blog.google/technology/ai/rss/", "Google AI", 8)
 all_items += rss("https://www.technologyreview.com/feed/", "MIT Tech Review", 8)
+# 2026-12-06 吸收 Monk News 源单新增：技术社区 + AI 通讯 + 自我成长组
+all_items += rss("https://lobste.rs/rss", "Lobsters", 12)
+all_items += rss("https://www.latent.space/feed", "Latent Space", 8)
+all_items += rss("https://importai.substack.com/feed", "Import AI", 6)
+all_items += rss("https://bigthink.com/feed/", "Big Think", 8)
+all_items += rss("https://fs.blog/feed/", "Farnam Street", 6)
+all_items += rss("https://nesslabs.com/feed", "Ness Labs", 6)
+# James Clear 未加：其官方 feed 停更于 2020-01、3-2-1 通讯无可用 RSS（2026-12-06 实测）
 
 seen, uniq = set(), []
 for it in all_items:
