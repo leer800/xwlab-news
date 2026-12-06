@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="AI 优惠情报站 — 学生优惠、免费额度、限时活动，持续整理中。" />
+    <link rel="icon" href="data:," />
+    <title>AI 优惠情报站</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+
+      :root {
+        --bg: #f7f7fc;
+        --bg-wash-1: rgba(139, 92, 246, 0.10);
+        --bg-wash-2: rgba(56, 189, 248, 0.08);
+        --surface: #ffffff;
+        --surface-soft: #f3f1fb;
+        --ink: #14142b;
+        --ink-2: #55556e;
+        --ink-3: #8a8aa3;
+        --line: #e8e6f3;
+        --brand: #7c3aed;
+        --brand-deep: #6d28d9;
+        --brand-soft: #efe9fd;
+        --brand-ink: #5b21b6;
+        --green: #0e9f6e;
+        --green-soft: #e3f7ee;
+        --amber: #d97706;
+        --amber-soft: #fdf0dd;
+        --shadow-card: 0 10px 30px rgba(80, 60, 160, 0.08), 0 2px 6px rgba(80, 60, 160, 0.05);
+        --shadow-pop: 0 18px 44px rgba(80, 60, 160, 0.16);
+        --radius-lg: 24px;
+        --radius-md: 16px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e0e1a;
+          --bg-wash-1: rgba(139, 92, 246, 0.16);
+          --bg-wash-2: rgba(56, 189, 248, 0.10);
+          --surface: #1a1a2c;
+          --surface-soft: #232338;
+          --ink: #f2f1fa;
+          --ink-2: #b6b4cc;
+          --ink-3: #85839e;
+          --line: #2c2c47;
+          --brand: #a78bfa;
+          --brand-deep: #8b5cf6;
+          --brand-soft: #2b2148;
+          --brand-ink: #c4b5fd;
+          --green: #34d399;
+          --green-soft: #123528;
+          --amber: #fbbf24;
+          --amber-soft: #3a2c10;
+          --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.3);
+          --shadow-pop: 0 18px 44px rgba(0, 0, 0, 0.5);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(720px 420px at 8% -60px, var(--bg-wash-1), transparent 65%),
+          radial-gradient(760px 460px at 96% 40px, var(--bg-wash-2), transparent 65%),
+          var(--bg);
+        background-attachment: fixed;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px 56px; }
+
+      /* ---------- 顶栏 ---------- */
+      .topbar {
+        display: flex; align-items: center; gap: 12px;
+        padding: 18px 0 10px;
+      }
+      .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; min-width: 0; }
+      .brand-mark {
+        width: 40px; height: 40px; flex: none; border-radius: 12px;
+        background: var(--brand);
+        display: grid; place-items: center;
+        box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35);
+      }
+      .brand-mark svg { width: 22px; height: 22px; }
+      .brand-name { font-size: 20px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap; }
+      .back-link {
+        color: var(--ink-2); text-decoration: none; font-size: 14px; font-weight: 600;
+        border: 1px solid var(--line); background: var(--surface);
+        border-radius: 999px; padding: 8px 16px; box-shadow: var(--shadow-card);
+      }
+      .back-link:hover { color: var(--brand-ink); border-color: var(--brand); }
+
+      /* ---------- 英雄区 ---------- */
+      .hero { padding: 30px 0 8px; }
+      .hero-tag {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--surface); border: 1px solid var(--line);
+        color: var(--brand-ink); font-size: 13px; font-weight: 700;
+        letter-spacing: 0.14em; padding: 8px 16px; border-radius: 999px;
+        box-shadow: var(--shadow-card);
+      }
+      .hero-tag .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--brand); }
+      h1 {
+        margin: 22px 0 0; font-size: clamp(34px, 6.4vw, 58px);
+        line-height: 1.16; font-weight: 900; letter-spacing: -0.01em;
+      }
+      h1 .line { display: block; }
+      .save-row { display: flex; align-items: baseline; gap: 14px; margin-top: 26px; flex-wrap: wrap; }
+      .save-label { font-size: 17px; font-weight: 600; color: var(--ink-2); }
+      .save-num {
+        font-size: clamp(44px, 8vw, 68px); font-weight: 900; line-height: 1;
+        font-variant-numeric: tabular-nums; letter-spacing: -0.01em;
+      }
+      .save-note { font-size: 13px; color: var(--ink-3); }
+
+      .stats {
+        display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+        margin-top: 26px;
+      }
+      @media (min-width: 680px) { .stats { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
+      .stat {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius-lg); padding: 20px 20px 16px;
+        box-shadow: var(--shadow-card);
+      }
+      .stat b {
+        display: block; font-size: 34px; font-weight: 900; line-height: 1.1;
+        font-variant-numeric: tabular-nums;
+      }
+      .stat span { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-2); }
+
+      /* ---------- 最新情报 ---------- */
+      .feed-card {
+        margin-top: 34px; background: var(--surface);
+        border: 1px solid var(--line); border-radius: 28px;
+        box-shadow: var(--shadow-card); padding: 26px 22px 22px;
+      }
+      @media (min-width: 680px) { .feed-card { padding: 32px 30px 26px; } }
+      .feed-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+      .feed-head h2 { margin: 0; font-size: 26px; font-weight: 900; }
+      .feed-head .sub { font-size: 13px; color: var(--ink-3); }
+
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .chip {
+        border: 1px solid var(--line); background: var(--surface-soft);
+        color: var(--ink-2); cursor: pointer; font: inherit;
+        font-size: 14px; font-weight: 600; border-radius: 999px;
+        padding: 8px 16px; min-height: 40px;
+        display: inline-flex; align-items: center; gap: 6px;
+        transition: background .15s ease, color .15s ease, border-color .15s ease;
+      }
+      .chip .n { font-variant-numeric: tabular-nums; opacity: .75; font-weight: 700; }
+      .chip:hover { border-color: var(--brand); color: var(--brand-ink); }
+      .chip.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+      .searchbox { position: relative; margin-top: 14px; }
+      .searchbox svg {
+        position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+        width: 18px; height: 18px; color: var(--ink-3); pointer-events: none;
+      }
+      .searchbox input {
+        width: 100%; font: inherit; font-size: 15px; color: var(--ink);
+        background: var(--surface-soft); border: 1px solid var(--line);
+        border-radius: 14px; padding: 13px 44px 13px 44px; min-height: 50px;
+        outline: none; transition: border-color .15s ease, box-shadow .15s ease;
+      }
+      .searchbox input::placeholder { color: var(--ink-3); }
+      .searchbox input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+      .search-clear {
+        position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+        width: 36px; height: 36px; border: 0; border-radius: 50%;
+        background: transparent; color: var(--ink-3); cursor: pointer;
+        display: none; place-items: center; font-size: 18px; line-height: 1;
+      }
+      .search-clear.show { display: grid; }
+
+      .result-line { margin: 18px 2px 0; font-size: 13px; color: var(--ink-3); }
+      .result-line b { color: var(--ink-2); }
+
+      .deals { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 14px; }
+      @media (min-width: 760px) { .deals { grid-template-columns: 1fr 1fr; } }
+      .deal {
+        border: 1px solid var(--line); border-radius: var(--radius-md);
+        padding: 18px; background: var(--surface);
+        transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+      }
+      .deal:hover { border-color: var(--brand); box-shadow: var(--shadow-pop); transform: translateY(-2px); }
+      .deal-top { display: flex; gap: 12px; align-items: flex-start; }
+      .deal-avatar {
+        width: 44px; height: 44px; flex: none; border-radius: 13px;
+        display: grid; place-items: center;
+        font-size: 19px; font-weight: 900; color: #fff;
+      }
+      .deal-title { margin: 2px 0 0; font-size: 17px; font-weight: 800; line-height: 1.35; }
+      .deal-value { margin-left: auto; text-align: right; flex: none; }
+      .deal-value b { display: block; font-size: 17px; font-weight: 900; color: var(--brand-ink); font-variant-numeric: tabular-nums; }
+      .deal-value span { font-size: 11px; color: var(--ink-3); }
+      .deal-desc { margin: 10px 0 0; font-size: 14px; line-height: 1.65; color: var(--ink-2); }
+      .deal-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 14px; }
+      .cat {
+        font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+        background: var(--brand-soft); color: var(--brand-ink);
+      }
+      .cat.hot { background: var(--amber-soft); color: var(--amber); }
+      .tag { font-size: 13px; color: var(--ink-3); font-weight: 600; }
+      .verify {
+        margin-left: auto; display: inline-flex; align-items: center; gap: 5px;
+        font-size: 12px; font-weight: 600; color: var(--green);
+        background: var(--green-soft); padding: 4px 10px; border-radius: 999px;
+      }
+      .verify svg { width: 13px; height: 13px; flex: none; }
+
+      .empty {
+        display: none; text-align: center; padding: 44px 16px 30px; color: var(--ink-2);
+      }
+      .empty.show { display: block; }
+      .empty p { margin: 0 0 6px; font-size: 16px; font-weight: 700; color: var(--ink); }
+      .empty span { font-size: 13px; color: var(--ink-3); }
+      .empty button {
+        margin-top: 16px; border: 1px solid var(--line); background: var(--surface);
+        color: var(--brand-ink); font: inherit; font-size: 14px; font-weight: 700;
+        border-radius: 999px; padding: 9px 20px; min-height: 42px; cursor: pointer;
+      }
+
+      footer { margin-top: 34px; text-align: center; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- 顶栏 -->
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h11A2.5 2.5 0 0 1 20 8.5v1.2a2.8 2.8 0 0 0 0 5.6v1.2A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-1.2a2.8 2.8 0 0 0 0-5.6V8.5Z" stroke="#fff" stroke-width="1.8"/><path d="M12 6v2.2M12 15.8V18" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="0.5 3.4"/></svg>
+          </span>
+          <span class="brand-name">AI 优惠情报站</span>
+        </div>
+        <a class="back-link" href="/">熊窝实验室</a>
+      </header>
+
+      <!-- 英雄区 -->
+      <section class="hero">
+        <span class="hero-tag"><span class="dot"></span>AI 优惠情报台</span>
+        <h1><span class="line">好用的 AI，</span><span class="line">不必花冤枉钱。</span></h1>
+        <div class="save-row">
+          <span class="save-label">可省约</span>
+          <span class="save-num" id="saveNum">¥0</span>
+          <span class="save-note">把本站收录优惠全用上，一年大约能省下的钱 · 按官方价估算</span>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><b id="statTotal">0</b><span>已收录优惠</span></div>
+          <div class="stat"><b id="statActive">0</b><span>进行中</span></div>
+          <div class="stat"><b id="statLimited">0</b><span>限时活动</span></div>
+          <div class="stat"><b id="statApi">0</b><span>免费 API</span></div>
+        </div>
+      </section>
+
+      <!-- 最新情报 -->
+      <section class="feed-card" id="feed">
+        <div class="feed-head">
+          <h2>最新情报</h2>
+          <span class="sub">学生优惠 · 免费额度 · 限时活动，持续整理中 · 更新于 <span id="updatedAt">—</span></span>
+        </div>
+
+        <div class="chips" id="chips" role="group" aria-label="分类筛选"></div>
+
+        <div class="searchbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索 Copilot、Cursor、GLM、免费额度…" autocomplete="off" />
+          <button class="search-clear" id="searchClear" type="button" aria-label="清空搜索">×</button>
+        </div>
+
+        <p class="result-line" id="resultLine"></p>
+        <div class="deals" id="deals"></div>
+
+        <div class="empty" id="emptyState">
+          <p>没有找到匹配的优惠</p>
+          <span>换个关键词试试，或者看看全部分类。</span>
+          <br />
+          <button type="button" id="resetFilterBtn">查看全部优惠</button>
+        </div>
+      </section>
+
+      <footer>优惠以各产品官网为准，本站只做情报整理。</footer>
+    </div>
+
+    <script>
+      // 数据来自 ./data.json（每日更新只改数据文件，页面结构不动）
+      // cats 可选值：claim 可领取（进行中） / limited 限时 / api 免费 API / student 学生优惠
+      // value 为按官方价估算的年价值（元），英雄区「可省约」与统计卡均由数据算出
+      var CAT_LABEL = { claim: "可领取", limited: "限时", api: "免费 API", student: "学生优惠" };
+      var FILTERS = [
+        { key: "all", label: "全部" },
+        { key: "claim", label: "可领取" },
+        { key: "limited", label: "限时" },
+        { key: "api", label: "免费 API" },
+        { key: "student", label: "学生优惠" }
+      ];
+
+      var DEALS = [];
+      var state = { filter: "all", query: "" };
+
+      function fmt(n) { return n.toLocaleString("zh-CN"); }
+      function countCat(key) {
+        if (key === "all") return DEALS.length;
+        return DEALS.filter(function (d) { return d.cats.indexOf(key) !== -1; }).length;
+      }
+      function escapeHtml(s) {
+        return s.replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+
+      var chipsEl = document.getElementById("chips");
+      var dealsEl = document.getElementById("deals");
+      var emptyEl = document.getElementById("emptyState");
+      var resultLine = document.getElementById("resultLine");
+
+      function buildStatsAndChips() {
+        var totalSave = DEALS.reduce(function (s, d) { return s + d.value; }, 0);
+        document.getElementById("saveNum").textContent = "¥" + fmt(totalSave);
+        document.getElementById("statTotal").textContent = fmt(DEALS.length);
+        document.getElementById("statActive").textContent = fmt(countCat("claim"));
+        document.getElementById("statLimited").textContent = fmt(countCat("limited"));
+        document.getElementById("statApi").textContent = fmt(countCat("api"));
+
+        chipsEl.innerHTML = "";
+        FILTERS.forEach(function (f) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "chip" + (f.key === state.filter ? " active" : "");
+          b.dataset.filter = f.key;
+          b.innerHTML = escapeHtml(f.label) + ' <span class="n">' + countCat(f.key) + "</span>";
+          b.addEventListener("click", function () { setFilter(f.key); });
+          chipsEl.appendChild(b);
+        });
+      }
+
+      function matches(d) {
+        if (state.filter !== "all" && d.cats.indexOf(state.filter) === -1) return false;
+        if (!state.query) return true;
+        var q = state.query.toLowerCase();
+        var hay = (d.title + " " + d.desc + " " + d.tags.join(" ") + " " +
+          d.cats.map(function (c) { return CAT_LABEL[c]; }).join(" ")).toLowerCase();
+        return hay.indexOf(q) !== -1;
+      }
+
+      function render() {
+        var list = DEALS.filter(matches);
+        dealsEl.innerHTML = "";
+        list.forEach(function (d) {
+          var card = document.createElement("article");
+          card.className = "deal";
+          var catsHtml = d.cats.map(function (c) {
+            return '<span class="cat' + (c === "limited" ? " hot" : "") + '">' + CAT_LABEL[c] + "</span>";
+          }).join("");
+          var tagsHtml = d.tags.map(function (t) { return '<span class="tag">#' + escapeHtml(t) + "</span>"; }).join("");
+          var valueHtml = d.value > 0
+            ? "<b>¥" + fmt(d.value) + "</b><span>估算年价值</span>"
+            : "<b>免费</b><span>直接使用</span>";
+          card.innerHTML =
+            '<div class="deal-top">' +
+              '<span class="deal-avatar" style="background:hsl(' + d.hue + ',52%,46%)">' + escapeHtml(d.title.charAt(0)) + "</span>" +
+              '<h3 class="deal-title">' + escapeHtml(d.title) + "</h3>" +
+              '<div class="deal-value">' + valueHtml + "</div>" +
+            "</div>" +
+            '<p class="deal-desc">' + escapeHtml(d.desc) + "</p>" +
+            '<div class="deal-meta">' + catsHtml + tagsHtml +
+              '<span class="verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4.5"/></svg>以官网为准</span>' +
+            "</div>";
+          dealsEl.appendChild(card);
+        });
+        emptyEl.classList.toggle("show", list.length === 0);
+        var label = state.filter === "all" ? "全部" : CAT_LABEL[state.filter];
+        resultLine.innerHTML = "当前显示 <b>" + list.length + "</b> 条 · 分类「" + label + "」" +
+          (state.query ? " · 关键词「" + escapeHtml(state.query) + "」" : "");
+      }
+
+      function setFilter(key) {
+        state.filter = key;
+        var chips = chipsEl.querySelectorAll(".chip");
+        chips.forEach(function (c) { c.classList.toggle("active", c.dataset.filter === key); });
+        render();
+      }
+
+      var searchInput = document.getElementById("searchInput");
+      var searchClear = document.getElementById("searchClear");
+      searchInput.addEventListener("input", function () {
+        state.query = searchInput.value.trim();
+        searchClear.classList.toggle("show", state.query.length > 0);
+        render();
+      });
+      searchClear.addEventListener("click", function () {
+        searchInput.value = "";
+        state.query = "";
+        searchClear.classList.remove("show");
+        render();
+        searchInput.focus();
+      });
+      document.getElementById("resetFilterBtn").addEventListener("click", function () {
+        searchInput.value = "";
+        state.query = "";
+        searchClear.classList.remove("show");
+        setFilter("all");
+      });
+
+      fetch("./data.json")
+        .then(function (r) {
+          if (!r.ok) throw new Error("data.json " + r.status);
+          return r.json();
+        })
+        .then(function (data) {
+          DEALS = data.deals || [];
+          if (data.updated) document.getElementById("updatedAt").textContent = data.updated;
+          buildStatsAndChips();
+          render();
+        })
+        .catch(function () {
+          resultLine.textContent = "数据加载失败，请稍后刷新重试。";
+        });
+    </script>
+  </body>
+</html>
