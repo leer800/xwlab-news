@@ -1,0 +1,50 @@
+// XW News — xwlab.win 根域名 Worker
+// 路由：/ -> 门户导航页；/news 与 /news/* -> 资讯站静态资源；其余 404
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+
+    if (url.pathname === "/news") {
+      url.pathname = "/news/";
+      return Response.redirect(url.toString(), 301);
+    }
+
+    if (url.pathname.startsWith("/news/")) {
+      const assetUrl = new URL(request.url);
+      assetUrl.pathname = url.pathname.slice("/news".length) || "/";
+      const res = await env.ASSETS.fetch(new Request(assetUrl, request));
+      if (res.status === 404 && !assetUrl.pathname.includes(".")) {
+        // SPA 兜底：无扩展名的路径回退到首页
+        assetUrl.pathname = "/index.html";
+        return env.ASSETS.fetch(new Request(assetUrl, request));
+      }
+      return res;
+    }
+
+    if (url.pathname === "/") {
+      return new Response(PORTAL_HTML, {
+        headers: { "content-type": "text/html; charset=utf-8" },
+      });
+    }
+
+    return new Response("Not Found", { status: 404 });
+  },
+};
+
+const PORTAL_HTML = `<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>熊窝实验室 · XW Lab</title>
+<style>
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#faf8f4;color:#1c1917}
+.wrap{max-width:720px;margin:0 auto;padding:64px 20px}
+h1{font-size:34px;margin:0 0 8px}.sub{color:#78716c;margin:0 0 36px}
+a.card{display:block;background:#fff;border:1px solid #e7e2da;border-radius:10px;padding:18px 20px;margin:0 0 12px;text-decoration:none;color:#1c1917}
+a.card b{font-size:18px}a.card span{display:block;color:#78716c;margin-top:4px;font-size:14px}
+a.card:hover{border-color:#ea580c}
+</style></head><body><div class="wrap">
+<h1>熊窝实验室</h1><p class="sub">XW Lab · 在熊窝里折腾 AI 和未来科技</p>
+<a class="card" href="/news/"><b>XW News 资讯站</b><span>AI、科技，每天替你筛一遍 — 每日日报 + 实时快讯</span></a>
+<a class="card" href="https://pool.xwlab.win/"><b>股票池</b><span>ai-stock-pool 自托管</span></a>
+<a class="card" href="https://digger.xwlab.win/"><b>Super Digger</b><span>AI 投资分析</span></a>
+</div></body></html>`;
