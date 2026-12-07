@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "stats": {
-    "total": 27,
+    "total": 26,
     "active": 11,
-    "limited": 11,
+    "limited": 10,
     "api": 11,
     "student": 5,
     "totalSave": 5131
@@ -36,20 +36,6 @@
       ],
       "value": 0,
       "hue": 244
-    },
-    {
-      "title": "TRAE 中国版新注册免费体验 MiniMax-M4",
-      "desc": "MiniMax 新旗舰模型 M4 已在 TRAE 中国版 Day 0 同步上线；即日起至 12 月 6 日 23:59，新注册用户可免费体验该模型，支持百万 Token 上下文与原生多模态。高峰期可能需要排队。已核验 2026-12-05；来源：TRAE 官方中文社区公告。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "TRAE",
-        "MiniMax",
-        "MiniMax-M4"
-      ],
-      "value": 0,
-      "hue": 176
     },
     {
       "title": "TRAE 中国版匿名模型 Kuka-T 限免两周",
