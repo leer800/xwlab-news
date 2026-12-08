@@ -1,14 +1,43 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "stats": {
-    "total": 26,
-    "active": 11,
-    "limited": 10,
+    "total": 28,
+    "active": 12,
+    "limited": 12,
     "api": 11,
     "student": 5,
     "totalSave": 5131
   },
   "deals": [
+    {
+      "title": "Qoder：MiniMax M4 每日免费额度（12 月 8 日至 12 月 12 日）",
+      "desc": "12 月 8 日 01:00 至 12 月 12 日 24:00，Qoder 国际版与国内版的新注册用户、个人版付费用户每天自动获得一份 MiniMax M4 免费额度，额度内调用不扣 Credits，余额为零也能用；当天额度用完后可按八折（0.16×）继续调用，免费额度每天零点刷新、不结转。MiniMax M4 为 MiniMax 最新旗舰模型，2.74 万亿参数、100 万 Token 上下文。已核验 2026-12-08；官方入口：Qoder 官方文档 docs.qoder.cn/en/events/minimax-m4-discount。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Qoder",
+        "MiniMax M4",
+        "免费模型"
+      ],
+      "value": 0,
+      "hue": 140
+    },
+    {
+      "title": "fal：HappyWan 首发周免费生成 2 段视频",
+      "desc": "阿里新一代视频模型 HappyWan（Wan 3 的继任者）12 月 7 日上线 fal，首发周内登录 fal Agent 或 fal MCP 可免费生成 2 段 480p 视频，单段最长 45 秒，带对白、音乐与音效；API 首发 7 天五折，至 12 月 14 日。12 月 14 日前订阅任一套餐另按档位再领 5 到 250 段 720p 视频，需在 2026 年 1 月 31 日前用完。已核验 2026-12-08；官方入口：fal.ai/happy-wan。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "fal",
+        "HappyWan",
+        "视频生成"
+      ],
+      "value": 0,
+      "hue": 300
+    },
     {
       "title": "OpenRouter 匿名模型 Tinsel Alpha 免费开放",
       "desc": "OpenRouter 12 月 4 日上架的匿名模型，主打高频编程与工具调用，约 100 万 Token 上下文，输入、输出目前全免费；通过 OpenRouter API（模型 ID stealth/tinsel-alpha）或 Vercel AI Gateway 调用。注意：OpenCode Zen 与 Kilo Code 的免费版在部分地区（含中国大陆）不可用；模型处于免费收集反馈的 stealth 期，官方未公布结束日期。已核验 2026-12-06；官方入口：OpenRouter 模型页 openrouter.ai/stealth/tinsel-alpha（写明 2026 年 12 月 4 日发布、输入输出 $0）。",
