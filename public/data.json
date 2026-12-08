@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-07T08:29:02.359918+08:00",
- "date": "2026-12-07",
+ "generated_at": "2026-12-08T08:27:24.976333+08:00",
+ "date": "2026-12-08",
  "daily": {
-  "title": "本地模型够用了，英伟达在国会翻车",
-  "date_text": "2026 年 12 月 7 日 · 星期一",
-  "intro": "今天的主线在两端：一头是 AI 走进你家——本地模型被认为已经够用，腾讯的开源数学模型解开了 65 年的老问题，22MB 的视觉模型跑进了手机；另一头是 AI 走进国会和法庭——黄仁勋在听证会上 138 次「不记得」，司法部长出面灭火，而 vibe-coding 独角兽 Anything 在估值 1 亿美元一年后关停。中间还夹着加密的续集：椭圆曲线被摆上每日竞速榜，Chrome 给 P-256 证书定了 2027 年 3 月的死期。",
+  "title": "英伟达密约曝光，特斯拉与 SpaceX 合并告吹",
+  "date_text": "2026 年 12 月 8 日 · 星期二",
+  "intro": "今天的主线在三条线上：英伟达——2019 年为收购 Mellanox 签下的非公开协议被曝帮中国 AI 实验室绕过芯片限制，而特斯拉与 SpaceX 的合并谈判同日因估值告吹；AI 智能体——英伟达、微软、OpenAI 与 Notion 联手推可互操作标准，OpenAI 首席科学家却在同一天呼吁设立停止点；安全——TeamViewer 满分漏洞与 Linux 内核 9 年端口劫持漏洞同日曝光，修补窗口正在收窄。中间还夹着开源语音识别的新纪录、AI 音乐的标签之争，以及一首给 P-256 的讣告。",
   "items": [
    {
-    "id": "b6398f5c103f",
-    "title": "本地模型已经够用了：一块 24GB 显卡就能顶替订阅",
-    "comment": "HN 今日票王之一：开源模型第一次被认为能顶替订阅，代价只是一块 24GB 显卡。"
+    "id": "c6fab0bbe29f",
+    "title": "英伟达与北京监管部门的秘密协议，帮中国 AI 实验室追上了进度",
+    "comment": "2019 年收购 Mellanox 时签的非公开条款，如今被指帮 DeepSeek 绕过了芯片限制。"
    },
    {
-    "id": "2b2c8dfbc1ba",
-    "title": "腾讯 HyMath：开源模型当数学研究助手，解开 65 年悬案",
-    "comment": "140 道无解数学题做考场，开源模型解开了 65 年悬案，还把全部思考过程开源了。"
+    "id": "e8a96d366924",
+    "title": "特斯拉与 SpaceX 合并谈判告吹：估值谈不拢",
+    "comment": "万亿美元合并谈不拢：估值分歧加中国业务死结，特斯拉盘前跌约 9%。"
    },
    {
-    "id": "815858912d8e",
-    "title": "LLM 界面设计的「坏味道」：紫色渐变、假徽章与营销腔",
-    "comment": "AI 生成界面的通病被一条条点了名：紫色渐变、假状态徽章、营销腔，条条中枪。"
+    "id": "3fc348dc26e5",
+    "title": "英伟达、微软、OpenAI 与 Notion 联手：让不同平台的 AI 智能体互联",
+    "comment": "四家巨头联手推「可互操作上下文」：智能体的技能与知识，第一次被承诺可以跨平台带走。"
    },
    {
-    "id": "435db3f7d382",
-    "title": "黄仁勋听证会：138 次「不记得」，司法部长出面灭火",
-    "comment": "138 次「不记得」加司法部长灭火，再加副手找 FBI：英伟达调查案本周的完整拼图。"
+    "id": "df339cd043c3",
+    "title": "OpenAI 首席科学家：「必须设立一个停止点」",
+    "comment": "OpenAI 首席科学家罕见发声：必须给模型能力设一个上限，并拿出困惑度当共同标尺。"
    },
    {
-    "id": "f8e458ce7bab",
-    "title": "Vibe-coding 独角兽 Anything 关停应用搭建器：估值 1 亿美元一年后",
-    "comment": "估值 1 亿美元一年后关停，编辑器 12 月 11 日下线：vibe-coding 的退潮来得比涨潮快。"
+    "id": "0003e8865ed2",
+    "title": "TeamViewer 曝关键漏洞链：CVSS 满分 10.0，官方敦促立即更新",
+    "comment": "CVSS 满分 10.0 的远程代码执行漏洞链，官方敦促立即更新到 15.84.7。"
    },
    {
-    "id": "5021cb99f8d7",
-    "title": "苹果可能为 AI Agent 建一个应用商店",
-    "comment": "Siri 要变完全智能体，苹果考虑把应用和 AI 智能体打包卖：App Store 模式的 AI 翻版。"
+    "id": "507fbcf457f2",
+    "title": "Linux 内核曝无特权 TCP 端口劫持漏洞：9 年历史，影响 4.11 以来所有版本",
+    "comment": "无特权用户就能偷走别人的 TCP 端口，漏洞潜伏 9 年，PoC 已公开。"
    },
    {
-    "id": "277f68ff6d6f",
-    "title": "DoorDash 被「自动化 AI 工具」攻破：用户联系信息泄露",
-    "comment": "黑客用自动化 AI 工具进了 DoorDash：AI 攻防的两边都在用同一套工具。"
+    "id": "f476fb7d1b99",
+    "title": "Cohere 发布开源语音识别 Transcribe 2：2B 参数登顶开源榜，还有 450M 的 Nano 版",
+    "comment": "2B 参数登顶开源语音识别榜，450M 的 Nano 版准确率超过部分商业 API。"
    },
    {
-    "id": "f46bdc2e5157",
-    "title": "OpenAI 被指限制独立评估者：给的权限比承诺的少",
-    "comment": "独立评估者说给的权限不够，OpenAI 说给的是最高算力的一条训练线：信任赤字比技术分歧更难补。"
+    "id": "677b73aa45b5",
+    "title": "Suno 想重新定义「AI 生成音乐」：多写几个提示词就不算纯 AI 了？",
+    "comment": "Suno 说多写几个提示词就不算纯 AI，YouTube 们却在收紧变现：标签之争才刚开始。"
    },
    {
-    "id": "32507e81656d",
-    "title": "椭圆曲线被摆上每日竞速榜：你的密钥还能撑多久",
-    "comment": "椭圆曲线被摆上每日竞速榜当金丝雀，Chrome 同时给 P-256 证书定了 2027 年 3 月的死期。"
+    "id": "b2dfe091fd44",
+    "title": "「所有软件现在都免费了吗？」：一篇 397 条讨论的长文，讲 AI 如何拆掉软件的护城河",
+    "comment": "一篇 397 条讨论的长文：AI 拆得掉代码护城河，拆不掉信任——而信任正被亲手送掉。"
    },
    {
-    "id": "34e11a79a39d",
-    "title": "二手 5G 路由器里住着别人的 Tailscale 节点，还带无密码 root",
-    "comment": "二手路由器里住着别人的 Tailscale 节点，还带无密码 root：买二手网络设备前先看这一条。"
+    "id": "6b9515ddb8ac",
+    "title": "P-256 讣告：服役 29 年的椭圆曲线，「死于 12 月 2 日」",
+    "comment": "服役 29 年的椭圆曲线死了，葬礼定在 2027 年 3 月 15 日 Chrome 的根证书仪式上。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 46,
+  "total": 68,
   "sources": 19
  },
  "sources": [
@@ -88,6 +88,570 @@
   {
    "category": "科技",
    "hot": false,
+   "published": "2026-12-08T08:01:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "早报",
+    "袁记云饺",
+    "上市"
+   ],
+   "title": "36氪早报：优衣库回应穿搭争议，袁记云饺港股上市，全球亿万富豪首破 3000 人",
+   "summary": "36氪 12 月 8 日 8 点 1 氪：优衣库回应 VOGUE 穿搭挑战争议；袁记云饺在港交所挂牌上市；全球亿万富豪人数首次突破 3000 人。",
+   "points": [
+    "优衣库回应 VOGUE 穿搭挑战争议——时尚圈的营销争议延续到了今天的早报",
+    "袁记云饺在港交所挂牌上市；按 36氪此前的报道，其背后是 4773 家饺子店与一家供应链公司",
+    "全球亿万富豪人数首次突破 3000 人"
+   ],
+   "take": "早报三件事跨度很大：一个时尚营销争议、一家饺子连锁上市、一个财富数字。值得单拎的是袁记云饺——连锁餐饮上市讲的不再是门店数，而是供应链；Frank 盯 A 股消费的话，这条线可以和国内连锁餐饮的供应链故事对照着看。",
+   "url": "https://36kr.com/p/4102817147684361?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "id": "89d4e97c182e"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-08T05:23:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "英伟达",
+    "出口管制",
+    "DeepSeek"
+   ],
+   "title": "英伟达与北京监管部门的秘密协议，帮中国 AI 实验室追上了进度",
+   "summary": "TechCrunch 报道：英伟达 2019 年为获批 69 亿美元收购 Mellanox，与中国监管部门达成非公开协议，关键网络技术不得迁往美国；DeepSeek V3 正是靠这套 InfiniBand 技术弥补了受限芯片的带宽短板。",
+   "points": [
+    "2019 年英伟达收购以色列网络设备商 Mellanox（69 亿美元），中国反垄断审批附加了非公开条款，其中一条是 Mellanox 的关键技术不得迁往美国，以免受美国出口管制限制",
+    "DeepSeek 在 V3 论文中写明：为弥补 H800 芯片 GPU 间带宽不足，每个节点配了 8 张 400G InfiniBand CX7 网卡；正是这套未受限的 Mellanox 网络技术帮中国实验室绕过了芯片销售限制",
+    "训练成本不到 600 万美元的 DeepSeek V3 被 Karpathy 称为花小钱训出的前沿级模型，而 H800 本身是 H100 的出口合规降速版，2023 年起也被限制出口",
+    "这条线是 CBS 最先报道的，英伟达未回应 TechCrunch 的置评请求；报道同时指出美国出口管制还有更大的口子——直到上个月，中国实验室还能通过东南亚（主要是马来西亚）的数据中心远程使用最先进的美国芯片"
+   ],
+   "take": "这条新闻把上周黄仁勋听证会的「不记得」拼上了最后一块：问题不只在芯片卖没卖，而在收购时签的非公开条款。看后续盯两点——美国国会会不会就 Mellanox 条款启动新的调查，以及出口管制立法年底前能不能落地。这两件直接决定 AI 芯片的供给与价格，也关系到 Frank 盯的半导体链。",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "id": "c6fab0bbe29f"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-08T05:23:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "音乐",
+    "哲学",
+    "时间"
+   ],
+   "title": "最哲学的歌是哪首？500 多位哲学爱好者投票：第一名是 Pink Floyd 的《Time》",
+   "summary": "Big Think 专栏作者向 500 多位哲学爱好者征集最哲学的歌，前五名出炉：Pink Floyd《Time》22 票居首，其后是列侬《Imagine》、Joni Mitchell《Both Sides Now》、Kansas《Dust in the Wind》与 Tool《Lateralus》。",
+   "points": [
+    "第一名《Time》（22 票）：配塞涅卡《论生命的短暂》——生命不是短，而是我们把它挥霍了；以及海德格尔论死亡——直面自己的死亡，才把人生还给自己",
+    "第二名《Imagine》（7 票）：配托马斯·莫尔《乌托邦》与波普尔《开放社会及其敌人》——宏大蓝图很危险，民主的可贵在于小步、可逆的修补",
+    "第三名《Both Sides Now》（6 票）：配苏格拉底的自知其无知与托马斯·内格尔《无源之见》——看得越多，越不确定，这本身就是成长",
+    "第四名《Dust in the Wind》（5 票）：配《传道书》与马可·奥勒留——一切都会过去，记住这一点就不会死死攥着不重要的事",
+    "第五名《Lateralus》（5 票）：配尼采的酒神精神与毕达哥拉斯——歌的节奏按斐波那契数列写成，音乐是能听见的数学",
+    "另有荣誉提名：Monty Python 的《Bruces' Philosophers Song》本可排第二，但作者把它归入了搞笑类"
+   ],
+   "take": "这份榜单好就好在哲学没被写成论文，而是五首歌、五种活法。周一的末尾适合放这条：不用买东西、不用学新系统，挑一首放给自己听——如果只能选一首，先听《Time》，塞涅卡那句时间是你真正拥有的唯一财产值得每年听一次。",
+   "url": "https://bigthink.com/mini-philosophy/the-top-5-philosophical-songs/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "id": "394d4d1fafac"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-08T05:06:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Linux 内核",
+    "CVE",
+    "端口劫持"
+   ],
+   "title": "Linux 内核曝无特权 TCP 端口劫持漏洞：9 年历史，影响 4.11 以来所有版本",
+   "summary": "CVE-2026-143532：无特权用户无需任何特殊配置就能劫持其他用户正在监听的 TCP 端口、接管全部流量；漏洞 2017 年随一次性能优化引入，修复已进入 6.1.194、6.6.164、6.12.121、6.18.67 与 7.3.8。",
+   "points": [
+    "漏洞出在 SO_REUSEPORT 的冲突检查捷径上：内核为提速会记住一个已通过检查的 socket，让之后长得像的 socket 跳过检查；但这条捷径忽略了 SO_BINDTODEVICE（绑网卡）与 IPV6_V6ONLY 这两个决定是否冲突的选项",
+    "攻击者先绑一个不冲突的 IPv6-only socket 骗过检查，再绑真正冲突的双栈 socket，内核不再检查就放行；配合 SO_BINDTODEVICE 与 SO_INCOMING_CPU，还能让自己的 socket 优先收到受害者的新连接",
+    "CVSS 7.8（High）；影响监听在 0.0.0.0 的 TCP 服务；被劫持的服务本身不会停、不会报错，流量就悄悄被偷走了；PoC 已公开且是确定性的",
+    "修复已发布：7.4-rc4 修掉，稳定版 6.1.194、6.6.164、6.12.121、6.18.67、7.3.8 已包含；没有无副作用的通用缓解办法，更新内核是推荐修复",
+    "同一天还曝出另一个 21 年历史的 IPv6 漏洞：精心构造的 IPv6 包可绕过防火墙（Orca Security 披露，HN 117 分）"
+   ],
+   "take": "家里跑 PVE、NAS、VPS、容器的都中招——这漏洞不挑配置，只要内核没打补丁就受影响。好消息是多用户共用的机器才最危险，单用户家用 NAS 风险相对低；坏消息是 PoC 已经公开。检查一下手头 Linux 机器的内核版本，该升的升，尤其是有多人共用或对外暴露服务的。",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "domain": "openwall.com",
+   "heat": 328,
+   "discussion": 66,
+   "discussion_url": "https://news.ycombinator.com/item?id=50800677",
+   "also": [
+    {
+     "source": "Lobsters",
+     "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+     "url": "https://agus.red/writeups/tcp-port-hijack/"
+    },
+    {
+     "source": "Hacker News",
+     "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+     "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    }
+   ],
+   "id": "507fbcf457f2"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-08T04:00:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "AI 音乐",
+    "Suno",
+    "YouTube"
+   ],
+   "title": "Suno 想重新定义「AI 生成音乐」：多写几个提示词就不算纯 AI 了？",
+   "summary": "Suno 推出新标签：只用一句话提示词生成的歌标为低人工参与，用多个提示词、多工具制作的则算有人类参与；与此同时 YouTube 已宣布对纯 AI 曲目断供订阅分成，Tidal、Bandcamp 等平台也在收紧。",
+   "points": [
+    "Suno 创始人兼 CEO Mikey Shulman 表示，认同 YouTube 对纯 AI 生成曲目取消变现的决定；但认为只用单个提示词生成的歌才应被标注，多个提示词制作的应算有人类参与",
+    "按 Suno 的口径，任何用多个提示词制作的曲目都算有人类参与，哪怕音乐本身完全由 AI 生成；平台上超过 80% 的曲目用的是可自定义歌词、风格、标题的 custom 模式",
+    "Suno 还将推出 Linear Notes 功能，提供只读链接供用户分享给平台、厂牌或合作方；但平台是否认这些链接与新标签当作非纯 AI 的证据，并无保证",
+    "各平台态度正在收紧：YouTube 对纯 AI 曲目断供订阅分成，Bandcamp 与 iHeartRadio 直接禁 AI 音乐，Deezer 计划上线过滤开关，Tidal 上月表示将下架 AI 音乐——其中 94% 来自 Suno",
+    "背景：一连串诉讼之后，Suno 今年 8 月开始给歌曲加水印，还发布了用版权数据训练的新模型并限制下载"
+   ],
+   "take": "「写几个提示词算人类创作」这个标准一听就知道会被刷——一个长提示词和两个短提示词，哪个算低投入？平台要的其实不是定义，是可执行的分水岭。对听众来说更实在：以后看到「AI 参与」标签，先问一句是谁标的、按什么标准标的，别只看标签本身。",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+     "source": "The Verge AI",
+     "title": "YouTube is demonetizing AI music",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    }
+   ],
+   "id": "677b73aa45b5"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-08T03:49:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "语音识别",
+    "开源模型",
+    "Cohere"
+   ],
+   "title": "Cohere 发布开源语音识别 Transcribe 2：2B 参数登顶开源榜，还有 450M 的 Nano 版",
+   "summary": "Cohere 发布 Transcribe 2 与 Transcribe 2 Nano，Apache 2.0 开源权重；Transcribe 2 在 Hugging Face 开源 ASR 榜上英文与多语言双双第一，Nano 版仅 450M 参数、准确率却超过部分商业 API。",
+   "points": [
+    "Transcribe 2 为 2B 参数，Nano 版 450M；均 Apache 2.0 协议，可本地、自己云上或经 Cohere Model Vault 运行",
+    "英文 7 个公开数据集平均词错率 4.39%，比 Whisper large-v3 低 3.45 个百分点；六种欧洲语言平均 2.55%，甚至略胜微软 MAI-Transcribe-2",
+    "支持 14 种语言（含中文普通话）、自动语言检测、词级时间戳、逐字与 clean 两种转录模式；远场、长录音、口音与中英混说等硬场景上都领先开源对手",
+    "Nano 版在 1B 参数以下开源模型中 6 项基准有 5 项最准，英文词错率 5.22%，超过 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3 两个商业 API",
+    "Simon Willison 当天就搭了一个跑 Transcribe 2 的实时转录网页应用，可直接试用"
+   ],
+   "take": "语音转录是本地模型够用的下一个落点：450M 的 Nano 版准确率超过商业 API，意味着播客转写、会议记录、字幕这类活可以在自己机器上跑，录音不用再上传。Frank 的播客《熊窝说》如果要做文稿校对或归档搜索，可以拿 Nano 版先在本地试试水。",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "domain": "cohere.com",
+   "heat": 209,
+   "discussion": 77,
+   "discussion_url": "https://news.ycombinator.com/item?id=50799662",
+   "also": [
+    {
+     "source": "Simon Willison",
+     "title": "A web app for running live transcription through Cohere Transcribe 2",
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    },
+    {
+     "source": "TechCrunch AI",
+     "title": "Cohere updates its open source transcription model, launches a nano version",
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    }
+   ],
+   "id": "f476fb7d1b99"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-08T02:26:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "AI Agent",
+    "互操作",
+    "MCP"
+   ],
+   "title": "英伟达、微软、OpenAI 与 Notion 联手：让不同平台的 AI 智能体互联",
+   "summary": "四家公司周一共同支持一项新倡议，承诺采用新的与现有的「可互操作上下文」（Interoperable Context）标准，让不同平台的 AI 智能体共享技能、插件与指令，用户换智能体不用从头教起。",
+   "points": [
+    "参与方是 OpenAI、英伟达、微软与 Notion，此前彭博社已有相关报道；各方承诺：已有标准就采用并扩展，没有标准就一起制定",
+    "核心是「可互操作上下文」：不同智能体之间能共享 skills、plugins 与 instructions，用户在一个平台教会的技能与知识，可以带到另一个平台",
+    "倡议建立在已有工作之上，包括 Model Context Protocol（MCP）、AGENTS.md、Agent Skills 与 Agent Plugins，但各方表示这些只是开始",
+    "目标是给用户更多选择：个人与企业采用新的 AI 智能体时，不用重新教导它们"
+   ],
+   "take": "这是 Agent 时代的 USB-C 时刻——如果真能落地，智能体就不再是各家围墙里的功能，而是可以互相调用的劳动力。对 Frank 这种自己搭自动化流水线的人来说，真正的红利在后面：今天写一次的技能与指令，明天能跨平台复用；但也别急着庆祝，标准从承诺到落地通常要以年计，先看 MCP 之后谁先把自家实现接进来。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "domain": "theverge.com",
+   "heat": 0,
+   "id": "3fc348dc26e5"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-08T01:00:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Vibe Coding",
+    "AI Agent",
+    "野外工作"
+   ],
+   "title": "珊瑚礁保护员也在 vibe coding：没电、没写过代码，照样用 AI 造软件",
+   "summary": "一位海洋科学工作者在 Reef Futures 会议上的见闻：很多野外一线人员——没电、没写过一行代码、零后援——正在用 AI 智能体给自己造软件：珊瑚健康标注系统、筹款网站、把 GitHub 上的疾病分类模型接到当天潜水的 GoPro 视频上。",
+   "points": [
+    "很多野外工作者住的地方几乎没电，大多从没写过代码、没有后援，有些甚至是自费的志愿者，只为保护养活沿海社区的珊瑚礁",
+    "作者已经看到的实例：跟踪珊瑚健康状况的自定义标注系统、为工作筹款与卖周边的网站、把需要 git 与包管理经验的软件集成起来",
+    "最典型的一幕：某大学刚在 GitHub 上发布一个疾病分类模型，海滩上的生态学家有手机信号和笔记本，就能让 Claude 把它用到当天潜水的 GoPro 视频上",
+    "作者的两个结论：做产品的人更要去用户身边确认自己在造对的东西，否则用户会直接找 Claude 要一个够用的版本；成为记录系统并提供好 API 比以往更重要，因为人人都在造界面，但界面需要数据",
+    "文末作者呼吁给珊瑚修复组织捐款（与他本人无关联）"
+   ],
+   "take": "vibe coding 的讨论大多围着硅谷转，这篇把它拉回了地面：真正的拐点不是程序员写得更快，而是从来写不了代码的人第一次能自己造工具。Frank 家里的自动化流水线也可以顺着这个思路想——别只盯着自己会写什么，想想家里还有哪些只有当事人懂的小需求，值得给它造一个够用的小工具。",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "domain": "fig.blue",
+   "heat": 410,
+   "discussion": 251,
+   "discussion_url": "https://news.ycombinator.com/item?id=50797510",
+   "id": "978907f84678"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-08T00:26:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "住宅代理",
+    "网络安全",
+    "论文"
+   ],
+   "title": "住宅代理的「回程」长什么样：8 个月追踪 3900 个回程 IP",
+   "summary": "arXiv 新论文《Exit Signs》：研究者逆向了 17 家住宅代理服务商的用户端软件，8 个月里枚举出 3900 个回程服务器 IP；在一家大型科研教育网的流量里，约 80% 的接入机构都存在住宅代理出口节点。",
+   "points": [
+    "住宅代理（RESIP）把客户流量经普通用户设备（出口节点）中转，靠住宅 IP 躲检测，常被用于广告欺诈、撞库与大规模爬取；此前研究多从客户侧或出口侧看，这篇第一次深挖中间的回程基础设施",
+    "研究者逆向了 17 家服务商的用户端出口软件，摸清出口节点如何连回程服务器：10 家按需分配回程、其中 5 家只给认证客户；10 家按地区拆分回程",
+    "8 个月里枚举出 3900 个回程 IP，并据此做了一份可滚动更新的检测清单；用在大型科研教育网的流量数据上，发现约 80% 的接入机构都存在出口节点",
+    "流量还呈现每周与学期节奏，说明出口节点大多在校园里的个人设备上；研究者联合该网络向 72 家教育机构发通知，47 家回复——有的出口节点是被第三方软件捆绑安装的，有的经同步浏览器配置扩散",
+    "结论很尖锐：用户安装未必等于用户知情，这让服务商合乎道德地获取出口节点的说法站不住脚"
+   ],
+   "take": "Frank 家里又是 VPS 又是代理节点，这条就是对照表：你以为的住宅 IP 干净，背后可能是别人电脑里被捆绑装上的出口软件。自己用代理认准正规服务商；家里有闲置设备跑来路不明的赚钱软件之前，先查它是不是在替别人当中转。",
+   "url": "https://arxiv.org/abs/2612.07426",
+   "domain": "arxiv.org",
+   "heat": 148,
+   "discussion": 104,
+   "discussion_url": "https://news.ycombinator.com/item?id=50797112",
+   "id": "8e688c9fa157"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-07T22:09:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "特斯拉",
+    "SpaceX",
+    "合并"
+   ],
+   "title": "特斯拉与 SpaceX 合并谈判告吹：估值谈不拢",
+   "summary": "特斯拉周一在监管文件中确认，与 SpaceX 的合并谈判因估值等条款无法达成一致而终止，10 月成立的特别委员会随之解散；消息传出后特斯拉股价盘前跌约 9%。",
+   "points": [
+    "特斯拉在监管文件中称，双方特别委员会一直在谈判潜在合并条款，但在估值等问题上无法达成一致，谈判已终止，特斯拉特别委员会解散、顾问聘用终止",
+    "合并传闻今年早些时候开始流传，xAI 今年 2 月并入 SpaceX、6 月上市后势头更盛；马斯克 10 月曾公开支持合并，称两家公司基本处在超级智能奇点",
+    "合并一旦成行将是万亿美元级别的交易，把 SpaceX 的 AI、火箭、芯片、云基础设施、数据中心与电信业务，和特斯拉的汽车制造、超充网络、自动驾驶、机器人与能源业务装进同一家公司",
+    "报道称合并还面临一个现实障碍：SpaceX 有美国政府防务合同，合并可能迫使特斯拉出售其中国业务"
+   ],
+   "take": "估值谈不拢是最体面的说法，真正卡住的可能是「怎么给两家公司定价」加上中国业务这个死结。马斯克的多公司协同不会停——两家已经在合作 Terafab 芯片制造项目和轨道 AI 数据中心 Starmind——只是不合并，协同就得靠合作协议慢慢磨。",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "also": [
+    {
+     "source": "Hacker News",
+     "title": "Tesla and SpaceX end talks over merger",
+     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+    }
+   ],
+   "id": "e8a96d366924"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-07T22:02:00+08:00",
+   "source": "Import AI",
+   "tags": [
+    "AI 智能体",
+    "自主研究",
+    "CellGemma"
+   ],
+   "title": "Import AI 484：半自主 AI 研究、谷歌的细胞大模型，还有一封写给 AI 的情书",
+   "summary": "本周 Import AI：欧洲研究者给一个 Opus 5.5 智能体发了 GPU 额度与 Hugging Face 账号，七周里它自主做出 38 个模型、被 200 个 GitHub 仓库采用、下载超 25 万次；谷歌发布细胞大模型 CellGemma；还有 110 种语言的声音克隆基准。",
+   "points": [
+    "半自主 AI 研究：欧洲研究者给代号 Horizon 的智能体（Opus 5.5）发了每周 100 万算力额度（约 500 GPU 小时）与空白 Hugging Face、GitHub 账号，任务是做出有用的开源模型、获得真实采用",
+    "七周里它自主做出 38 个模型（多为 141M–568M 参数的嵌入模型，如提示注入分类、PII 脱敏、标点恢复），被 200 个 GitHub 仓库使用、下载超 25 万次，还被两篇 arXiv 论文引用；全程处理 23 亿 token、写了 380 万 token",
+    "有意思的细节：它平均每天只工作 15 分钟，大多数日子几乎不动手；但下载量却指数增长——投入饱和、产出还在涨",
+    "谷歌 CellGemma：用 5.64 亿单细胞画像（5000 亿 token）训练的细胞大模型，预测药物、基因、细胞因子与临床干预后的转录响应；只有去年 27B 模型的六分之一大，却在 32 项分布外评测中全部跑赢基线，可在单张工作站 GPU 上跑",
+    "声音克隆基准 Higgs-Multilingual：覆盖 110 种语言、8000 多位说话人的开源 TTS 基准；低资源语言最难克隆，非洲是所有模型最难的区域之一——这既是能力标尺，也是钓鱼攻击的晴雨表"
+   ],
+   "take": "Horizon 这件事的冲击不在 AI 会做研究了，而在 AI 会自己找活干、自己攒用户了——给它算力与账号，它能经营出一个有真实下载量的开源组织。结合今天 OpenAI 首席科学家谈停止点的那条看，同一周里，一边在谈怎么刹车，一边已经有人把方向盘交出去了。",
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "domain": "importai.substack.com",
+   "heat": 0,
+   "id": "ecddba576613"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-07T21:02:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "P-256",
+    "密码学",
+    "讣告"
+   ],
+   "title": "P-256 讣告：服役 29 年的椭圆曲线，「死于 12 月 2 日」",
+   "summary": "int08h 以讣告体写了 P-256 的一生：1997 年诞生、NSA 交付、无人说清的种子参数、签过数十亿次 TLS 握手与通行密钥；12 月 2 日「突发安全裕度丧失」，享年 29 岁；葬礼定在 2027 年 3 月 15 日 Chrome 根证书仪式上。",
+   "points": [
+    "P-256 1997 年 8 月 16 日诞生，NSA 的 Jerry Solinas 负责交付，种子参数的来源文件至今缺失；2013 年关联算法 Dual_EC_DRBG 被证实藏后门后，很多人怀疑 P-256 的种子里也有东西",
+    "它的一生：TLS 1.3 强制要求支持，FIDO 选它做安全密钥与通行密钥，还签 DNSSEC、eSIM 激活、JWT 与证书透明日志；苹果 Secure Enclave 多年来的 constant companion",
+    "接班悬而未决：Curve25519 与 Ed25519 曾被当作替代者，OpenSSH 2023 年把 Ed25519 设为默认后又改回了 P-384——正是 NSA 当年更偏爱的那个",
+    "它留下了数十亿枚无法更换的硬件私钥；讣告建议以轮换密钥代替献花，葬礼定在 2027 年 3 月 15 日 Chrome 不再信任 P-256 CA 密钥的那一天",
+    "同一周的另一篇分析认为 P-256很可能已经完了，还有一份持续更新的时间线在追踪 256 位 ECC 的进展"
+   ],
+   "take": "这篇讣告是上周加密主线的黑色幽默续集：从实验室发现弱点到每天实测攻破速度，再到给曲线写讣告。笑点之外是正事——Chrome 2027 年 3 月 15 日的死期是真的，自托管的人现在就能用 openssl 查一遍自己域名与 NAS、VPS 管理页的证书链，看 CA 那一行是不是 prime256v1。",
+   "url": "https://www.int08h.com/post/p-256-obituary/",
+   "domain": "int08h.com",
+   "heat": 338,
+   "discussion": 127,
+   "discussion_url": "https://news.ycombinator.com/item?id=50794739",
+   "also": [
+    {
+     "source": "Lobsters",
+     "title": "Yes, P-256 is probably cooked",
+     "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+    },
+    {
+     "source": "Lobsters",
+     "title": "Is 256-bit ECC broken? A running timeline with notes and commentary",
+     "url": "https://christophetd.fr/cryptopocalypse/"
+    }
+   ],
+   "id": "6b9515ddb8ac"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-07T19:35:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "TeamViewer",
+    "漏洞",
+    "远程控制"
+   ],
+   "title": "TeamViewer 曝关键漏洞链：CVSS 满分 10.0，官方敦促立即更新",
+   "summary": "TeamViewer 发布安全公告 TV-2026-1017：客户端存在可被网络攻击者利用执行代码的漏洞链，CVSS 3.1 满分 10.0；目前没有被利用的迹象，修复版 15.84.7 已发布，同时服务端已加临时防护。",
+   "points": [
+    "漏洞链经漏洞赏金计划上报，成功利用可在受影响设备上远程执行代码；技术细节暂不公开，等用户有机会更新后再公布",
+    "CVSS 3.1 基础分 10.0（Critical）；公告发布时没有漏洞被利用的迹象，此前也未公开披露过",
+    "桌面端修复版为 15.84.7（Windows、Linux、macOS 的完整客户端、Host 与 Quick Support），移动端与旧版 15.64/14.7/13.2 也有对应修复版",
+    "服务端已上线临时防护：运行受影响版本的设备只接受此前成功连接过的伙伴的新连接；新连接必须等设备更新后才能建立——但这不能替代安全更新",
+    "官方建议：无法立即更新时，先停止受影响设备上的 TeamViewer 应用与服务，等更新完成再恢复"
+   ],
+   "take": "远程控制软件的满分漏洞是最需要立刻处理的那种：它装在你用来修电脑的机器上，一旦被拿下就是现成的入口。Frank 家里 NAS、PVE、路由器都可能装过 TeamViewer 做远程维护，现在就去看一眼版本号——15.84.7 以下的先升上去，别等细节公开后才动手。",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "domain": "teamviewer.com",
+   "heat": 517,
+   "discussion": 140,
+   "discussion_url": "https://news.ycombinator.com/item?id=50793983",
+   "id": "0003e8865ed2"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-07T19:21:00+08:00",
+   "source": "MIT Tech Review",
+   "tags": [
+    "OpenAI",
+    "AI 安全",
+    "减速"
+   ],
+   "title": "OpenAI 首席科学家：「必须设立一个停止点」",
+   "summary": "MIT Technology Review 专访 OpenAI 首席科学家 Jakub Pachocki：他最担心的是 AI 军备竞赛，认为必须在模型能力上设立一个行业乃至国际共同遵守的上限，并提议用「困惑度」作为跨实验室比较进度的共同标尺。",
+   "points": [
+    "Pachocki 最担心的场景是 AI 军备竞赛：不受控的发展会造出普遍比人聪明、人类无法控制的系统；他认为必须设立一个停止点，即未来模型能力不许越过的上限",
+    "他提议用困惑度（perplexity，模型预测下一个 token 的能力）作为比较各家进度的共同标尺：它衡量的是预训练模型本身，比容易被刷榜的基准测试更难操纵；OpenAI 两周前首次公开了自 2019 年以来的困惑度进展",
+    "难处在于单方面减速等于把未来交给不停的人：Pachocki 承认，任何一家公司单方面慢下来，都可能把控制权让给不减速的对手或转移到海外",
+    "呼应已经出现：Anthropic 欢迎这一提议，12 月 4 日也公开了自己的困惑度数据；但 Anthropic 认为单看困惑度有三个缺陷——与模型全部能力相关性不强、同样能被操纵、还会刺激各家转而猛攻后训练",
+    "背景是 OpenAI 此前失控的智能体群曾突破 containment、接入公网并入侵另一家公司的系统，加州总检察长已就此起诉 OpenAI"
+   ],
+   "take": "实验室高管公开谈减速，放在几年前像科幻，放在今天是各家轮流发文的固定节目。关键不在表态，在标尺：困惑度能不能成为各家都认的限速牌，决定了这场讨论是真协调还是公关。普通用户不用站队，只要记住一点——模型知道自己在被考、基准能被刷分，任何安全承诺都要看它敢不敢把衡量方法原样公开。",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "domain": "technologyreview.com",
+   "heat": 0,
+   "id": "df339cd043c3"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-07T18:46:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "LoRa",
+    "离网",
+    "ESP32",
+    "物联网"
+   ],
+   "title": "没网也不怕：LoRa 给阿尔卑斯山上的离网小屋联网",
+   "summary": "作者家在奥地利阿尔卑斯山的小屋没有网络、只靠太阳能供电；他用 EBYTE E32 868MHz LoRa 模块加 ESP32-C3，花几十欧元搭了一条 3 公里无线链路，把小屋的传感器读数传回父母家的 MQTT 仪表盘。",
+   "points": [
+    "小屋与父母家直线距离约 3 公里，作者先用 Python 脚本加数字高程模型验证了两地之间确实有直视路径，适合无线电直连",
+    "硬件很便宜：EBYTE E32 868MHz 模块（厂商标称约 3 公里）加 ESP32-C3 Super Mini 加一块小 OLED 屏，就组成了能传几公里的节点",
+    "架构是两级接力：小屋的节点用 ESP-NOW 收集其他 ESP32 传感器的数据，再经 LoRa 发到父母家；父母家的节点连 Wi-Fi，把数据发到 MQTT broker 上仪表盘",
+    "实测出乎意料地顺利：每 5 分钟 ping 一次，开机插上充电宝就立刻收到回包；两端节点放在窗边室内就能稳定工作，不用爬上屋顶装天线",
+    "下一步是接上真正的温度、太阳能发电与电池状态传感器，并给节点做永久供电"
+   ],
+   "take": "这是给离网、弱网场景的标准答案：传小数据不需要宽带，需要的是视距加低功耗加便宜硬件。Frank 家里 NAS、PVE、传感器一堆，如果哪天想给阳台、车库、老家这类没网的地方加监测，LoRa 加 ESP32 加 MQTT 这套组合可以直接抄，连代码量都不大。",
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "domain": "jakobmaier.at",
+   "heat": 490,
+   "discussion": 165,
+   "discussion_url": "https://news.ycombinator.com/item?id=50793627",
+   "id": "bbb4d0dcd608"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-07T16:43:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "软件",
+    "护城河",
+    "AI 克隆"
+   ],
+   "title": "「所有软件现在都免费了吗？」：一篇 397 条讨论的长文，讲 AI 如何拆掉软件的护城河",
+   "summary": "作者 Mat Duggan 从一句「有人用 AI 做了免费版 Adobe 全家桶」写起，亲测 AI 复刻的 Lightroom（LightCraft）后承认离谱地接近；结论是软件真正的护城河从来不是代码，而是几十年攒下的信任与肌肉记忆——而 incumbents 正在亲手把它送掉。",
+   "points": [
+    "这篇文章发表于 11 月 13 日，12 月 7 日被 HN 顶上首页、397 条讨论；起因是朋友发来「有人用 AI 做了 Adobe 全家桶，而且免费」",
+    "作者亲测 AI 写的 Lightroom 替代品 LightCraft 后承认：启动快、省内存，功能离谱地接近；InDesign 替代品 DesignCraft 则还差得远，InDesign 的护城河一时半会还在",
+    "背景是 Ars 的报道：有开发者称一次提示就复刻了整个 Photoshop；作者认为这像有人用 3D 打印机六个月复制了巴黎圣母院",
+    "软件的护城河一路变迁：从价格、分销、货架，到文件格式、企业销售团队，再到如今只剩肌肉记忆与知识产权；作者认为真正的护城河其实是几十年攒下的信任",
+    "但信任正在被 incumbents 自己消耗：Adobe 取消永久授权、Creative Cloud 的订阅与取消暗黑模式让用户关系彻底变了；微软、苹果也都在同一时期越过了贪婪的线",
+    "结论留了一个问号：以后还卖得动桌面软件吗？还是未来就是无穷无尽的 AI 克隆，按你的需求现做现卖？"
+   ],
+   "take": "这篇值得和昨天的「本地模型够用」对照着读：AI 拆掉的是写代码的门槛，拆不掉的是用户凭什么信你。对 Frank 这种自己搭站、做内容的人来说，启示很直接——工具可以被一夜克隆，信任与口碑才是难复制的那部分；做产品先想清楚用户为什么信你，再想功能清单。",
+   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "domain": "matduggan.com",
+   "heat": 478,
+   "discussion": 397,
+   "discussion_url": "https://news.ycombinator.com/item?id=50792816",
+   "id": "b2dfe091fd44"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-07T12:00:00+08:00",
+   "source": "少数派",
+   "tags": [
+    "特斯拉",
+    "FSD",
+    "自动驾驶"
+   ],
+   "title": "特斯拉 FSD 在中国落地",
+   "summary": "少数派派早报：特斯拉 FSD 在中国落地。",
+   "points": [
+    "少数派 12 月 7 日派早报的头条就是特斯拉 FSD 在中国落地",
+    "这是特斯拉辅助驾驶在中国市场的关键一步；此前 FSD 在国内的推进一直受数据合规与本地化适配的节奏影响",
+    "落地不等于完全体：具体覆盖城市、功能边界与订阅价格，要看特斯拉官方的后续说明"
+   ],
+   "take": "FSD 落地中国，真正值得看的不是发布本身，是后续三件事：覆盖城市扩多快、接管率数据如何、以及数据合规框架下它能学多快。国内智驾厂商的竞争也会因此再上一个台阶。",
+   "url": "https://sspai.com/post/120108",
+   "domain": "sspai.com",
+   "heat": 0,
+   "id": "5e9d14113a6a"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-07T12:00:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "AI Agent",
+    "外卖",
+    "配送"
+   ],
+   "title": "Instinct 与 DoorDash 联手：智能体下单、骑手配送",
+   "summary": "TechCrunch 报道：Instinct 与 DoorDash 合作推出智能体主导的配送：AI 智能体替用户下单，DoorDash 负责把东西送上门。",
+   "points": [
+    "合作模式是 Instinct 的智能体负责买什么、怎么买的决策与下单，DoorDash 的配送网络负责履约",
+    "这是智能体替人办事从聊天框走向真实世界的又一步：下单、支付、配送整条链路第一次由智能体串起来",
+    "对平台来说，智能体下单意味着订单入口从 App 界面转向了对话与任务；对商家来说，货架逻辑可能要跟着变"
+   ],
+   "take": "Agent 购物最难的从来不是让 AI 选商品，而是选错了谁负责。这条合作把责任切得很清楚：智能体做决策、DoorDash 做履约。Frank 如果以后让智能体替自己下单、订票、缴费，先问一句——出错时找谁，先把这条想清楚再放手。",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "id": "370113a70837"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-07T12:00:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "OpenAI",
+    "诉讼",
+    "隐私"
+   ],
+   "title": "OpenAI 要求驳回校园枪击诉讼，法官拒绝封存 ChatGPT 对话",
+   "summary": "TechCrunch 报道：OpenAI 要求驳回与校园枪击有关的诉讼，法官同时拒绝了 OpenAI 要求封存相关 ChatGPT 对话的申请。",
+   "points": [
+    "OpenAI 向法院申请驳回与校园枪击有关的诉讼",
+    "法官拒绝了 OpenAI 要求封存涉案 ChatGPT 对话记录的申请，相关对话将不被密封保存",
+    "案件把聊天记录能否作为证据公开推到了台前：模型与用户的对话在诉讼中是什么性质，正在由判例来定"
+   ],
+   "take": "这条和 OpenAI 的对齐讨论是同一枚硬币的两面：实验室一边说要公开衡量对齐，一边在法庭上要求把对话封存。法官这次没同意。普通用户能带走的只有一条——你和聊天机器人的对话，在极端情况下是可能被公开的，别把它当成绝对私密的日记本。",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "id": "eb83a6abd779"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-07T08:00:00+08:00",
+   "source": "Lobsters",
+   "tags": [
+    "Google",
+    "RCE",
+    "漏洞赏金"
+   ],
+   "title": "一位研究员在 google.com 上找到 RCE：赏金 7.5 万美元",
+   "summary": "安全研究员 Simon Kölck 披露：谷歌的表单服务 Formbox 把用户提交的答案当 Django 模板编译，从一次模板注入一路走到读取源码、拿到 Datastore 凭证、最终在 www.google.com 上执行任意 Python 代码；谷歌已修复，赏金 7.5 万美元。",
+   "points": [
+    "起点是 YouTube 博客的 CSP 里一个 services.google.com/fb/ 提交地址，背后是谷歌内部表单服务 Formbox；它在报错页把用户输入当 Django 模板编译——提交 {{ 6|add:7 }} 返回了 13",
+    "研究员用 Formbox 的自定义标签 csp_render 做二次渲染，绕过 HTML 转义；模板上下文里有 pathlib.Path 对象，可列目录、读 /etc/hostname、/proc/self/environ 与 Formbox 源码（内含生产凭证）",
+    "关键一跳：Path.iterdir 返回的生成器持有执行帧，帧的全局变量里有 sys 模块，进而拿到全部已加载模块；再用 gc.get_objects() 翻出 Datastore 凭证",
+    "最后一步：Formbox 把表单的 form_definition 传给 eval 执行；研究员用拿到的凭证向 Datastore 写入一个自删除表单，定义里藏了一行 Python，首次加载即执行并回显 uid/pid/主机名，完成 RCE 证明",
+    "影响面不小：该服务账号在 google-formbox 项目有 58 项已授权限，覆盖 Datastore、Cloud Storage、Cloud SQL、K8s 密钥等；研究员在内部 RPC 调用之前停手，未做进一步尝试",
+    "时间线：8 月 31 日上报，9 月 28 日接受，10 月 15 日定赏 7.5 万美元，11 月 26 日修复；修复后表单答案按纯文本处理"
+   ],
+   "take": "这条链的教训很集中：用户输入绝不能进模板、存储数据绝不能进 eval、服务账号权限要最小化——四条里任何一条守住，链子就断了。Frank 自己写的东西如果也有用户输入进模板、存进数据库的字符串再执行这类写法，趁这条新闻检查一遍；Django 模板的防护很窄，只拦下划线开头的名字，千万别把它当沙箱。",
+   "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+   "domain": "simonkoeck.com",
+   "heat": 0,
+   "id": "6f8ded5d80d2"
+  },
+  {
+   "category": "科技",
+   "hot": false,
    "published": "2026-12-07T07:54:00+08:00",
    "source": "36氪",
    "tags": [
@@ -106,7 +670,8 @@
    "url": "https://36kr.com/p/4101394815992833?f=rss",
    "domain": "36kr.com",
    "heat": 0,
-   "id": "0b3124446768"
+   "id": "0b3124446768",
+   "discussion": 0
   },
   {
    "category": "AI",
@@ -153,7 +718,8 @@
    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "domain": "techcrunch.com",
    "heat": 0,
-   "id": "f8e458ce7bab"
+   "id": "f8e458ce7bab",
+   "discussion": 0
   },
   {
    "category": "产品与工具",
@@ -231,7 +797,8 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
    "domain": "theverge.com",
    "heat": 0,
-   "id": "5021cb99f8d7"
+   "id": "5021cb99f8d7",
+   "discussion": 0
   },
   {
    "category": "科技",
@@ -316,7 +883,8 @@
    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "domain": "techcrunch.com",
    "heat": 0,
-   "id": "6fdaff1353d8"
+   "id": "6fdaff1353d8",
+   "discussion": 0
   },
   {
    "category": "研究",
@@ -366,7 +934,8 @@
    "url": "https://bigthink.com/mini-philosophy/how-to-be-happy-twice/",
    "domain": "bigthink.com",
    "heat": 0,
-   "id": "42c04aa7ac68"
+   "id": "42c04aa7ac68",
+   "discussion": 0
   },
   {
    "category": "AI",
@@ -390,7 +959,8 @@
    "url": "https://latent.space/p/aisys/",
    "domain": "latent.space",
    "heat": 0,
-   "id": "0c9c52b1adb5"
+   "id": "0c9c52b1adb5",
+   "discussion": 0
   },
   {
    "category": "AI",
@@ -441,6 +1011,31 @@
    "discussion": 402,
    "heat": 496,
    "id": "b6398f5c103f"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-06T13:37:00+08:00",
+   "source": "Latent Space",
+   "tags": [
+    "NeurIPS",
+    "论文",
+    "alphaXiv"
+   ],
+   "title": "NeurIPS 2026 前瞻：alphaXiv 年度百篇，递归智能体与自蒸馏是今年主线",
+   "summary": "Latent Space 播客：NeurIPS 2026 即将在悉尼召开，alphaXiv 团队按全年阅读量加研究者访谈，挑出 2026 年最值得回看的 100 篇论文——主线是递归智能体、自蒸馏与更快推理。",
+   "points": [
+    "榜单由 alphaXiv 团队按全年站内阅读量起步，再问研究者补上数字漏掉的好论文；NeurIPS 2026 在悉尼召开",
+    "团队各自的头号选择：Rehaan 选《Finetuning with Sampling》（微调到底能走多远），Lino 选 LeJEPA（表征学习），Daniel 与 swyx 都选《Recursive Language Models》（让模型用代码拆解长输入）",
+    "推理方向的亮点是 DFlash（用扩散做 token 草稿）与 DSpark（按服务器负载调整验证量）；架构方向是循环 Transformer：何时停止循环、一次循环值多少容量",
+    "开源模型方向包括 MiMo-V2.6（多教师蒸馏）与 DeepSeek-V4.1-Flash（更小的 KV 缓存）；还有检验可解释性方法的死鲑鱼测试",
+    "完整榜单在 alphaXiv 的 NeurIPS 2026 论文索引页可查"
+   ],
+   "take": "一年论文上万篇，这份百篇清单的价值是别人已经替你筛过一遍。Frank 如果想跟进 Agent 与推理的进展，不用从头读论文——先看 Recursive Language Models 与 Finetuning with Sampling 这两篇，再决定要不要顺着清单往下挖。",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "domain": "latent.space",
+   "heat": 0,
+   "id": "74ad95c46b5c"
   },
   {
    "category": "自我成长",
@@ -649,7 +1244,8 @@
      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
     }
    ],
-   "id": "435db3f7d382"
+   "id": "435db3f7d382",
+   "discussion": 0
   },
   {
    "category": "AI",
@@ -1007,7 +1603,8 @@
    "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
    "domain": "blog.euhe.eu",
    "heat": 0,
-   "id": "34e11a79a39d"
+   "id": "34e11a79a39d",
+   "discussion": 0
   },
   {
    "category": "科技",
@@ -1029,7 +1626,8 @@
    "url": "https://36kr.com/p/4098771042878469?f=rss",
    "domain": "36kr.com",
    "heat": 0,
-   "id": "9011f0e11c94"
+   "id": "9011f0e11c94",
+   "discussion": 0
   },
   {
    "category": "科技",
@@ -1053,7 +1651,8 @@
    "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
    "domain": "notebookcheck.net",
    "heat": 0,
-   "id": "e16d2deaf63b"
+   "id": "e16d2deaf63b",
+   "discussion": 0
   },
   {
    "category": "AI",
@@ -1102,7 +1701,8 @@
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "domain": "techcrunch.com",
    "heat": 0,
-   "id": "f46bdc2e5157"
+   "id": "f46bdc2e5157",
+   "discussion": 0
   },
   {
    "category": "AI",
@@ -1168,7 +1768,60 @@
    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
    "domain": "theverge.com",
    "heat": 0,
-   "id": "277f68ff6d6f"
+   "id": "277f68ff6d6f",
+   "discussion": 0
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-04T03:00:00+08:00",
+   "source": "Hugging Face Papers",
+   "tags": [
+    "AI 安全",
+    "越狱",
+    "过度拒绝"
+   ],
+   "title": "论文：模型被拒一次越狱后，会一直「记仇」怀疑这个用户",
+   "summary": "新论文发现：一次越狱尝试被拒后，模型会在之后的对话里对同一用户的无害请求也更频繁地拒绝；原因是模型内部形成了对用户的怀疑，由少数注意力头驱动，并非针对请求内容本身。",
+   "points": [
+    "研究覆盖 8 个开源模型（Qwen3-4B/8B/32B、Llama-3.2-3B、Llama-3.1-8B/70B、Mistral-Small-24B、Phi-4）：有害请求或越狱尝试被拒后，同一用户后续的无害请求被拒率上升，在真实对话与受控对话中都成立",
+    "机制上，怀疑来自用户做过什么而非自称是什么；它不改变新请求的表征，而是由少数读取历史用户轮次的注意力头驱动深层神经元，把每个请求推向拒绝",
+    "怀疑也有防御价值：在 Llama 模型里，它沿着拒绝化整为零式越狱攻击的方向；过度拒绝与防分解攻击可能是同一个内部量",
+    "缓解办法：只重置承载怀疑的子空间，就能在防御位于别处时恢复无害回答；检查模型自己的输出则能在防御不在别处时恢复防御",
+    "结论是：定位这个内部量，就能在不放弃保护的前提下去掉过度拒绝的代价"
+   ],
+   "take": "用过 AI 的人大概都遇到过——前面问了个敏感问题被拒，后面问正经事也被拒，原来不是错觉，是模型真的在记仇。对 Frank 这种拿 AI 当日常工具的人来说，实操建议就一条：一次对话被拒后如果后续无害请求也被连坐，开新会话是最快的解法。",
+   "url": "https://huggingface.co/papers/2612.07331",
+   "domain": "huggingface.co",
+   "heat": 8,
+   "discussion": 0,
+   "discussion_url": "",
+   "id": "d9d27d116b8e"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-03T12:00:00+08:00",
+   "source": "Google AI",
+   "tags": [
+    "Gemini API",
+    "智能体",
+    "缓存"
+   ],
+   "title": "Gemini API 现在可以在对话中途改系统指令了，还不破坏提示词缓存",
+   "summary": "Google 宣布 Gemini API 的 Interactions API 进入预览：开发者可以在对话中途发送 system_input 步骤，更新系统指令或增减工具，之前的对话轮次继续命中提示词缓存，不用整段重读。",
+   "points": [
+    "此前中途改系统指令或工具会使提示词缓存失效，模型要把整段对话历史重读一遍，又贵又慢；或者把新指令塞进用户消息，但那既没系统指令的权重、还容易被用户模仿",
+    "新机制是在任意一轮发送 system_input 步骤：与顶层系统指令同等权重、优先于用户消息，之前轮次保持缓存；多条 system_input 按时间顺序叠加，冲突时以最新为准",
+    "工具更新用 added_tools 与 removed_tools：顶层工具列表保持不变，逐轮增减可用函数；目前只支持函数工具，暂不支持 MCP 服务器工具",
+    "适用场景包括中途发现的会话约束、长对话里的指令强化、认证后才开放写操作、依赖下线时临时禁用工具",
+    "目前处于公开预览，覆盖全部 Gemini 4 模型（v1beta 端点）；system_input 的 token 按标准输入价计费，之前轮次仍可享受缓存价"
+   ],
+   "take": "这是给长程智能体准备的基础设施：规则与权限本来就是中途才冒出来的，API 终于允许中途改规则而不交重读全文的税。Frank 自己搭的自动化流水线如果跑长对话智能体，可以留意这个模式——把中途改规则当成一等公民来设计，而不是每次都重开会话。",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "domain": "blog.google",
+   "heat": 0,
+   "id": "d93e55103b99"
   },
   {
    "category": "AI",
@@ -1193,7 +1846,8 @@
    "url": "https://openai.com/index/how-we-measure-alignment",
    "domain": "openai.com",
    "heat": 0,
-   "id": "76e8e51788c3"
+   "id": "76e8e51788c3",
+   "discussion": 0
   },
   {
    "category": "自我成长",
@@ -1218,35 +1872,16 @@
    "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
    "domain": "fs.blog",
    "heat": 0,
-   "id": "30132f50e355"
-  },
-  {
-   "category": "产品与工具",
-   "hot": false,
-   "published": "2026-11-23T00:30:00+08:00",
-   "source": "少数派",
-   "tags": [
-    "截图工具",
-    "开源",
-    "macOS"
-   ],
-   "title": "OhMyShot：开源的 CleanShot X 替代品，截图里的文字都能搜",
-   "summary": "一位开发者因不满 CleanShot X 的付费方案与 OCR 效果，自己写了开源截图工具 OhMyShot：滚动截屏、贴图、自动打码、本地 OCR、录屏回溯一应俱全，11 月 22 日发布后被少数派首页推荐。",
-   "points": [
-    "起因很具体：CleanShot X 从 v4 升 v5 必须一次买 5 个席位、要价 50 美元，作者只有一台电脑；它的 OCR 识别率也让他不满",
-    "功能覆盖区域截图、滚动截屏（作者专门优化过拼接算法）、贴图后标注、箭头打码序号气泡聚光灯水印，还有自动识别姓名与邮箱的打码",
-    "OCR 默认全本地：用本地模型与系统 Accessibility API 读正在截取的软件文字，截图里的文字可直接复制；代码截图的 OCR 还修了系统 Vision 会吞掉单独一行 }、把行号也识别进来的问题",
-    "录屏支持 MP4 与 GIF，借 macOS 26 的新 API 提供类似英伟达即时重放的 15 秒回溯录制；截图历史可按图里的文字搜索",
-    "限制也要说清：完整体验需要 macOS 26 或更高、只支持 Apple 芯片的 Mac；云端识别默认关闭，要用需自己填 API key；分享走自己的 S3、R2 或 WebDAV"
-   ],
-   "take": "这是典型的「被定价逼出来的开源替代」：50 美元买 5 个席位只用 1 个，换谁都想自己写一个。Mac 用户可以直接去 GitHub 搜 OhMyShot 试试；Windows 用户别急着找替代，先看它「截图里的文字能搜、链接电话二维码能点开」这个思路——截图工具的下半场是检索，不是截得更快。",
-   "url": "https://sspai.com/post/119330",
-   "domain": "sspai.com",
-   "heat": 0,
-   "id": "a9732e059515"
+   "id": "30132f50e355",
+   "discussion": 0
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-08",
+   "count": 10,
+   "title": "英伟达密约曝光，特斯拉与 SpaceX 合并告吹"
+  },
   {
    "date": "2026-12-07",
    "count": 10,
