@@ -1,78 +1,14 @@
 {
   "updated": "2026-12-09",
   "stats": {
-    "total": 31,
-    "active": 15,
-    "limited": 13,
-    "api": 13,
+    "total": 27,
+    "active": 12,
+    "limited": 11,
+    "api": 10,
     "student": 5,
-    "totalSave": 6571
+    "totalSave": 5131
   },
   "deals": [
-    {
-      "title": "讯飞星辰 MaaS 注册礼：新用户免费领星火 X2.6 10 亿 Tokens",
-      "desc": "讯飞开放平台年终活动：新用户注册后在星辰 MaaS 创建应用，即可免费领星火 X2.6 的 10 亿 Tokens，按量调用抵扣；活动 2026 年 11 月 17 日至 12 月 31 日 23:59。X2.6 当前价输入 0.9 元、输出 3.6 元/百万 Tokens。已核验 2026-12-09；官方入口：讯飞开放平台活动页 xfyun.cn/activities/promotion。",
-      "cats": [
-        "api",
-        "claim"
-      ],
-      "tags": [
-        "讯飞星火",
-        "X2.6",
-        "新用户",
-        "免费 API"
-      ],
-      "value": 1440,
-      "hue": 96
-    },
-    {
-      "title": "七牛云 Conatus：实名用户每日免费 1 亿 Token",
-      "desc": "七牛云 1024 活动推出的限时免费匿名融合模型 Conatus（模型 ID qiniu/conatus-free），实名认证用户每天免费 1 亿 Token，任意单笔充值大于 100 元且到账后升至每天 10 亿；1M 上下文、128K 最大输出，支持工具调用与深度思考。额度每日 00:00 重置、不结转，用完即停、不转付费；活动至 2026 年 12 月 31 日 23:59。已核验 2026-12-09；官方入口：七牛云活动页 qiniu.com/ai/free-models/conatus-2026。",
-      "cats": [
-        "api",
-        "limited"
-      ],
-      "tags": [
-        "七牛云",
-        "Conatus",
-        "免费 API",
-        "每日额度"
-      ],
-      "value": 0,
-      "hue": 130
-    },
-    {
-      "title": "微信小程序云开发「小程序成长计划」：10 亿 Token + 10 万张生图",
-      "desc": "在微信公众平台报名小程序成长计划（二期），可领 10 亿 Token + 10 万张生图 AI 资源包，含混元 hy4/hy4-flash 与 DeepSeek V4.1 Flash 等模型，生图用 hy-image-v3.5-preview；无云开发环境者另得 6 个月个人版环境。资源包自申请成功起 6 个月有效，仅限小程序、云开发服务端与控制台消耗；报名截至 2026 年 12 月 31 日。已核验 2026-12-09；官方入口：腾讯云开发文档 docs.cloudbase.net/ai/ai-inspire-plan。",
-      "cats": [
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "微信小程序",
-        "云开发",
-        "混元",
-        "生图"
-      ],
-      "value": 0,
-      "hue": 315
-    },
-    {
-      "title": "国家超算互联网：新用户领 1 亿 Tokens",
-      "desc": "国家超算互联网 11.11 年终活动：活动期内首次注册并实名的新用户，下载登录超算互联网客户端，在「新人专享」入口可领 1 亿 Tokens（首批默认 GLM-5.3-Flash，以到账型号为准），到账后 30 天有效，每账号一次；活动至 2026 年 12 月 31 日。注意额度用完后会自动扣现金余额，调用前请确认自动付费设置。已核验 2026-12-09；官方入口：超算互联网 11.11 活动页 scnet.cn/home/subject/double11/。",
-      "cats": [
-        "api",
-        "claim"
-      ],
-      "tags": [
-        "超算互联网",
-        "SCNet",
-        "新用户",
-        "免费 API"
-      ],
-      "value": 0,
-      "hue": 248
-    },
     {
       "title": "Qoder：MiniMax M4 每日免费额度（12 月 8 日至 12 月 12 日）",
       "desc": "12 月 8 日 01:00 至 12 月 12 日 24:00，Qoder 国际版与国内版的新注册用户、个人版付费用户每天自动获得一份 MiniMax M4 免费额度，额度内调用不扣 Credits，余额为零也能用；当天额度用完后可按八折（0.16×）继续调用，免费额度每天零点刷新、不结转。MiniMax M4 为 MiniMax 最新旗舰模型，2.74 万亿参数、100 万 Token 上下文。已核验 2026-12-08；官方入口：Qoder 官方文档 docs.qoder.cn/en/events/minimax-m4-discount。",
