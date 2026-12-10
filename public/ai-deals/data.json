@@ -1,14 +1,29 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "stats": {
-    "total": 27,
+    "total": 28,
     "active": 12,
-    "limited": 11,
+    "limited": 12,
     "api": 10,
     "student": 5,
     "totalSave": 5131
   },
   "deals": [
+    {
+      "title": "Google AI Ultra：第三方编程工具内用 Gemini 4（试点至 2027 年 1 月 9 日）",
+      "desc": "Google 12 月 9 日启动 30 天试点：Google AI Ultra 个人订阅用户可在 Amp、Vercel fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 等 7 款第三方编程工具里直接调用 Gemini 4 Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，用一份独立的月度额度，不占用 Antigravity、Gemini 应用与 AI Studio 的原有额度；试点至 2027 年 1 月 9 日。注意：仅限个人 Gmail 账号的 Ultra 订阅用户（Ultra 5x 约 $99.99/月、Ultra 20x 约 $199.99/月），家庭共享成员、Pro/Plus 与 Workspace/教育账号不参与；官方未公布月度额度的具体数值。已核验 2026-12-10；官方入口：Google 官方博客 blog.google。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Google",
+        "Gemini 4",
+        "AI Ultra",
+        "编程"
+      ],
+      "value": 0,
+      "hue": 230
+    },
     {
       "title": "Qoder：MiniMax M4 每日免费额度（12 月 8 日至 12 月 12 日）",
       "desc": "12 月 8 日 01:00 至 12 月 12 日 24:00，Qoder 国际版与国内版的新注册用户、个人版付费用户每天自动获得一份 MiniMax M4 免费额度，额度内调用不扣 Credits，余额为零也能用；当天额度用完后可按八折（0.16×）继续调用，免费额度每天零点刷新、不结转。MiniMax M4 为 MiniMax 最新旗舰模型，2.74 万亿参数、100 万 Token 上下文。已核验 2026-12-08；官方入口：Qoder 官方文档 docs.qoder.cn/en/events/minimax-m4-discount。",
