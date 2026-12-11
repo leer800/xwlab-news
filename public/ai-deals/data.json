@@ -1,14 +1,29 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "stats": {
-    "total": 28,
+    "total": 29,
     "active": 12,
-    "limited": 12,
+    "limited": 14,
     "api": 10,
     "student": 5,
     "totalSave": 5131
   },
   "deals": [
+    {
+      "title": "Claude Duet：付费用户每周 $500 推广额度（至 2027 年 1 月 8 日）",
+      "desc": "Anthropic 12 月 10 日起至 2027 年 1 月 8 日 23:59（太平洋时间），支持国家内符合条件的 Claude Duet 用户每周自动获得 $500 推广额度，打开 Duet 即生效、在 Duet 内优先于套餐限额抵扣（语音通话与 Duet 内编程任务等）；面向 Pro、Max、Ultra 个人付费计划与付费 Team 成员，每人限一份，账户可能有每 24 小时 $75 的使用上限，靠免费赠送码开通的免费月份期间不参与。注意：需已有付费计划，不是免费订阅；额度以网页端 Settings > Usage 显示为准。已核验 2026-12-11；官方入口：Claude 帮助中心 support.claude.com 的 Duet 推广额度（December offer）页。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Duet",
+        "推广额度"
+      ],
+      "value": 0,
+      "hue": 28
+    },
     {
       "title": "Google AI Ultra：第三方编程工具内用 Gemini 4（试点至 2027 年 1 月 9 日）",
       "desc": "Google 12 月 9 日启动 30 天试点：Google AI Ultra 个人订阅用户可在 Amp、Vercel fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 等 7 款第三方编程工具里直接调用 Gemini 4 Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，用一份独立的月度额度，不占用 Antigravity、Gemini 应用与 AI Studio 的原有额度；试点至 2027 年 1 月 9 日。注意：仅限个人 Gmail 账号的 Ultra 订阅用户（Ultra 5x 约 $99.99/月、Ultra 20x 约 $199.99/月），家庭共享成员、Pro/Plus 与 Workspace/教育账号不参与；官方未公布月度额度的具体数值。已核验 2026-12-10；官方入口：Google 官方博客 blog.google。",
@@ -54,14 +69,16 @@
       "hue": 300
     },
     {
-      "title": "OpenRouter 匿名模型 Tinsel Alpha 免费开放",
-      "desc": "OpenRouter 12 月 4 日上架的匿名模型，主打高频编程与工具调用，约 100 万 Token 上下文，输入、输出目前全免费；通过 OpenRouter API（模型 ID stealth/tinsel-alpha）或 Vercel AI Gateway 调用。注意：OpenCode Zen 与 Kilo Code 的免费版在部分地区（含中国大陆）不可用；模型处于免费收集反馈的 stealth 期，官方未公布结束日期。已核验 2026-12-06；官方入口：OpenRouter 模型页 openrouter.ai/stealth/tinsel-alpha（写明 2026 年 12 月 4 日发布、输入输出 $0）。",
+      "title": "Meta Muse Ember 1.1 免费至 12 月 15 日（原匿名模型 Tinsel Alpha）",
+      "desc": "此前以匿名模型 Tinsel Alpha 在 OpenRouter 免费开放的模型，12 月 8 日已揭晓为 Meta 的 Muse Ember 1.1，旧 ID stealth/tinsel-alpha 已下架，改用新 ID 继续免费：Meta 官方宣布免费至 12 月 15 日，之后输入 $0.07、输出 $0.35（每百万 tokens）；约 100 万 Token 上下文，主打高频编程与智能体子任务，可经 Meta Model API（模型名 muse-ember-1.1）、OpenRouter（meta/muse-ember-1.1:free）、Vercel AI Gateway、OpenCode 等渠道调用，免费端点有速率限制。已核验 2026-12-11；官方入口：Meta 官方博客 research.meta.ai/blog/muse-ember-1-1 与 OpenRouter 模型页。",
       "cats": [
-        "api"
+        "api",
+        "limited"
       ],
       "tags": [
+        "Meta",
+        "Muse Ember 1.1",
         "OpenRouter",
-        "Tinsel Alpha",
         "免费模型"
       ],
       "value": 0,
