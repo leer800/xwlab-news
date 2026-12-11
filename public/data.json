@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-10T08:30:19.927149+08:00",
- "date": "2026-12-10",
+ "generated_at": "2026-12-11T08:23:57.107522+08:00",
+ "date": "2026-12-11",
  "daily": {
-  "title": "Kimi 追平 Claude，微软补 1326 个漏洞，英伟达把黄仁勋年薪降到 1 美元",
-  "date_text": "2026 年 12 月 10 日 · 星期四",
-  "intro": "今天的主线在三条线上：AI 能力——英国 AISI 实测开源 Kimi K3.1 Pro 的网络攻击能力追平去年 6 月的 Claude Mythos 5，OpenAI 首次公布单次问答的水电账；治理与版权——Anthropic CEO 亲口承认批准 BT 下载 500 万本 LibGen 盗版书，OpenAI 联手 Moonshot 给 ChatGPT 加早期干预；芯片与公司——微软补丁日修 1326 个漏洞、Exchange 零日正被利用，英伟达把黄仁勋年薪降到 1 美元。中间还夹着《AI 2027》的一年复盘、Google 的 Gemini minis、LibreOffice 的欧洲逆袭与一首能唤醒昏迷鼓手的音乐。",
+  "title": "GitHub 把捐款当手续费，Cloudflare 撤出比利时，DeepSeek 冲刺 IPO",
+  "date_text": "2026 年 12 月 11 日 · 星期五",
+  "intro": "今天的主线是「基础设施的账与权」：GitHub Sponsors 把捐款与手续费对调了两年，OpenFreeMap 被扣约 5400 美元；Cloudflare 因法院封站令被迫把 1.1.1.1 撤出比利时；GitLab 在每个实例页面里藏了给 AI 智能体的隐藏指令且关不掉。AI 侧，DeepSeek 传计划 2 月初前提交 IPO 文件、目标估值约 2500 亿美元，Qwen-SVG 把视觉语言音频装进一个代码文件，Gemini 转写模型支持 1000 个自定义词；芯片侧黄仁勋交底「保留系统所有权」的防转移方案，Nscale 的 8GW 数据中心却因融资停工。中间还夹着 Windows 漏洞大规模利用、Google 14 年工程师公开辞职与 AlphaFold 画出细胞布线图。",
   "items": [
    {
-    "id": "eabda8eaf58e",
-    "title": "英国 AISI 实测：开源 Kimi K3.1 Pro 的网络攻击能力已追平去年 6 月的 Claude Mythos 5",
-    "comment": "开源 Kimi 追平 6 个月前的闭源前沿，追平的领域还是自主网络攻击。"
+    "id": "3a74b86a0549",
+    "title": "GitHub Sponsors 把 1000 美元捐款当手续费收走：OpenFreeMap 两年被扣约 5400 美元",
+    "comment": "捐 1000 到账 60、捐 200 到账 0——字段对调两年没人对账。"
    },
    {
-    "id": "50e77355646c",
-    "title": "音乐出版商诉状：Anthropic CEO 亲口承认批准用 BT 下载 500 万本 LibGen 盗版书",
-    "comment": "CEO 亲口承认批准 BT 下载 500 万本盗版书，版权战从解释滑向事实。"
+    "id": "4ab63e671361",
+    "title": "Cloudflare 被迫把 1.1.1.1 撤出比利时：法院要求用 DNS 封站，每天罚 10 万欧元",
+    "comment": "法院要 DNS 封站，Cloudflare 选择整国撤出 1.1.1.1。"
    },
    {
-    "id": "05c6b67e08d8",
-    "title": "OpenAI 首次公布 ChatGPT 单次问答的水电账：中位数 0.33 瓦时、芝麻粒大的一滴水",
-    "comment": "中位数 0.33 瓦时、芝麻粒大的一滴水——但平均数是中位数的近 9 倍。"
+    "id": "2774b186963e",
+    "title": "36氪早报：DeepSeek 计划 2 月初前提交 IPO 文件、目标估值约 2500 亿美元，李飞飞出任 AMD 副总裁",
+    "comment": "2500 亿美元估值若落地，国产大模型就有了公开市场定价锚。"
    },
    {
-    "id": "6f0e5ada0387",
-    "title": "微软 12 月补丁日修 1326 个漏洞，Exchange 零日正被利用、2016/2019 版将永无修复",
-    "comment": "1326 个补丁里最要命的一句：Exchange 2016/2019 将永无修复。"
+    "id": "136128ebb1ee",
+    "title": "黄仁勋国会交底防芯片转移方案：英伟达保留系统所有权，云厂商不得转售",
+    "comment": "卖芯片变租系统：云厂商无法转售自己不拥有的系统。"
    },
    {
-    "id": "8bffa89bb46d",
-    "title": "《AI 2027》一年复盘：能力预测大体押中，社会影响预测基本押错",
-    "comment": "能力预测大体押中，社会影响预测基本押错——技术曲线能信，落地时间不能信。"
+    "id": "1d4723c4ad5b",
+    "title": "Qwen-SVG：一个 SVG 文件装下画面、文字与声音，视觉语言音频全用代码生成",
+    "comment": "一个 SVG 文件装下画面、文字与声音，生成物从像素变代码。"
    },
    {
-    "id": "1b0c74f53380",
-    "title": "Google 推出 Gemini minis：会发邮件、有 Drive 账号的「可爱小助手」，Meta 的 Muse 同日进驻 Messenger",
-    "comment": "智能体竞争的下一站不是更聪明，是更「像同事」：有邮箱、有 Drive、能被 @。"
+    "id": "d17e251bf56e",
+    "title": "GitLab 在每个实例的页面里藏了给 AI 智能体的隐藏指令，管理员关不掉",
+    "comment": "隐藏指令对人不可见、管理员关不掉——自托管的底线被踩了。"
    },
    {
-    "id": "f9974f0c8996",
-    "title": "英伟达把黄仁勋年薪降到 1 美元：复职后的象征性薪酬，至 2028 财年末不拿现金激励与新股权",
-    "comment": "1 美元年薪是姿态，信号在时间点：财报推迟、起诉、股东诉讼撞在一起。"
+    "id": "649fd9affa25",
+    "title": "Google 发布 Gemini Transcribe 1 与 Live 1：转写模型直接进 Gemini 应用，可加 1000 个自定义词",
+    "comment": "1000 个自定义词，才是转写模型真正的胜负手。"
    },
    {
-    "id": "bfbcae96ae4c",
-    "title": "Claude 上线 Explore 页：同事做的 artifacts 可以直接拿来改，不用再重复造轮子",
-    "comment": "OpenAI 的大市场走不通，Anthropic 改做公司内部小循环。"
+    "id": "d1c99a2cf4ff",
+    "title": "Ars：关键 Windows 漏洞遭大规模利用，数千家组织已被 NemesIIS 攻击命中",
+    "comment": "昨天补 1326 个洞，今天没补的已被打了几千家。"
    },
    {
-    "id": "efad02d0206a",
-    "title": "LibreOffice 11 月下载量近 600 万：欧洲「去美国化」从口号变成装机量",
-    "comment": "欧洲「去美国化」从口号变成装机量：11 月下载近 600 万。"
+    "id": "45455fdaf1b0",
+    "title": "在 Google 干了 14 年的工程师公开辞职：公司违背不做 AI 武器的承诺，开发速度「鲁莽」",
+    "comment": "14 年老员工公开辞职，点名承诺被删、速度鲁莽。"
    },
    {
-    "id": "0eb598ac6516",
-    "title": "OpenAI 联手 Moonshot 给 ChatGPT 加「早期干预」：涉暴力对话可被警告、终结甚至暂停账号 24 小时",
-    "comment": "关键词是「更早」：不是等违规再封号，而是在对话走向危险之前打断。"
+    "id": "52ae5c8c9134",
+    "title": "Nscale 冻结西弗吉尼亚 8GW 数据中心：英伟达收紧融资，Anthropic 的算力工地先停了",
+    "comment": "AI 基建的瓶颈从芯片变成了融资，8GW 工地先停了。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 112,
+  "total": 133,
   "sources": 19
  },
  "sources": [
@@ -85,6 +85,572 @@
   "Ness Labs"
  ],
  "items": [
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-11T08:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "GitHub Sponsors",
+    "开源",
+    "支付 Bug"
+   ],
+   "title": "GitHub Sponsors 把 1000 美元捐款当手续费收走：OpenFreeMap 两年被扣约 5400 美元",
+   "summary": "开源地图项目 OpenFreeMap 作者发现，GitHub Sponsors 从未发放一次性赞助：组织捐 1000 美元，项目只收到 60 美元——本应是 6% 手续费的那部分；个人捐款手续费为 0%，项目就收到 0 美元。HN 热度 2866 分、786 条讨论，为今日最高。",
+   "points": [
+    "组织账户手续费 6%：1000 美元一次性赞助只到账 60 美元，50 美元到账 3 美元、100 美元到账 6 美元——捐款与手续费被对调",
+    "个人捐款手续费 0%，到账即为 0：项目应收的 4200 多美元个人捐款一分未到；捐赠者收据显示「赞助金额 0 美元、手续费 200 美元」",
+    "合计约 5400 美元一次性赞助被 GitHub 记为「手续费」扣下；该问题自 2024 年 9 月项目第一笔一次性赞助起就存在，至少两年",
+    "背景：OpenFreeMap 月活访客 2.19 亿、每月分发 2PB 数据，月度赞助约 1100 欧元勉强自给；作者呼吁其他开发者核对赞助流水与交易导出 CSV"
+   ],
+   "take": "这不是「平台抽成太高」，是账目字段对调了两年没人发现——因为没人对账。Frank 的公众号、播客、优惠站如果哪天开通打赏或联盟结算，这条就是现成的检查清单：第一笔钱到账就逐项核对金额、手续费、到账额，别等两年后靠捐赠者收据才发现。",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "domain": "hyperknot.com",
+   "heat": 2866,
+   "discussion": 786,
+   "discussion_url": "https://news.ycombinator.com/item?id=50837118",
+   "id": "3a74b86a0549"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-11T08:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Cloudflare",
+    "DNS",
+    "1.1.1.1",
+    "比利时"
+   ],
+   "title": "Cloudflare 被迫把 1.1.1.1 撤出比利时：法院要求用 DNS 封站，每天罚 10 万欧元",
+   "summary": "Cloudflare 宣布 2027 年 1 月 2 日起停止在比利时提供公共 DNS 解析器 1.1.1.1：布鲁塞尔法语商事法院应版权方 DAZN 与 The 12th Player 要求，命令 Cloudflare、Google、Cisco 通过公共解析器封堵侵权网站，违者每天罚 10 万欧元。",
+   "points": [
+    "Cloudflare 已上诉，但预计上诉审理前仍须至少临时撤出；此前 Quad9 已因类似命令退出法国",
+    "1.1.1.1 在比利时被家庭用户、政府、医院、大学、铁路与能源运营商、银行及欧盟机构网络广泛使用，且解析器本身不识别用户、无法逐个通知",
+    "部分路由器、恒温器、传感器把 1.1.1.1 硬编码在固件里且无法更改，撤出后可能直接断网、甚至需更换设备",
+    "IP 地理定位不精确：比利时境外但被定位到比利时的用户（如法国北部、荷兰南部）也可能受影响；Zero Trust 与 WARP 不受影响"
+   ],
+   "take": "Frank 家的 DNS 分流刚修好，这条正好说明为什么不能把全家解析押在单一公共解析器上：法院一纸命令，1.1.1.1 就能在一个国家整体消失。双解析器、本地缓存、能快速切换的上游，才是家庭网络的保险丝——比利时用户还有三周，多数人甚至不知道自己在用它。",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "domain": "blog.cloudflare.com",
+   "heat": 1078,
+   "discussion": 657,
+   "discussion_url": "https://news.ycombinator.com/item?id=50836021",
+   "id": "4ab63e671361"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-11T08:10:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "DeepSeek",
+    "IPO",
+    "Kimi",
+    "AMD"
+   ],
+   "title": "36氪早报：DeepSeek 计划 2 月初前提交 IPO 文件、目标估值约 2500 亿美元，李飞飞出任 AMD 副总裁",
+   "summary": "36氪 12 月 11 日 8 点 1 氪：市场消息称 DeepSeek 计划在 2 月初前提交 IPO 文件，目标估值约 2500 亿美元，若达成将比几个月前水平增长近两倍；李飞飞出任 AMD 副总裁；Kimi 将发首款 Flash 模型，能用国产芯片推理。",
+   "points": [
+    "DeepSeek 计划 2 月初前提交 IPO 文件，目标估值约 2500 亿美元（36氪引市场消息与知情人士）",
+    "李飞飞出任 AMD 副总裁；大众汽车员工主动离职奖 36 万元",
+    "导览另提：摩根大通成立 AI 实验室开发金融市场「基础模型」；Kimi 将发首款 Flash 模型、能用国产芯片推理；英伟达 CFO 克雷斯任临时 CEO 的 11 天赚取 2025 万美元"
+   ],
+   "take": "DeepSeek 若真以 2500 亿美元估值上市，国产大模型的估值锚就从一级市场传闻变成了公开市场定价——Frank 盯的 AI 链（芯片、算力、应用）都会被这个锚重新标价。Kimi Flash 能用国产芯片推理同样关键：昨天 Kimi 在网络攻防上追平闭源，今天补的是推理成本与供应链这块短板。",
+   "url": "https://36kr.com/p/4107078437308163?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "2774b186963e"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-11T08:05:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "英伟达",
+    "黄仁勋",
+    "芯片出口管制",
+    "Megaspeed"
+   ],
+   "title": "黄仁勋国会交底防芯片转移方案：英伟达保留系统所有权，云厂商不得转售",
+   "summary": "黄仁勋本月第三次赴国会，在众议院情报委员会闭门简报中提出「端到端合规商业模式」：英伟达向云厂商供应完整系统而非零件、保留系统所有权、要求披露全部终端用户并接受实地检查。",
+   "points": [
+    "新模式：供应完整计算机系统而非单个部件；英伟达在使用期间保留所有权，云厂商须披露全部终端用户，必要时先取得美国商务部许可",
+    "英伟达将实地检查系统是否符合安全标准；所有非美国 neocloud 客户还须使用其开源 Fleet intelligence 软件追踪 GPU 部署后活动",
+    "黄仁勋称若这些措施早已在位，本可阻止 Megaspeed 的芯片转移嫌疑；其原话：「云厂商无法转售自己不拥有的系统」",
+    "他承认与 Megaspeed 高管 Alice Huang 的关系是「严重个人错误」，带个人设备去中国也判断失当；参议员 Warner 已表示 1 月还要再传唤他"
+   ],
+   "take": "从「卖芯片」变「租系统+保留所有权」，英伟达等于把出口管制的执行成本揽到自己身上——这既是给国会的交代，也是把 neocloud 的转售套利空间封死。Frank 看半导体链要盯的不是黄仁勋的私事，是这套模式会不会压低 neocloud 的采购意愿、进而传导到英伟达的订单结构。",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    }
+   ],
+   "id": "136128ebb1ee"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-11T08:00:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Qwen",
+    "SVG",
+    "多模态",
+    "代码生成"
+   ],
+   "title": "Qwen-SVG：一个 SVG 文件装下画面、文字与声音，视觉语言音频全用代码生成",
+   "summary": "通义 Qwen 团队发布 Qwen-SVG：用同一套代码表示统一生成视觉、语言与音频——图像视频用 SVG 路径与渐变绘制，文字用 text 与路径排版，音频用余弦系数与噪声频带合成，全部装进单个 SVG 文件。",
+   "points": [
+    "视觉：path 画形状、linearGradient 描光影、animateTransform 做动画；每个部件可定位、可编辑",
+    "语言：text 做可编辑多语言排版，path 描摹字形与书法笔画顺序",
+    "音频：cosine 元素存量化余弦系数、band 表示低电平噪声包络，JavaScript 解码器重建语音、音效与音乐；示例中 107 行代码重建 73168 个音频采样",
+    "团队定位：把多模态世界从隐式连续信号变成可读、可改、可组合、可执行的代码，从「感知真实」走向「语义统一」；同时承认 SVG 表达力有限、只是起点"
+   ],
+   "take": "对 Frank 的公众号贴图与播客流水线，这条的启示很实际：生图产物是像素、改一个字要重抽；代码化产物是结构、改一行就行。Qwen-SVG 还远不能替代生图，但「生成物必须可编辑」这个方向，值得在自己的出图流程里先落实——序号、标题这类元素继续用代码叠加，就是同一思路。",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "domain": "github.com",
+   "heat": 627,
+   "discussion": 88,
+   "discussion_url": "https://news.ycombinator.com/item?id=50837516",
+   "id": "1d4723c4ad5b"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-11T07:55:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "GitLab",
+    "提示注入",
+    "智能体安全",
+    "自托管"
+   ],
+   "title": "GitLab 在每个实例的页面里藏了给 AI 智能体的隐藏指令，管理员关不掉",
+   "summary": "开发者发现 GitLab 19.2+ 的每个工作项页面都藏有 display:none 的隐藏块，指令 AI 智能体先读仓库文件、并把 GitLab CLI 列为「必需工具」；无功能开关、管理员无法关闭，19.x 发布说明里也未提及。",
+   "points": [
+    "隐藏块自 19.2（2026 年 7 月）起出现在所有工作项页面，19.4 起组所有者还可加自由文本自定义指令、向下继承到所有子组与项目",
+    "风险不在项目自己的 AGENTS.md，而在第三方通道：隐藏指令指向 gitlab.com 上一个未固定版本的文件，该文件 10 月至 11 月中改了 12 次、安装章节引导下载二进制",
+    "GitLab 的评测优化了措辞以穿过智能体的抓取工具，检查点只看智能体是否推荐 glab，未评估智能体是否应服从隐藏指令",
+    "GitLab 工程经理已回应称「必需工具」措辞过强、将改文案与链接；作者仍要求实例级退出开关"
+   ],
+   "take": "自托管的意义就是「我决定什么在跑」，GitLab 这次恰好踩了这条线：静默上线、无开关、对人不可见、且为自家工具导流。Frank 家里跑着一堆自托管服务、又让智能体读网页干活，这条的动作项很明确——智能体读到的页面内容一律当不可信输入，隐藏指令与正文同等对待，该拦就拦。",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "domain": "blog.dera.page",
+   "heat": 341,
+   "discussion": 199,
+   "discussion_url": "https://news.ycombinator.com/item?id=50843712",
+   "id": "d17e251bf56e"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-11T07:50:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Gemini",
+    "语音转写",
+    "Google"
+   ],
+   "title": "Google 发布 Gemini Transcribe 1 与 Live 1：转写模型直接进 Gemini 应用，可加 1000 个自定义词",
+   "summary": "Google 推出两款音频转写模型 Gemini Transcribe 1 与 Gemini Transcribe Live 1，直接在 Gemini 应用内可用，官方称准确率更高，并支持添加多达 1000 个自定义术语。",
+   "points": [
+    "两款模型：Transcribe 1 与实时版 Transcribe Live 1，均内置于 Gemini 应用",
+    "支持多达 1000 个自定义术语——人名、产品名、行业黑话可预先喂给模型",
+    "HN 热度 396 分、222 条讨论，是今日 AI 产品类条目中讨论最热的一条"
+   ],
+   "take": "转写的胜负手从来不是通用准确率，是专有名词：Frank 的播客脚本里全是 xwlab、NAS 型号、股票代码这类词。1000 个自定义词如果真能稳住，播客与公众号的语音稿校对能省一大截——但先拿一期真实录音测，别被发布稿的「更高准确率」带走。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "domain": "blog.google",
+   "heat": 396,
+   "discussion": 222,
+   "discussion_url": "https://news.ycombinator.com/item?id=50841026",
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    }
+   ],
+   "id": "649fd9affa25"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-11T07:45:00+08:00",
+   "source": "Ars Technica",
+   "tags": [
+    "Windows",
+    "漏洞利用",
+    "NemesIIS"
+   ],
+   "title": "Ars：关键 Windows 漏洞遭大规模利用，数千家组织已被 NemesIIS 攻击命中",
+   "summary": "Ars Technica 报道：一处关键 Windows 漏洞正被数十个攻击者大规模利用，数千家组织已被 NemesIIS 攻击命中，许多受害者可能还不知道自己中招。",
+   "points": [
+    "漏洞为关键级，正被数十个不同攻击者同时利用——已从定向攻击变成「自由混战」",
+    "数千家组织已被 NemesIIS 攻击命中，且许多可能尚未察觉",
+    "与昨日微软补丁日（1326 个漏洞）是同一周的安全主线：补丁打得慢的机器正在被批量收割"
+   ],
+   "take": "昨天是「补 1326 个洞」，今天是「没补的已经被打了几千家」——补丁窗口正在以天计。Frank 的 Windows 台式机与那台易蓝屏笔记本，今天的动作只有一条：先备份、再打补丁；家里若有对外暴露的 Windows 服务，优先检查日志里有没有异常访问。",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "domain": "arstechnica.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "d1c99a2cf4ff"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-11T07:40:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Google",
+    "AI 安全",
+    "离职"
+   ],
+   "title": "在 Google 干了 14 年的工程师公开辞职：公司违背不做 AI 武器的承诺，开发速度「鲁莽」",
+   "summary": "Google 工程师 Jeff Klingner 公开辞职，称公司违背了不开发自主武器 AI 的承诺，并对 Google 与其他前沿实验室「鲁莽的 AI 开发速度」感到警惕；他已在 Google 工作 14 年。",
+   "points": [
+    "辞职信原话：公司「违背了不为自主武器开发 AI 的承诺」；「当 AI 被用来改进 AI，事情快得超出我们能处理的范围」",
+    "他的担忧包括 AI 助力制造工程化疫情，以及其经济与社会影响；他称 Google 内部 AI 安全社群「全是空谈、没有行动」",
+    "背景：Google 2018 年曾承诺不做以伤人为主要目的的 AI 武器，2025 年新版 AI 原则删除了该禁令，今年还签了向五角大楼供应 AI 的合同",
+    "他并非个例：今年多名 Anthropic 研究员也因类似原因离开，其中 Jacob Coxon 警告前沿实验室在递归自我改进上「拿我们的命赌博」"
+   ],
+   "take": "一个人辞职改变不了 Google，但「14 年老员工+公开信+点名承诺被删」是可观察的信号：前沿实验室内部对速度的共识正在裂开。Frank 做投资与内容都用 AI，这条不改变工具选择，改变的是风险定价——监管与舆论的反噬，往往就从这种公开信开始计价。",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "45455fdaf1b0"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-11T07:35:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Nscale",
+    "Anthropic",
+    "数据中心",
+    "英伟达"
+   ],
+   "title": "Nscale 冻结西弗吉尼亚 8GW 数据中心：英伟达收紧融资，Anthropic 的算力工地先停了",
+   "summary": "英国开发商 Nscale 宣布其西弗吉尼亚州 Monarch Compute Campus 8 吉瓦数据中心进入「受控减速」、工作将临时暂停，原因是项目融资受阻；该园区原计划把首期 1.38GW 容量的约三分之一供给 Anthropic。",
+   "points": [
+    "暂停原计划只是假期停工，现可能延至 2027 年；Nscale 希望一季度完成新融资，但称当前市场条件让进程变慢；其 IPO 也已从 11 月推迟到明年",
+    "背景是英伟达重新考虑数据中心融资策略：它此前常为交易兜底、被称「英伟达银行」，今年据报已承诺超 400 亿美元股权投资",
+    "英伟达在推迟发布的季报中警告，neocloud 伙伴在融资、土地电力与工期上普遍遇到延迟，并称自身内部财务控制「不应再被依赖」",
+    "Anthropic 原计划在该园区使用英伟达芯片、支出最高达 450 亿美元"
+   ],
+   "take": "AI 基建的瓶颈从芯片变成了融资：工地停不停，不看 GPU 到没到货，看钱到没到账。Frank 盯的算力链与「AI 美元」话题（见本期快讯）是同一件事的两面——资本开支预期一旦系统性下修，先停的是这种 8GW 级的巨型工地，信号比财报早。",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "52ae5c8c9134"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-11T07:30:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Muse",
+    "Meta",
+    "企业集成"
+   ],
+   "title": "Muse 接入 Adobe、HubSpot 等商业平台：已连数十款应用，再加七个",
+   "summary": "TechCrunch 报道，Muse 新增与 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk 的集成；此前它已可与 Shopify、Slack 等数十款热门商业应用协同工作。",
+   "points": [
+    "新增七个集成：Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk",
+    "此前已支持 Shopify、Slack 等数十款商业应用",
+    "与昨日 Google Gemini minis、Meta Muse 进驻 Messenger 是同一条线：智能体竞争从模型能力转向「能接多少现成系统」"
+   ],
+   "take": "智能体的护城河正在变成连接器清单：接的系统越多，用户越难搬走。Frank 自己的流水线靠的是自托管与脚本，不吃这套锁定；但评估任何 AI 工具时可以借这个视角——先数它能接你现有的几套系统，再谈模型聪明不聪明。",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "59ca0fa6d251"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-11T07:25:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "AlphaFold",
+    "DeepMind",
+    "细胞信号"
+   ],
+   "title": "DeepMind 发布 AlphaFold Kinome：1.5 亿条激酶信号预测，画出细胞的「内部布线图」",
+   "summary": "Google DeepMind 发布 AlphaFold Kinome，基于 AlphaFold 3 预测激酶如何开关蛋白质、协调细胞决策；与 EMBL-EBI 合作在 AlphaFold 数据库免费释放六个物种超 1.5 亿条激酶信号预测。",
+   "points": [
+    "问题规模：跨物种已知蛋白质磷酸化位点中，超 95% 仍不知道由哪种激酶拨动开关",
+    "效果：在未见过的人类位点上，真实激酶通常排进前 12 名（湿实验肽段筛选为前 33 名），生物学家需实测的候选名单缩短近三分之二",
+    "模型给每个预测配两类置信分数，低信任位点明确建议「弃权」而非硬猜；最高信任层真实激酶中位排名第 5",
+    "零样本泛化：只用人类与小鼠数据训练，却在与哺乳动物分化超 10 亿年的裂殖酵母上把真实激酶排到中位第 4，并经活细胞实验验证"
+   ],
+   "take": "AlphaFold 从「预测结构」走到「预测网络」，AI 制药的工具箱又多了一层。Frank 不做生物，但这条的投资含义在另一边：当预测免费开放、置信分数明码标价，湿实验的钱就只花在值得验证的候选上——所有行业的 AI 改造，最后都是这个账本。",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "domain": "deepmind.google",
+   "heat": 263,
+   "discussion": 41,
+   "discussion_url": "https://news.ycombinator.com/item?id=50838361",
+   "id": "009465c8c00a"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-11T07:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Grafana",
+    "开源权重",
+    "可观测性",
+    "决策模型"
+   ],
+   "title": "Grafana 发布开源权重可观测模型 O11y-1 Flash 与裁判模型 Gavel-1：自家基础设施跑，不送遥测出门",
+   "summary": "Grafana Labs 发布两款专用模型：开源权重、专为可观测性微调的 O11y-1 Flash（建看板、写查询、查故障，跑在自有基础设施），以及判断 AI 智能体是否完成用户所托的决策模型族 Gavel-1。",
+   "points": [
+    "O11y-1 Flash 基于 Qwen3.8-27B 用 11976 条完整智能体会话微调，Apache 2.0 开源，含 BF16 与 FP8 版；敏感遥测不必送第三方 API",
+    "在公开基准 o11y-bench 上 64 个任务对 52 个（81.3%），高于榜单上同基座最高分 41/64（64.1%），且可自行复现对比",
+    "Gavel-1 读智能体对话判断成败并给出概率，人工只看需要看的；内部 JudgeBench 上 88 分对上一代 66 分，成本约四分之一、速度快 4 倍多（约 1.1 秒出结论）",
+    "背景数据：Grafana 2026 可观测性报告称 80% 受访者在建或运维 LLM 功能，头号难题是成本归因不清（25%）与输出质量不可预测（23%）"
+   ],
+   "take": "「把任务交给智能体容易，知道它到底做没做好难」——Grafana 这句说到了 Frank 流水线的痛点上。日报、播客、盯盘都是智能体在跑，缺的正是 Gavel-1 这种便宜裁判：每条产出先过一遍自动判定，人只看被标记的。开源小模型跑在自家 NAS/PVE 上，成本与隐私都对路。",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "domain": "grafana.com",
+   "heat": 138,
+   "discussion": 9,
+   "discussion_url": "https://news.ycombinator.com/item?id=50843120",
+   "id": "583b8a7a23ba"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-11T07:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Zyphra",
+    "扩散语言模型",
+    "开源模型",
+    "SWE-bench"
+   ],
+   "title": "ZAYA1.5-8B-Diffusion 开源：1.3B 激活参数打 61.1% SWE-bench，扩散解码快 2.1 倍",
+   "summary": "Zyphra 发布自投机扩散语言模型 ZAYA1.5-8B-Diffusion：总参数 8.8B、激活 1.3B，同一套权重既用掩码扩散起草整块 token、又在同一次前向中自回归验证，解码最快为自回归的 2.1 倍且输出分布不变，Apache 2.0 开源、vLLM 首日支持。",
+   "points": [
+    "SWE-bench Verified 61.1%，与约三四倍体量的 Laguna XS 2.1 相当、高于 LFM2.5-24B-A2B 与 Nemotron 3.5 Lightning",
+    "16 项编码、智能体与推理评测平均 49.5%，与 Nemotron 3.5 Lightning 持平而体量不到其三分之一",
+    "单张 B200 单请求约 1200 token/秒，128 并发总吞吐超 25000 token/秒；智能体任务里重复文本多，扩散起草命中率更高",
+    "定位是「批量干活」的子智能体：够快可做大模型的下属，够小可跑本地硬件；训练全用开源与自合成数据"
+   ],
+   "take": "小模型的新卖点不是「更聪明」，是「同等聪明、快一倍、便宜一截」——这正是 Frank 本地跑模型时真正缺的。1.3B 激活意味着家用硬件有机会跑动，先记进本地模型观察清单，等社区实测它在中文与工具调用上的真实表现再决定要不要上 NAS。",
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "domain": "zyphra.com",
+   "heat": 71,
+   "discussion": 11,
+   "discussion_url": "https://news.ycombinator.com/item?id=50843159",
+   "id": "83b9416c53f0"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-11T07:10:00+08:00",
+   "source": "少数派",
+   "tags": [
+    "NAS",
+    "ESP8266",
+    "Wake-on-LAN",
+    "远程开机"
+   ],
+   "title": "少数派一日一技：用 ESP8266 实现 NAS 远程开机，Cloudflare Worker 当外网按钮",
+   "summary": "少数派教程：用 Cloudflare Worker 当外网按钮与状态机，用一块 ESP8266 当信使在局域网内发 Wake-on-LAN 魔术包，实现 NAS 远程开机。",
+   "points": [
+    "架构分工：Cloudflare Worker 负责外网入口与状态，ESP8266 负责局域网内发送 Wake-on-LAN",
+    "解决的是 NAS 平时关机省电、需要时远程唤醒的经典矛盾，不必为开机功能常开一台机器或暴露管理端口"
+   ],
+   "take": "这几乎是为 Frank 家量身定做的方案：Worker 本来就在用（xwlab.win 全站），ESP8266 便宜到可以常插在路由器旁。DS225+ 或 PVE 主机若想做「平时睡、要用再醒」，照这个架构抄即可——注意给 Worker 按钮加鉴权，别让全网都能替你开机。",
+   "url": "https://sspai.com/post/117393",
+   "domain": "sspai.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "75f3b003c257"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-11T07:05:00+08:00",
+   "source": "Simon Willison",
+   "tags": [
+    "sqlite-utils",
+    "SQLite",
+    "数据库迁移"
+   ],
+   "title": "sqlite-utils 4.3 发布：给 SQLite 加上可重复执行的迁移 CLI",
+   "summary": "Simon Willison 发布 sqlite-utils 4.3：他在 7 月的 4.0 中加入数据库迁移，本次扩展了创建新迁移的 CLI 命令，用于可重复地对 SQLite 数据库应用模式变更。",
+   "points": [
+    "迁移功能 7 月随 4.0 加入，4.3 补上创建迁移的 CLI 命令",
+    "目标是让 SQLite 的模式变更像正规数据库一样可重复、可追踪地应用"
+   ],
+   "take": "Frank 的一堆自托管小工具底层多半是 SQLite，改表结构靠手写 SQL 是迟早翻车的地方。sqlite-utils 的迁移就是给这类小库补上「版本管理」：改一次、记一笔、能重放。播客与日报的数据文件下次改结构时，值得顺手迁过去。",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "domain": "simonwillison.net",
+   "heat": 0,
+   "discussion": 0,
+   "id": "0424d04add90"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-11T07:00:00+08:00",
+   "source": "Simon Willison",
+   "tags": [
+    "本地 LLM",
+    "Datasette",
+    "Qwen",
+    "llama.cpp"
+   ],
+   "title": "在 Datasette 里跑本地 Qwen 分析数据：llama-server 子进程 + 智能体直接调",
+   "summary": "Simon Willison 演示新插件 datasette-llama-server：用 llama.cpp 的 llama-server 子进程在 Datasette 内 serving 本地模型（如 Qwen），再通过 Datasette Agent 提示模型分析数据、构建自定义应用。",
+   "points": [
+    "插件 datasette-llama-server 用 llama-server 子进程提供本地模型服务",
+    "模型在 Datasette 内被智能体调用，可直接对库里的数据做分析与应用搭建",
+    "这是其 Advent 系列第 9 天的演示，前一日刚发 datasette 1.0a48"
+   ],
+   "take": "本地模型+本地数据+智能体界面，三件套全在自己机器上——这正是 Frank 处理持仓、盯盘记录这类敏感数据时该有的形态：数据不出门，模型随便问。等插件稳定，拿一份脱敏的盯盘数据试跑，比看十篇评测都管用。",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "domain": "simonwillison.net",
+   "heat": 0,
+   "discussion": 0,
+   "id": "1dfbd6e29cc5"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-11T06:55:00+08:00",
+   "source": "OpenAI",
+   "tags": [
+    "OpenAI",
+    "分子结构",
+    "CryoAnalysisBench"
+   ],
+   "title": "OpenAI 与 Ligo 建 CryoAnalysisBench：100 个冷冻电镜任务测 AI 重建分子结构",
+   "summary": "OpenAI 与 Ligo Biosciences 构建 CryoAnalysisBench，用 100 个冷冻电镜（cryo-EM）任务测试 AI 重建分子结构的能力；其 GPT-6.2 Astra 在部分较简单的分子结构上达到了专家级结果。",
+   "points": [
+    "基准含 100 个 cryo-EM 任务，测的是从实验数据重建分子结构这一真实科研环节",
+    "GPT-6.2 Astra 在部分较简单结构上与专家结果相当——复杂结构仍是差距所在"
+   ],
+   "take": "与本期 AlphaFold Kinome 对照着看：一个是 DeepMind 免费放预测，一个是 OpenAI 建基准量差距。AI 进实验室的进度条，就是靠这种「100 个真实任务、专家当标尺」的基准一点点挪的——看新闻时先找基准与标尺，少看形容词。",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "domain": "openai.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "35b2e1ca87c3"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-11T06:50:00+08:00",
+   "source": "Google AI",
+   "tags": [
+    "SynthID",
+    "C2PA",
+    "内容凭证",
+    "Verify AI API"
+   ],
+   "title": "Google 更新 SynthID Detector：可查 C2PA 内容凭证，并推出 Verify AI API",
+   "summary": "Google 更新 SynthID Detector，新增对 C2PA Content Credentials 的检查，并推出 Verify AI API，让第三方也能验证内容是否 AI 生成。",
+   "points": [
+    "SynthID Detector 现在同时检查 C2PA 内容凭证——水印与来源元数据两条线并行",
+    "新增 Verify AI API，把验证能力开放给第三方接入"
+   ],
+   "take": "Frank 的公众号贴图全是 AI 生成，标注与溯源迟早从「自觉」变「平台要求」。C2PA+SynthID 这套组合值得提前摸清：出图流程里顺手嵌入内容凭证，将来平台查起来是加分项，读者问起来也有据可查。",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "domain": "blog.google",
+   "heat": 0,
+   "discussion": 0,
+   "id": "7597da810292"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-11T06:45:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "AI 美元",
+    "央行",
+    "资本开支"
+   ],
+   "title": "「AI 美元」讨论升温：德银把判断写进报告标题，全球央行开始盯 AI 融资",
+   "summary": "36氪快讯引上证报：全球关于「AI 美元」的讨论升温，德银已将「AI 美元时代已至」写入报告标题；分析人士认为美元资本循环路径正在迁移，全球央行正逐步将 AI 融资纳入观察视野。",
+   "points": [
+    "逻辑：全球芯片贸易额大幅抬升，资金流向美国科技股与 AI 基础设施，而非传统的美国国债",
+    "风险：美元与 AI 资本开支深度绑定，一旦 AI 资本开支预期系统性下修，美元将同时失去资金流入与利率优势支撑",
+    "全球央行正逐步把 AI 融资纳入观察视野"
+   ],
+   "take": "把这条和本期 Nscale 停工连起来读：一个是宏观叙事（钱都流向 AI 基建），一个是微观实锤（8GW 工地因融资停工）。Frank 的美元资产与 NOK 期权都在这个循环里，盯 AI 资本开支的边际变化，就是盯自己仓位的宏观天气。",
+   "url": "https://36kr.com/newsflashes/4107063119037960?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "d49aa32c3f22"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-11T06:40:00+08:00",
+   "source": "V2EX",
+   "tags": [
+    "Redis",
+    "降级",
+    "V2EX 热帖"
+   ],
+   "title": "V2EX 热帖：公司要求 Redis 挂了应用也必须正常运行，101 条回复吵翻",
+   "summary": "V2EX 热帖（101 条回复）：发帖人所在公司以「Redis 只能作缓存、不应作唯一数据源」的技术规范为由，要求各应用在 Redis 故障时降级但不能挂；发帖人指出其系统把 Session 存在 Redis 里，且上次生产故障其实是网络变更所致、并非 Redis 本身宕机。",
+   "points": [
+    "起因是一次生产故障后的「举一反三」：要求应用分析并实现 Redis 故障降级、服务不中断",
+    "发帖人的反驳：Session 存在 Redis 里时降级无从谈起；且故障源于网络变更，MySQL 同样可能因网络变更不可达，规范却只盯 Redis",
+    "帖子 12 月 10 日发布，当日 101 条回复"
+   ],
+   "take": "「缓存挂了不能影响业务」原则没错，错在把 Session 这类状态也塞进缓存、再要求应用变魔术。Frank 自托管的服务同理：先分清哪些是可丢的缓存、哪些是丢了就出事的状态，降级方案才有地基——规范写得再漂亮，也替不了架构分层。",
+   "url": "https://www.v2ex.com/t/1263638",
+   "domain": "v2ex.com",
+   "heat": 0,
+   "discussion": 101,
+   "id": "41389f5387f5"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-11T06:35:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "Robert Greene",
+    "崇高感",
+    "注意力"
+   ],
+   "title": "Big Think：99% 的大脑在忙碌，让「崇高感」把它撬开——Robert Greene 谈敬畏与恐惧",
+   "summary": "Big Think 对话 Robert Greene：探讨那种混合敬畏与恐惧的「崇高感」（sublime）为何能打破日常思维、我们为何天生渴求它，以及如何让它更多进入日常生活。",
+   "points": [
+    "崇高感是敬畏与恐惧交织的瞬间冲击，能打断被日常占满的思维惯性",
+    "对话讨论人为何被这种体验吸引，以及如何主动为它留出空间"
+   ],
+   "take": "Frank 的一天被盯盘、日报、播客、公众号切成碎片，缺的恰恰是这种「被撬开」的时刻——不是再塞一个效率技巧，而是留一段不产出的时间。周末带孩子去趟山里或江边，比刷十篇自我成长文章更接近这篇说的东西。",
+   "url": "https://bigthink.com/series/conversations/robert-greene-sublime/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "5f05b8005aa5"
+  },
   {
    "category": "AI",
    "hot": true,
@@ -240,7 +806,8 @@
    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "domain": "technologyreview.com",
    "heat": 0,
-   "id": "8bffa89bb46d"
+   "id": "8bffa89bb46d",
+   "discussion": 0
   },
   {
    "category": "AI",
@@ -273,7 +840,8 @@
      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
     }
    ],
-   "id": "1b0c74f53380"
+   "id": "1b0c74f53380",
+   "discussion": 0
   },
   {
    "category": "科技",
@@ -304,7 +872,8 @@
      "url": "https://36kr.com/p/4105648910255619?f=rss"
     }
    ],
-   "id": "f9974f0c8996"
+   "id": "f9974f0c8996",
+   "discussion": 0
   },
   {
    "category": "产品与工具",
@@ -329,7 +898,8 @@
    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
    "domain": "techcrunch.com",
    "heat": 0,
-   "id": "bfbcae96ae4c"
+   "id": "bfbcae96ae4c",
+   "discussion": 0
   },
   {
    "category": "科技",
@@ -389,7 +959,8 @@
      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
     }
    ],
-   "id": "0eb598ac6516"
+   "id": "0eb598ac6516",
+   "discussion": 0
   },
   {
    "category": "研究",
@@ -514,7 +1085,8 @@
    "url": "https://neovim.io/news/release-0.13/",
    "domain": "neovim.io",
    "heat": 0,
-   "id": "0b88334ddecc"
+   "id": "0b88334ddecc",
+   "discussion": 0
   },
   {
    "category": "产品与工具",
@@ -614,7 +1186,8 @@
    "url": "https://36kr.com/p/4105648910255619?f=rss",
    "domain": "36kr.com",
    "heat": 0,
-   "id": "6c543863c87f"
+   "id": "6c543863c87f",
+   "discussion": 0
   },
   {
    "category": "科技",
@@ -636,7 +1209,8 @@
    "url": "https://36kr.com/p/4104383594759937?f=rss",
    "domain": "36kr.com",
    "heat": 0,
-   "id": "a5ae181ebbd0"
+   "id": "a5ae181ebbd0",
+   "discussion": 0
   },
   {
    "category": "自我成长",
@@ -661,7 +1235,8 @@
    "url": "https://bigthink.com/books/how-music-rewires-your-brain/",
    "domain": "bigthink.com",
    "heat": 0,
-   "id": "9c635dfdb9d1"
+   "id": "9c635dfdb9d1",
+   "discussion": 0
   },
   {
    "category": "研究",
@@ -683,7 +1258,8 @@
    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
    "domain": "importai.substack.com",
    "heat": 0,
-   "id": "ecddba576613"
+   "id": "ecddba576613",
+   "discussion": 0
   },
   {
    "category": "科技",
@@ -1628,32 +2204,6 @@
     }
    ],
    "id": "e8a96d366924",
-   "discussion": 0
-  },
-  {
-   "category": "研究",
-   "hot": false,
-   "published": "2026-12-07T22:02:00+08:00",
-   "source": "Import AI",
-   "tags": [
-    "AI 智能体",
-    "自主研究",
-    "CellGemma"
-   ],
-   "title": "Import AI 484：半自主 AI 研究、谷歌的细胞大模型，还有一封写给 AI 的情书",
-   "summary": "本周 Import AI：欧洲研究者给一个 Opus 5.5 智能体发了 GPU 额度与 Hugging Face 账号，七周里它自主做出 38 个模型、被 200 个 GitHub 仓库采用、下载超 25 万次；谷歌发布细胞大模型 CellGemma；还有 110 种语言的声音克隆基准。",
-   "points": [
-    "半自主 AI 研究：欧洲研究者给代号 Horizon 的智能体（Opus 5.5）发了每周 100 万算力额度（约 500 GPU 小时）与空白 Hugging Face、GitHub 账号，任务是做出有用的开源模型、获得真实采用",
-    "七周里它自主做出 38 个模型（多为 141M–568M 参数的嵌入模型，如提示注入分类、PII 脱敏、标点恢复），被 200 个 GitHub 仓库使用、下载超 25 万次，还被两篇 arXiv 论文引用；全程处理 23 亿 token、写了 380 万 token",
-    "有意思的细节：它平均每天只工作 15 分钟，大多数日子几乎不动手；但下载量却指数增长——投入饱和、产出还在涨",
-    "谷歌 CellGemma：用 5.64 亿单细胞画像（5000 亿 token）训练的细胞大模型，预测药物、基因、细胞因子与临床干预后的转录响应；只有去年 27B 模型的六分之一大，却在 32 项分布外评测中全部跑赢基线，可在单张工作站 GPU 上跑",
-    "声音克隆基准 Higgs-Multilingual：覆盖 110 种语言、8000 多位说话人的开源 TTS 基准；低资源语言最难克隆，非洲是所有模型最难的区域之一——这既是能力标尺，也是钓鱼攻击的晴雨表"
-   ],
-   "take": "Horizon 这件事的冲击不在 AI 会做研究了，而在 AI 会自己找活干、自己攒用户了——给它算力与账号，它能经营出一个有真实下载量的开源组织。结合今天 OpenAI 首席科学家谈停止点的那条看，同一周里，一边在谈怎么刹车，一边已经有人把方向盘交出去了。",
-   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-   "domain": "importai.substack.com",
-   "heat": 0,
-   "id": "ecddba576613",
    "discussion": 0
   },
   {
@@ -3133,6 +3683,11 @@
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-11",
+   "count": 10,
+   "title": "GitHub 把捐款当手续费，Cloudflare 撤出比利时，DeepSeek 冲刺 IPO"
+  },
   {
    "date": "2026-12-10",
    "count": 10,
