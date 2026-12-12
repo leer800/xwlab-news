@@ -12,6 +12,12 @@ export default {
     }
 
     if (url.pathname.startsWith("/podcast/")) {
+      // 播客音频须支持 HTTP Range（Apple Podcasts 要求 byte-range，
+      // 播放器拖进度/断点续播也靠它）；静态资源绑定会忽略 Range 直接回 200 全量，
+      // 故音频请求在 Worker 里手动切片回 206。
+      if (url.pathname.startsWith("/podcast/audio/") && url.pathname.endsWith(".mp3")) {
+        return serveAudio(request, env);
+      }
       return env.ASSETS.fetch(request);
     }
 
@@ -50,6 +56,52 @@ export default {
     return new Response("Not Found", { status: 404 });
   },
 };
+
+async function serveAudio(request, env) {
+  const assetRequest = new Request(request.url, { method: "GET" });
+  const res = await env.ASSETS.fetch(assetRequest);
+  if (!res.ok) return res;
+
+  const body = await res.arrayBuffer();
+  const total = body.byteLength;
+  const headers = new Headers(res.headers);
+  headers.set("accept-ranges", "bytes");
+  headers.set("content-type", "audio/mpeg");
+
+  const range = request.headers.get("range");
+  const match = range && /^bytes=(\d*)-(\d*)$/.exec(range.trim());
+  if (!match || (match[1] === "" && match[2] === "")) {
+    headers.set("content-length", String(total));
+    return new Response(request.method === "HEAD" ? null : body, { status: 200, headers });
+  }
+
+  let start, end;
+  if (match[1] === "") {
+    // 后缀范围 bytes=-N：取最后 N 字节
+    const suffix = Number(match[2]);
+    if (suffix === 0) return rangeNotSatisfiable(total);
+    start = Math.max(total - suffix, 0);
+    end = total - 1;
+  } else {
+    start = Number(match[1]);
+    end = match[2] === "" ? total - 1 : Math.min(Number(match[2]), total - 1);
+  }
+  if (start >= total || end < start) return rangeNotSatisfiable(total);
+
+  headers.set("content-range", `bytes ${start}-${end}/${total}`);
+  headers.set("content-length", String(end - start + 1));
+  return new Response(
+    request.method === "HEAD" ? null : body.slice(start, end + 1),
+    { status: 206, headers }
+  );
+}
+
+function rangeNotSatisfiable(total) {
+  return new Response(null, {
+    status: 416,
+    headers: { "content-range": `bytes */${total}`, "accept-ranges": "bytes" },
+  });
+}
 
 const PORTAL_HTML = `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
