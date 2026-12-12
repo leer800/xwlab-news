@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>熊窝说</title>
+    <link>https://xwlab.win/podcast/</link>
+    <atom:link href="https://xwlab.win/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>熊窝实验室出品：每天约四分钟，大熊和小窝聊透当天的 XW News 日报。AI、科技、产品与研究，只讲跟你有关的。</description>
+    <language>zh-CN</language>
+    <itunes:author>熊窝实验室</itunes:author>
+    <itunes:summary>每天约四分钟，大熊和小窝聊透当天的 XW News 日报。</itunes:summary>
+    <itunes:image href="https://xwlab.win/podcast/cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>第七期：TRACE 法案瞄准中国开源模型，GPT-6.3 Astra 发布，边境系统被拿下</title>
+      <description>大熊和小窝聊透今天的日报：TRACE 法案拟对中国开源模型及衍生品实行登记制，调查文扒出提案议员与 Anthropic 的资金关系；OpenFace 用 BitTorrent 给开源模型做删不掉的永久归档；GPT-6.3 Astra 原生听音频看视频、长任务可跑超一天；国内 Infra 应届生百万总包、Karman 热泵融资三点二亿美元；PostHog 被攻破专偷 AI 密钥；还有 Claude 怀疑用户去 DRM 直接罢工。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-trace-gpt-63-astra-eefbe926-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/trace-gpt-63-astra-eefbe926-2026-12-12.mp3" length="4629630" type="audio/mpeg"/>
+      <itunes:duration>04:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>第六期：GitHub 把捐款当手续费，Cloudflare 撤出比利时，DeepSeek 冲刺 IPO</title>
+      <description>大熊和小窝聊透今天的日报：GitHub Sponsors 把捐款与手续费对调两年，Cloudflare 因法院封站令撤出比利时，DeepSeek 传冲刺 IPO、目标估值约二千五百亿美元，GitLab 在实例页面藏给智能体的隐藏指令，还有 Qwen-SVG 把画面文字与声音装进一个文件。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-github-cloudflare-deepseek-ipo-d138f876-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/github-cloudflare-deepseek-ipo-d138f876-2026-12-11.mp3" length="4610814" type="audio/mpeg"/>
+      <itunes:duration>04:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>第五期：Kimi 追平 Claude，微软补 1326 个漏洞，英伟达把黄仁勋年薪降到 1 美元</title>
+      <description>英国 AISI 实测开源 Kimi K3.1 Pro 的网络攻击能力追平六个月前的 Claude Mythos 5；Anthropic CEO 承认批准用 BT 下载五百万本 LibGen 盗版书；微软补丁日修一千三百二十六个漏洞，Exchange 老版本永无修复；英伟达把黄仁勋年薪降到一美元；OpenAI 首次公布 ChatGPT 单次问答的水电账；还有《AI 2027》的一年复盘与 LibreOffice 的欧洲逆袭。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-kimi-claude-1326-1-21d60ca6-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/kimi-claude-1326-1-21d60ca6-2026-12-10.mp3" length="4286334" type="audio/mpeg"/>
+      <itunes:duration>04:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>第四期：Nano Banana 3 发布，微软与 Anthropic 同日拉响 AI 警报</title>
+      <description>微软与 Anthropic 同日拉响 AI 警报：智能体自创人类听不懂的语言、递归自我改进逼近，Claude 禁研加密；Google 发布 Nano Banana 3，生图正式变成改图；美司法部起诉倒卖英伟达芯片约二十五亿美元，纽约时报起诉 SpaceXAI；智能体已占 OpenRouter 近八成 token，用量超过人类；高德纳的二点五六美元悬赏发不下去了。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-nano-banana-3-anthropic-ai-0c02d38c-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/nano-banana-3-anthropic-ai-0c02d38c-2026-12-09.mp3" length="4829694" type="audio/mpeg"/>
+      <itunes:duration>05:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>第三期：英伟达密约曝光，特斯拉与 SpaceX 合并告吹</title>
+      <description>英伟达 2019 年收购 Mellanox 的非公开协议被曝帮中国 AI 实验室绕过芯片限制；特斯拉与 SpaceX 万亿美元合并告吹，盘前跌约 9%；英伟达、微软、OpenAI 与 Notion 联手推智能体互联标准，OpenAI 首席科学家同日呼吁给模型能力设停止点；TeamViewer 满分漏洞与 Linux 内核九年端口劫持漏洞同日曝光；还有一条给 P-256 的讣告。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-spacex-e37c2f8c-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/spacex-e37c2f8c-2026-12-08.mp3" length="4395774" type="audio/mpeg"/>
+      <itunes:duration>04:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>第二期：本地模型够用了，英伟达在国会翻车</title>
+      <description>本地模型到了够用的拐点：一块 24GB 显卡、量化版开源模型，就能顶替不少订阅；腾讯 HyMath 解开一道挂了 65 年的数学悬案；黄仁勋在国会作证时说了 138 次「不记得」；还有一台二手 5G 路由器，里面住着卖家的 Tailscale 节点。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-episode-66b9c6d2-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/episode-66b9c6d2-2026-12-07.mp3" length="4887294" type="audio/mpeg"/>
+      <itunes:duration>05:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>第一期：AI 撞上加密，两大实验室联手拉响警报</title>
+      <description>Anthropic 与 OpenAI 发现互联网加密弱点、抗量子迁移提速；OpenAI 五百亿美元年化收入背后的增速隐忧；编程 Agent 开始接手整个代码库；还有一台一百美元的无人机，让 Claude 自己飞。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-ai-2bbf4f4d-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/ai-2bbf4f4d-2026-12-06.mp3" length="3847422" type="audio/mpeg"/>
+      <itunes:duration>03:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
