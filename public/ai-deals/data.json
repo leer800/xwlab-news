@@ -1,14 +1,46 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "stats": {
-    "total": 29,
-    "active": 12,
-    "limited": 14,
-    "api": 10,
+    "total": 31,
+    "active": 13,
+    "limited": 16,
+    "api": 11,
     "student": 5,
     "totalSave": 5131
   },
   "deals": [
+    {
+      "title": "Fireworks：Inkling 2 Small 与 GLM-5.3-Flash 免费训练至 2027 年 1 月 7 日",
+      "desc": "Fireworks 官方博客确认，2027 年 1 月 7 日前可免费训练 Inkling 2 Small 或 GLM-5.3-Flash（LoRA 微调），需使用最新版 Training SDK 1.2.44，可配合官方 cookbook 与编码智能体上手。注意免费的是训练环节，训好的适配器上线推理仍按基础模型的按量价格收费。已核验 2026-12-12；官方入口：fireworks.ai 博客的免费训练公告页。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "Fireworks",
+        "GLM-5.3-Flash",
+        "Inkling",
+        "免费训练"
+      ],
+      "value": 0,
+      "hue": 18
+    },
+    {
+      "title": "Synthesia Syren 首发免费积分：每位用户 1,000–2,000 积分",
+      "desc": "Synthesia 的 AI 视频智能体 Syren 上线首发福利：每位用户按套餐档位获得 1,000–2,000 免费积分（仅限 Syren 使用），有效期 1 个月，够做第一支 Syren 视频；免费版成片带水印且单支最长 3 分钟。官方未公布首发积分的领取截止日，以定价页当期显示为准。已核验 2026-12-12；官方入口：synthesia.io/pricing 与 synthesia.io/syren。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Synthesia",
+        "Syren",
+        "视频生成",
+        "免费积分"
+      ],
+      "value": 0,
+      "hue": 265
+    },
     {
       "title": "Claude Duet：付费用户每周 $500 推广额度（至 2027 年 1 月 8 日）",
       "desc": "Anthropic 12 月 10 日起至 2027 年 1 月 8 日 23:59（太平洋时间），支持国家内符合条件的 Claude Duet 用户每周自动获得 $500 推广额度，打开 Duet 即生效、在 Duet 内优先于套餐限额抵扣（语音通话与 Duet 内编程任务等）；面向 Pro、Max、Ultra 个人付费计划与付费 Team 成员，每人限一份，账户可能有每 24 小时 $75 的使用上限，靠免费赠送码开通的免费月份期间不参与。注意：需已有付费计划，不是免费订阅；额度以网页端 Settings > Usage 显示为准。已核验 2026-12-11；官方入口：Claude 帮助中心 support.claude.com 的 Duet 推广额度（December offer）页。",
