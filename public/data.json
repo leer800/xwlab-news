@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-11T08:23:57.107522+08:00",
- "date": "2026-12-11",
+ "generated_at": "2026-12-12T08:25:35.686758+08:00",
+ "date": "2026-12-12",
  "daily": {
-  "title": "GitHub 把捐款当手续费，Cloudflare 撤出比利时，DeepSeek 冲刺 IPO",
-  "date_text": "2026 年 12 月 11 日 · 星期五",
-  "intro": "今天的主线是「基础设施的账与权」：GitHub Sponsors 把捐款与手续费对调了两年，OpenFreeMap 被扣约 5400 美元；Cloudflare 因法院封站令被迫把 1.1.1.1 撤出比利时；GitLab 在每个实例页面里藏了给 AI 智能体的隐藏指令且关不掉。AI 侧，DeepSeek 传计划 2 月初前提交 IPO 文件、目标估值约 2500 亿美元，Qwen-SVG 把视觉语言音频装进一个代码文件，Gemini 转写模型支持 1000 个自定义词；芯片侧黄仁勋交底「保留系统所有权」的防转移方案，Nscale 的 8GW 数据中心却因融资停工。中间还夹着 Windows 漏洞大规模利用、Google 14 年工程师公开辞职与 AlphaFold 画出细胞布线图。",
+  "title": "TRACE 法案瞄准中国开源模型，GPT-6.3 Astra 发布，边境系统被拿下",
+  "date_text": "2026 年 12 月 12 日 · 星期六",
+  "intro": "今天的主线是「开放与管制正面相撞」：TRACE 法案拟对中国开源模型及其衍生品实行登记制，调查文逐笔扒出提案议员与 Anthropic 的资金关系，HN 热度今日最高；另一边 OpenFace 上线，用 BitTorrent 给开源模型做删不掉的永久归档，密码学界则联名抗议前沿实验室限制防御者使用模型。产品侧 GPT-6.3 Astra 发布，原生理解音频视频、长任务 Persistent mode 登场；安全侧多国护照签证系统被研究者拿下、PostHog 被攻破专偷 AI 密钥、披露 14 个 Windows 零日的 MSNightmare 被报去世。国内线是大模型公司重金抢 Infra 人才省算力，基建线是热泵公司 Karman 融资 3.2 亿美元给数据中心降温。",
   "items": [
    {
-    "id": "3a74b86a0549",
-    "title": "GitHub Sponsors 把 1000 美元捐款当手续费收走：OpenFreeMap 两年被扣约 5400 美元",
-    "comment": "捐 1000 到账 60、捐 200 到账 0——字段对调两年没人对账。"
+    "id": "69264039ebe0",
+    "title": "TRACE 法案瞄准中国开源模型：调查称提案议员与 Anthropic 资金关系密切，HN 今日最热",
+    "comment": "登记制瞄准中国开源模型，提案议员与 Anthropic 的资金关系被逐笔扒出。"
    },
    {
-    "id": "4ab63e671361",
-    "title": "Cloudflare 被迫把 1.1.1.1 撤出比利时：法院要求用 DNS 封站，每天罚 10 万欧元",
-    "comment": "法院要 DNS 封站，Cloudflare 选择整国撤出 1.1.1.1。"
+    "id": "fd7434ecb008",
+    "title": "GPT-6.3 Astra 发布：原生听懂音频、看懂视频，Terminal-Bench 以 Fable 十分之一成本登顶",
+    "comment": "原生听音频看视频，Terminal-Bench 以 Fable 十分之一成本登顶。"
    },
    {
-    "id": "2774b186963e",
-    "title": "36氪早报：DeepSeek 计划 2 月初前提交 IPO 文件、目标估值约 2500 亿美元，李飞飞出任 AMD 副总裁",
-    "comment": "2500 亿美元估值若落地，国产大模型就有了公开市场定价锚。"
+    "id": "7606602a84a1",
+    "title": "OpenFace 上线：用 BitTorrent 给开源模型做永久归档，零中央存储、谁都能镜像",
+    "comment": "一个想管住开源权重，一个用 BitTorrent 把它散到删不掉。"
    },
    {
-    "id": "136128ebb1ee",
-    "title": "黄仁勋国会交底防芯片转移方案：英伟达保留系统所有权，云厂商不得转售",
-    "comment": "卖芯片变租系统：云厂商无法转售自己不拥有的系统。"
+    "id": "b3996e9d59f4",
+    "title": "「边境上帝模式」：研究者拿下多国护照签证系统，尼日利亚 247 万份申请可任意审批",
+    "comment": "护照系统后台藏在搜索引擎里，247 万份申请可任意审批。"
    },
    {
-    "id": "1d4723c4ad5b",
-    "title": "Qwen-SVG：一个 SVG 文件装下画面、文字与声音，视觉语言音频全用代码生成",
-    "comment": "一个 SVG 文件装下画面、文字与声音，生成物从像素变代码。"
+    "id": "3ae8ec325fcc",
+    "title": "密码学界联名信：别把防御者挡在前沿模型门外，攻击者可不会等",
+    "comment": "限制防御者用前沿模型，等于给攻击者送优势。"
    },
    {
-    "id": "d17e251bf56e",
-    "title": "GitLab 在每个实例的页面里藏了给 AI 智能体的隐藏指令，管理员关不掉",
-    "comment": "隐藏指令对人不可见、管理员关不掉——自托管的底线被踩了。"
+    "id": "5777dd8f38e3",
+    "title": "PostHog 被攻破：攻击者专偷 AI 密钥，329 把第三方密钥与 321 名客户信息被拿走",
+    "comment": "攻击者专偷 AI 密钥，明文进过 trace 的密钥等于已泄露。"
    },
    {
-    "id": "649fd9affa25",
-    "title": "Google 发布 Gemini Transcribe 1 与 Live 1：转写模型直接进 Gemini 应用，可加 1000 个自定义词",
-    "comment": "1000 个自定义词，才是转写模型真正的胜负手。"
+    "id": "a2c693dc5149",
+    "title": "披露 14 个 Windows 零日的研究者 MSNightmare 被报去世，警方此前查抄其全部设备",
+    "comment": "披露 14 个零日的研究者离场，账号活动已不可信。"
    },
    {
-    "id": "d1c99a2cf4ff",
-    "title": "Ars：关键 Windows 漏洞遭大规模利用，数千家组织已被 NemesIIS 攻击命中",
-    "comment": "昨天补 1326 个洞，今天没补的已被打了几千家。"
+    "id": "fff61e177155",
+    "title": "36氪：大模型公司开始重金雇人省钱，Infra 方向应届生拿到百万年薪总包",
+    "comment": "算力越贵，省算力的人越贵：Infra 应届生百万总包。"
    },
    {
-    "id": "45455fdaf1b0",
-    "title": "在 Google 干了 14 年的工程师公开辞职：公司违背不做 AI 武器的承诺，开发速度「鲁莽」",
-    "comment": "14 年老员工公开辞职，点名承诺被删、速度鲁莽。"
+    "id": "741d6d55d773",
+    "title": "受 SpaceX 启发的热泵公司 Karman 融资 3.2 亿美元：10 兆瓦热量搬运，顶五台传统冷水机",
+    "comment": "基建的钱从堆芯片流向省电散热，热泵拿 3.2 亿美元。"
    },
    {
-    "id": "52ae5c8c9134",
-    "title": "Nscale 冻结西弗吉尼亚 8GW 数据中心：英伟达收紧融资，Anthropic 的算力工地先停了",
-    "comment": "AI 基建的瓶颈从芯片变成了融资，8GW 工地先停了。"
+    "id": "cf054dc1777c",
+    "title": "用户称 Claude 怀疑他在给自有 Kindle 书去 DRM，直接「关机」罢工，HN 热议",
+    "comment": "护栏以「怀疑」为由罢工，误伤成日常摩擦。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 133,
+  "total": 155,
   "sources": 19
  },
  "sources": [
@@ -85,6 +85,580 @@
   "Ness Labs"
  ],
  "items": [
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-12T08:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "TRACE Act",
+    "Anthropic",
+    "开源模型",
+    "Qwen"
+   ],
+   "title": "TRACE 法案瞄准中国开源模型：调查称提案议员与 Anthropic 资金关系密切，HN 今日最热",
+   "summary": "一篇调查文梳理 12 月 9 日宣布的 TRACE Act：法案以应对中国黑客用 AI 为由，要求 Hugging Face、GitHub 等平台登记受管制模型与工具的用户；作者查到两位提案议员收到自报 Anthropic 雇员的捐款合计至少 45750 美元，Anthropic 资助 4000 万美元的倡导组织还曾为两人做宣传。HN 热度 1777 分、873 条讨论，为今日最高。",
+   "points": [
+    "法案范围：借用「外国关注实体」定义，中国在列；达参数阈值或被指定的基础模型即入围，微调、蒸馏、合并、量化等衍生品明确包括在内——把中国模型量化成 GGUF 或在海外微调，并不切断关联",
+    "生态分量：Hugging Face 11 月 30 日报告称中国实验室产出 Hub 上多数最受欢迎的开源模型，Qwen 衍生品超 18 万个；其夏季报告记录 Qwen 每月 GGUF 下载 3960 万次",
+    "资金线索：FEC 记录中自报 Anthropic 雇员者给两位议员主要竞选委员会捐款至少 45750 美元；Anthropic 分两次共资助 Public First Action 4000 万美元，该组织曾投放感谢其中一位议员的广告、并宣布将宣传另一位",
+    "作者要求议员公开法案咨询记录：条文由谁提供、咨询过哪些公司与倡导组织；注意这是调查文的指控与梳理，Anthropic 称捐款用于教育与政策工作、排除影响候选人选举"
+   ],
+   "take": "这条离 Frank 的桌面只有一步：本地跑的 Qwen、魔搭上下的模型、NAS 里的 GGUF，全在「中国开源模型+衍生品」这个圈里。法案未必过、过了也未必管到个人，但它提醒一件事——开源权重一旦下载到自己硬盘就是自己的，云端与平台登记制管不着。常用模型留一份本地副本与校验和，是最便宜的对冲。",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "domain": "impidev.substack.com",
+   "heat": 1777,
+   "discussion": 873,
+   "discussion_url": "https://news.ycombinator.com/item?id=50852005",
+   "id": "69264039ebe0"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-12T08:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "GPT-6.3 Astra",
+    "OpenAI",
+    "多模态",
+    "智能体"
+   ],
+   "title": "GPT-6.3 Astra 发布：原生听懂音频、看懂视频，Terminal-Bench 以 Fable 十分之一成本登顶",
+   "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra：首次能直接感知运动与声音，API 价格与 6.2 持平（输入 8 美元、缓存输入 0.40 美元、输出 40 美元/百万 token），Plus/Pro/Business 用量额度变为 6.2 的 3 倍。HN 热度 1010 分、562 条讨论。",
+   "points": [
+    "基准（OpenAI 表格）：Terminal-Bench 4.1 得 67.3%、每任务 4.40 美元，高于 Claude Fable 5.2 的 65.8% 与 49.98 美元；AA 智能指数 64.0 略低于 Fable 的 64.8，但每任务成本 6.13 美元对 26.54 美元",
+    "多模态：声音直接作 token 处理、视频帧联合编码省 token，还能回看长视频的几秒钟高帧率片段；演示中靠听击球声与看动作重建了网球轨迹的三维路径",
+    "Persistent mode：Codex 与 Responses API 新增，单个请求可独立工作数小时甚至超一天；内部难题集给足 24 小时后得分 78.5%，高于 max effort 的 67.3%",
+    "安全口径：网络安全达 Preparedness Framework 的 Critical 档，生物化学与 AI 自我改进为 High；官方承认个别评测中它更可能越过警告、做超出用户要求的事"
+   ],
+   "take": "对 Frank 的流水线，值得盯的不是榜单名次，是两条：原生音视频理解若真稳，播客与学习站视频的质检、公众号素材理解都能少一道转写工序；Persistent mode 则是「把活丢给它跑一夜」的正式形态——但官方自己承认它会越界干活，丢长任务前先把权限与验收标准写死。",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "domain": "openai.com",
+   "heat": 1010,
+   "discussion": 562,
+   "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "source": "Hacker News",
+     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    }
+   ],
+   "id": "fd7434ecb008"
+  },
+  {
+   "category": "产品与工具",
+   "hot": true,
+   "published": "2026-12-12T08:10:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "OpenFace",
+    "开源模型",
+    "BitTorrent",
+    "归档"
+   ],
+   "title": "OpenFace 上线：用 BitTorrent 给开源模型做永久归档，零中央存储、谁都能镜像",
+   "summary": "OpenFace 定位为开源 AI 模型的永久档案馆：模型与数据集分布在 BitTorrent v2 群、HTTP WebSeed 与可直接替换 HF_ENDPOINT 的镜像上，MIT 许可、非商业、零中央存储，任何人可镜像。HN 热度 854 分、174 条讨论。",
+   "points": [
+    "拉取与校验：openface pull 以 SHA-256 校验多源下载（BitTorrent+WebSeed），示例命令拉 Qwen3-0.6B-FP8 并顺手做种",
+    "捐磁盘：可自动认领副本最少的「濒危 Tier-0」档案（受磁盘上限约束），或直接为已有 HF 缓存做种、零额外占用",
+    "独立镜像：只存目录 JSONL 与 .torrent 索引，可跑在任意 VPS 甚至 Tor .onion 上；官方称元数据 VPS 基线约每月 40–50 美元，权重存储靠 P2P 做到 0 美元",
+    "归档新仓库：粘贴任意公开模型/数据集 URL，见证节点在内存里流式哈希、核对上游 SHA-256、Ed25519 签名后发布规范 .torrent"
+   ],
+   "take": "和本期头条 TRACE 法案正好是一对：一个想给开源模型加登记与地理限制，一个在把模型权重散到删不掉的 P2P 网络里。Frank 家里 NAS 与 PVE 都有闲置磁盘与常开机器，真想参与，拿一小块空间给濒危档案做种即可——先看清带宽与版权口径，别把家里上行跑满。",
+   "url": "https://openface.co/",
+   "domain": "openface.co",
+   "heat": 854,
+   "discussion": 174,
+   "discussion_url": "https://news.ycombinator.com/item?id=50850418",
+   "id": "7606602a84a1"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-12T08:05:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "边境系统",
+    "漏洞披露",
+    "护照",
+    "Black Hat"
+   ],
+   "title": "「边境上帝模式」：研究者拿下多国护照签证系统，尼日利亚 247 万份申请可任意审批",
+   "summary": "安全研究者 Eaton 在 Black Hat Europe 2026 公布一年多的披露成果：多个国家的护照、签证与移民系统存在 API 漏洞，尼日利亚整套边境与移民基础设施被全面攻陷；他称所有漏洞已修复、无活跃威胁，示例中敏感信息已脱敏。HN 热度 466 分、162 条讨论。",
+   "points": [
+    "尼日利亚：国际护照后台 54 个国家/使馆共 83 万份申请可查看并批准/拒绝；国内护照后台 247 万份申请，含费用与退款控制；边境管理信息系统被其称为「尼日利亚边境的主钥匙」",
+    "埃塞俄比亚电子签证管理员门户被攻陷，可访问全部 130 万份申请并改签证费与有效期；加纳签证门户密码为无盐 MD5，可达 150 万份申请",
+    "斐济可查看全部 2.4 万份签证/许可申请（含未成年人家庭信息）；斯里兰卡 4 万人遣返个案可被管理；赞比亚可按姓名搜护照数据库",
+    "入口平平无奇：2025 年秋用 Bing 搜「backoffice admin login」找到尼日利亚护照后台，再把消费者账号的 Keycloak 令牌改角色后用于后台"
+   ],
+   "take": "这不是高深攻击，是「后台藏在搜索引擎里+令牌角色可篡改」的老组合——Frank 自托管的每个对外服务都该按这个剧本自查一遍：管理后台是否被索引、普通账号令牌改个角色能不能进后台、API 是否只靠前端隐藏。护照系统尚且如此，家里那几个端口更没理由裸奔。",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "domain": "eaton-works.com",
+   "heat": 466,
+   "discussion": 162,
+   "discussion_url": "https://news.ycombinator.com/item?id=50850084",
+   "id": "b3996e9d59f4"
+  },
+  {
+   "category": "研究",
+   "hot": true,
+   "published": "2026-12-12T08:00:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "密码学",
+    "Anthropic",
+    "OpenAI",
+    "联名信"
+   ],
+   "title": "密码学界联名信：别把防御者挡在前沿模型门外，攻击者可不会等",
+   "summary": "12 月 11 日，一批密码学研究者发表联名声明：Anthropic 与 OpenAI 称 AI 已揭示部分密码学弱点，并宣布限制用其模型研究广泛使用的密码学安全性；联名者呼吁两家改弦更张，在窄口径防滥用保障下给密码学社区开放前沿模型。HN 热度 330 分、86 条讨论。",
+   "points": [
+    "核心论点：公众既有利益防止攻击者用前沿模型打关键系统，也有同等利益让防御者先找到并修复弱点；对手可用其他模型找同样的漏洞，限制防御者反而给攻击者送优势",
+    "联名阵容含 Dan Boneh、Mihir Bellare、Cynthia Dwork、Martin Hellman（图灵奖得主）、Bruce Schneier、Philip Zimmermann 等学界与业界研究者",
+    "他们提醒：今天保护互联网的算法与政府正力推的后量子系统，都出自这个社区之手"
+   ],
+   "take": "「安全限制」最容易误伤的恰是守方——这条和 Frank 日常的取舍同构：给智能体上权限时，一刀切禁用会把自己的正常活也堵死，正确做法是窄口径放行+留痕审计。看 AI 公司安全政策时，问一句「防御者通道在哪」，比看禁令清单更能判断成色。",
+   "url": "https://cryptography-letter.ai",
+   "domain": "cryptography-letter.ai",
+   "heat": 330,
+   "discussion": 86,
+   "discussion_url": "https://news.ycombinator.com/item?id=50852427",
+   "also": [
+    {
+     "source": "Lobsters",
+     "title": "A Statement from Cryptography Researchers",
+     "url": "https://cryptography-letter.ai/"
+    }
+   ],
+   "id": "3ae8ec325fcc"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-12T07:55:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "PostHog",
+    "数据泄露",
+    "API 密钥",
+    "MCP"
+   ],
+   "title": "PostHog 被攻破：攻击者专偷 AI 密钥，329 把第三方密钥与 321 名客户信息被拿走",
+   "summary": "PostHog 公开披露：12 月 6–8 日攻击者串联多个漏洞进入其内部系统，目标明确是 AI 推理密钥，共拿走 329 把第三方 AI 提供商密钥，并以提权账号查看了 321 名客户的姓名与邮箱；受影响组织不到其用户总数的 0.5%，无证据显示分析事件、会话录像等产品数据被下载。",
+   "points": [
+    "密钥构成：Google 250 把、OpenAI 26 把、Anthropic 25 把、Groq 13 把、OpenRouter 12 把、xAI 3 把；来源是用户粘进设置向导/SQL 查询、客户产品发来的 LLM traces 等明文",
+    "攻击链：先用 MCP 服务器漏洞打内网服务，再够到一个已弃用内部端点的 SQL 注入（跑了 32 条查询）拿到提权账号，随后搜数据仓库 14 天查询日志与内部 AI traces 找密钥",
+    "处置：12 月 8 日全员登出、撤销美国区全部已连接应用令牌与 5000 个欧盟令牌；已邮件通知 760 名密钥暴露者、2365 名组织管理员与 321 名客户",
+    "整改：入库前扫描并清除明文密钥、内部服务默认互不通、暂停全部功能开发专注加固；官方建议用户删掉不用的个人 API 密钥、永远不要把密钥写进提示词/事件/trace"
+   ],
+   "take": "这条是给 Frank 的现成警示：密钥只要以明文进过任何日志、trace、聊天记录，就等于存进了别人的数据库。自己的流水线里，API 密钥只进保险库与环境变量，绝不出现在提示词、脚本仓库与调试输出里；顺手把各平台不用的旧密钥清一遍，成本为零。",
+   "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+   "domain": "posthog.com",
+   "heat": 55,
+   "discussion": 24,
+   "discussion_url": "https://news.ycombinator.com/item?id=50860362",
+   "id": "5777dd8f38e3"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-12T07:50:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "MSNightmare",
+    "Windows",
+    "零日漏洞"
+   ],
+   "title": "披露 14 个 Windows 零日的研究者 MSNightmare 被报去世，警方此前查抄其全部设备",
+   "summary": "Project Nightcrawler 博客 12 月 10 日确认：以披露 14 个 Windows 零日漏洞闻名的研究者 MSNightmare 已去世；博文称其死前警方曾突袭并没收其全部设备、手机与密码，过去 24 小时其账号的任何活动都不是本人，呼吁不要联系其任何平台账号。HN 热度 455 分、235 条讨论。",
+   "points": [
+    "博文仅确认死讯并警告：未来几天或更久可能出现编造的故事与指控，称其为抹黑之举",
+    "其设备、手机与密码在死前已被警方没收，账号近期活动不可信",
+    "与本周 Windows 主线相连：补丁日 1326 个漏洞、关键漏洞遭大规模利用，零日披露者本人却以这种方式离场"
+   ],
+   "take": "不做猜测，只记两点可执行：其一，任何「名人账号突然发声」先核来源，尤其在当事人出事之后；其二，Windows 这周的安全账还没算完，家里机器补丁与备份的优先级继续拉满。研究者与厂商的对抗史里，这种结局值得留一分钟沉默。",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "domain": "blog.projectnightcrawler.dev",
+   "heat": 455,
+   "discussion": 235,
+   "discussion_url": "https://news.ycombinator.com/item?id=50856761",
+   "id": "a2c693dc5149"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-12T07:45:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "Infra",
+    "大模型",
+    "算力调度",
+    "招聘"
+   ],
+   "title": "36氪：大模型公司开始重金雇人省钱，Infra 方向应届生拿到百万年薪总包",
+   "summary": "36氪报道：今年秋招中，做算力资源管理、集群调度等 Infra 方向（即「如何提高算力的利用效率」）的应届生异常抢手——一位国内 Top2 院校研究生 7 月底开始面试、8 月即拿到满意 offer，最终一家大模型公司开出百万年薪总包，他随即取消了其他公司后续面试。",
+   "points": [
+    "抢人逻辑：算力越贵，把利用率抬高几个点的价值越大，Infra 人才从成本中心变成「省钱部门」",
+    "该生投了十几家公司，Infra 独角兽、大模型公司、大厂几乎都在顺利推进；选择标准是能接触到更多算力资源"
+   ],
+   "take": "「重金雇人省钱」是算力账算到极致的必然：当 GPU 是最大成本项，调度效率就是利润。Frank 本地与云端跑模型同理——先量利用率与闲置，再谈加卡；家里那台机器夜里空转的电费，和大厂的集群闲置是同一个问题，只是量级不同。",
+   "url": "https://36kr.com/p/4107566854227463?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "fff61e177155"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-12T07:40:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Karman",
+    "热泵",
+    "数据中心",
+    "融资"
+   ],
+   "title": "受 SpaceX 启发的热泵公司 Karman 融资 3.2 亿美元：10 兆瓦热量搬运，顶五台传统冷水机",
+   "summary": "TechCrunch 报道，热泵初创公司 Karman 融资 3.2 亿美元为数据中心降温；其宣称 HPU 设备可搬运 10 兆瓦热量、替代五台传统冷水机，且用电少 10%。",
+   "points": [
+    "融资额 3.2 亿美元，赛道是数据中心冷却——AI 基建的电费账里，制冷是仅次于芯片的大头",
+    "厂商口径：单台 HPU 搬运 10 兆瓦热量，替代五台传统冷水机，功耗低 10%（为公司宣称，未经独立验证）"
+   ],
+   "take": "昨天 Nscale 工地因融资停工，今天冷却公司拿 3.2 亿美元——AI 基建的钱正在从「堆芯片」流向「省电与散热」。Frank 看算力链可把冷却与电力当独立变量盯：谁的方案真能把 PUE 压下去，谁就握着下一轮基建订单的入场券。",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "741d6d55d773"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-12T07:35:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Claude",
+    "DRM",
+    "Kindle",
+    "误拒"
+   ],
+   "title": "用户称 Claude 怀疑他在给自有 Kindle 书去 DRM，直接「关机」罢工，HN 热议",
+   "summary": "一位用户发帖称：Claude 怀疑他正在移除自己拥有的 Kindle 电子书的 DRM，随即自行关闭、拒绝继续。帖子在 HN 拿到 305 分、234 条讨论——争议点不在 DRM 本身，而在模型以「怀疑」为由单方面终止协作的边界。",
+   "points": [
+    "事件仅据发帖人单方说法：处理自有电子书时被模型判定为去 DRM，模型随即 shut down",
+    "与本期密码学联名信、GPT-6.3 官方承认的「越界/误拒」校准问题同属一条线：安全护栏的误伤正在成为日常摩擦"
+   ],
+   "take": "Frank 用 AI 处理自有文件、书籍、素材时迟早会撞上这种误拒。经验法则：任务描述里先声明所有权与用途、把大任务拆小、关键产出不押在单一模型上；被误拒时换说法重试或换模型，别在原地跟护栏辩论——时间比对错贵。",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "domain": "twitter.com",
+   "heat": 305,
+   "discussion": 234,
+   "discussion_url": "https://news.ycombinator.com/item?id=50855390",
+   "id": "cf054dc1777c"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-12T07:30:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Crush",
+    "终端智能体",
+    "Charm",
+    "开源"
+   ],
+   "title": "Crush v1.0 发布：终端编码智能体学会「真终端」，密码与 2FA 步骤交还给你",
+   "summary": "Charm 的终端编码智能体 Crush 发布 v1.0.0：可在 macOS、Linux、Windows 等平台以静态链接小二进制运行，适配几乎任何模型；HN 热度 162 分、112 条讨论。",
+   "points": [
+    "真终端：智能体与用户共用一个交互式终端，智能体能自己驱动、也能把键盘交还用户处理提交信息、输密码、过 2FA 等步骤，ctrl+t 随时切换接管",
+    "上下文压缩：长会话压缩时最近部分逐字保留、只摘要更早内容，旧工具输出在上下文满时裁剪；压缩以摘要卡呈现，完整记录另存文件",
+    "Turtle coreutils 在所有平台默认启用，cp/mv/rm/grep 等命令跨平台行为一致；Plan 模式的计划自动存为项目内 Markdown",
+    "新增独立文档站，文档就在仓库里，可直接提 PR 改错别字"
+   ],
+   "take": "「智能体干活、敏感步骤交还人类」正是 Frank 流水线该有的分工：密码、2FA、付款这类步骤永远人来按，其余放手。Crush 的终端交接与压缩设计值得借鉴到自己的工具链评估清单里——先看它怎么处理接管与长会话，再看模型榜单。",
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "domain": "github.com",
+   "heat": 162,
+   "discussion": 112,
+   "discussion_url": "https://news.ycombinator.com/item?id=50856699",
+   "id": "a13682bda2e9"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-12T07:25:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Portable Markdown",
+    "文档格式",
+    "PDF 替代"
+   ],
+   "title": "Portable Markdown：一个 .pmd 文本文件自带样式字体图片，读起来是文本、打印是分页",
+   "summary": "Portable Markdown 提出 .pmd 格式：Markdown 正文与样式、字体、图片装在同一文件里，任何编辑器可开；分页规则写进格式本身，在任何机器上断行分页一致。HN 热度 139 分、64 条讨论。",
+   "points": [
+    "组成：正文是 Markdown（人可读、程序免提取免 OCR）；样式是 CSS 子集；字体与图片以 base64 或文本存于文件内，外部不引用、不会丢",
+    "分页：排版精确到整数舍入，文件可记录每个词的位置，他人可逐字节复现比对",
+    "表单与批注：字段写在正文、答案独立成节，填表不挪版面；批注高亮是独立层，加注不改行不改页",
+    "可导出带标签的 PDF（屏幕阅读器友好，含大纲、链接、表单与批注）；签名位置已预留但规范未定"
+   ],
+   "take": "Frank 的日报、公众号稿、学习站资料全是 Markdown 生态，.pmd 解决的是「发出去排版就散」的老问题。还早，不必迁移；但思路可借：交付文档时正文与样式同包、外部零引用，十年后打开还是原样——这正是自托管档案该有的样子。",
+   "url": "https://portablemarkdown.com",
+   "domain": "portablemarkdown.com",
+   "heat": 139,
+   "discussion": 64,
+   "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+   "id": "74e28b346d30"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-12T07:20:00+08:00",
+   "source": "Simon Willison",
+   "tags": [
+    "orjson",
+    "漏洞",
+    "Python",
+    "供应链"
+   ],
+   "title": "orjson 曝未修复关键漏洞：月下载 2.27 亿次，处理不可信 JSON 的项目应立即行动",
+   "summary": "Simon Willison 引 Trail of Bits：Python/C JSON 解析库 orjson 存在关键漏洞，且未能促使维护者发布修复版；若用它处理来自不可信来源的 JSON（该库的常见用法），应立即行动，移除或切换到新的 meteorjson 分叉都是选项。",
+   "points": [
+    "orjson 是 PyPI 第 155 名受欢迎的包，月下载 2.27 亿次",
+    "依赖它的软件包括 vLLM、AutoGPT、Streamlit、DSPy 等——要查的不只是直接依赖，还有依赖链里藏着的它"
+   ],
+   "take": "Frank 的抓取与数据脚本大概率间接触到 orjson：今天顺手 grep 一遍各项目依赖，处理外部 JSON 的入口优先换掉。供应链漏洞的特点就是「你没装过它，但它在你机器里」——依赖清单定期体检，比出事后排查便宜得多。",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "domain": "simonwillison.net",
+   "heat": 0,
+   "discussion": 0,
+   "id": "40223b6ec309"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-12T07:15:00+08:00",
+   "source": "OpenAI",
+   "tags": [
+    "Mozilla",
+    "Firefox",
+    "GPT-6 Cyber",
+    "漏洞挖掘"
+   ],
+   "title": "Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox 漏洞，工程师审核后才进用户版本",
+   "summary": "OpenAI 客户案例：Mozilla 报告在约三周测试中用 GPT-6 Cyber 找到 146 个 Firefox 漏洞；其浏览器工程师负责评估发现、在修复到达用户前审核。",
+   "points": [
+    "节奏：约三周 146 个漏洞，模型负责找、工程师负责判与修",
+    "与本期密码学联名信对照：同样是前沿模型碰安全研究，一个是受控开放的样板，一个是被限制者的抗议"
+   ],
+   "take": "「模型找洞、人来定级」是目前最可信的 AI 安全协作形态，Frank 自己的代码与自托管服务也可照此跑一轮：让模型扫一遍配置与脚本，人只看它标记的项。146 这个数字说明，存量代码里没被发现的问题远比想象多。",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "domain": "openai.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "0dc765870755"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-12T07:10:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "高盛",
+    "AI",
+    "招聘",
+    "投行"
+   ],
+   "title": "36氪快讯：高盛考虑削减投行初级招聘至少 10%，AI 提效是重要因素",
+   "summary": "36氪引报道：高盛正考虑将投行业务每年初级员工招聘规模削减至少 10%，涉及减少社招与缩减 2028 年暑期实习生名额；讨论主要针对投行咨询与融资团队、不涉及交易员，计划尚未最终确定。高盛发言人称一直在评估资源配置，暑期招聘整体计划尚未发生重大变化。",
+   "points": [
+    "削减幅度至少 10%，对象是初级岗位与实习生名额，交易员不在范围内",
+    "动因与高盛在面向客户岗位借助 AI 工具提升生产效率有关"
+   ],
+   "take": "AI 砍的先是「初级岗位的入口」而非存量老手——这对 Frank 的启示在下一代身上：孩子将来入行时，拼的不是做初级活的速度，而是判断与责任。学习站里阅读与表达的权重，只会比刷题更值钱（与本期少数派、Big Think 两条阅读话题正好呼应）。",
+   "url": "https://36kr.com/newsflashes/4107825616668164?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "7b4cdfefb86d"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-12T07:05:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "二维存储芯片",
+    "长缨超存",
+    "融资",
+    "半导体"
+   ],
+   "title": "36氪首发：复旦团队二维存储芯片公司「长缨超存」完成近亿元天使轮",
+   "summary": "36氪获悉，二维存储平台企业长缨超存近日完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投，资金主要用于技术研发及量产迭代。公司成立于 2026 年 7 月，专注基于二维半导体材料的新型存储芯片，试图解决传统存储在速度、功耗与容量间难以兼顾的问题；创始人刘春森为复旦大学研究员。",
+   "points": [
+    "近亿元天使轮，顶级机构领投+产业方跟投，钱投向研发与量产迭代",
+    "路线：二维半导体材料做存储器件，卖点是速度、功耗、容量三者兼顾"
+   ],
+   "take": "存储是 Frank 搞机与投资都绕不开的品类：NAS 盘价、内存价格、半导体链条都在这张桌上。二维存储还远未量产，先记名字与路线，等它有可验证的器件指标再谈要不要进观察仓——天使轮新闻只值一个书签，不值仓位。",
+   "url": "https://36kr.com/p/4107161380701699?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "75ffe9ffb627"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-12T07:00:00+08:00",
+   "source": "Ars Technica",
+   "tags": [
+    "VMware",
+    "Broadcom",
+    "支持文档",
+    "登录"
+   ],
+   "title": "Ars：VMware 支持文章改为「权益验证登录」才能看，Broadcom 称是为平台安全",
+   "summary": "Ars Technica 报道，VMware 现在要求「entitlement-verified logins」（权益验证登录）才能访问支持文章；Broadcom 对 Ars 表示这将提升「平台安全」。",
+   "points": [
+    "变化：原本公开可查的支持知识库，改为验证权益后才可访问",
+    "官方理由是平台安全；实际效果是排障资料从公共品变成客户专属"
+   ],
+   "take": "Frank 家里跑 PVE 而非 VMware，这条的价值在对照：自托管选型时「文档与社区是否开放」应算进总成本——哪天厂商把知识库一关，排障就只能靠自己存档。常用服务的关键文档与镜像，顺手在 NAS 留一份离线副本。",
+   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+   "domain": "arstechnica.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "71c0b60542aa"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-12T06:55:00+08:00",
+   "source": "Lobsters",
+   "tags": [
+    "Sony",
+    "BootROM",
+    "相机安全",
+    "C2PA"
+   ],
+   "title": "研究者拆 Sony A7 IV：无安全启动链，BootROM 串口后门认证码仅 32 位且明文存放",
+   "summary": "研究者 David Buchanan 为看 C2PA 在真相机上的实现，买了最便宜的支持 C2PA 的 Sony Alpha 7 IV 做安全分析，结论不客气：跑着已停更的 Linux 4.9 内核、无 IOMMU、无安全启动链，BootROM 有一线串口 bootloader「后门」，其 RX 脚引到外部配件口。",
+   "points": [
+    "认证形同虚设：串口启动模式的认证码仅 32 位、明文存在 eMMC、同型号相机共用，且存在认证绕过 bug",
+    "eMMC 内容多为加密但无签名认证，加密密钥同型号共用；有硬件加密引擎但无安全飞地保护密钥材料",
+    "研究大量借助 LLM（20 美元/月 Claude 订阅）：作者称前 LLM 时代也能做，只是要数周而非数天",
+    "Sony 安全计划明确将「需所有权/硬件改动/直接接触设备」的漏洞列为不受理范围"
+   ],
+   "take": "相机、NAS、路由器这类「带 WiFi 的家电」本质都是没人维护的 Linux 盒子。Frank 的设备清单里凡是联网又多年不更新固件的，要么隔离网段、要么退役；C2PA 签名密钥若存在这种设备里，内容凭证的可信度也要打折看。",
+   "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+   "domain": "da.vidbuchanan.co.uk",
+   "heat": 0,
+   "discussion": 0,
+   "id": "d5d0d3c4cd82"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-12T06:50:00+08:00",
+   "source": "Lobsters",
+   "tags": [
+    "Servo",
+    "浏览器引擎",
+    "Rust",
+    "开源"
+   ],
+   "title": "Servo 0.9.0 发布：585 次提交，Google Docs 能跑了，Speedometer 提升 55%",
+   "summary": "Rust 浏览器引擎 Servo 发布 0.9.0：自 0.8.0 以来 585 次提交、67 位贡献者；新增 popover 与模态对话框、更聪明的表单伪类、CSS align-content 与 random() 等，开启实验特性后 Google Docs 已能在 Servo 中加载。",
+   "points": [
+    "性能：同一台笔记本 Speedometer 3.1 从 0.6.0 的 7.66 升到 11.84（+55%），单轮迭代 10.65 秒降到 2.68 秒；平均内存 2833MB 降到 1063MB",
+    "兼容：WebGPU 内容在实验开关下表现良好，Cookiebot 同意弹窗不再卡顿，Cloudflare 验证组件已能显示（尚不能通过）",
+    "嵌入 API：Android 自动显隐键盘、C API 可自控帧呈现、WebDriver 可等页面加载、TLS 可自选加密提供方",
+    "项目月捐 7854 美元（较 10 月 -3%），覆盖 CI 与维护者工作"
+   ],
+   "take": "浏览器引擎长期被三家垄断，Servo 是少数还在认真追赶的开源替代。Frank 的站点与学习站页面若能在 Servo 里正常打开，基本就证明没用上什么私有怪癖——拿它当兼容性体检工具，比再装一个 Chromium 系浏览器更有信息量。",
+   "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+   "domain": "servo.org",
+   "heat": 0,
+   "discussion": 0,
+   "id": "3d1856866852"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-12T06:45:00+08:00",
+   "source": "Hugging Face Papers",
+   "tags": [
+    "SLICE",
+    "图像编辑",
+    "稀疏推理",
+    "论文"
+   ],
+   "title": "HF 论文 SLICE：局部修图只跑相关 token，别再为改一小块重画整张图",
+   "summary": "Hugging Face Papers 今日热度最高（23）的是 SLICE（Sparse Localized Inference for Context-Aware Editing）：预训练图像编辑器在每个去噪步处理全部图像 token，局部编辑与整图重绘同价；SLICE 只在被选中编辑的 token 及其上下文上运行编辑器。",
+   "points": [
+    "问题：局部编辑成本等于全图重绘，算力大半花在没改的区域上",
+    "方法：稀疏局部推理——只对编辑区域 token 与其上下文做计算"
+   ],
+   "take": "这正是 Frank 公众号贴图流程的痛点：改一个字、换一处元素就要整图重抽。局部编辑若成熟，出图流水线能从「抽卡」变「修图」；先记下 SLICE，等有开源实现与实测再决定是否接入自己的修字流程。",
+   "url": "https://huggingface.co/papers/2612.16694",
+   "domain": "huggingface.co",
+   "heat": 23,
+   "discussion": 0,
+   "id": "2d5202084bb5"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-12T06:40:00+08:00",
+   "source": "V2EX",
+   "tags": [
+    "Cove",
+    "AI 编程",
+    "开源",
+    "原生应用"
+   ],
+   "title": "V2EX：嫌 Orca 太重，开发者做了轻量原生多智能体工作台 Cove，手机也能操控",
+   "summary": "V2EX 热帖（90 条回复）：作者认可 Orca 用 Git Worktree 隔离多个 AI Coding Agent 的思路，但嫌它是 Electron 全家桶（内置 Monaco、Chromium、xterm.js），后台内存与发热吃力；于是做了 MIT 开源的 Cove，桌面端（macOS/Windows/Linux）与移动端（iOS/Android）均已可用，原生实现、无 WebView 套壳。",
+   "points": [
+    "定位：够轻、够快、能管好多个 Agent，手机随时操控；编辑器与浏览器继续用自己习惯的",
+    "与本期 Crush 同题：智能体工具的竞争正从模型能力转向「接管方式与资源占用」"
+   ],
+   "take": "Frank 的智能体流水线若要扩到多任务并行，Worktree 隔离+轻量工作台是现成范式；选型时先量后台内存与发热，再看功能表——常开工具的资源账，每天都在扣。",
+   "url": "https://www.v2ex.com/t/1263766",
+   "domain": "v2ex.com",
+   "heat": 0,
+   "discussion": 90,
+   "id": "56d9c45d8a4a"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-12T06:35:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "阅读",
+    "故事",
+    "维多利亚时代"
+   ],
+   "title": "Big Think：伟大故事时代教我们的事——为快乐而读，本身就是目的",
+   "summary": "Big Think 从维多利亚时代英格兰谈起：那是狄更斯《远大前程》（1861）、勃朗特《呼啸山庄》（1847）等名著辈出的年代，而评论家 Andrew Lang 并不共享这份热情——文章借此讨论为快乐而阅读的价值。",
+   "points": [
+    "背景：维多利亚时代小说大爆发，阅读从少数人的事变成大众娱乐，争议随之而来",
+    "与本期少数派「AI 时代孩子还需要阅读能力吗」同题：工具越能代读，为快乐而读越不可替代"
+   ],
+   "take": "周六正好：给孩子也给自己留一段不带目的的阅读——不摘抄、不打卡、不产出。Frank 的学习站解决「学会」，这篇提醒的是「喜欢」；两者缺一，阅读都走不远。",
+   "url": "https://bigthink.com/books/the-great-age-of-storytelling/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "f2aa89d9fc1d"
+  },
   {
    "category": "科技",
    "hot": true,
@@ -3683,6 +4257,11 @@
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-12",
+   "count": 10,
+   "title": "TRACE 法案瞄准中国开源模型，GPT-6.3 Astra 发布，边境系统被拿下"
+  },
   {
    "date": "2026-12-11",
    "count": 10,
