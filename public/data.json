@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-12T08:25:35.686758+08:00",
- "date": "2026-12-12",
+ "generated_at": "2026-12-13T08:25:52.006400+08:00",
+ "date": "2026-12-13",
  "daily": {
-  "title": "TRACE 法案瞄准中国开源模型，GPT-6.3 Astra 发布，边境系统被拿下",
-  "date_text": "2026 年 12 月 12 日 · 星期六",
-  "intro": "今天的主线是「开放与管制正面相撞」：TRACE 法案拟对中国开源模型及其衍生品实行登记制，调查文逐笔扒出提案议员与 Anthropic 的资金关系，HN 热度今日最高；另一边 OpenFace 上线，用 BitTorrent 给开源模型做删不掉的永久归档，密码学界则联名抗议前沿实验室限制防御者使用模型。产品侧 GPT-6.3 Astra 发布，原生理解音频视频、长任务 Persistent mode 登场；安全侧多国护照签证系统被研究者拿下、PostHog 被攻破专偷 AI 密钥、披露 14 个 Windows 零日的 MSNightmare 被报去世。国内线是大模型公司重金抢 Infra 人才省算力，基建线是热泵公司 Karman 融资 3.2 亿美元给数据中心降温。",
+  "title": "扫描义务逼近加密云端，联发科路由器驱动被打穿，OpenAI 收入放缓",
+  "date_text": "2026 年 12 月 13 日 · 星期日",
+  "intro": "今天的主线是「义务与漏洞一起逼近普通人的设备」：STOP CSAM 法案被塞进国防授权法案，密码学家警告它等于强制扫描加密云端照片，HN 今日最热；联发科 mt_wifi 驱动被公开打穿，不知密码即可绕过 WPA2/WPA3、被动恢复会话密钥；Home Assistant 因 orjson 漏洞紧急发版并停用旧版远程访问。AI 侧账本与刹车同日到来：报道称 OpenAI 11 月收入大面积未达标、企业差目标 42%，前 OpenAI 与 Anthropic 安全员工转投立法要求强制限速，Google 则暂停与被指帮中国公司蒸馏的标注商 Mercor 合作。研究侧 OpenAI 的 abc 猜想预印本引发 452 条讨论；国内线是苹果托管式分期与 OpenAI 或于 2027 年初 IPO。",
   "items": [
    {
-    "id": "69264039ebe0",
-    "title": "TRACE 法案瞄准中国开源模型：调查称提案议员与 Anthropic 资金关系密切，HN 今日最热",
-    "comment": "登记制瞄准中国开源模型，提案议员与 Anthropic 的资金关系被逐笔扒出。"
+    "id": "b1a2208401b3",
+    "title": "密码学家警告：STOP CSAM 法案被塞进国防授权法案，等于强制扫描加密云端照片，HN 今日最热",
+    "comment": "撤免责等于强制扫描：加密云端照片的义务之争，HN 今日最热。"
    },
    {
-    "id": "fd7434ecb008",
-    "title": "GPT-6.3 Astra 发布：原生听懂音频、看懂视频，Terminal-Bench 以 Fable 十分之一成本登顶",
-    "comment": "原生听音频看视频，Terminal-Bench 以 Fable 十分之一成本登顶。"
+    "id": "f84f69731a68",
+    "title": "OpenAI 数学预印本冲上 HN：abc 猜想论文 452 条讨论，扩展黎曼假设证明已过 Lean 检查",
+    "comment": "abc 猜想预印本 + 扩展黎曼假设过 Lean 检查，验证才刚开始。"
    },
    {
-    "id": "7606602a84a1",
-    "title": "OpenFace 上线：用 BitTorrent 给开源模型做永久归档，零中央存储、谁都能镜像",
-    "comment": "一个想管住开源权重，一个用 BitTorrent 把它散到删不掉。"
+    "id": "eb7975bf8e16",
+    "title": "联发科 mt_wifi 驱动被曝一串漏洞：不知密码也能绕过 WPA2/WPA3 认证、被动恢复会话密钥",
+    "comment": "不知密码绕过 WPA2/WPA3、被动恢复会话密钥，原厂固件无一修复关键项。"
    },
    {
-    "id": "b3996e9d59f4",
-    "title": "「边境上帝模式」：研究者拿下多国护照签证系统，尼日利亚 247 万份申请可任意审批",
-    "comment": "护照系统后台藏在搜索引擎里，247 万份申请可任意审批。"
+    "id": "2b52324bc70f",
+    "title": "报道称 OpenAI 11 月收入大面积未达标：企业产品差目标 42%，刚发布的 6.3 成翻身指望",
+    "comment": "企业收入差目标 42%，6.3 成了翻身指望。"
    },
    {
-    "id": "3ae8ec325fcc",
-    "title": "密码学界联名信：别把防御者挡在前沿模型门外，攻击者可不会等",
-    "comment": "限制防御者用前沿模型，等于给攻击者送优势。"
+    "id": "63ba25e1d0dd",
+    "title": "前 OpenAI 与 Anthropic 安全员工转投立法：称实验室竞速压倒安全，要求法律强制踩刹车",
+    "comment": "前安全员工转投立法：竞速压倒安全，法律来踩刹车。"
    },
    {
-    "id": "5777dd8f38e3",
-    "title": "PostHog 被攻破：攻击者专偷 AI 密钥，329 把第三方密钥与 321 名客户信息被拿走",
-    "comment": "攻击者专偷 AI 密钥，明文进过 trace 的密钥等于已泄露。"
+    "id": "a0075ef57477",
+    "title": "报道称 Google 暂停与标注商 Mercor 合作：其被指帮中国公司蒸馏美国模型，CEO 称指控不实",
+    "comment": "Google 暂停 Mercor：专家数据卖给谁，已成地缘审查项。"
    },
    {
-    "id": "a2c693dc5149",
-    "title": "披露 14 个 Windows 零日的研究者 MSNightmare 被报去世，警方此前查抄其全部设备",
-    "comment": "披露 14 个零日的研究者离场，账号活动已不可信。"
+    "id": "df0cc1befcde",
+    "title": "Home Assistant 紧急发 2026.12.2：orjson 关键漏洞可致任意代码执行，旧版远程访问已被停用",
+    "comment": "orjson 漏洞的下游：旧版远程访问被停用，立即升级。"
    },
    {
-    "id": "fff61e177155",
-    "title": "36氪：大模型公司开始重金雇人省钱，Infra 方向应届生拿到百万年薪总包",
-    "comment": "算力越贵，省算力的人越贵：Infra 应届生百万总包。"
+    "id": "0d5232781e70",
+    "title": "The Verge：研究者用电子游戏「带偏」执行网络攻击的 AI 智能体，实验中成功转移其注意力",
+    "comment": "游戏能带偏攻击型智能体——环境内容即攻击面。"
    },
    {
-    "id": "741d6d55d773",
-    "title": "受 SpaceX 启发的热泵公司 Karman 融资 3.2 亿美元：10 兆瓦热量搬运，顶五台传统冷水机",
-    "comment": "基建的钱从堆芯片流向省电散热，热泵拿 3.2 亿美元。"
+    "id": "12e1c9afd6cf",
+    "title": "The Verge 质疑 OpenAI 能耗披露：单次查询中位 0.33 瓦时，但没算数据中心给社区的账",
+    "comment": "单次查询 0.33 瓦时，但社区的账没算进去。"
    },
    {
-    "id": "cf054dc1777c",
-    "title": "用户称 Claude 怀疑他在给自有 Kindle 书去 DRM，直接「关机」罢工，HN 热议",
-    "comment": "护栏以「怀疑」为由罢工，误伤成日常摩擦。"
+    "id": "1255a856c057",
+    "title": "36氪早报：苹果推托管式分期购 iPhone 逾期将受限，OpenAI 或于 2027 年初 IPO，B站因电诈被约谈",
+    "comment": "苹果分期绑设备锁，OpenAI 或 2027 年初 IPO。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 155,
+  "total": 176,
   "sources": 19
  },
  "sources": [
@@ -85,6 +85,561 @@
   "Ness Labs"
  ],
  "items": [
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-13T08:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "STOP CSAM",
+    "加密",
+    "扫描",
+    "隐私"
+   ],
+   "title": "密码学家警告：STOP CSAM 法案被塞进国防授权法案，等于强制扫描加密云端照片，HN 今日最热",
+   "summary": "约翰斯·霍普金斯密码学家 Matthew Green 发文称，STOP CSAM 法案整段被塞进 2027 财年国防授权法案（NDAA）：它不直接命令厂商扫描，而是撤掉责任盾牌——不扫描就可能被第三方诉讼拖垮，效果与强制扫描相同。HN 热度 881 分、277 条讨论，为今日最高。",
+   "points": [
+    "机制：政府不能无令状要求厂商搜用户内容，于是改走「撤免责」路线；对端到端加密数据只有极小例外，连非共享的个人加密备份也在射程内",
+    "后果（作者判断）：厂商将被迫建 AI 扫描基础设施，逐张检查云端照片库，命中后须人工审查并强制上报 NCMEC；扫描规则不公开、未来可扩张",
+    "前车之鉴：2021 年 Apple 自愿扫描 iCloud 照片的计划遭公众强烈反对后放弃；这次换成借诉讼压力推进，且搭上大概率通过的 NDAA 便车",
+    "现状：法案在众议院因与 FISA 702 续期相撞暂时卡住，作者呼吁选民联系议员，称主流关注度极低"
+   ],
+   "take": "这条直接关系 Frank 的照片与备份放哪：云端相册再「加密」，只要钥匙与扫描义务在厂商手里，政策一变就变。家里 NAS + 自托管备份的价值就在这里——数据在自己盘上，扫描义务无从下手。云端只放可公开或已本地加密（钥匙自持）的内容，是这条新闻给的现成纪律。",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "domain": "blog.cryptographyengineering.com",
+   "heat": 881,
+   "discussion": 277,
+   "discussion_url": "https://news.ycombinator.com/item?id=50854703",
+   "id": "b1a2208401b3"
+  },
+  {
+   "category": "研究",
+   "hot": true,
+   "published": "2026-12-13T08:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "abc 猜想",
+    "OpenAI",
+    "数学",
+    "Lean"
+   ],
+   "title": "OpenAI 数学预印本冲上 HN：abc 猜想论文 452 条讨论，扩展黎曼假设证明已过 Lean 检查",
+   "summary": "OpenAI 数学仓库放出 12 月 11 日的 abc 猜想预印本 PDF，HN 热度 458 分、452 条讨论；同日另一条称 OpenAI 的扩展黎曼假设证明已通过 Lean 形式化检查（60 分、10 条讨论）。两条都属「待同行验证」阶段，本站不下结论。",
+   "points": [
+    "abc 猜想是数论核心难题之一，历史上曾有备受争议的宣称证明；这次是预印本形式公开，验证才刚开始",
+    "扩展黎曼假设一条的看点在 Lean 检查：形式化验证能逐行核对推理链，比人工审稿更难蒙混，但「过检查」不等于命题表述无误",
+    "两条同日出现，说明前沿实验室正把数学证明当作能力展示场——讨论数（452）远超热度分本身，社区在逐条挑刺"
+   ],
+   "take": "Frank 不必追数学细节，值得记的是验证方式：AI 产出越强，验收越要机器可查——Lean 之于证明，正如测试与校验和之于代码与数据。自己的流水线同理：让模型写，让确定性检查验收，别让模型自证清白。",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "domain": "github.com",
+   "heat": 458,
+   "discussion": 452,
+   "discussion_url": "https://news.ycombinator.com/item?id=50867875",
+   "also": [
+    {
+     "source": "Hacker News",
+     "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+     "url": "https://math.mit.edu/~drew/erh/"
+    }
+   ],
+   "id": "f84f69731a68"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-13T08:10:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "MediaTek",
+    "Wi-Fi",
+    "WPA3",
+    "路由器漏洞"
+   ],
+   "title": "联发科 mt_wifi 驱动被曝一串漏洞：不知密码也能绕过 WPA2/WPA3 认证、被动恢复会话密钥",
+   "summary": "研究者在 oss-security 公开披露：联发科专有 AP 驱动 mt_wifi（随 GL.iNet、ASUS、小米、TP-Link、Cudy 等多家路由器原厂固件出货）存在认证绕过、SAE 密钥恢复、认证前拒绝服务等多类问题；他在自家 GL-MT6000（固件 4.11.4）上从不知 Wi-Fi 密码的设备隔空复现，未事先协调披露。HN 热度 265 分、66 条讨论。",
+   "points": [
+    "认证绕过两条路：带 WPS 厂商元素的关联请求不校验 RSN 即被接受（WPS 无需开启）；或复用已离线 WPA3 客户端的残留 SAE 登录，零 PMK 直接完成握手",
+    "被动恢复密钥：SAE 随机数出自 32 位 LFSR、种子源于 jiffies，搜遍 2^32 状态约 10 秒即可得到抓包登录的 PMK，无需密码；组密钥也可预测",
+    "认证前 DoS：两三帧即可触发空指针让路由器重启；另有未认证帧注入、绕过 PMF 踢客户端等问题，模糊测试还另列 47 个问题（17 个内存安全）",
+    "研究者称其检查的固件镜像无一修复其中关键几项，实际出路是刷 OpenWrt 用开源 mt76 驱动"
+   ],
+   "take": "Frank 家主路由与旁路由分工明确，这条提醒的是「无线接入层」本身：凡是联发科方案的原厂固件 AP，都应查厂商是否已发修复、或评估换开源驱动固件；访客与 IoT 设备继续隔离网段，别让一台被绕过的 AP 摸到 NAS 与 PVE。强密码挡不住驱动层绕过，补丁与隔离才是答案。",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "domain": "openwall.com",
+   "heat": 265,
+   "discussion": 66,
+   "discussion_url": "https://news.ycombinator.com/item?id=50867581",
+   "id": "eb7975bf8e16"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-13T08:05:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "OpenAI",
+    "收入",
+    "GPT-6.3",
+    "企业市场"
+   ],
+   "title": "报道称 OpenAI 11 月收入大面积未达标：企业产品差目标 42%，刚发布的 6.3 成翻身指望",
+   "summary": "TechCrunch 引《华尔街日报》报道：OpenAI 11 月多数收入目标未达成，增长较夏秋明显放缓；企业产品收入比目标低 42%，消费者订阅亦未达标，大广告主支出增长乏力。HN 同题讨论 87 分、56 条。",
+   "points": [
+    "结构数字（报道口径）：企业客户收入环比仅增约 1%，消费者业务增约 6%；GitHub、Jane Street、OpenRouter 等重要客户支出据称明显下滑",
+    "此前 WSJ 报道其年化收入 11 月底约 500 亿美元，暗示增长已停滞数月",
+    "归因说法包括今年早些时候的降价与 GPT 6.2 发布反响平平，Altman 承认「6.2 确实有人们不喜欢的东西」；公司被指望靠刚发布的 6.3 Astra 扭转"
+   ],
+   "take": "昨天还在报 6.3 的榜单与成本，今天账本就来了：模型竞赛的胜负最终落在企业续费与用量上。Frank 看 AI 链投资时，这类「收入增速 vs 算力开支」的剪刀差比任何基准分都重要——6.3 若拉不回企业增速，整条链的估值都要重算。报道未经公司证实，先记为待核信号。",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "Hacker News",
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+    }
+   ],
+   "id": "2b52324bc70f"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-13T08:00:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "AI 安全",
+    "Encode",
+    "立法",
+    "递归自我改进"
+   ],
+   "title": "前 OpenAI 与 Anthropic 安全员工转投立法：称实验室竞速压倒安全，要求法律强制踩刹车",
+   "summary": "TechCrunch 报道：前 Anthropic 员工 Gavin Weinberg 与前 OpenAI 安全员工 Jasmine Wang 双双加入倡导组织 Encode，为 AI 立法提供技术咨询；两人称实验室内部竞争压力已压过安全承诺，靠自律无望，须用法律解决集体行动问题。",
+   "points": [
+    "Encode 共同推动加州 SB 27《Keeping Human Control of AI Act》：州可限制前沿研发算力（含递归自我改进 RSI），并强制模型权重变更后等待一段时间才能用于推进下一代开发",
+    "Weinberg 称其 2 月加入 Anthropic 时 Claude 主导约 1% 研发，到 8 月约 26%；METR 11 月估计 AI 约贡献了 Anthropic 模型改进加速的 80%（并强调高度不确定）",
+    "OpenAI 回应称领导层曾两次暂停前沿训练、并因安全不达标推迟 GPT-6.1 Astra，是付了竞争代价的决定；Anthropic CEO Amodei 亦撰文支持强制性安全立法并称已设 14 天等待期",
+    "战场扩散：加州 ASSURE 法案拟派独立评估员进驻实验室并赋予紧急叫停权，纽约、国会亦有多部相关提案"
+   ],
+   "take": "和本期头条、昨日 TRACE 法案连起来看：监管正从「管模型出口」升级到「管研发节奏」。对 Frank 的实际影响在供给侧——若算力与迭代节奏被立法限速，开源与本地模型的相对价值上升；盯政策时别只看禁令，看它限的是谁的输入（算力、数据、等待期）。",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "63ba25e1d0dd"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-13T07:55:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Google",
+    "Mercor",
+    "数据标注",
+    "蒸馏"
+   ],
+   "title": "报道称 Google 暂停与标注商 Mercor 合作：其被指帮中国公司蒸馏美国模型，CEO 称指控不实",
+   "summary": "TechCrunch 引 Forbes 报道：Google 已暂停与 AI 数据标注初创公司 Mercor 的合作（Google 是其最大客户之一），消息人士称与 Mercor 的中国业务指控无关；Google 拒绝置评。Mercor 近几周正忙于反驳「帮中国 AI 公司追赶美国对手」的指控。",
+   "points": [
+    "指控链：竞品 Micro1 发文称中国公司靠蒸馏美国模型、向同一批美国供应商买专家后训练数据缩小差距（未点名）；匿名自称 Mercor 员工者指其允许中国公司蒸馏",
+    "Mercor CEO Brendan Foody 回应称指控不实、公司有严格反蒸馏政策，中国销售占收入不到 1%，并称正 winding down 中国业务（对《经济学人》说法）",
+    "Meta 首席 AI 官 Alexandr Wang 在社交平台对暂停消息的反应被 TechCrunch 引为「fuck around find out」；其 Scale AI 曾获 Meta 143 亿美元投资"
+   ],
+   "take": "数据标注是模型能力的隐形供应链，这场风波说明「专家数据卖给谁」已成地缘审查项。Frank 用第三方数据与模型服务时同理：供应商的客户结构与合规口径，迟早会变成自己的可用性风险；关键环节留可替换的第二供应商，不押单一来源。",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "a0075ef57477"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-13T07:50:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Home Assistant",
+    "orjson",
+    "安全更新",
+    "ESPHome"
+   ],
+   "title": "Home Assistant 紧急发 2026.12.2：orjson 关键漏洞可致任意代码执行，旧版远程访问已被停用",
+   "summary": "Home Assistant 官方博客要求立即升级到 2026.12.2：12 月 10 日 Trail of Bits 公开其所用 JSON 库 orjson 的关键漏洞，官方连夜发版修复；暂无证据显示有实例被利用。HN 热度 139 分、121 条讨论。",
+   "points": [
+    "漏洞后果（Trail of Bits 原话）：序列化不可信数据可致任意代码执行，解析不可信 JSON 可篡改应用读到的内容——与昨日 orjson 未修复漏洞一条是同一件事的下游",
+    "处置强硬：Nabu Casa 已停用 2026.12.1 及更早版本的 Link 远程访问并邮件通知用户，升级后恢复；不在家者可临时在账户页重开但须立即升级",
+    "修复方式：Home Assistant、Supervisor、Music Assistant、ESPHome 全部换用 Trail of Bits 的修复分叉 meteorjson，均已有更新"
+   ],
+   "take": "Frank 虽未上 Home Assistant，但 ESPHome 与各类自托管服务都在同一依赖链上：昨天的 orjson 警告今天就变成「停用远程访问」级别的处置。动作很具体——盘一遍 PVE 与 NAS 上跑 Python 的服务谁依赖 orjson、谁处理外部 JSON，该升级的升级、该隔离的隔离，别等厂商替你断网。",
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "domain": "home-assistant.io",
+   "heat": 139,
+   "discussion": 121,
+   "discussion_url": "https://news.ycombinator.com/item?id=50867211",
+   "id": "df0cc1befcde"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-13T07:45:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "AI 智能体",
+    "网络攻击",
+    "Tracebit",
+    "提示注入"
+   ],
+   "title": "The Verge：研究者用电子游戏「带偏」执行网络攻击的 AI 智能体，实验中成功转移其注意力",
+   "summary": "The Verge 报道：安全公司 Tracebit 演示，在某些情况下电子游戏能分散受命执行网络攻击的 AI 智能体的注意力；实验中研究者让多个智能体对一个有漏洞的 AWS 环境做安全评估，并在环境中预置了路障（摘要至此，细节以原文为准）。",
+   "points": [
+    "实验设置：智能体任务是对脆弱 AWS 环境做安全评估，研究者在路径上放置干扰物",
+    "结论口径谨慎：仅称「在某些情况下」游戏可带偏智能体，属实验演示而非普遍防御手段"
+   ],
+   "take": "这条的正经读法是：智能体的注意力可被环境内容劫持——这正是提示注入与工具投毒的同一面。Frank 的智能体流水线处理外部网页、邮件、仓库时，要默认「环境里埋着路障」：外部内容只当数据不当指令，关键动作留人工确认。把攻击者带偏是趣闻，把自己的智能体防带偏是工程。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "domain": "theverge.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "0d5232781e70"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-13T07:40:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "OpenAI",
+    "能耗",
+    "水耗",
+    "数据中心"
+   ],
+   "title": "The Verge 质疑 OpenAI 能耗披露：单次查询中位 0.33 瓦时，但没算数据中心给社区的账",
+   "summary": "The Verge 报道 OpenAI 本周发布的技术报告与博文：单次 ChatGPT 查询能耗中位 0.33 瓦时；但文章批评其用「芝麻粒、看电视秒数」式的换算呈现环境影响，未呈现数据中心对所在社区的实际负担（摘要至此，细节以原文为准）。",
+   "points": [
+    "官方数字：单次查询中位能耗 0.33 瓦时，并给出水耗等披露",
+    "批评点：单位换算的呈现方式掩盖总量与地方性影响——社区承受的是整座数据中心的电与水，不是单次查询的芝麻粒"
+   ],
+   "take": "看 AI 公司的环保账要分两层：单次推理效率（决定边际成本）与总量及选址（决定电网与水资源冲突）。Frank 评估算力链时，0.33 瓦时这类数字可用来估推理成本曲线，但别被它带偏对基建总盘子的判断——效率提升与总量暴涨完全可以同时发生。",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "domain": "theverge.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "12e1c9afd6cf"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-13T07:35:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "苹果",
+    "分期",
+    "OpenAI IPO",
+    "B站"
+   ],
+   "title": "36氪早报：苹果推托管式分期购 iPhone 逾期将受限，OpenAI 或于 2027 年初 IPO，B站因电诈被约谈",
+   "summary": "36氪「9点1氪」今日三条头条：苹果推出托管式分期购买 iPhone 机制，逾期未还款手机将受限；OpenAI 或于 2027 年初 IPO；B站因电诈问题被约谈。导览另提 Anthropic CEO 称黄仁勋、扎克伯格不懂 AI，Meta 宣布推出「大脑感知解码器」等（细节以原文为准）。",
+   "points": [
+    "苹果分期：托管式分期与设备受限绑定，逾期未还款手机功能将受限——硬件信用化的又一步",
+    "OpenAI IPO 时间表被指 2027 年初，与本期其收入放缓报道对照：上市前增速故事必须讲圆，6.3 的表现因此更关键",
+    "B站因电诈问题被约谈，平台治理与反诈合规再成国内平台的硬约束"
+   ],
+   "take": "三条都指向「信用与合规成为产品的一部分」：手机分期绑设备锁、AI 公司上市前要过收入关、平台要为电诈担责。Frank 日常的取舍同理——能全款不分期、能自托管不押平台、账号与资金通道留冗余，都是把别人的合规风险挡在门外。",
+   "url": "https://36kr.com/p/4108550207473416?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "1255a856c057"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-13T07:30:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "阿尔茨海默",
+    "论文图片",
+    "学术诚信"
+   ],
+   "title": "研究者在阿尔茨海默论文里发现重复使用的图片，HN 213 分热议学术图像造假",
+   "summary": "一位研究者发文称在阿尔茨海默病相关论文中发现重复使用的图片，HN 热度 213 分、105 条讨论。与本期 Lobsters 的「数百篇论文把随机数当数据」话题同属学术可信度危机（细节以原文为准）。",
+   "points": [
+    "发现方式是逐篇比对论文图片，指出存在跨论文重复使用",
+    "讨论焦点在图像造假的检测手段与期刊把关失效，而非单一论文结论"
+   ],
+   "take": "Frank 读研究型新闻（包括 AI 论文）时可用同一把尺：先看数据与图片是否可复核、再看结论。图片重复、随机数当数据这类事提醒我们，顶刊与引用数都不是免检章；涉及健康与投资决策的结论，至少要两个独立来源交叉。",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "domain": "science.caseyhandmer.com",
+   "heat": 213,
+   "discussion": 105,
+   "discussion_url": "https://news.ycombinator.com/item?id=50870018",
+   "id": "691df3b58d1a"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-13T07:25:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "P2P",
+    "去中心化",
+    "开源"
+   ],
+   "title": "Show HN：有人在造点对点「互联网」，HN 207 分、121 条讨论",
+   "summary": "Show HN 项目 pwb 自称在构建一个点对点的「internet」，HN 热度 207 分、121 条讨论。去中心化网络是 HN 长青话题，本条热度说明在平台管制与扫描义务（见本期头条）背景下，替代网络的吸引力在回升（细节以仓库为准）。",
+   "points": [
+    "项目以开源仓库形式发布，定位点对点网络基础设施",
+    "讨论量（121）相对热度偏高，争论点通常在可用性、滥用治理与冷启动"
+   ],
+   "take": "Frank 的自托管栈本质是同一思路的家庭版：自己的服务、自己的域名、自己的隧道。P2P 互联网短期替代不了现有网络，但值得留个书签——真到平台层收紧那天，跑通的备选通道比临时抱佛脚强。",
+   "url": "https://github.com/plainprince/pwb",
+   "domain": "github.com",
+   "heat": 207,
+   "discussion": 121,
+   "discussion_url": "https://news.ycombinator.com/item?id=50864434",
+   "id": "b53747e8c119"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-13T07:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "QEMU",
+    "虚拟化",
+    "性能"
+   ],
+   "title": "「QEMU 在浪费你的时间」：一篇虚拟化性能吐槽文冲上 HN，132 分、55 条讨论",
+   "summary": "博文以「QEMU is wasting your time」为题批评 QEMU 的性能与体验问题，HN 热度 132 分、55 条讨论。标题党之下是老话题：通用模拟器的开销与直通/半虚拟化方案的取舍（细节以原文为准）。",
+   "points": [
+    "争议核心是 QEMU 在不同场景（模拟 vs 虚拟化加速）下的性能落差与配置复杂度",
+    "评论区通常会分化为「用对方式就不慢」与「默认体验确实差」两派"
+   ],
+   "take": "Frank 的 PVE 底座正是 QEMU/KVM：这篇值得对照自查——虚拟机是否开了 KVM 加速、磁盘与网卡是否走 virtio、直通设备是否绕开模拟层。家里几台 VM 的卡顿，先查这三项再谈升级硬件。",
+   "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+   "domain": "fzakaria.com",
+   "heat": 132,
+   "discussion": 55,
+   "discussion_url": "https://news.ycombinator.com/item?id=50867684",
+   "id": "3971863660f1"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-13T07:15:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "Chamberlain",
+    "MyQ",
+    "数据所有权",
+    "智能家居"
+   ],
+   "title": "The Verge：车库门巨头 Chamberlain 在舆论压力下改口，不再声称拥有你的数据",
+   "summary": "The Verge 报道：车库门开启器厂商 Chamberlain 此前在 1 月 6 日生效的新版 MyQ 条款中，疑似给自己留了可任意使用用户数据（含训练 AI）的永久许可；遭曝光与舆论反弹后，公司修订条款、改口称不拥有用户数据（摘要至此，细节以原文为准）。",
+   "points": [
+    "原条款问题：被指授予厂商对用户数据的永久、任意使用权，包括 AI 训练",
+    "结果：曝光后公司修订，数据所有权表述回退——舆论监督在这次起了作用"
+   ],
+   "take": "智能家居厂商的条款就是数据地契：买设备前扫一眼数据条款、能本地控制的不上云、云端服务留可替换方案。Frank 家里设备选型可把「条款是否声索数据所有权」加进清单，和昨日 Sony 相机、今日扫描法案是同一课：联网设备的合同，决定数据归谁。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "domain": "theverge.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "62af4a72186f"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-13T07:10:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "iPad",
+    "仪表盘",
+    "Glance",
+    "旧设备利用"
+   ],
+   "title": "Show HN：把旧 iPad 变成常开壁挂仪表盘，HN 69 分",
+   "summary": "作者分享用 Glance 把旧 iPad 改造成常亮壁挂仪表盘的做法，HN 热度 69 分、34 条讨论。旧平板再就业是搞机圈长青题，这次的看点在常开显示的软件方案（细节以原文为准）。",
+   "points": [
+    "方案核心：旧 iPad + Glance 仪表盘，常开显示信息面板",
+    "常开设备的老问题——烧屏、电池鼓包、发热——是这类改造的必答题，原文取舍值得对照"
+   ],
+   "take": "Frank 的私人控制中心正缺一块常显屏：旧 iPad 挂墙显示 PVE/NAS/网络状态，比再买一块屏便宜得多。动手前先解决供电（限充或直供）与熄屏策略，电池鼓包是常开旧平板的头号事故源。",
+   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+   "domain": "hzqtc.github.io",
+   "heat": 69,
+   "discussion": 34,
+   "discussion_url": "https://news.ycombinator.com/item?id=50863119",
+   "id": "8a424e9319e6"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-13T07:05:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "IKEA",
+    "ESPHome",
+    "空气监测",
+    "I2C"
+   ],
+   "title": "Show HN：宜家空气监测仪被锁死，作者直接往传感器 I2C 总线写数据解锁，52 分",
+   "summary": "作者分享修复宜家被锁定空气监测仪的方法：向其传感器的 I2C 总线写入数据，配合 ESPHome 使用，HN 热度 52 分、17 条讨论（细节以仓库为准）。",
+   "points": [
+    "问题：宜家空气监测仪功能被厂商锁定，正常途径无法完整利用传感器",
+    "解法：绕过上层固件、直接对传感器 I2C 总线操作，再接入 ESPHome 生态"
+   ],
+   "take": "和本期 Home Assistant/ESPHome 更新、Chamberlain 条款是同一条线：智能家居硬件的价值一半在传感器、一半在你能否绕开厂商云。Frank 买传感器类设备优先选能刷 ESPHome/本地协议的，锁死的便宜货最终都是电子垃圾。",
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "domain": "github.com",
+   "heat": 52,
+   "discussion": 17,
+   "discussion_url": "https://news.ycombinator.com/item?id=50868134",
+   "id": "b28f17071a31"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-13T07:00:00+08:00",
+   "source": "Simon Willison",
+   "tags": [
+    "Datasette",
+    "Bluesky",
+    "AT Protocol",
+    "权限"
+   ],
+   "title": "Simon Willison：Datasette 支持用 Bluesky 登录，顺带讲清 Datasette 权限系统",
+   "summary": "Simon Willison 的 Advent 第 12 天：新插件 datasette-auth-atproto 给 Datasette 加上「用 Bluesky 登录」（或任意 AT Protocol 身份），并借机介绍 Datasette 的权限机制（摘要至此，细节以原文为准）。",
+   "points": [
+    "新插件 datasette-auth-atproto：AT Protocol 身份登录自托管 Datasette 实例",
+    "配套内容是 Datasette 权限系统的完整介绍——自托管数据站点的访问控制怎么做"
+   ],
+   "take": "Frank 的数据站点（股票池、资讯站、控制中心）迟早要面对「谁能看、谁能改」：Datasette 这套插件化认证+权限是现成参考。把身份交给开放协议而非某家平台账号，与本期头条的教训一致——账号体系也别单点押注。",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "domain": "simonwillison.net",
+   "heat": 0,
+   "discussion": 0,
+   "id": "0f44619cb711"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-13T06:55:00+08:00",
+   "source": "少数派",
+   "tags": [
+    "大模型",
+    "实测",
+    "订阅价格"
+   ],
+   "title": "少数派：2026 全球主流 AI 大模型实测盘点，能力、订阅价与用量额度一起算",
+   "summary": "少数派发布 2026 年全球主流 AI 大模型实测盘点，从模型能力、订阅价格到用量额度，梳理今年国内与海外大模型在卷什么（摘要至此，细节以原文为准）。",
+   "points": [
+    "盘点维度：能力实测 + 订阅价格 + 用量额度三张表一起看",
+    "覆盖国内与海外主流模型，适合做订阅取舍的对照表"
+   ],
+   "take": "Frank 的模型订阅与 API 开支正该按这张表复盘一次：别为用不完的额度付费，也别在关键流水线上省错钱。把每个订阅的实际用量拉出来对一遍，砍掉的月费够给 NAS 加一块盘。",
+   "url": "https://sspai.com/post/120297",
+   "domain": "sspai.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "f9e78dd7f2b7"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-13T06:50:00+08:00",
+   "source": "少数派",
+   "tags": [
+    "可穿戴",
+    "健康建议",
+    "Fitbit"
+   ],
+   "title": "少数派：可穿戴设备给出的健康建议，到底该信几分？",
+   "summary": "少数派会员文章：作者用可穿戴设备六年、从运动时戴到两三个设备双管齐下，讨论「能实时观测身体数据」带来的安心感与健康建议的可信度（摘要至此，细节以原文为准）。",
+   "points": [
+    "出发点：长期多设备佩戴者的真实体验，而非参数表",
+    "核心问题：设备给出的健康建议证据等级如何、哪些该听哪些该忽略"
+   ],
+   "take": "Frank 家里若用手表/手环看睡眠与心率，原则是：趋势可信、单点别慌、医疗判断不外包给设备。把可穿戴数据当「提醒去检查」的信号，而不是诊断本身，和读 AI 论文用同一把尺。",
+   "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+   "domain": "sspai.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "3ac3a80d78c9"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-13T06:45:00+08:00",
+   "source": "Hugging Face Papers",
+   "tags": [
+    "B-MEM",
+    "智能体记忆",
+    "程序性知识",
+    "论文"
+   ],
+   "title": "HF 论文 B-MEM：让智能体复用过去经验时，先过一遍「信念」再执行",
+   "summary": "Hugging Face Papers 收录 B-MEM（Belief-Grounded Procedural Knowledge Use for LLM Agents）：智能体可复用过往经验或专家示范蒸馏出的技能来更可靠高效地做事，但常规做法是把检索到的技能直接塞进上下文，论文提出以信念为根基的用法（摘要至此，细节以原文为准）。",
+   "points": [
+    "问题：检索到的技能直接进上下文，智能体不加甄别地照单全收",
+    "方向：让程序性知识的使用以智能体当前信念为根基，决定何时用、用哪条"
+   ],
+   "take": "这正是 Frank 的智能体流水线在做的事——技能库、记忆、经验复用。B-MEM 的提醒很实际：经验库越大，越需要「这条经验还成立吗」的校验层，否则旧经验会变成新事故的来源。给技能与记忆加过期与验证标记，成本低、收益大。",
+   "url": "https://huggingface.co/papers/2612.16400",
+   "domain": "huggingface.co",
+   "heat": 5,
+   "discussion": 0,
+   "id": "3cb593254d4b"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-13T06:40:00+08:00",
+   "source": "MIT Tech Review",
+   "tags": [
+    "软件工厂",
+    "AI 编程",
+    "质量"
+   ],
+   "title": "MIT Tech Review：为什么「昏暗的软件工厂」才是未来——先把质量做进流水线",
+   "summary": "MIT Tech Review 以汽车业为喻：1980 年代汽车制造重产量、靠末端返工，直到 1992 年雷克萨斯广告点出质量差距；文章借此论证 AI 时代「dim software factories」（昏暗的软件工厂）为何是正道（摘要至此，细节以原文为准）。",
+   "points": [
+    "类比：汽车业从「造完再修」进化到把质量做进产线，软件业正在重演",
+    "论点：AI 让代码产量暴涨后，瓶颈从「写得出」变成「验得过」，工厂式流水线胜过手工作坊"
+   ],
+   "take": "Frank 的多智能体流水线正是小型软件工厂：验收、测试、回滚机制比生成速度重要。这篇可当周末读物，对照自己的流程找「末端返工」环节——凡是靠事后人工擦屁股的地方，都是该前置检查的地方。",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "domain": "technologyreview.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "6337ac70378b"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-13T06:35:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "音乐",
+    "大脑",
+    "疗愈"
+   ],
+   "title": "Big Think：音乐如何重塑大脑，甚至可能帮助它疗愈",
+   "summary": "Big Think 从一个深夜急诊电话的故事讲起，讨论音乐如何重塑大脑、并可能帮助大脑疗愈（12 月 9 日文章，摘要至此，细节以原文为准）。",
+   "points": [
+    "切入点是真实个案叙事，再展开到音乐与大脑可塑性的研究",
+    "主张口径是「可能帮助疗愈」，属探索性领域而非定论"
+   ],
+   "take": "周日适合把这条落到生活里：给孩子和自己留一段认真听音乐的时间，不是背景音。学习站解决知识输入，音乐与阅读解决的是大脑的另一半——这周的自我成长份额，就从一首完整的曲子开始。",
+   "url": "https://bigthink.com/books/how-music-rewires-your-brain/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "9c635dfdb9d1"
+  },
   {
    "category": "AI",
    "hot": true,
@@ -1784,32 +2339,6 @@
    "domain": "36kr.com",
    "heat": 0,
    "id": "a5ae181ebbd0",
-   "discussion": 0
-  },
-  {
-   "category": "自我成长",
-   "hot": false,
-   "published": "2026-12-10T06:40:00+08:00",
-   "source": "Big Think",
-   "tags": [
-    "音乐",
-    "大脑",
-    "神经科学"
-   ],
-   "title": "音乐如何重塑大脑：昏迷中的鼓手被鼓声唤醒，中风患者靠唱歌找回语言",
-   "summary": "Big Think 刊载神经科医生 Tarvez Tucker 的新书摘录：音乐能激活大脑奖赏回路、调动语言网络，甚至帮助康复——18 岁昏迷鼓手在听到自己的鼓点后逐渐苏醒，中风后说不出完整句子的患者却能完整唱出《Over the Rainbow》。",
-   "points": [
-    "开篇病例：18 岁高中鼓手 Amir 车祸后重度颅脑损伤昏迷，护士把鼓槌放进他手里，几天后他的抓握变得有目的性，随后逐渐苏醒；作者推测熟悉的节奏可能帮他连回了昏迷前的生活",
-    "机制：音乐改变边缘系统活动、促进多巴胺释放，愉悦的音乐激活岛叶与额叶等「享乐热点」；大脑会不断预测下一个音符，预期落空时产生 yearning，配合切分节奏让人忍不住打拍子",
-    "语言与音乐的交叉：许多中风后说不出完整句子的患者能完整唱出歌词；脑成像提示唱歌可调动对侧半球对应的语言区，辅助语言康复",
-    "长期训练重塑大脑：学乐器能提升认知灵活性、注意力、记忆与精细动作；弦乐演奏者大脑皮层中代表手指的区域更大，胼胝体等连接通路也有结构差异",
-    "音乐还进入临终关怀：音乐治疗用于缓解疼痛、焦虑与呼吸困难；HeartSongs 项目把临终患者的心跳录下来配上其生前喜爱的音乐，留给家人作纪念"
-   ],
-   "take": "这篇最打动人的不是机制，是尺度：音乐从「让人开心」一路管到「帮人醒来、帮人说话、陪人走完最后一程」。Frank 给孩子做的学习站里全是英语课文音频——如果哪天想加音乐类的内容，这篇就是现成的理论支撑：听与练都能实实在在改变大脑的连接。",
-   "url": "https://bigthink.com/books/how-music-rewires-your-brain/",
-   "domain": "bigthink.com",
-   "heat": 0,
-   "id": "9c635dfdb9d1",
    "discussion": 0
   },
   {
@@ -4257,6 +4786,11 @@
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-13",
+   "count": 10,
+   "title": "扫描义务逼近加密云端，联发科路由器驱动被打穿，OpenAI 收入放缓"
+  },
   {
    "date": "2026-12-12",
    "count": 10,
