@@ -1,14 +1,45 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "stats": {
-    "total": 31,
-    "active": 13,
-    "limited": 16,
-    "api": 11,
+    "total": 32,
+    "active": 14,
+    "limited": 17,
+    "api": 12,
     "student": 5,
     "totalSave": 5131
   },
   "deals": [
+    {
+      "title": "Hyperset 12 月 Build Pass：免费至 2027 年 1 月 3 日，另送 100 积分",
+      "desc": "Hyperset 官方活动页确认，2027 年 1 月 3 日 23:59（UTC）前新老账号均可免费使用，无需绑卡、不会自动转付费；首次使用自己拥有的工作区时自动到账 100 托管推理积分（每账号一次，活动结束未用完清零），也可自带模型 API Key。当前仅 macOS 版可用，Windows 与 Linux 版官方称 12 月 19 日推出、同一截止日。已核验 2026-12-13；官方入口：hypersetai.com/december。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Hyperset",
+        "免费积分",
+        "编程"
+      ],
+      "value": 0,
+      "hue": 258
+    },
+    {
+      "title": "Vercel AI Gateway：腾讯 Hy4 五折（输入 $0.42/百万 tokens）",
+      "desc": "Vercel AI Gateway 官方模型页现标腾讯云线路的 Hy4（模型 ID tencent/hy4）五折：输入 $0.42、输出 $1.25、缓存读取 $0.02（每百万 tokens），100 万 Token 上下文；注意 Hy4 不在免费档内，需先购买 AI Gateway 积分，自带腾讯云 Key 则按自己账号费率计。官方模型页未公布五折截止日，以页面当期标价为准。已核验 2026-12-13；官方入口：vercel.com/ai-gateway/models/tencent/hy4。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "Vercel",
+        "腾讯 Hy4",
+        "AI Gateway",
+        "五折"
+      ],
+      "value": 0,
+      "hue": 210
+    },
     {
       "title": "Fireworks：Inkling 2 Small 与 GLM-5.3-Flash 免费训练至 2027 年 1 月 7 日",
       "desc": "Fireworks 官方博客确认，2027 年 1 月 7 日前可免费训练 Inkling 2 Small 或 GLM-5.3-Flash（LoRA 微调），需使用最新版 Training SDK 1.2.44，可配合官方 cookbook 与编码智能体上手。注意免费的是训练环节，训好的适配器上线推理仍按基础模型的按量价格收费。已核验 2026-12-12；官方入口：fireworks.ai 博客的免费训练公告页。",
@@ -70,20 +101,6 @@
       ],
       "value": 0,
       "hue": 230
-    },
-    {
-      "title": "Qoder：MiniMax M4 每日免费额度（12 月 8 日至 12 月 12 日）",
-      "desc": "12 月 8 日 01:00 至 12 月 12 日 24:00，Qoder 国际版与国内版的新注册用户、个人版付费用户每天自动获得一份 MiniMax M4 免费额度，额度内调用不扣 Credits，余额为零也能用；当天额度用完后可按八折（0.16×）继续调用，免费额度每天零点刷新、不结转。MiniMax M4 为 MiniMax 最新旗舰模型，2.74 万亿参数、100 万 Token 上下文。已核验 2026-12-08；官方入口：Qoder 官方文档 docs.qoder.cn/en/events/minimax-m4-discount。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "Qoder",
-        "MiniMax M4",
-        "免费模型"
-      ],
-      "value": 0,
-      "hue": 140
     },
     {
       "title": "fal：HappyWan 首发周免费生成 2 段视频",
