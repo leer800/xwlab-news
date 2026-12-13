@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第八期：扫描义务逼近加密云端，联发科路由器驱动被打穿，OpenAI 收入放缓</title>
+      <description>大熊和小窝聊透今天的日报：STOP CSAM 法案被塞进国防授权法案，撤免责被指等于强制扫描加密云端照片；联发科路由器驱动被打穿，不知密码可绕过 WPA2/WPA3、被动恢复会话密钥；Home Assistant 因 orjson 漏洞停用旧版远程访问。报道称 OpenAI 十一月收入大面积未达标、企业差目标 42%，前安全员工转投立法要求强制限速；还有研究者用电子游戏带偏攻击型智能体。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-openai-b35cc490-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/openai-b35cc490-2026-12-13.mp3" length="4602750" type="audio/mpeg"/>
+      <itunes:duration>04:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第七期：TRACE 法案瞄准中国开源模型，GPT-6.3 Astra 发布，边境系统被拿下</title>
       <description>大熊和小窝聊透今天的日报：TRACE 法案拟对中国开源模型及衍生品实行登记制，调查文扒出提案议员与 Anthropic 的资金关系；OpenFace 用 BitTorrent 给开源模型做删不掉的永久归档；GPT-6.3 Astra 原生听音频看视频、长任务可跑超一天；国内 Infra 应届生百万总包、Karman 热泵融资三点二亿美元；PostHog 被攻破专偷 AI 密钥；还有 Claude 怀疑用户去 DRM 直接罢工。</description>
       <link>https://xwlab.win/podcast/</link>
