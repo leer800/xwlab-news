@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-13T08:25:52.006400+08:00",
- "date": "2026-12-13",
+ "generated_at": "2026-12-14T08:23:57.761104+08:00",
+ "date": "2026-12-14",
  "daily": {
-  "title": "扫描义务逼近加密云端，联发科路由器驱动被打穿，OpenAI 收入放缓",
-  "date_text": "2026 年 12 月 13 日 · 星期日",
-  "intro": "今天的主线是「义务与漏洞一起逼近普通人的设备」：STOP CSAM 法案被塞进国防授权法案，密码学家警告它等于强制扫描加密云端照片，HN 今日最热；联发科 mt_wifi 驱动被公开打穿，不知密码即可绕过 WPA2/WPA3、被动恢复会话密钥；Home Assistant 因 orjson 漏洞紧急发版并停用旧版远程访问。AI 侧账本与刹车同日到来：报道称 OpenAI 11 月收入大面积未达标、企业差目标 42%，前 OpenAI 与 Anthropic 安全员工转投立法要求强制限速，Google 则暂停与被指帮中国公司蒸馏的标注商 Mercor 合作。研究侧 OpenAI 的 abc 猜想预印本引发 452 条讨论；国内线是苹果托管式分期与 OpenAI 或于 2027 年初 IPO。",
+  "title": "Azure 多区域故障，AI 每 15 天写一个互联网，HDCP 钥匙被智能体挖穿",
+  "date_text": "2026 年 12 月 14 日 · 星期一",
+  "intro": "今天的主线是「规模与单点」：Azure 多区域存储因 Host Agent 异常故障，微软称全面恢复至少需 3 小时；SID 研究估算 AI 每 15 天产出一个公开互联网的文本量，2026 年输出已超过人类数字文本存量；AI 智能体扫 814 份显示器固件挖出 12 把 HDCP 私钥，吊销却会误伤 303 个型号。AI 侧，Anthropic 49 万用户调查显示第一诉求是更安全的 AI，Simon Willison 实测 Astra 的视频强项来自写 C++ 而非视频模型，强模型七周违反技能规则 3,787 次则提醒验收要靠脚本。硬件侧，Apple 被报 2027 年迎史上最大产品潮，M4 Mac 的 Linux 已能打 AAA 游戏；国内线是 OpenAI 或于 2027 年初 IPO 与今日指数调样。",
   "items": [
    {
-    "id": "b1a2208401b3",
-    "title": "密码学家警告：STOP CSAM 法案被塞进国防授权法案，等于强制扫描加密云端照片，HN 今日最热",
-    "comment": "撤免责等于强制扫描：加密云端照片的义务之争，HN 今日最热。"
+    "id": "305cd11bbda4",
+    "title": "Azure 多区域存储故障：Host Agent 异常终止，微软称预计全面恢复至少需 3 小时",
+    "comment": "Host Agent 异常拖垮多区域存储，云的单点与家里的单点是同一课。"
    },
    {
-    "id": "f84f69731a68",
-    "title": "OpenAI 数学预印本冲上 HN：abc 猜想论文 452 条讨论，扩展黎曼假设证明已过 Lean 检查",
-    "comment": "abc 猜想预印本 + 扩展黎曼假设过 Lean 检查，验证才刚开始。"
+    "id": "60d7f63cee71",
+    "title": "研究估算：AI 每 15 天写出一个「公开互联网」的量，2026 年输出 token 已超人类数字文本存量",
+    "comment": "每 15 天一个公开互联网：文本无限之后，稀缺的是筛选与可信。"
    },
    {
-    "id": "eb7975bf8e16",
-    "title": "联发科 mt_wifi 驱动被曝一串漏洞：不知密码也能绕过 WPA2/WPA3 认证、被动恢复会话密钥",
-    "comment": "不知密码绕过 WPA2/WPA3、被动恢复会话密钥，原厂固件无一修复关键项。"
+    "id": "449e0d3d4b8c",
+    "title": "AI 智能体扫 814 份显示器固件，挖出 12 把 HDCP 2.x 私钥，覆盖 303 个型号",
+    "comment": "814 份固件挖出 12 把 HDCP 私钥，吊销会误伤 303 个型号。"
    },
    {
-    "id": "2b52324bc70f",
-    "title": "报道称 OpenAI 11 月收入大面积未达标：企业产品差目标 42%，刚发布的 6.3 成翻身指望",
-    "comment": "企业收入差目标 42%，6.3 成了翻身指望。"
+    "id": "aed9de7eb9d1",
+    "title": "Anthropic 问了 49 万 Claude 用户最想要什么：第一名是「把 AI 做得更安全」，占 32%",
+    "comment": "49 万用户最想要更安全的 AI——先扣掉样本偏差再读。"
    },
    {
-    "id": "63ba25e1d0dd",
-    "title": "前 OpenAI 与 Anthropic 安全员工转投立法：称实验室竞速压倒安全，要求法律强制踩刹车",
-    "comment": "前安全员工转投立法：竞速压倒安全，法律来踩刹车。"
+    "id": "f2e3739dbf56",
+    "title": "Simon Willison 实测 GPT-6.3 Astra：视频与 3D 强得离谱，秘密是它在写 C++ 而不是调视频模型",
+    "comment": "Astra 的视频秘密是写 C++，不是调视频模型。"
    },
    {
-    "id": "a0075ef57477",
-    "title": "报道称 Google 暂停与标注商 Mercor 合作：其被指帮中国公司蒸馏美国模型，CEO 称指控不实",
-    "comment": "Google 暂停 Mercor：专家数据卖给谁，已成地缘审查项。"
+    "id": "7d4c443b5213",
+    "title": "36氪早报：OpenAI 据悉计划最早 2027 年初 IPO，MiniMax 订阅上线 DeepSeek Flash 模型",
+    "comment": "OpenAI IPO 窗口再提，订阅开始货架化，今日指数调样。"
    },
    {
-    "id": "df0cc1befcde",
-    "title": "Home Assistant 紧急发 2026.12.2：orjson 关键漏洞可致任意代码执行，旧版远程访问已被停用",
-    "comment": "orjson 漏洞的下游：旧版远程访问被停用，立即升级。"
+    "id": "4c30be39fa34",
+    "title": "报道称 Apple 2027 年将迎史上最大产品潮：首款智能眼镜 + 单年最多 iPhone",
+    "comment": "2027 产品狂潮：首款智能眼镜 + 单年最多 iPhone。"
    },
    {
-    "id": "0d5232781e70",
-    "title": "The Verge：研究者用电子游戏「带偏」执行网络攻击的 AI 智能体，实验中成功转移其注意力",
-    "comment": "游戏能带偏攻击型智能体——环境内容即攻击面。"
+    "id": "da0aa0793751",
+    "title": "Gravity Linux 发布 M4 Mac Alpha：Vulkan 1.4 能打 AAA 游戏，M5 支持在即",
+    "comment": "M4 Mac 跑 Linux 能打 AAA，Apple Silicon 残值再加一层。"
    },
    {
-    "id": "12e1c9afd6cf",
-    "title": "The Verge 质疑 OpenAI 能耗披露：单次查询中位 0.33 瓦时，但没算数据中心给社区的账",
-    "comment": "单次查询 0.33 瓦时，但社区的账没算进去。"
+    "id": "56d15e21a108",
+    "title": "他对着十年前的 Echo Dot 说话，三个月余时间把家乡做成 144 平方公里开放世界",
+    "comment": "对着旧 Echo Dot 说话，三周做出 144 平方公里家乡开放世界。"
    },
    {
-    "id": "1255a856c057",
-    "title": "36氪早报：苹果推托管式分期购 iPhone 逾期将受限，OpenAI 或于 2027 年初 IPO，B站因电诈被约谈",
-    "comment": "苹果分期绑设备锁，OpenAI 或 2027 年初 IPO。"
+    "id": "59a22c9cf01f",
+    "title": "Opus 与 Sonnet 七周违反 3,787 次写明的技能规则：强模型该卸掉流程技能，只留脚本检查",
+    "comment": "强模型违反技能规则 3,787 次：技能是建议，脚本才是法律。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 176,
+  "total": 198,
   "sources": 19
  },
  "sources": [
@@ -85,6 +85,567 @@
   "Ness Labs"
  ],
  "items": [
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-14T08:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Azure",
+    "微软",
+    "云故障",
+    "存储"
+   ],
+   "title": "Azure 多区域存储故障：Host Agent 异常终止，微软称预计全面恢复至少需 3 小时",
+   "summary": "36氪援引界面报道：当地时间 12 月 13 日，Azure 部分存储基础设施在多个地区出现故障，部分存储资源无法访问并影响依赖它的其他云服务；故障约于当日 17:30（UTC）开始。HN 同题「Global Azure Outage」热度 151 分、31 条讨论。",
+   "points": [
+    "初步调查：负责管理 Azure 存储底层服务器的 Host Agent（RDAgent）软件组件异常终止或无法启动，服务器进入不健康状态",
+    "微软表示目前没有证据表明与网络安全攻击有关，故障可能与近期软件或配置变更有关，具体原因仍在调查",
+    "36氪标题口径为预计全面恢复至少需 3 小时——这是预计，不是已恢复的确认"
+   ],
+   "take": "云厂商的故障剧本和家里 NAS 是同一课：单点组件（这里是 Host Agent）能拖垮多区域存储。Frank 的服务分工已经对了——关键数据在自己盘上、云端只做分发与隧道；再补一刀：给每个云依赖写明「它挂了时我怎么办」，没有答案的依赖就是隐藏单点。",
+   "url": "https://azure.status.microsoft/en-us/status",
+   "domain": "azure.status.microsoft",
+   "heat": 151,
+   "discussion": 31,
+   "discussion_url": "https://news.ycombinator.com/item?id=50880412",
+   "also": [
+    {
+     "source": "36氪",
+     "title": "微软Azure多区域存储基础设施故障，预计全面恢复至少需3小时",
+     "url": "https://36kr.com/newsflashes/4111308258821640?f=rss"
+    }
+   ],
+   "id": "305cd11bbda4"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-14T08:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "token",
+    "LLM 产出",
+    "公开互联网",
+    "估算"
+   ],
+   "title": "研究估算：AI 每 15 天写出一个「公开互联网」的量，2026 年输出 token 已超人类数字文本存量",
+   "summary": "SID 研究用三种方法交叉估算：2026 年全球 LLM 处理 token 约 200–230 千万亿（Q），其中输出约占 6.5%、约 15Q；可索引公开网页文本存量约 0.6Q，人类全部数字文本约 8.7Q。据此，2026 年 LLM 输出在 2 月初已超过公开网页存量、夏末超过人类私有数字文本存量，相当于每 15 天产出一个公开互联网。HN 热度 312 分、224 条讨论。",
+   "points": [
+    "三种估法（收入反推、厂商披露年化、第三方估算校正）结果相差约一成，作者称方向可信、精确值不可全信",
+    "最大不确定项是中国：官方披露称日均 token 量 2026 年 6 月达 500 万亿，若属实约占全球三分之二，作者做了算力可行性校验但称近乎无法验证",
+    "反直觉发现：多数 LLM 输出并未落进公开网页或私有文本语料，公开网页增速反而降到十年最低——产出在暴涨，沉淀在放缓"
+   ],
+   "take": "对 Frank 的资讯站与内容生意，这组数字的意思是：文本供给已经无限，稀缺的是筛选与可信。XW News 的价值不在「又写了 22 条」，而在替读者挡掉其余 175 条。投资侧同理，token 量是算力需求的温度计，但中国口径若有水分，照单全收会高估需求——估算要带误差棒看。",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "domain": "sid.ai",
+   "heat": 312,
+   "discussion": 224,
+   "discussion_url": "https://news.ycombinator.com/item?id=50879862",
+   "id": "60d7f63cee71"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-14T08:10:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "HDCP",
+    "HDMI",
+    "AI 智能体",
+    "固件密钥"
+   ],
+   "title": "AI 智能体扫 814 份显示器固件，挖出 12 把 HDCP 2.x 私钥，覆盖 303 个型号",
+   "summary": "Vector 35 研究者 Xusheng Li 用 AI 智能体分析三星、LG、华硕、技嘉等 303 个型号的 814 份显示器固件，恢复 12 把 HDCP 2.x 私钥；12 把钥匙全部通过验证，可解密受保护的 4K HDMI 流（含 Safari 里的 Netflix）。HN 热度 375 分、114 条讨论。",
+   "points": [
+    "智能体先用约 5.5 小时 root 一台二手 OnePlus 7 Pro，逐字节爆破出共享的 16 字节 LC128 秘密，后来在 627 份固件里也找到它",
+    "智能体又花 24 小时以上在 AMD/Xilinx ZCU104 FPGA 板上从零写出 HDCP 2.x 接收器，实测解密 4K 内容；三星 U32J590、Pixio PX278 Wave 零售机确认在用暴露的固件钥匙，Pixio 已下架固件下载",
+    "吊销困境：HDCP 许可方 DCP 可拉黑被攻破的接收 ID，但其公开吊销名单目前为零条目——吊销共享钥匙可能让多达 303 个型号的合法用户看不了 4K；研究者未公开原始钥匙"
+   ],
+   "take": "这条的搞机含义有两层：一是「共享秘密」在固件里等于没有秘密，Frank 选联网设备时，厂商把密钥/凭证硬编码进固件的，迟早全网皆知；二是智能体把过去需要数周的逆向工程压到天级，防御方与攻击方同时加速。家里影音链（Infuse + NAS）走本地文件，本就不受 HDCP 吊销波及——自有文件再次胜过授权播放。",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "domain": "mlq.ai",
+   "heat": 375,
+   "discussion": 114,
+   "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+   "id": "449e0d3d4b8c"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-14T08:05:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "用户调查",
+    "AI 安全"
+   ],
+   "title": "Anthropic 问了 49 万 Claude 用户最想要什么：第一名是「把 AI 做得更安全」，占 32%",
+   "summary": "Anthropic 发布对 490,074 名 Claude 与 Claude Code 用户的调查，称其为有史以来最大的定性研究；被问到希望 Anthropic 改变什么时，最多人选「更安全地开发 AI」（32%），其次是改善 AI 可及性（27%）。公司自己承认样本不代表公众——受访者全是自家用户，且需自愿参加 15 分钟访谈。",
+   "points": [
+    "地域分化：国家越富越想要更安全的 AI，越穷越觉得 AI 太贵；放慢或暂停开发的支持在北美、西欧、大洋洲更常见，加速派在中亚与东亚更常见",
+    "生计感受：受访者普遍觉得 AI 对自己经济影响为正，但谈到对身边人的影响时，80% 以上是负面；软件与 IT 从业者的净受益感最薄，媒体、设计、艺术从业者负面多于正面",
+    "不想被 AI 改变的：工作（12%）、友谊与社交（12%）、艺术（10%）；想被改变的：教育（29%）、工作与经济（29%）、政府与政治（27%）",
+    "许多人主动提到怕过度依赖 AI；整体积极感受从 2025 年 67% 微升至 2026 年 10 月 70%，与美国公众调查的转负趋势相反"
+   ],
+   "take": "读这份调查要先扣掉样本偏差——问 Claude 用户要不要更安全的 Claude，答案天然倾斜。但 49 万样本的地域与职业分化仍有信号：越靠近被替代的职业，感受越负面。Frank 做内容与投资判断时，这类「用户自选样本」只能当情绪温度计，不能当民意；真正的民意在没付费的那群人里。",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "aed9de7eb9d1"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-14T08:00:00+08:00",
+   "source": "Simon Willison",
+   "tags": [
+    "GPT-6.3 Astra",
+    "视频",
+    "3D 建模",
+    "代码生成"
+   ],
+   "title": "Simon Willison 实测 GPT-6.3 Astra：视频与 3D 强得离谱，秘密是它在写 C++ 而不是调视频模型",
+   "summary": "Astra 上线约 48 小时，Simon Willison 发现其最出人意料的能力是 2D/3D 动画与建模。他让它做「最 AI 垃圾的视频」，Astra 生成六张参考图后，为这支 30 秒视频手写了一个 C++ 动画引擎（1,635 行 C++、660 行 Python、158 行 JavaScript），含眼泪流体模拟、代码生成的旋转金币、把鹈鹕图片的腿抠出来变形模拟骑行。",
+   "points": [
+    "OpenAI 今年早些时候已退役视频生成模型 Sora；Astra 的路线是图像生成 + 代码动画，音频用 CMU Flite 合成、配乐用 FluidSynth 代码作曲",
+    "小插曲：视频里的骑车鹈鹕来自 ChatGPT 记忆功能悄悄注入的个人上下文——作者明确表示不喜欢这个功能",
+    "游戏项目出现统一审美：多个 Astra 做的游戏启动画面长得像同一家工作室；Blender 实验中它只建模镜头内看得见的鸟身部分，文件达 130MB",
+    "成本侧：作者在每月 200 美元套餐上默认用 Ultra 模式，称 6.3 的用量额度是 6.2 的 3 倍，仍在预算内"
+   ],
+   "take": "这条对 Frank 的视频流水线是直接的方法论：模型强在「写程序生成画面」，不在「一键出片」。rea-video 拆片 + 代码动画的路线被验证了——可复现、可改参数、seek(t) 纯时间函数。顺带记下记忆注入的教训：云端助手的「贴心」会污染实验与产出，关键任务关记忆或用无状态会话。",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "domain": "simonwillison.net",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "V2EX",
+     "title": "年初我还在嘲笑用 ai 剪辑视频的人",
+     "url": "https://www.v2ex.com/t/1264289"
+    }
+   ],
+   "id": "f2e3739dbf56"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-14T07:55:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "OpenAI IPO",
+    "MiniMax",
+    "DeepSeek",
+    "指数调样"
+   ],
+   "title": "36氪早报：OpenAI 据悉计划最早 2027 年初 IPO，MiniMax 订阅上线 DeepSeek Flash 模型",
+   "summary": "36氪「8点1氪」今日导览：MiniMax 订阅上线 DeepSeek Flash 模型；深证成指、创业板指、深证100、创业板50 等指数将于 12 月 14 日调样；OpenAI 据悉计划最早于 2027 年初 IPO。大新闻是奥迪 A6L 跌至 26 万元、换代后月销不到 5000 辆（细节以原文为准）。",
+   "points": [
+    "OpenAI IPO 时间表再被提及，与昨日其收入放缓报道对照：上市窗口与增速故事必须同时成立",
+    "MiniMax 订阅上线 DeepSeek Flash 模型——订阅制里塞入第三方模型，模型分发开始「货架化」",
+    "今日 A 股多指数调样生效，成分股进出会带来被动资金的调仓流量"
+   ],
+   "take": "三条分别对应 Frank 的三本账：OpenAI 上市节奏影响 AI 链估值锚；订阅货架化意味着模型选择权从厂商转到渠道，比价与可替换性更重要；指数调样日注意立华等持仓的被动流量扰动，别把调仓量误读成基本面信号。",
+   "url": "https://36kr.com/p/4111312497690112?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "7d4c443b5213"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-14T07:50:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Apple",
+    "iPhone 20",
+    "智能眼镜",
+    "2027"
+   ],
+   "title": "报道称 Apple 2027 年将迎史上最大产品潮：首款智能眼镜 + 单年最多 iPhone",
+   "summary": "TechCrunch 引彭博 Mark Gurman 报道：Apple 将以一波新品纪念 iPhone 20 周年，被称为「Apple 历史上最大的产品狂潮」。年初先推 iPhone 18 与 18e（已上市 18 Pro 的平价版）及 iPhone Air 2，秋季再推 iPhone 20 Pro、20 Pro Max 与 iPhone Duo 2（命名可能变化）。",
+   "points": [
+    "首款智能眼镜据报可能在 2027 年 WWDC 发布，隐私问题能否处理好仍是问号",
+    "路线图还包括 MacBook Air、MacBook Neo、iPad Air、MacBook Pro 升级，M7 芯片线，Apple Watch 全面 redesign，机器人版 HomeView，以及带摄像头的 AirPods",
+    "统一主题是 Siri 与 Apple Intelligence，Apple 据报将上线新服务器提升其性能"
+   ],
+   "take": "报道口径、未经 Apple 证实，先当供应链信号看。对 Frank 的实际含义：2027 年是换机大年，今年的设备预算可以再等等；智能眼镜与带摄像头 AirPods 若成真，家里与公共空间的拍摄隐私规则要提前想——和昨日扫描法案、今日 HDCP 是同一条「传感器无处不在」的线。",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "4c30be39fa34"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-14T07:45:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Linux",
+    "M4 Mac",
+    "Vulkan",
+    "Gravity Linux"
+   ],
+   "title": "Gravity Linux 发布 M4 Mac Alpha：Vulkan 1.4 能打 AAA 游戏，M5 支持在即",
+   "summary": "Gravity Linux 宣布支持全部 M4 级 Mac 与 MacBook Neo 的 Alpha 版：Vulkan 1.4 + D3D12 驱动、USB-C 外接显示器、全新音频栈与图形安装器；M5 逆向工程已完成，M5 MacBook Air 的 Alpha 支持在即。HN 热度 300 分、139 条讨论。",
+   "points": [
+    "实测：M4 Mac mini 上《艾尔登法环》1080p 约 40–45fps；8GB 内存的 MacBook Neo 能轻度游戏。Windows 游戏需 Wine + DXVK/vkd3d-proton + FEX 多层转译，团队称靠深度优化 GPU 驱动补回性能",
+    "限制清单写得很诚实：指纹识别不可用、HDR 不可靠、功耗略高于 macOS、部分 Thunderbolt 4 功能仅基础款 M4 可用；未实测机型被开发者模式开关挡住",
+    "团队称只要约 1 万美元就能把 M4/M5/M6 全系支持做好，正通过 GitHub Sponsors 筹款；上游合并是其目标但自认目前做得不够"
+   ],
+   "take": "Apple Silicon 的二手残值又多一层保险：macOS 停更后还有 Linux 可跑，且能打游戏。Frank 淘二手 Mac mini 做小主机时可把 Gravity Linux 列入备选系统——但 Alpha 阶段别上生产，功耗与 HDR 的坑先记下，等 Beta 再评估。",
+   "url": "https://gravitylinux.org/blog/m4-release/",
+   "domain": "gravitylinux.org",
+   "heat": 300,
+   "discussion": 139,
+   "discussion_url": "https://news.ycombinator.com/item?id=50880229",
+   "id": "da0aa0793751"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-14T07:40:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Echo Dot",
+    "语音编程",
+    "3D 游戏",
+    "Codex"
+   ],
+   "title": "他对着十年前的 Echo Dot 说话，三个月余时间把家乡做成 144 平方公里开放世界",
+   "summary": "波兰小镇 Kudowa-Zdrój 的作者把十年前的 Echo Dot 改造成语音助手 Jarvis，经 Cloudflare Tunnel 连到 Mac Studio 上的 OpenClaw + Codex，几乎全程语音开发：三周做出覆盖 144 平方公里的浏览器 3D 游戏，可骑行、开车、滑翔，女儿们在游戏里走到了祖父母家。HN 热度 285 分、144 条讨论。",
+   "points": [
+    "技术栈：OpenStreetMap 数据打底，Astra 用 Python 拼接波捷边境两侧数据源（含县级 lidar 扫描），Blender 出模型、Three.js 串流加载",
+    "智能体长跑实测：单次最长会话 7 小时 51 分重做 26 栋建筑；一次无人值守 playtest 持续 4 小时 40 分，切换地点数百次测各种移动方式",
+    "成本：Codex Pro 月费不到 100 美元、业余时间三周；用量导出显示两周 370 个线程处理 75.4 亿 token（74.1 亿为缓存输入），按 API 价估算约 2,791 美元",
+    "上线第一周约 1,000 人游玩，上了本地媒体；作者自嘲这已比元宇宙更赚钱"
+   ],
+   "take": "这是给 Frank 的学习站与搞机项目打的样：语音派活 + 智能体长跑 + 本地数据（地图/课本）= 一个人能交付过去要团队做的东西。关键不在模型多强，而在验收方式——他让 Astra 自己 playtest 数小时。把同样的长跑验收搬到自己的流水线：派活后让智能体自测、自报，而不是人盯屏幕。",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "domain": "quesma.com",
+   "heat": 285,
+   "discussion": 144,
+   "discussion_url": "https://news.ycombinator.com/item?id=50876644",
+   "id": "56d15e21a108"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-14T07:35:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "技能",
+    "Superpowers",
+    "编码智能体",
+    "规则"
+   ],
+   "title": "Opus 与 Sonnet 七周违反 3,787 次写明的技能规则：强模型该卸掉流程技能，只留脚本检查",
+   "summary": "作者日志显示：其智能体技能集里写明的流程规则，Opus 与 Sonnet 在七周内被拦截违反 3,787 次（如只读的 reviewer 去改代码、编排器越权推分支）。HN 热度 83 分、57 条讨论。结论：前沿模型卸掉 Superpowers 类技能，只保留检验结果的检查。",
+   "points": [
+    "Randal Olson 的对照实验：42 个真实 issue 跑 Codex 三个模型，装 Superpowers 后 Sol 解决率从 65.5% 降到 54.8%、单 issue 中位成本从 0.75 美元涨到 2.19 美元；Terra 从 56.0% 降到 53.6%；只有最弱的 Luna 从 27.4% 升到 34.5%",
+    "推测原因是插件花力气教强模型「怎么做」它本来就会的事；三个模型的运行时与成本都上升",
+    "脚本门禁则可靠：测试绿、评审文件在、无未关闭 P0/P1、截图与 mockup 一致——靠退出码判定，已自动批准 869 次发布、无需人工签字"
+   ],
+   "take": "这条直接命中 Frank 的技能库：技能文本是建议，脚本检查才是法律。给自己的流水线做一次瘦身——流程类技能对强模型减负，验收类检查全部脚本化（退出码、校验和、截图比对）。弱模型留技能、强模型留门禁，分档使用而不是一刀切。",
+   "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+   "domain": "ajaychavda.com",
+   "heat": 83,
+   "discussion": 57,
+   "discussion_url": "https://news.ycombinator.com/item?id=50872677",
+   "id": "59a22c9cf01f"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-14T07:30:00+08:00",
+   "source": "少数派",
+   "tags": [
+    "设备所有权",
+    "固件",
+    "消费者"
+   ],
+   "title": "少数派：我们购买的设备，真的属于我们吗？",
+   "summary": "少数派普通消费者观察报告：如果一台设备物理上属于你，软件与固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少（摘要至此，细节以原文为准）。",
+   "points": [
+    "问题框架：物理所有权与软件控制权的分离，是现代联网设备的常态",
+    "与本期 HDCP 钥匙、昨日 Chamberlain 数据条款、扫描法案同属一条线：买下硬件不等于买下控制权"
+   ],
+   "take": "Frank 的设备选型清单可加一列「控制权」：能否本地控制、固件是否可刷、厂商停服后还剩什么功能。能刷 OpenWrt/ESPHome/本地协议的设备，十年后还是你的；纯云端设备，厂商一纸条款就能改命。",
+   "url": "https://sspai.com/post/118271",
+   "domain": "sspai.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "d8b25a06e008"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-14T07:25:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "BitTorrent",
+    "开源权重",
+    "infohash",
+    "模型分发"
+   ],
+   "title": "为开源权重模型定确定性 BitTorrent infohash 规范，HN 237 分",
+   "summary": "GitHub 上的 PACKING_SPEC.md 提出开源权重模型的确定性 BitTorrent infohash 打包规范，HN 热度 237 分、39 条讨论。目标是让同一模型在任何人手里打包都得到相同的 infohash，从而可校验、可镜像（细节以规范为准）。",
+   "points": [
+    "确定性打包解决的是「同一份权重、千人千 hash」的问题，infohash 才能当内容的身份证",
+    "与昨日 OpenFace 用 BitTorrent 归档开源模型是同一方向的配套件：一个管分发，一个管命名与校验"
+   ],
+   "take": "Frank 本地存模型权重时可借这个思路：权重文件做校验和清单、命名带版本与 hash，换盘迁移时一验便知。模型分发去中心化若成气候，家里 NAS 顺手做种就是给开源生态回血，带宽成本自己可控。",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "domain": "github.com",
+   "heat": 237,
+   "discussion": 39,
+   "discussion_url": "https://news.ycombinator.com/item?id=50876782",
+   "id": "02f392c1332b"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-14T07:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "织物",
+    "降温",
+    "极端高温",
+    "材料"
+   ],
+   "title": "工程织物在极端高温下可让皮肤降温达 12°C，HN 243 分",
+   "summary": "KAUST 新闻稿：一种工程织物在极端高温环境下可使皮肤温度降低达 12°C，HN 热度 243 分、114 条讨论（细节以原文为准）。",
+   "points": [
+    "标题口径是「达 12°C」的最优值，实际效果取决于环境湿度、风速与活动强度，读时先打折",
+    "被动降温织物若量产，受益场景是户外作业、运动与高温地区日常——不耗电是它对空调的差异点"
+   ],
+   "take": "材料类新闻 Frank 当投资线索看即可：从实验室到量产隔着成本与耐久两道关。家里层面，夏季户外活动先靠遮阳、补水与时段管理，这类织物上市后再评估，不为概念买单。",
+   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+   "domain": "kaust.edu.sa",
+   "heat": 243,
+   "discussion": 114,
+   "discussion_url": "https://news.ycombinator.com/item?id=50875205",
+   "id": "027508d74e93"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-14T07:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Btrfs",
+    "校验和",
+    "文件系统",
+    "数据完整性"
+   ],
+   "title": "「校验和赢了」：Btrfs、Bcachefs、OpenZFS、XFS、NTFS、ReFS 在 2026 年末的完整性盘点",
+   "summary": "一篇盘点各文件系统校验和能力的文章冲上 HN，热度 59 分、53 条讨论，覆盖 Btrfs、Bcachefs、OpenZFS、XFS、NTFS 与 ReFS 在 2026 年末的状态（细节以原文为准）。",
+   "points": [
+    "论点从标题可见：带数据校验和的文件系统已成主流共识，静默损坏不再靠运气发现",
+    "各家实现深度不同——只校元数据还是连数据一起校、发现损坏后能否自愈，是选型分水岭"
+   ],
+   "take": "Frank 的飞牛存储空间是 Btrfs、群晖侧亦有校验选项：这篇适合对照自查——数据校验和是否开启、scrub 是否定期跑、快照与备份是否分开。校验和的价值在「发现坏了」，修复还得靠冗余与备份，三件套缺一不可。",
+   "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+   "domain": "padoka.org",
+   "heat": 59,
+   "discussion": 53,
+   "discussion_url": "https://news.ycombinator.com/item?id=50880582",
+   "id": "a5a96845ac06"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-14T07:10:00+08:00",
+   "source": "V2EX",
+   "tags": [
+    "Arklet",
+    "macOS",
+    "加密备份",
+    "Apple 照片"
+   ],
+   "title": "V2EX：macOS 加密备份工具 Arklet 更新 0.5.0，新增 Apple 照片零锁定冷备份",
+   "summary": "V2EX 开发者自荐：Arklet 0.5.0 新增独立的 Apple 照片备份计划，不再把封闭的 .photoslibrary 整个塞进去，而是导出原图、Live Photo（.heic + .mov）与 RAW；另有压缩限速与快照对比。帖子 39 条回复。",
+   "points": [
+    "「零锁定」是卖点：备份产物是普通文件，离开 Apple 生态也能读",
+    "版本节奏快：几天内从 0.1.0 迭代到 0.5.0 并连发数版，成熟度需自行评估"
+   ],
+   "take": "照片冷备的原则 Frank 已在执行（NAS 为主），这条补的是格式层：备份要存「文件」不要存「库」，库格式是厂商的，文件是自己的。家里照片再查一遍：原图是否以普通文件形式在 NAS 有一份、校验和是否对得上。",
+   "url": "https://www.v2ex.com/t/1264242",
+   "domain": "v2ex.com",
+   "heat": 0,
+   "discussion": 39,
+   "id": "85dd22184fc9"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-14T07:05:00+08:00",
+   "source": "V2EX",
+   "tags": [
+    "Jellyfin",
+    "Emby",
+    "播放器",
+    "Jellume"
+   ],
+   "title": "V2EX：免费 Jellyfin/Emby 播放器 Jellume，液态玻璃设计 + MPV 内核 + AI 字幕翻译",
+   "summary": "开发者自荐 Jellume：一款免费的 Jellyfin/Emby 第三方客户端，液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索与 AI 字幕翻译，覆盖 Android、iOS、iPadOS、Android TV、Apple TV，全部功能免费。帖子 29 条回复。",
+   "points": [
+    "平台覆盖全，尤其 Apple TV 与 Android TV 双有——自托管影音的客厅端选择又多一个",
+    "AI 字幕翻译是差异点：生肉片源的观看门槛被直接砍掉一截"
+   ],
+   "take": "Frank 的影音链是 OpenList + Infuse，这条的价值在备选与比价：免费客户端若体验过关，Infuse 的订阅费可重新评估。装之前先在非主力设备试，第三方客户端登录的是你的媒体库账号，来源可信度要过关。",
+   "url": "https://www.v2ex.com/t/1264305",
+   "domain": "v2ex.com",
+   "heat": 0,
+   "discussion": 29,
+   "id": "13251e073c1a"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-14T07:00:00+08:00",
+   "source": "V2EX",
+   "tags": [
+    "Mirror Hub",
+    "AI Coding",
+    "真机验收",
+    "远程控制"
+   ],
+   "title": "V2EX 首发 Mirror Hub：手机远程操控真机/模拟器，补齐 AI Coding 开发 App 的验收一步",
+   "summary": "开发者痛点自述：出门在外用手机给 Codex/Claude Code 派任务已成习惯，代码与编译能离开工位，但验收 App 的 UI 与交互一直麻烦——在手机小屏开远程桌面戳模拟器，手势、缩放、文字输入都很折腾。Mirror Hub 把「手机派任务 → 手机操控测试机验收」接成一条链。帖子 25 条回复。",
+   "points": [
+    "定位精准：不替代远程桌面，而是专为移动端验收场景做操控映射",
+    "与本期 Echo Dot 语音开发、Astra 自行 playtest 是同一趋势：派活与验收都在脱离工位"
+   ],
+   "take": "Frank 的智能体流水线若开始碰移动端或带 UI 的项目，验收环节就是瓶颈。原则先立好：能截图比对的自动比对，必须人眼看的给手机留一条顺手的路，别让验收卡在远程桌面的缩放里。",
+   "url": "https://www.v2ex.com/t/1264338",
+   "domain": "v2ex.com",
+   "heat": 0,
+   "discussion": 25,
+   "id": "e9872899c4f1"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-14T06:55:00+08:00",
+   "source": "V2EX",
+   "tags": [
+    "密码管理器",
+    "Bitwarden",
+    "1Password",
+    "2026"
+   ],
+   "title": "V2EX 热帖：2026 年首选密码管理器？Bitwarden、1Password、Google、Apple 四家被点名",
+   "summary": "V2EX 讨论帖「首选密码管理器？2026」41 条回复，楼主列出 Bitwarden、1Password、Google 密码管理工具、Apple Password 四个候选（结论以帖内讨论为准）。",
+   "points": [
+    "四家分属三条路线：开源可自托管（Bitwarden）、商业订阅（1Password）、平台绑定（Google/Apple）",
+    "年末盘点帖的价值在真实迁移体验：跨平台、家庭共享、通行密钥支持是高频争论点"
+   ],
+   "take": "Frank 的凭证纪律已成型（保险库 + 安全录入），这帖适合做年度复核：主密码管理器是否支持通行密钥、家人账号如何共享、厂商出事时导出是否顺畅。密码库是全家数字资产的总钥匙，备份与继承安排比选哪家更重要。",
+   "url": "https://www.v2ex.com/t/1264348",
+   "domain": "v2ex.com",
+   "heat": 0,
+   "discussion": 41,
+   "id": "f488be63d6f1"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-14T06:50:00+08:00",
+   "source": "Hugging Face Papers",
+   "tags": [
+    "视频模型",
+    "时间箭头",
+    "压缩伪影",
+    "评测"
+   ],
+   "title": "HF 论文：视频模型判断时间方向可能在「作弊」——靠的是编解码压缩伪影",
+   "summary": "Hugging Face Papers 收录：判断视频正放还是倒放（时间箭头）是检验视频与世界模型时间理解的天然测试；论文复检这类评测后发现，非对称的视频编解码伪影会残留在视频及其嵌入中，给模型提供走捷径的线索（摘要至此，细节以原文为准）。",
+   "points": [
+    "问题本质：评测集的压缩痕迹成了答案泄漏，模型高分可能与「理解时间」无关",
+    "这是基准污染的又一形态——不是训练数据混入，而是预处理痕迹泄漏"
+   ],
+   "take": "Frank 看任何模型榜单都可用这把尺：先问评测有没有捷径可走，再看分数。自己的验收同理，测试集要防泄漏、防痕迹，否则测的是作弊能力。昨日 abc 猜想的 Lean 检查与这条是一对：一个防推理蒙混，一个防评测蒙混。",
+   "url": "https://huggingface.co/papers/2612.17284",
+   "domain": "huggingface.co",
+   "heat": 5,
+   "discussion": 0,
+   "id": "5bc38a6fb79e"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-14T06:45:00+08:00",
+   "source": "Lobsters",
+   "tags": [
+    "硬件成本",
+    "Wikimedia",
+    "2027"
+   ],
+   "title": "Lobsters：硬件成本飙升，Wikimedia 社群谈 2027 年及以后的应对",
+   "summary": "Wikimedia 官方博客讨论硬件成本飙升对 Wikimedia 社群 2027 年及以后的影响，Lobsters 收录（细节以原文为准）。",
+   "points": [
+    "以公益基础设施的视角谈硬件涨价：服务器、存储与带宽的预算被重新定价",
+    "与 Frank 此前判断一致：2026 存储超级周期下 DDR5/NVMe 价格数倍于往年"
+   ],
+   "take": "大机构都在为硬件涨价做预算重排，家里搞机同理：N305 升级清单里内存与 NVMe 可暂缓复用的判断不变；真要买盘，盯价格周期低点分批下手，别在峰值一次配齐。公益站点的应对（延寿、复用、二手）也是家庭实验室的现成教材。",
+   "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+   "domain": "diff.wikimedia.org",
+   "heat": 0,
+   "discussion": 0,
+   "id": "3b34569181ab"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-14T06:40:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "AI 视频",
+    "维京",
+    "极右翼符号",
+    "内容治理"
+   ],
+   "title": "TechCrunch：网上流传的 AI「维京垃圾视频」不只是猎奇，背后有政治符号脉络",
+   "summary": "TechCrunch 报道：正在互联网上流传的 AI 生成维京题材视频，其 imagery 与极右翼政治运动中长期存在的维京符号呼应，不只是无意义的猎奇内容（摘要至此，细节以原文为准）。",
+   "points": [
+    "AI 视频生成把小众政治符号 的生产成本降到近乎为零，传播速度随之放大",
+    "识别这类内容需要文化脉络知识，纯靠画面审核很难拦住"
+   ],
+   "take": "Frank 做内容与给孩子选内容时多一层意识：AI 生成视频的「无厘头」表皮下可能埋着意识形态符号。学习站与家庭影音的选片权握在自己手里，正是自托管相对算法推荐的优势——看什么由人决定，不由流量决定。",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "5d30da70d85e"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-14T06:35:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "快乐",
+    "哲学",
+    "持久满足"
+   ],
+   "title": "Big Think：两种快乐，以及如何多得那种更持久的",
+   "summary": "Big Think「mini-philosophy」专栏从作者一段亲身经历讲起，讨论两种快乐的区别，以及如何获得更多更持久的那一种（12 月 13 日文章，细节以原文为准）。",
+   "points": [
+    "框架是经典二分：短暂的感官愉悦与更持久的满足感，获得方式完全不同",
+    "专栏以故事切入而非说教，适合周一通勤时读完"
+   ],
+   "take": "周一的自我成长份额给这条：把本周的时间预算先分给「持久的那种」——陪孩子、做完一个搞机里程碑、读完一章书；短暂愉悦不用戒，排在后面即可。时间分配和资产配置一样，先定权重再执行。",
+   "url": "https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "9827172c656f"
+  },
   {
    "category": "科技",
    "hot": true,
@@ -4786,6 +5347,11 @@
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-14",
+   "count": 10,
+   "title": "Azure 多区域故障，AI 每 15 天写一个互联网，HDCP 钥匙被智能体挖穿"
+  },
   {
    "date": "2026-12-13",
    "count": 10,
