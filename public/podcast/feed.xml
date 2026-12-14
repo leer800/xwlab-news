@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第九期：Azure 多区域故障，AI 每 15 天写一个互联网，HDCP 钥匙被智能体挖穿</title>
+      <description>大熊和小窝聊透今天的日报：Azure 多区域存储因 Host Agent 异常故障，预计全面恢复至少需三小时；研究估算 AI 每十五天写出一个公开互联网的文本量，筛选与可信成了稀缺品；智能体扫八百一十四份固件挖出十二把 HDCP 私钥，吊销会误伤三百零三个型号。Astra 做视频的秘密是写 C++，旧 Echo Dot 三周做出一百四十四平方公里家乡游戏，强模型七周违反技能规则三千七百八十七次。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-azure-ai-15-hdcp-445eb544-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/azure-ai-15-hdcp-445eb544-2026-12-14.mp3" length="4792830" type="audio/mpeg"/>
+      <itunes:duration>04:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第八期：扫描义务逼近加密云端，联发科路由器驱动被打穿，OpenAI 收入放缓</title>
       <description>大熊和小窝聊透今天的日报：STOP CSAM 法案被塞进国防授权法案，撤免责被指等于强制扫描加密云端照片；联发科路由器驱动被打穿，不知密码可绕过 WPA2/WPA3、被动恢复会话密钥；Home Assistant 因 orjson 漏洞停用旧版远程访问。报道称 OpenAI 十一月收入大面积未达标、企业差目标 42%，前安全员工转投立法要求强制限速；还有研究者用电子游戏带偏攻击型智能体。</description>
       <link>https://xwlab.win/podcast/</link>
