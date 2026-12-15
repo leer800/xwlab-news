@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十期：DeepSeek 更新主攻操作电脑，Skydive 与 Gemini agent 同日亮剑，Anthropic 替数据中心付利息</title>
+      <description>大熊和小窝聊透今天的日报：DeepSeek V4.1 Flash 更新至 1214 版，英伟达 GPU 与昇腾 950DT 联合训练，接口价格不变、主攻自动操作电脑；OpenAI 的 Skydive 语音实时操作 Mac，Google 的 Gemini agent 一个线程串起邮件、日历与云盘还能打电话订位。Anthropic 罕见替数据中心出租方分担 52.5 亿美元融资利息，Antigravity CLI 日志写放大三点五小时写了 287 GB，医生时薪 500 美元训练 AI 分身供药企采访——分身学到了人，还是模型本来就懂？</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-deepseek-skydive-gemini-agent-anthropic-72f68fe0-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/deepseek-skydive-gemini-agent-anthropic-72f68fe0-2026-12-15.mp3" length="4641380" type="audio/mpeg"/>
+      <itunes:duration>04:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第九期：Azure 多区域故障，AI 每 15 天写一个互联网，HDCP 钥匙被智能体挖穿</title>
       <description>大熊和小窝聊透今天的日报：Azure 多区域存储因 Host Agent 异常故障，预计全面恢复至少需三小时；研究估算 AI 每十五天写出一个公开互联网的文本量，筛选与可信成了稀缺品；智能体扫八百一十四份固件挖出十二把 HDCP 私钥，吊销会误伤三百零三个型号。Astra 做视频的秘密是写 C++，旧 Echo Dot 三周做出一百四十四平方公里家乡游戏，强模型七周违反技能规则三千七百八十七次。</description>
       <link>https://xwlab.win/podcast/</link>
