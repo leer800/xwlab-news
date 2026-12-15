@@ -1,14 +1,48 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "stats": {
-    "total": 33,
-    "active": 14,
-    "limited": 18,
-    "api": 12,
+    "total": 34,
+    "active": 15,
+    "limited": 19,
+    "api": 13,
     "student": 5,
     "totalSave": 5131
   },
   "deals": [
+    {
+      "title": "packet.ai Token Factory：三款开源模型 API 全免费至 12 月 16 日 00:00（UTC）",
+      "desc": "packet.ai 官方页与计费文档确认：Token Factory 上 DeepSeek-V4.1-Flash-NVFP4、MiniMax-M3.1-Flash、Qwen2.5-1.5B-Instruct 三款模型的输入、输出 Token 全部按 $0 计费，新老账号均可参加，无需绑卡、需手机号短信验证，接口兼容 OpenAI 格式（base_url 指向 api.packet.ai/v1）。免费期到 12 月 16 日 00:00（UTC，即北京时间 12 月 16 日 08:00）为止，之后按量计费并从钱包扣款，怕被扣费的记得提前停用或删 Key。已核验 2026-12-15；官方入口：packet.ai/token-factory-free。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "packet.ai",
+        "Token Factory",
+        "DeepSeek",
+        "MiniMax",
+        "免费 API"
+      ],
+      "value": 0,
+      "hue": 145
+    },
+    {
+      "title": "ChatGPT Business 插件推广额度：装指定插件并完成任务得工作区额度",
+      "desc": "OpenAI 帮助中心确认，符合条件的 ChatGPT Business 成员在插件目录看到推广横幅后，先接受优惠、再安装插件并在 7 天内完成一次真实任务，工作区即可获得对应额度：如 Oracle QuickStart 每人 $50、每工作区最高 $250，PayPal 每人 $50（仅美国）、每工作区最高 $150，12 月的 Notion、Adobe、Docusign 等另有各自上限；已装过该插件则不符合资格，额度到账后 30 天过期、只能用于工作区智能体用量、不是 API 额度。注意需已有付费 Business 席位，且只有看到横幅才算有资格。已核验 2026-12-15；官方入口：OpenAI 帮助中心 help.openai.com 的 ChatGPT Business plugin credit promotions 页。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "Business",
+        "插件",
+        "推广额度"
+      ],
+      "value": 0,
+      "hue": 162
+    },
     {
       "title": "fal Seedance 周：付费套餐按月费每 $1 送 1 段 Seedance 2.5 视频（至 12 月 16 日）",
       "desc": "fal 官方 Agent 套餐页确认 Seedance 周活动：付费套餐按月费每 1 美元一次性送 1 段 Seedance 2.5 免费视频，新订、现有订阅与升级用户均可参加，在常规积分之外另给。免费段为 720p、单段最长 15 秒（参考生视频最长 10 秒），只能在 fal.ai 或经 MCP 生成、不能走 API，须在 12 月 16 日 11:00（太平洋时间）前用完。注意需已有付费套餐，不是免费订阅。已核验 2026-12-14；官方入口：fal.ai 的 Agent 套餐页。",
@@ -251,21 +285,6 @@
       ],
       "value": 0,
       "hue": 36
-    },
-    {
-      "title": "WorkBuddy 国际版：DeepSeek V4.1 Flash 免费两周",
-      "desc": "12 月 1 日至 12 月 14 日，在 WorkBuddy 国际版客户端内选中 DeepSeek V4.1 Flash，对话、写作、跑代码都不扣 credits，无需单独领券。免费额度有限，用完需等恢复；仅限国际版，国内版不参与。已核验 2026-12-01；官方入口：X @WorkBuddy_AI（x.com/WorkBuddy_AI）。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "WorkBuddy",
-        "DeepSeek",
-        "免费模型",
-        "限时"
-      ],
-      "value": 0,
-      "hue": 222
     },
     {
       "title": "联想电脑预装 ChatGPT 送 Business 工作区额度",
