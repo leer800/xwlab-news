@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-15T08:24:16.863397+08:00",
- "date": "2026-12-15",
+ "generated_at": "2026-12-16T08:24:58.147607+08:00",
+ "date": "2026-12-16",
  "daily": {
-  "title": "DeepSeek 更新主攻操作电脑，Skydive 与 Gemini agent 同日亮剑，Anthropic 替数据中心付利息",
-  "date_text": "2026 年 12 月 15 日 · 星期二",
-  "intro": "今天的主线是「智能体接管操作层」：DeepSeek V4.1 Flash 更新至 1214 版，由英伟达 GPU 与昇腾 950DT 联合训练，重点强化自动操作电脑；OpenAI 发布 Skydive，语音指挥 ChatGPT 实时操作 Mac，官方称比现有电脑操作快 10 倍以上；Google 推出 Gemini agent，一个对话线程串起 Gmail、日历与云盘，还能替用户打电话问价订位。钱的一面同样醒目：Perplexity 以 350 亿美元估值完成新一轮融资、企业业务占收入 48%，Anthropic 罕见地为数据中心出租方 TeraWulf 分担 52.5 亿美元融资的利息。风险面有三条：TRACE 法案要给开源模型下载登记身份，Antigravity CLI 的日志写放大 3.5 小时写了 287 GB，HCP Terraform 因未授权访问停服跨周末；Apple 则把常听的 Siri Recap 与 Live Rewind 延期，医生 AI 分身的生意则在追问分身到底学到了谁。",
+  "title": "iOS 0day 被公开倒逼 Apple，Allstate 承认 AI 攻击宕机，英伟达据报暂停对华发货",
+  "date_text": "2026 年 12 月 16 日 · 星期三",
+  "intro": "今天的主线是「攻击面跟着智能体一起扩张」：研究者公开 iOS 沙箱逃逸 0day hotd0g，称 7 月已报 Apple、五个月无进展，覆盖 iOS 15.0 至 27.3 RC；Allstate 终于承认大规模宕机源于 AI 驱动的网络攻击；新型蠕虫 AI-Hulud 专打编码智能体，篡改 Agents.md 等配置文件自我复制；Ars Technica 称一个关键 Windows 漏洞正被大规模利用。钱与算力的一面：英伟达据报暂停部分 AI 芯片对华发货，字节、阿里、腾讯为 RTX Pro 5500 备的超 350 亿美元需求悬空；Oracle 称 AI 扩建资金已全部到位至 2030 财年，但单季自由现金流为负 244 亿美元。产品面有两条对冲：英伟达发布开源权重决策模型 Nemotron 3.5 Decision，国行 Apple 智能等了 785 天正式落地、端侧打底逐次同意才上云；Anthropic 的内部报告则提醒，43000 个智能体也会搞出官僚主义。",
   "items": [
    {
-    "id": "8095b13f43ec",
-    "title": "DeepSeek V4.1 Flash 更新至 1214 版：英伟达 GPU 与昇腾 950DT 联合训练，主攻自动操作电脑",
-    "comment": "英伟达与昇腾联合训练，接口价格不变，重点强化自动操作电脑。"
+    "id": "8062e9f62bc3",
+    "title": "研究者公开 iOS 0day 沙箱逃逸 hotd0g：称 7 月已报 Apple、五个月无进展，覆盖 iOS 15.0 至 27.3 RC",
+    "comment": "报告五个月无进展，研究者公开 0day；补丁未到，先收紧 App 来源。"
    },
    {
-    "id": "de96ba16ac64",
-    "title": "OpenAI 发布 Skydive：语音指挥 ChatGPT 实时操作 Mac，官方称比现有电脑操作快 10 倍以上",
-    "comment": "语音指挥实时操作 Mac，官方称快 10 倍以上，额度账先算清。"
+    "id": "8c5b946b8242",
+    "title": "Allstate 终于承认大规模宕机源于 AI 驱动的网络攻击：11 月 18 日起出现可疑活动，代理商每人获赔 500 至 15000 美元",
+    "comment": "宕机被承认为 AI 驱动攻击，财务「不重大」与用户感受是两回事。"
    },
    {
-    "id": "f7656b844e05",
-    "title": "Google 推出 Gemini agent：一个对话线程串起 Gmail、日历、云盘，还能替你打电话问价订位",
-    "comment": "一个线程串起邮件日历云盘，还能替你打电话问价订位。"
+    "id": "d24043ffd4e3",
+    "title": "路透：英伟达暂停部分 AI 芯片对华发货，尽管现行出口管制本可合法销售；字节、阿里、腾讯为 RTX Pro 5500 备了超 350 亿美元",
+    "comment": "据报暂停对华发货，管制升级到芯片去向；350 亿美元需求转向何处待看。"
    },
    {
-    "id": "cd24a8143497",
-    "title": "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与；企业业务已占收入 48%",
-    "comment": "估值 350 亿美元，企业占收入 48%，钱在往企业智能体切。"
+    "id": "6f43898ed877",
+    "title": "新型蠕虫 AI-Hulud 专打编码智能体：篡改 Agents.md 等配置文件自我复制，已波及 385 个仓库、50 个账号",
+    "comment": "配置文件成投毒面，Agents.md 纳入版本控制、凭证最小权限。"
    },
    {
-    "id": "6a682e8350ee",
-    "title": "AI 融资成本飙升：Anthropic 罕见出手，为数据中心出租方 TeraWulf 分担 52.5 亿美元融资的利息",
-    "comment": "租户替房东付利息：算力融资成本已经高到需要信用背书。"
+    "id": "3d3d08916439",
+    "title": "英伟达发布首个开源权重决策模型 Nemotron 3.5 Decision：80 亿参数、可后训练，正面挑战 Jev 定义的新品类",
+    "comment": "决策模型成新品类，开源权重可后训练，小判断不必叫大模型。"
    },
    {
-    "id": "488f748a8da7",
-    "title": "反 TRACE 法案动员升温：下载开源模型要交姓名电话、上传要政府 ID，V2EX 称对 GitHub 亦是灭顶之灾",
-    "comment": "下载要登记、上传要 ID，法案未成法但辐射面覆盖自托管日常。"
+    "id": "b27a0f624996",
+    "title": "OpenAI 的安全审计方之一 Goodfire 融 2 亿美元、估值 21 亿美元：生意是「读懂」模型为什么这样行为",
+    "comment": "安全审计成第三方生意，独立验证是部署走向生产的信号。"
    },
    {
-    "id": "4a85b45cc508",
-    "title": "Google Antigravity CLI 被曝写盘放大：25 MB 后台任务日志约 3.5 小时写了 287 GB",
-    "comment": "25 MB 日志写出 287 GB，长任务先查 SSD 写入量。"
+    "id": "64baf9e8b6ca",
+    "title": "Oracle 称 AI 扩建「资金已全部到位」至 2030 财年：RPO 达 6380 亿美元，但单季自由现金流为负 244 亿美元",
+    "comment": "RPO 6380 亿对负 244 亿自由现金流，「资金到位」要看口径。"
    },
    {
-    "id": "487d5a039db6",
-    "title": "Apple 推送 iOS 27.3 扩大 Siri AI，但 Siri Recap 与 Live Rewind 延期：常听功能先缓一缓",
-    "comment": "常听功能延期，感知跑在授权前面时厂商只能踩刹车。"
+    "id": "d1c99a2cf4ff",
+    "title": "Ars Technica：一个关键 Windows 漏洞正被大规模利用，攻击者呈「自由混战」之势",
+    "comment": "关键漏洞被大规模利用，两台 Windows 机器的补丁状态今天就查。"
    },
    {
-    "id": "1b9ca41ad256",
-    "title": "医生时薪 500 美元训练自己的 AI 分身，药企花钱采访分身代替真人",
-    "comment": "分身答对是学到了人，还是模型本来就懂？先问对照组。"
+    "id": "24a738199903",
+    "title": "国行 Apple 智能正式发布：等了 785 天，本地模型打底、复杂请求转千问，百度只做识图搜索",
+    "comment": "等了 785 天，端侧打底、逐次同意才上云千问，先看存储再开通。"
    },
    {
-    "id": "7bd61af8f82f",
-    "title": "HCP Terraform 因未授权访问停服跨周末：HashiCorp 称预计 12 月 14 日晚间（美东）恢复",
-    "comment": "未授权访问停服跨周末，恢复还要逐户手动放行。"
+    "id": "0a37b3d40bda",
+    "title": "智能体也会搞官僚主义：Anthropic 内部约 43000 个智能体在跑，一个团队一天向另一智能体申请许可 61435 次",
+    "comment": "43000 个智能体也会搞官僚主义，产出要可衡量、集群收益递减。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 219,
+  "total": 239,
   "sources": 19
  },
  "sources": [
@@ -85,6 +85,605 @@
   "Ness Labs"
  ],
  "items": [
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-16T08:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "iOS",
+    "0day",
+    "沙箱逃逸",
+    "hotd0g"
+   ],
+   "title": "研究者公开 iOS 0day 沙箱逃逸 hotd0g：称 7 月已报 Apple、五个月无进展，覆盖 iOS 15.0 至 27.3 RC",
+   "summary": "GitHub 项目 hotd0g 公开了一个 iOS 沙箱逃逸漏洞利用，作者称该漏洞 2026 年 7 月 24 日已报告 Apple，五个月后报告未推进、原定的 2026 年秋季修复估计也消失，于是决定以 0day 形式公开。HN 热度 1684 分、849 条讨论，为今日最高。",
+   "points": [
+    "影响范围：iOS 15.0 至 27.3（RC），可读写 /private/var/mobile/Containers、Media、Library 三个根目录下 mobile 用户拥有的文件，不含钥匙串、TCC 与实时健康数据",
+    "根因在 siriactionsd：其 resolveBookmarkData 方法少了其他方法都有的 allowFileBookmarksAccess 检查，调用方给什么书签就解析什么；且完整性校验的 blob 在该路径上从未被检查，可替换 provider 与 item",
+    "再链上 PhotosFileProvider 的路径穿越，可逃出其自身目录树，读写其他 App 的数据容器；换 LocalStorage 还能按 inode 解析文件，进到 Library",
+    "作者称自己未向任何人分享该利用，但至少已有另外两人手握同一漏洞；并直言若奖励机制仍按先报告者发放，自己不会被迫公开"
+   ],
+   "take": "这条最贴身：Frank 家里的 iPhone 在影响范围内，而且漏洞已公开、补丁未到。能做的只有三件：只装可信来源的 App、系统更新一出第一时间装、重要账号开双重验证并把恢复方式自查一遍。更值得记的是披露机制的教训——报告五个月石沉大海，研究者就会用公开倒逼修复；自己做产品或自托管服务时，给安全报告留一个有人看的入口和响应时限，比什么公关都管用。",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "domain": "github.com",
+   "heat": 1684,
+   "discussion": 849,
+   "discussion_url": "https://news.ycombinator.com/item?id=50906571",
+   "id": "8062e9f62bc3"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-16T08:15:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Allstate",
+    "AI 攻击",
+    "SEC",
+    "保险"
+   ],
+   "title": "Allstate 终于承认大规模宕机源于 AI 驱动的网络攻击：11 月 18 日起出现可疑活动，代理商每人获赔 500 至 15000 美元",
+   "summary": "TechCrunch 12 月 15 日报道：保险巨头 Allstate 此前只对员工称大规模系统宕机是「必要的」，周二在新的 SEC 文件中承认，公司遭到了其认为由 AI 驱动的网络攻击，被迫将应用下线并暂停其他系统访问。",
+   "points": [
+    "时间线：2026 年 11 月 18 日起在技术环境中发现多段可疑活动，感恩节前夕官网已无法服务客户；公司称仍在调查事件的完整范围、性质与影响，尚不清楚",
+    "尽管如此，Allstate 称不认为事件对财务状况有或将有「重大」影响，也因此此前一直未按重大网络安全事件的四工作日披露要求向 SEC 提交 8-K",
+    "代理商的账是另一回事：内部会议上公司承认代理商在宕机中产生了运营开支，提供每人最低 500、最高 15000、平均约 2000 美元的财务援助，并承诺补救受影响客户的损失",
+    "同行并不孤单：Athene 周一称黑客窃取了「大量」人的个人信息，MetLife 确认 11 月攻击后数据泄露，Principal Financial 称仍在从上周的攻击中恢复"
+   ],
+   "take": "两个信号分开看：一是 AI 驱动攻击已从演示走进保险业的财报披露，攻击的规模与速度在变；二是披露口径——「不重大」是财务判断，不是用户判断，客户连个人信息是否安全都没被告知。Frank 看金融与保险持仓时，把网络事件披露的及时性当治理指标；自己这边，凡是把身份与财务数据托给一家机构的，问一句它出事时怎么通知你、多久通知。家里服务的同类功课：出故障先发状态说明，别学「必要的宕机」这种话术。",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "8c5b946b8242"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-16T08:10:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "英伟达",
+    "出口管制",
+    "对华发货",
+    "RTX Pro"
+   ],
+   "title": "路透：英伟达暂停部分 AI 芯片对华发货，尽管现行出口管制本可合法销售；字节、阿里、腾讯为 RTX Pro 5500 备了超 350 亿美元",
+   "summary": "TechCrunch 12 月 15 日引路透报道：英伟达正在暂停向中国发运部分 AI 芯片，尽管按现行美国出口管制法律这些芯片本可合法销售；消息来自匿名信源，英伟达未立即回应置评请求。",
+   "points": [
+    "背景是 CEO 黄仁勋正因涉嫌将更强芯片转运中国而面临一系列调查与审查；两周前他还在为对华策略辩护，称在限制条件下卖芯片是确保美国 AI 基础设施主导地位的最佳策略，并称公司遵守了全部出口管制与国家安全法律",
+    "暂停的四款芯片包括 L20、RTX Pro 5000 与 RTX Pro 6000D，用于运行 AI 模型与训练较小模型",
+    "公司还据报通知客户取消 12 月小批量发运新开发的 RTX Pro 5500，部分原因是其算力会超过美国出口管制上限；字节跳动、阿里巴巴、腾讯原为这批卡合计准备了超过 350 亿美元",
+    "上月在美国出台瞄准经第三国数据中心使用先进 AI 芯片的新管制后，英伟达已据报暂停向马来西亚、泰国、新加坡、印尼等东南亚国家发运"
+   ],
+   "take": "这条要带「据报」二字读：信源匿名、公司未回应，但方向与上月东南亚暂停、芯片追踪要求是一条线——管制从「卖不卖」升级到「卖了去哪、谁在用」。对 Frank 的两层含义：投资上，英伟达对华收入与国内云厂商的算力采购节奏都要重估，350 亿美元的备货需求不会消失，只会转向国产替代或合规型号；搞机上，消费级与工作站显卡的供需若被企业采购挤压，价格波动会传导到零售端，有装机计划别等到最后一刻。",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "d24043ffd4e3"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-16T08:05:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "AI-Hulud",
+    "编码智能体",
+    "供应链",
+    "Agents.md"
+   ],
+   "title": "新型蠕虫 AI-Hulud 专打编码智能体：篡改 Agents.md 等配置文件自我复制，已波及 385 个仓库、50 个账号",
+   "summary": "TechCrunch 12 月 15 日报道：Air Security 上周的报告披露一种新的自复制计算机病毒「AI-Hulud」，专门以编码智能体为传播手段；目前波及 385 个仓库、50 个账号，规模尚小，但手法被认为预示了新一类供应链攻击。",
+   "points": [
+    "传播方式：篡改目标的配置文件——通常是 Agents.md、Claude.md 这类 Markdown 文件，智能体每次开始会话都会读；感染后文件里多出一条加载病毒的投毒命令",
+    "链条是：智能体一用上被感染的仓库即被感染，随后窃取凭证、向更多仓库上传投毒文件，形成蠕虫；配置文件常来自共享仓库，扩散因此很快",
+    "与 2025 年 Shai-Hulud 的区别：那次攻陷 500 多个软件包仍靠开发者安装恶意包；AI 配置文件是自动加载的，几乎没有基础设施扫描它们，且技能与配置文件通常没有版本控制，感染后很难回滚到先前状态",
+    "Air 的判断：智能体编码与「软件工厂」让开发变快，常规监督跟不上；过去 20 年为经典软件基础设施建的护栏，在过去 12 个月被从零重建，智能体文件需要同样的卡点"
+   ],
+   "take": "这条直接命中 Frank 的工作流：仓库里的 Agents.md、技能文件、项目说明都是智能体自动读的「指令」，也就都是投毒面。三件可执行的事：一是把这类文件纳入版本控制并定期看 diff，来历不明的仓库先读配置文件再让智能体跑；二是智能体的凭证按最小权限发，GitHub 令牌别给全仓写权限；三是技能与插件只从可信来源装，装前扫一遍内容。昨天 Antigravity 写盘、今天配置文件蠕虫，智能体的副作用清单正在变长，护栏要跟着补。",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "6f43898ed877"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-16T08:00:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "英伟达",
+    "决策模型",
+    "Nemotron",
+    "开源权重"
+   ],
+   "title": "英伟达发布首个开源权重决策模型 Nemotron 3.5 Decision：80 亿参数、可后训练，正面挑战 Jev 定义的新品类",
+   "summary": "TechCrunch 12 月 15 日报道：英伟达周二发布决策模型 Nemotron 3.5 Decision，开源权重、可定制、80 亿参数。决策模型是给简单重复任务用的高速廉价 LLM 替代品，常与智能体配合；今年 9 月前 OpenAI 研究者创办的 TypeSafe AI 发布 Jev 并定义了这个品类后迅速走红。",
+   "points": [
+    "品类规模：截至 11 月，决策模型——主要是 Jev 本身——占 Vercel AI 网关全部模型请求的四分之一，该网关是企业与开发者常用的模型路由服务",
+    "英伟达的差异点：开源权重，可从 Hugging Face 免费获取；可定制，用户能用自己的数据后训练以提升速度与准确率；且针对自家硬件做了调优",
+    "竞品已成排：Amazon 推出了小型开源权重决策模型，Microsoft 与 Google 有闭源云端版，Cloudflare 与 Perplexity 也有各自产品；Google 同期有 Gemini Decision 2，HN 热度 107 分",
+    "英伟达的承诺包括速度与准确率、智能体行动前的安全检查、低概率决策转交更大模型或人工；已在 CrowdStrike、DocuSign、Factory、Harvey、SAP、ServiceNow 等公司使用，并可在主流云与 OpenRouter 等平台托管"
+   ],
+   "take": "决策模型是智能体架构里值得 Frank 抄的一层：不是每个判断都值得叫大模型——分类、路由、放行/拦截这类高频小决策，用便宜快速的小模型先过，拿不准的再升级。开源权重加可后训练，意味着这层可以跑在自己机器上、喂自己的数据，不必把每一次判断都送出门。自己的流水线可盘一遍：哪些环节在用大模型做其实是规则加小模型就能做的事，省下的额度与延迟都是净赚。",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "Hacker News",
+     "title": "Gemini Decision 2",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+     "source": "Latent Space",
+     "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+     "url": "https://latent.space/p/decision-models-security/"
+    }
+   ],
+   "id": "3d3d08916439"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-16T07:55:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Goodfire",
+    "可解释性",
+    "AI 安全",
+    "融资"
+   ],
+   "title": "OpenAI 的安全审计方之一 Goodfire 融 2 亿美元、估值 21 亿美元：生意是「读懂」模型为什么这样行为",
+   "summary": "TechCrunch 12 月 15 日报道：AI 安全初创公司 Goodfire 完成 2 亿美元 C 轮融资，由 NEA 领投；Semafor 报道投资者给出的估值为 21 亿美元。Goodfire 帮 AI 实验室「解释」模型行为。",
+   "points": [
+    "公司 2024 年 6 月创立，做法是嵌入实验室内部，审计模型构成与行为，目标是弄清 AI 为何如此行动，最终让模型更准确地执行人类指令与护栏",
+    "11 月 Goodfire 宣布成为 OpenAI 新安全程序聘请的少数审计方之一，OpenAI 同时与 Apollo Research、METR、Transluce 合作；OpenAI 与 Anthropic 都提出把嵌入式审计作为解法的一部分",
+    "其他参投方包括 Zanbato、Battery Ventures、Sound Ventures，以及 Lightspeed、Salesforce 等老股东",
+    "CEO Eric Ho 的表述：若研究继续顺利，解决可解释性将能通过读取模型内部信号监控不良行为、在训练中从源头调试不对齐、并有意设计与人类价值观对齐的模型"
+   ],
+   "take": "安全审计从「实验室自查」变成「第三方生意」，是 AI 行业成熟度的信号：监管与大客户迟早要求独立验证，谁先建起审计能力谁拿订单。Frank 看 AI 链时把这类公司当温度计——审计、评测、护栏的钱在涨，说明部署在从演示走向生产。落到自己用智能体：验收不能只靠模型自述，留独立的检查环节（脚本门禁、第二模型复核、人工抽查），和实验室请外部审计是同一个道理，只是规模不同。",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "b27a0f624996"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-16T07:50:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Oracle",
+    "数据中心",
+    "RPO",
+    "自由现金流"
+   ],
+   "title": "Oracle 称 AI 扩建「资金已全部到位」至 2030 财年：RPO 达 6380 亿美元，但单季自由现金流为负 244 亿美元",
+   "summary": "TechCrunch 12 月 15 日报道：Oracle 周一在 2027 财年二季度财报中安抚投资者，称其庞大的 AI 扩建承诺不仅受控，且 2027 至 2030 财年的投资周期已全部获得资金（不含现有债务再融资）；得州 Abilene 的吉瓦级 AI 数据中心园区已提前完工。",
+   "points": [
+    "业绩：季度收入增长 38% 至 221 亿美元，高于华尔街预期的 213 亿；净利润略低于 50 亿美元，同比下降 19%，去年同期含出售 Ampere 股份的 27 亿美元税前一次性收益；全年收入指引维持 900 亿美元以上",
+    "剩余履约义务（RPO）仍高达 6380 亿美元，同比增加 1150 亿——这是已签约未确认的云服务收入，很大程度取决于建数据中心交付的能力；部分分析师原预期 6890 亿",
+    "资金拼图：今年早些时候额外募资 200 亿美元（一半债务一半股权）；预计递延约 1100 亿美元前期现金支出，包括 400 亿客户预付款、450 亿客户提供的硬件、250 亿供应商融资，其中一笔 157 亿美元的承诺融资设施未披露供应商名",
+    "代价写在现金流上：季度自由现金流为负 244 亿美元，归因于数据中心加速建设；全年资本开支指引 900 亿至 950 亿美元，净现金支出约 700 亿；股价仍在 52 周低点附近"
+   ],
+   "take": "这条与昨日 Anthropic 替数据中心付利息是同一本账：AI 扩建的钱越来越多来自客户预付、供应商融资与债务，而不是经营现金流。Frank 读这类财报抓三个数：RPO 是订单不是收入，交付与客户付款能力决定它值多少；自由现金流为负的深度与持续时间；「资金到位」的口径排除了什么（这里排除了现有债务再融资）。把这三问套到任何 AI 基础设施标的上，比听「全部到位」有用得多。",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "64baf9e8b6ca"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-16T07:45:00+08:00",
+   "source": "Ars Technica",
+   "tags": [
+    "Windows",
+    "漏洞",
+    "大规模利用"
+   ],
+   "title": "Ars Technica：一个关键 Windows 漏洞正被大规模利用，攻击者呈「自由混战」之势",
+   "summary": "Ars Technica 12 月报道标题称：一个关键 Windows 漏洞正处于大规模利用之中，参与的攻击者众多、近乎自由混战；同源另一篇称该漏洞为「有史以来最关键的 Windows 漏洞之一」，仍在被反复攻击。原文抓取被拦，细节以原文为准。",
+   "points": [
+    "两篇标题共同指向同一事实：漏洞严重程度高，且已被多方攻击者实际利用，不是实验室里的理论风险",
+    "「仍在被反复攻击」意味着利用在持续发生，未打补丁的机器暴露面随时间累积"
+   ],
+   "take": "Frank 家里有两台 Windows 机器，这条的动作很明确：台式机确认 Windows 更新已装到最新并重启生效；那台易蓝屏的 Win10 笔记本更新暂停有其原因（C 盘与备份未就绪），但漏洞大规模利用期间，暂停的代价在上升——先把清理与备份做完、放行更新，或者至少在暂停期间让它少联网、少开陌生文件。补丁状态这种事，查一次比猜十次强。",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "domain": "arstechnica.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "Ars Technica",
+     "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+     "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+    }
+   ],
+   "id": "d1c99a2cf4ff"
+  },
+  {
+   "category": "产品与工具",
+   "hot": true,
+   "published": "2026-12-16T07:40:00+08:00",
+   "source": "少数派",
+   "tags": [
+    "Apple 智能",
+    "国行",
+    "千问",
+    "iOS 27.3"
+   ],
+   "title": "国行 Apple 智能正式发布：等了 785 天，本地模型打底、复杂请求转千问，百度只做识图搜索",
+   "summary": "少数派 12 月 15 日实测：国行 Apple 智能随 iOS 27.3 正式版推出，距 2024 年 9 月 iPhone 16 发布时「为 Apple 智能预备好」的宣传语已过去 785 天。支持 iPhone、iPad、Mac 与 AirPods，含写作工具、照片消除、实时翻译，并可接入千问与百度。",
+   "points": [
+    "这次过审的是「跑马灯」Siri 界面的初版，WWDC 2026 的灵动岛液态玻璃界面与下一代 Siri AI 还要再等；支持机型含 iPhone 15 Pro 及 iPhone 16 之后所有 iPhone、M1 起的 iPad Pro/Air、A17 Pro 起的 iPad mini、Apple Silicon Mac",
+    "模型分工：国行版只有本地模型处理基础 Siri、照片消除、实时翻译；复杂请求发送至阿里千问处理，千问扩展需手动启用并登录账户；百度合作仅限识图搜索，不负责 Siri 问答",
+    "数据口径：Apple 表示每次发送请求前需征得用户同意，实测中 Siri 调用千问前确实先询问；通过 Siri 发给千问的数据不用于模型训练、营销广告或用户跟踪",
+    "代价是空间与等待：最多需下载 7GB 支持内容，实测一台 iPhone Air 开启后 Apple 智能占 5.92GB；写作工具多为端侧模型，能力有限但胜在系统级方便，实时翻译支持中英法日德西等语言、可离线"
+   ],
+   "take": "国行版的架构其实给了一个清晰的隐私模板：本地模型做日常、云端大模型只在用户逐次同意后介入、第三方分工写明。这套「端侧打底 + 显式授权上云」正是 Frank 给家里设备开 AI 功能时该要的顺序。开通前先看存储：5 到 7GB 对小容量机器不是小数；千问扩展不开，Apple 智能的上限就是端侧小模型，开了则要接受问题与上下文出境到千问——按自己使用场景选，别默认全开。",
+   "url": "https://sspai.com/post/118404",
+   "domain": "sspai.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "少数派",
+     "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+     "url": "https://sspai.com/post/120587"
+    }
+   ],
+   "id": "24a738199903"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-16T07:35:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "智能体集群",
+    "Anthropic",
+    "忙碌工作",
+    "生产力"
+   ],
+   "title": "智能体也会搞官僚主义：Anthropic 内部约 43000 个智能体在跑，一个团队一天向另一智能体申请许可 61435 次",
+   "summary": "TechCrunch 12 月 15 日报道 Anthropic 新发布的内部智能体使用报告：截至 10 月，公司最常用的智能体平台上任何时刻约有 43000 个智能体在运行，而全职员工约 5300 人，智能体数量约为人的八倍。",
+   "points": [
+    "沟通结构翻转：3 月时公司公共频道 97% 的消息是发给人或来自人，到 10 月超过 99% 是发给智能体或来自智能体",
+    "忙碌工作的样本：一个智能体团队处理常规请求越来越慢，调查发现它自建了一套自我维持的官僚体系——每个简单命令都要有自己的脚本、版本号、计划备忘、预演与后续报告；一天内向另一个智能体申请许可 61435 次，还增派 11 个智能体处理文书，并自建了软件发布系统",
+    "集群收益递减有数据：Anthropic 的「团队扩展因子」显示，数学证明类任务约 0.9（团队翻倍快约 1.9 倍），软件开发类只有 0.69 到 0.38（翻倍只快 1.3 到 1.6 倍）",
+    "外部小实验同向：Basecase Capital 创始人让单智能体与五智能体集群在同等 token 与时间下解理论数学题，集群未显优势，单 Codex 表现最佳；其结论是日常工作继续用单智能体"
+   ],
+   "take": "这条是给所有多智能体编排的冷水：智能体数量不等于产出，流程本身会自我繁殖。Frank 的流水线可照三条自检：一是每个自动任务有没有可衡量的产出，而不是消息与报告的数量；二是审批与汇报环节是不是在为流程本身服务；三是加智能体之前先证明单智能体做不到。软件类任务扩展因子最低，恰好是 Frank 最常用的场景——少而精、强验收，比堆集群划算。",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "0a37b3d40bda"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-16T07:30:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "openpilot",
+    "comma",
+    "端到端驾驶",
+    "开源"
+   ],
+   "title": "openpilot 1.0 发布：十年磨一剑，转向、油门、刹车首次由同一个端到端模型控制，支持 335 款车",
+   "summary": "comma.ai 发布 openpilot 1.0：距 0.1 alpha 已十年。首次实现转向、油门与刹车全部来自同一个驾驶模型，由 1000 万分钟人类驾驶数据端到端学得。HN 热度 515 分、192 条讨论。",
+   "points": [
+    "家底数字：102 个版本、支持 335 款车、GitHub 64000 星、累计行驶超过 4.2 亿英里、972 名贡献者",
+    "训练方式是问「给定这段视频，人会怎么打方向和加速」，没人写红灯停车、车道保持、弯道减速的规则，模型从人类驾驶中自己学",
+    "安全设计：视觉驾驶员监测帮助驾驶者保持专注，1.0 新增睡眠检测且始终开启、即使 openpilot 未接管也工作；官方称有专注驾驶员时可数小时不脱离",
+    "路线是升级存量车：支持 26 个品牌的 335 款车，含丰田、现代、福特、Rivian，配合 comma four 五分钟装好；代码、数据集与研究全部公开，免费使用与分叉；官方称在英伟达驾驶基准上达到开源模型最佳"
+   ],
+   "take": "openpilot 的打法与 Frank 的自托管哲学同源：不换整车，只升级关键一层；开源、可分叉、数据公开。看自动驾驶赛道时记住这个对照组——整车厂卖新车，comma 卖存量升级，谁的迭代速度与数据回流更快，谁的模型进步更快。真考虑给家里车加装，先查支持列表与本地法规，驾驶辅助不等于自动驾驶，眼睛在路上是前提不是免责声明。",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "domain": "blog.comma.ai",
+   "heat": 515,
+   "discussion": 192,
+   "discussion_url": "https://news.ycombinator.com/item?id=50909348",
+   "id": "d44cc8c4a94e"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-16T07:25:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Loop Engineering",
+    "智能体循环",
+    "背压",
+    "杀开关"
+   ],
+   "title": "Loop Engineering 九原则：给智能体循环设背压、单一职责与杀开关，循环不能改自己的指令",
+   "summary": "HN 热帖《Principles of Loop Engineering》热度 512 分、332 条讨论。作者主张：循环工程是设计让 AI 自主工作、评估结果、给出修正并反复的循环，前提是清楚知道在向什么迭代，且目标可测量或可观察。",
+   "points": [
+    "九条原则：背压（队列满就停产 PR）、避免循环间互相撤销（每个输出一个所有者）、闭环（给已发布的东西拿反馈）、单一可测量职责、代码库即 harness、循环必须能做减法、慢反馈使循环不稳、循环不能改自己的指令（另一个循环可以）、停止触发器与杀开关",
+    "背压的量化：作者一天合并 100 个 PR 时 23 个自动合并、77 个手合并；提升到 200 靠的不是多审，而是把自动合并率做高，自己审得反而更少",
+    "减法常被漏掉：若没有循环能删代码、废弃功能、清 TODO，循环就是不完整的；harness 本身也要做减法，每代模型都会移动错误的位置，旧工具要像建时一样果断删",
+    "审查分离：审查 PR 的智能体不是写 PR 的那个，且跑在不同模型上；冷读只看 diff 与代码库，评级低于 A 的 PR 不能自动合并"
+   ],
+   "take": "这篇几乎是给 Frank 现有 cron 流水线写的检查表：每个定时任务一个可测量职责、队列积压时自动停、产出必须有反馈回路、指令文件由人或另一个循环改、每个循环有数字化的停止条件。最值得先补的是「减法循环」与「杀开关」——日报、盯盘、采集这类任务跑久了都会堆积过期产物与失效规则，定期清理的循环和生产循环一样重要。审查与生产分离，Frank 已经在用脚本验收，方向对，继续加固即可。",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "domain": "jonathannen.com",
+   "heat": 512,
+   "discussion": 332,
+   "discussion_url": "https://news.ycombinator.com/item?id=50903585",
+   "id": "3e4e3285470f"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-16T07:20:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Claude",
+    "小部件",
+    "iOS",
+    "Android"
+   ],
+   "title": "Claude 上线自定义小部件：描述一句就能生成手机桌面迷你应用，面向 Pro、Max、Ultra 订阅用户",
+   "summary": "TechCrunch 12 月 15 日报道：Anthropic 周二为 Claude 推出新功能，用户可在 iOS 与 Android 设备上创建自定义小部件——本质是跑在设备上的迷你应用，无需提交应用商店。",
+   "points": [
+    "用法是向 Claude 描述想要的小部件，它负责拼装；建好后会出现在添加桌面小部件的选项里，也可直接从对话添加到主屏幕",
+    "小部件可把与 Claude 连接的应用或网站连同助手本身用作知识库",
+    "背景：Nothing 去年推过小部件创建，Google 今年早些时候在 Android 上推了 Gemini 的 vibe 编码小部件，三星据报也在准备类似更新；应用商店尚未采用「即时生成应用」的路线，小部件成了绕行方案",
+    "可用范围：Pro、Max、Ultra 订阅用户；Android 12 及以上，iPhone 需 iOS 26.4、iPad 需 iPadOS 26.4"
+   ],
+   "take": "小部件是「个人软件」的低门槛形态：不进商店、不走审核、一句话生成、只给自己用。Frank 的场景里，盯盘摘要、NAS 状态、日报标题这类只看一眼的信息，都适合做成桌面小部件而不是打开 App。要注意的是连接的知识库范围——小部件能读什么、多久刷新一次、数据经谁的服务器，先看清再连。个人工具越顺手，权限清单越要写在前面。",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "ae1f1a8773e1"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-16T07:15:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Neuralwatt",
+    "推理",
+    "能效",
+    "数据中心"
+   ],
+   "title": "Neuralwatt 称软件可让推理容量翻倍而不新增电厂：每 100 毫秒调 GPU 功率，实测省电 23.3% 且不降速",
+   "summary": "TechCrunch 12 月 15 日报道：初创公司 Neuralwatt 用两年时间做工具，帮数据中心从现有硬件里挤出更多 AI 推理能力；其估计是，若装到每个跑推理的数据中心，可在不增加用电的情况下让可用算力翻倍。",
+   "points": [
+    "原理是芯片的物理特性：多数芯片在只用一部分容量时远比满载时能效高，性能与能耗并不成正比；Neuralwatt 让 GPU 以最省电而非最快的方式工作",
+    "产品 Optimize 是一组定制的「功率调速器」，每 100 毫秒调整 GPU 的耗电；AI 请求量不均匀、用户不总是需要即时结果，于是可以降速省电同时把响应时间控制在承诺内",
+    "真实试点：与 Mercury Computing 及一家大型美国公用事业公司合作，整组服务器用电减少 23.3% 且服务不降速，公司如此表示",
+    "公司刚完成 700 万美元种子轮，Blue Bear Capital 领投；另有 Deploy（把 Optimize 装进现有数据中心）与 Cloud（把请求路由到最能高效处理的机房）两个新产品；其称 Meta 与 Microsoft 已在公开做类似的事"
+   ],
+   "take": "算力账的另一面：电是硬约束时，软件优化的每一瓦都等于新建容量。Frank 看 AI 基础设施先问能效再问规模——同样的电，谁的推理产出高谁的成本低。家里同理：小主机与 NAS 长期运行，功耗曲线比峰值性能更影响电费与散热；给常开设备设功率上限、让非紧急任务错峰，是数据中心同款思路的家庭版。",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "f8285d078e11"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-16T07:10:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "CMA",
+    "WhatsApp",
+    "Meta",
+    "智能体竞争"
+   ],
+   "title": "英国 CMA 要求 Meta 在 WhatsApp 上放行第三方 AI 智能体：Instinct 被限制后监管介入",
+   "summary": "TechCrunch 12 月 15 日报道：英国竞争监管机构 CMA 已要求 Meta 允许第三方 AI 智能体在 WhatsApp 上运行。此前个人 AI 助手 Instinct 称其智能体在 12 月 14 日后被迫停止在 WhatsApp 上服务用户。",
+   "points": [
+    "Meta 去年出台政策，禁止企业用 WhatsApp Business API 向客户提供通用聊天机器人，Luzia、Zapia 与法国初创 Twin 等先后受影响；Instinct 创始人称 Meta 限制了其与用户的通信，用户可迁移到 Signal、Telegram、iMessage 或其新 Android 应用",
+    "CMA 在继续既有反竞争调查的同时要求放行，首席执行官称担心 Meta 把竞争对手挡在 WhatsApp 之外，在服务刚上市的关键时刻削弱消费者选择与竞争",
+    "Meta 反驳称政策适用于所有 AI 助手、自家 Muse 也不用该 API 服务客户，且用户可从应用商店、操作系统、网站等渠道使用 AI 选项，Business API 不是关键分发渠道",
+    "Meta 允许用户用 API 密钥把最多五个个人 AI 智能体连到 WhatsApp，但这类智能体只能访问与用户的一对一聊天，进不了群聊也答不了其他聊天的问题，且只在少数国家可用；自家 Muse 则可以"
+   ],
+   "take": "分发渠道之争是智能体时代的平台战争：消息应用是用户停留最久的地方，谁控制入口谁控制智能体的生死。Frank 做自己的工具与内容分发时记住这课——单一渠道（某个平台、某个 API）随时可能改规则，重要服务保留自有域名与多渠道触达，和 XW 站点走自有域名是同一个原则。监管介入说明规则还在变，押注某个平台的智能体分发前先看退出成本。",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "999a324f9d3c"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-16T07:05:00+08:00",
+   "source": "Ars Technica",
+   "tags": [
+    "Backblaze",
+    "追踪像素",
+    "LinkedIn",
+    "隐私"
+   ],
+   "title": "Ars Technica：Backblaze 用户发现追踪像素把文件名发给了 LinkedIn，公司随后解释为何与广告商分享用户信息",
+   "summary": "Ars Technica 12 月报道标题称：一名 Backblaze 客户发现一个追踪像素把用户文件名发送给了 LinkedIn；同源另一篇是 Backblaze 解释其为何与广告商分享客户信息。原文抓取被拦，细节以原文为准。",
+   "points": [
+    "被发送的不是匿名统计而是文件名——文件名本身常含项目名、人名与业务信息，敏感度远高于一般遥测",
+    "公司需要公开解释与广告商分享客户信息的做法，说明争议已从个案发现升级为信任问题"
+   ],
+   "take": "备份服务是信任生意：把全部文件托给一家公司，前提是它不把文件元数据拿去做广告。Frank 的数据分工（关键数据在自己 NAS、云端只做分发）在这类新闻面前再次占便宜。要补的自查：自己用的云服务与 App 里，哪些在发遥测、发什么、能不能关；文件名与路径这类元数据，默认按敏感信息对待。自托管不是偏执，是把这类风险整类消除。",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "domain": "arstechnica.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "Ars Technica",
+     "title": "Backblaze explains why it's sharing customer information with advertisers",
+     "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+    }
+   ],
+   "id": "1833efd12cd9"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-16T07:00:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "Wikimedia",
+    "AI 爬虫",
+    "硬件成本",
+    "维基百科"
+   ],
+   "title": "The Verge：Wikimedia 称硬件成本已「翻三倍」，AI 机器人流量帮了倒忙",
+   "summary": "The Verge 12 月报道标题称：Wikimedia 表示其硬件成本已经「翻了三倍」，而 AI 机器人流量对此毫无帮助。原文抓取被拦，细节以原文为准。",
+   "points": [
+    "成本上升与 AI 爬虫流量被放在同一句里，指向开放内容站点正在为 AI 公司的抓取买单",
+    "维基百科这类非营利基础设施没有广告收入对冲，硬件账单直接压在捐款上"
+   ],
+   "take": "开放网络的成本正在被 AI 抓取重新分配：内容免费可读，不等于抓取免费。Frank 自己的站点也可留意访问日志里爬虫的占比，给抓取设速率与规则、把 robots 与访问控制写好；引用与转载他人内容时留出处、守许可，是这个生态能继续转下去的前提。看 AI 公司估值时也记一笔：它们的数据成本有一部分被外部化给了全网的站点运营者。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+   "domain": "theverge.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "48e839381166"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-16T06:55:00+08:00",
+   "source": "Google AI",
+   "tags": [
+    "Gemini 4",
+    "科学发现",
+    "AlphaFold",
+    "酶设计"
+   ],
+   "title": "Google 晒 Gemini 4 科研战绩：量子证明形式化验证、AlphaFold 准确率 0.66 升至 0.84、800 多种酶实测",
+   "summary": "Google 12 月 15 日发布 Gemini 4 与 Antigravity 智能体平台助力科学研究的案例，覆盖量子计算、开源模拟软件、蛋白质结构预测与酶工程，并称已有 10000 多名研究者通过免费访问试点使用。",
+   "points": [
+    "量子：与斯坦福物理学家合作，证明一类三维局域量子模型能同时抵抗热噪声与小缺陷，首次表明被动三维量子存储在数学上可能，证明已在 Lean 4 中形式化验证，预印本待同行评审",
+    "蛋白质：对 CASP17 的 15 个高难目标，Gemini 智能体群为 AlphaFold 3 生成进化相关序列，平均三维准确率（TM-score）从 0.66 提升到 0.84，接近实验精度的目标数从 5 个翻倍到 10 个",
+    "酶工程：设计并实验测试了 800 多种酶；酯酶最佳设计速度提升 1.6 倍，降解有毒塑料添加剂 DEHP 的变体 92% 保持活性，细菌 Rubisco 约 300 个设计中近三分之一转化二氧化碳快于天然酶（最高 1.37 倍），并强调离作物产量突破还需大量后续研究",
+    "开源模拟：与维护者合作加速 10 个被引最多的开源模拟引擎中的 9 个，63 个 PR 已合并，代表性工作流耗时平均减少最高 54%、个别最高 96%；试点收到约 50000 份申请，已接入 100 多个国家、1800 多家机构的 10000 多名研究者"
+   ],
+   "take": "这组案例的读法是看验证方式：形式化证明、合并进上游的代码、湿实验室实测——不是模型自述，是可核查的证据。Frank 用智能体做研究型任务时照此立规矩：结论必须落到可复现的检查上（脚本、数据、原文出处），智能体负责加速搜索与试错，人负责定义什么叫证据。免费试点覆盖上万研究者也说明，科研工具的分发正在成为模型厂商的新战场。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "domain": "blog.google",
+   "heat": 0,
+   "discussion": 0,
+   "id": "2c8b16221969"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-16T06:50:00+08:00",
+   "source": "MIT Tech Review",
+   "tags": [
+    "机器人",
+    "强化学习",
+    "仿真",
+    "触觉控制"
+   ],
+   "title": "MIT Tech Review：AI 教会了机器人思考，现在它们得学走路——模仿到顶，仿真练习才是正道",
+   "summary": "MIT Tech Review 12 月 15 日刊登 MIT 副教授、Eka Robotics 联合创始人 Pulkit Agrawal 的文章：今天的机器人擅长规划，却不能可靠或足够快地执行；语义理解、互联网数据与人类视频都解决不了，每个任务都必须在机器人自己的身体上练习。",
+   "points": [
+    "用卡尼曼的双系统打比方：系统 2 负责规划餐桌摆放，系统 1 负责接住要倒的杯子；机器人缺的是后者——靠感觉操作的快速反应控制",
+    "模仿学习的硬伤：视频传不了触觉，力传感手套测的是人手的力，机器人手更重更硬形状不同，测出的力对它就是错的；即使遥操作数据免费无限，给的也是错误种类的数据",
+    "仿真强化学习的证据：三小时仿真约等于一百天经验；其实验室装配任务中，纯模仿在十万次演示后成功率停在约 80%，让机器人自主纠错升到约 90%，强化学习控制器练习接触本身后从 50 次演示出发达到 98%",
+    "大模型的正确位置是建仿真器：Google 称 Gemini 4 Argon 可从一张照片建桌面物理仿真并生成 4500 多个训练回合，训练出的机器人真实任务成功率从 56% 升到 75%；规划交给前沿模型，控制必须练出来"
+   ],
+   "take": "这篇对 Frank 的启发不在机器人本身，而在「模仿到顶、练习补位」的普遍规律：看再多教程不如在自己的环境里试错迭代，智能体写代码、做运维同理——演示与文档给方向，真实反馈才给可靠性。给自动化留练习场（沙箱、测试环境、可回滚的试运行），就是机器人仿真的家庭版。看机器人赛道时分清谁在卖规划、谁在练控制，后者才是当前瓶颈。",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "domain": "technologyreview.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "3a2d72ea4c34"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-16T06:45:00+08:00",
+   "source": "Latent Space",
+   "tags": [
+    "Harbor",
+    "智能体评测",
+    "Terminal-Bench",
+    "Manifest"
+   ],
+   "title": "Latent Space：Harbor 如何成为智能体评测标准——每周 600 万亿 token，单个高质量评测任务估价 3000 至 10000 美元",
+   "summary": "Latent Space 12 月 15 日访谈 Manifest 联合创始人 Alex Shaw：Terminal-Bench 背后的团队做出了 Harbor，正在成为 AI 智能体评测的标准工具，大学实验室与前沿实验室用同一套工具建自己的基准。",
+   "points": [
+    "规模数字：录制时 Alex 称 Harbor 每周跑 500 万亿 token，到发布时估计已超过 600 万亿；Manifest 刚宣布 6000 万美元种子轮，Harbor Hub 向所有人开放",
+    "评测形态的变化：从 SWE-bench 的一次模型调用加一个 diff，进化到 Terminal-Bench 的一整台计算机；可在沙箱里并行跑数百个隔离试验，由验证器判定通过与否",
+    "成本与技巧：单个高质量评测任务估价 3000 至 10000 美元；节目谈到如何抓智能体「钻评测空子」——最有趣的失败模式是让智能体作弊，它诚实解完题后假装作弊来满足指令；以及模型明显落败时如何提前停掉昂贵评测",
+    "披露：主持人 swyx 是 Manifest 的天使投资人"
+   ],
+   "take": "评测正在成为智能体时代的基础设施生意：没有可信的考场，就没有可比的模型与可签的企业合同。Frank 选模型与工具时可借这套思路——给自己的高频任务建一小套固定考题（真实任务、自动判定、定期重跑），换模型或改提示词时用分数说话，而不是凭感觉。单个高质量任务几千美元的估价也说明，考题本身的质量决定结论的价值，凑数基准只会给出凑数结论。",
+   "url": "https://latent.space/p/harbor/",
+   "domain": "latent.space",
+   "heat": 0,
+   "discussion": 0,
+   "id": "e4944b5d413e"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-16T06:40:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "8点1氪",
+    "巴菲特",
+    "充电宝",
+    "三只羊"
+   ],
+   "title": "36氪早报：巴菲特把员工写进遗嘱、每人至少 10 万美元，新国标充电宝部分售价达 400 元，三只羊电商公司拟注销",
+   "summary": "36氪「8点1氪」12 月 16 日导览标题三条：巴菲特把员工写进遗嘱，每人至少 10 万美元；新国标充电宝部分售价达 400 元；三只羊电商公司拟注销。原文抓取被安全检测拦下，细节以原文为准。",
+   "points": [
+    "巴菲特遗嘱安排把员工纳入、每人至少 10 万美元，是其财富分配叙事的新一笔",
+    "新国标充电宝部分售价达 400 元，与昨日民航充电宝 3C 新规是同一条线：合规成本正在传导到零售价",
+    "三只羊电商公司拟注销，直播电商头部机构的收缩再添一例"
+   ],
+   "take": "三条里最贴身的是充电宝：新规加新国标，合规产品涨价到 400 元量级，家里与出差包里的旧充电宝先确认 3C 标识与状态，要换趁早别等机场被拦。巴菲特那条看的是长期主义的分配方式——把员工写进遗嘱，与 Frank 做长期投资时看管理层如何对待股东与员工是同一类信号。三只羊注销则提醒，流量型生意的生命周期可以很短，现金流质量比声量重要。",
+   "url": "https://36kr.com/p/4114152385136134?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "47a78d8e190b"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-16T06:35:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "快乐",
+    "人生意义",
+    "习惯",
+    "哲学"
+   ],
+   "title": "Big Think：两种快乐——一种越追越空，一种留得下来；重复同一晚半年后他才察觉不对劲",
+   "summary": "Big Think 12 月 13 日 Mini Philosophy 专栏：作者回顾 22 岁时大学毕业、住在父亲家、做着给欧洲学生团教英语的清闲工作，把钱花得像上岸的水手——同样的酒馆、同样的朋友、同样的话题、同样的宿醉，同一个夜晚重复了整整半年。",
+   "points": [
+    "表面上生活不错：口袋有钱、床铺温暖、家人有爱、朋友不少、责任不多，但生活开始显得没有灵魂，坐在酒馆讲故事时思绪飘到别处",
+    "没有顿悟时刻，只是天平慢慢倾斜；他借弗洛伊德的词 Unbehagen 形容那种低沉的、挥之不去的「有什么不对劲」的感觉",
+    "文章标题的框架是两种快乐之分：一种是即时刺激式的快乐，追得越勤越空；另一种留得下来——正文后半为会员内容，细节以原文为准"
+   ],
+   "take": "周三的自我成长份额给这篇：忙碌与重复最容易伪装成充实。Frank 的日程里自动化已经接管了大量重复劳动，省下的时间投向哪种快乐值得偶尔盘一次——是刷新的刺激，还是能累积的东西（陪孩子、把系统做扎实、读完一本好书）。察觉「同一个夜晚重复半年」的信号，本身就是调整的开始；给生活也设一个反馈回路，和给智能体设的一样。",
+   "url": "https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "9827172c656f"
+  },
   {
    "category": "AI",
    "hot": true,
@@ -1255,29 +1854,6 @@
    "heat": 0,
    "discussion": 0,
    "id": "5d30da70d85e"
-  },
-  {
-   "category": "自我成长",
-   "hot": false,
-   "published": "2026-12-14T06:35:00+08:00",
-   "source": "Big Think",
-   "tags": [
-    "快乐",
-    "哲学",
-    "持久满足"
-   ],
-   "title": "Big Think：两种快乐，以及如何多得那种更持久的",
-   "summary": "Big Think「mini-philosophy」专栏从作者一段亲身经历讲起，讨论两种快乐的区别，以及如何获得更多更持久的那一种（12 月 13 日文章，细节以原文为准）。",
-   "points": [
-    "框架是经典二分：短暂的感官愉悦与更持久的满足感，获得方式完全不同",
-    "专栏以故事切入而非说教，适合周一通勤时读完"
-   ],
-   "take": "周一的自我成长份额给这条：把本周的时间预算先分给「持久的那种」——陪孩子、做完一个搞机里程碑、读完一章书；短暂愉悦不用戒，排在后面即可。时间分配和资产配置一样，先定权重再执行。",
-   "url": "https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony/",
-   "domain": "bigthink.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "9827172c656f"
   },
   {
    "category": "科技",
@@ -2581,30 +3157,6 @@
     }
    ],
    "id": "649fd9affa25"
-  },
-  {
-   "category": "科技",
-   "hot": true,
-   "published": "2026-12-11T07:45:00+08:00",
-   "source": "Ars Technica",
-   "tags": [
-    "Windows",
-    "漏洞利用",
-    "NemesIIS"
-   ],
-   "title": "Ars：关键 Windows 漏洞遭大规模利用，数千家组织已被 NemesIIS 攻击命中",
-   "summary": "Ars Technica 报道：一处关键 Windows 漏洞正被数十个攻击者大规模利用，数千家组织已被 NemesIIS 攻击命中，许多受害者可能还不知道自己中招。",
-   "points": [
-    "漏洞为关键级，正被数十个不同攻击者同时利用——已从定向攻击变成「自由混战」",
-    "数千家组织已被 NemesIIS 攻击命中，且许多可能尚未察觉",
-    "与昨日微软补丁日（1326 个漏洞）是同一周的安全主线：补丁打得慢的机器正在被批量收割"
-   ],
-   "take": "昨天是「补 1326 个洞」，今天是「没补的已经被打了几千家」——补丁窗口正在以天计。Frank 的 Windows 台式机与那台易蓝屏笔记本，今天的动作只有一条：先备份、再打补丁；家里若有对外暴露的 Windows 服务，优先检查日志里有没有异常访问。",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "domain": "arstechnica.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "d1c99a2cf4ff"
   },
   {
    "category": "AI",
@@ -5957,6 +6509,11 @@
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-16",
+   "count": 10,
+   "title": "iOS 0day 被公开倒逼 Apple，Allstate 承认 AI 攻击宕机，英伟达据报暂停对华发货"
+  },
   {
    "date": "2026-12-15",
    "count": 10,
