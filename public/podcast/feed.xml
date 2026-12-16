@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十一期：iOS 0day 被公开倒逼 Apple，Allstate 承认 AI 攻击宕机，英伟达据报暂停对华发货</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：研究者公开 iOS 沙箱逃逸零日漏洞，称报告五个月无进展，补丁未到先收紧应用来源与双重验证；新型蠕虫专打编码智能体，篡改 Agents.md 等配置文件自我复制。英伟达据报暂停部分 AI 芯片对华发货，超 350 亿美元需求悬空；国行 Apple 智能等了 785 天正式落地，端侧打底、逐次同意才上云。最后聊 Anthropic 约 43000 个智能体搞出官僚主义——产出要可衡量，权限要能收回。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-ios-0day-appleallstate-ai-f9768445-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/ios-0day-appleallstate-ai-f9768445-2026-12-16.mp3" length="4152548" type="audio/mpeg"/>
+      <itunes:duration>04:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第十期：DeepSeek 更新主攻操作电脑，Skydive 与 Gemini agent 同日亮剑，Anthropic 替数据中心付利息</title>
       <description>大熊和小窝聊透今天的日报：DeepSeek V4.1 Flash 更新至 1214 版，英伟达 GPU 与昇腾 950DT 联合训练，接口价格不变、主攻自动操作电脑；OpenAI 的 Skydive 语音实时操作 Mac，Google 的 Gemini agent 一个线程串起邮件、日历与云盘还能打电话订位。Anthropic 罕见替数据中心出租方分担 52.5 亿美元融资利息，Antigravity CLI 日志写放大三点五小时写了 287 GB，医生时薪 500 美元训练 AI 分身供药企采访——分身学到了人，还是模型本来就懂？</description>
       <link>https://xwlab.win/podcast/</link>
