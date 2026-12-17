@@ -245,20 +245,6 @@
       "hue": 244
     },
     {
-      "title": "TRAE 中国版匿名模型 Kuka-T 限免两周",
-      "desc": "TRAE 中国版独家上线匿名测试模型 Kuka-T，12 月 3 日 12:00 至 12 月 17 日 12:00 期间，个人版用户在每日限额内使用不扣积分、也不占套餐额度，新老用户、付费与否均可参与，企业版除外。高峰期免费排队很长，有用户排队四小时以上仍超时，需预留等待时间。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "TRAE",
-        "Kuka-T",
-        "免费模型"
-      ],
-      "value": 0,
-      "hue": 168
-    },
-    {
       "title": "Fish Audio Transcribe 2 Pro 语音转文字免费 API",
       "desc": "Fish Audio 新一代语音转文字模型 Transcribe 2 Pro 已在 Vercel AI Gateway 与 OpenRouter 上架免费接口，支持 39 种语言与多说话人区分，适合整理录音、会议与通话文字稿。Vercel 渠道免费至 12 月 31 日。",
       "cats": [
