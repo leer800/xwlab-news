@@ -1,14 +1,77 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "stats": {
-    "total": 31,
-    "active": 15,
-    "limited": 16,
-    "api": 10,
+    "total": 34,
+    "active": 16,
+    "limited": 19,
+    "api": 12,
     "student": 5,
-    "totalSave": 5034
+    "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "超算互联网 SCNet 新客：注册送 1,000 万 Tokens，0.1 元首单量包六选一（至 12 月 31 日）",
+      "desc": "超算互联网官方 MaaS 特惠页确认，活动至 12 月 31 日 23:59：活动期间新注册用户可免费领 1,000 万 Tokens 量包（页面标注模型 GLM-5.3-Flash、1024K 上下文），每账号限领一次、总量有限先到先得，到账后 30 天有效；赠送额度用完后调用会自动扣现金余额，不想扣费需提前停用。另有新客首单 0.10 元量包，六款合计每账号限购一次、每日 10:00 开放、生效后 30 天有效，包括 DeepSeek-V4.1-Flash-1017 与 -261214 各 1 亿 Tokens、GLM-5.3-Flash 5,000 万、DeepSeek-V4.1-Flash 2,000 万、GLM-5.4 与 MiniMax-M4 各 1,000 万。已核验 2026-12-17；官方入口：scnet.cn/home/subject/maas/index.html。",
+      "cats": [
+        "api",
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "SCNet",
+        "超算互联网",
+        "免费额度",
+        "国产"
+      ],
+      "value": 25,
+      "hue": 212
+    },
+    {
+      "title": "Qoder 国际版 Ultimate 档限时免费额度：Pro/Pro+/Ultra 每日免扣 Credits（至 12 月 21 日）",
+      "desc": "Qoder 官方活动页确认，12 月 16 日至 21 日 23:59（UTC+8），国际版个人付费订阅 Pro、Pro+、Ultra（不含 Lite）自动获得 Ultimate 档每日免费额度，额度内按 0 倍计费、不扣 Credits，余额为零也能用；额度每日零点重置、不结转，具体数额以产品内通知为准。超出免费额度后可按 0.8 倍继续（常规 2 倍，相当于六折，该折扣面向所有个人用户）。注意需已有付费订阅，Free、Lite、Teams 与 Enterprise 不享免费额度。已核验 2026-12-17；官方入口：docs.qoder.com/events/ultimatefreedec。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Qoder",
+        "Ultimate",
+        "编程",
+        "限时"
+      ],
+      "value": 0,
+      "hue": 286
+    },
+    {
+      "title": "Vercel AI Gateway：QuiverAI Arrow 2.5 免费至 12 月 18 日",
+      "desc": "Vercel 官方更新日志与模型页确认，QuiverAI 的 SVG 模型 Arrow 2.5（模型 ID quiverai/arrow-2.5）经 AI Gateway 调用免费至 12 月 18 日，可由文本、图片或已有 SVG 生成、编辑、矢量化和动画化 SVG，131K 上下文、单次最长输出 65,536 tokens。注意同批上线的 Arrow 2.5 Telos 不免费，模型页标价输入 $6、输出 $30（每百万 tokens）。已核验 2026-12-17；官方入口：vercel.com/ai-gateway/models/quiverai/arrow-2.5。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "Vercel",
+        "QuiverAI",
+        "SVG",
+        "免费 API"
+      ],
+      "value": 0,
+      "hue": 150
+    },
+    {
+      "title": "GitHub Copilot Fusion：付费计划模型成本七折（至 12 月 31 日）",
+      "desc": "GitHub 官方文档确认，2026 年 12 月 31 日前，付费 Copilot 计划用户在模型选择器选用 Copilot Fusion（智能路由与编排的公开预览功能）时，模型成本享 30% 折扣；折扣作用于 Fusion 的模型用量成本。已核验 2026-12-17；官方入口：docs.github.com/en/copilot/concepts/models/copilot-fusion。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "GitHub Copilot",
+        "Copilot Fusion",
+        "编程",
+        "折扣"
+      ],
+      "value": 0,
+      "hue": 222
+    },
     {
       "title": "Sakana Code 首发额度：前 5,000 个账号各得 $10（至 2027 年 1 月 31 日）",
       "desc": "Sakana AI 12 月 15 日发布开源编程智能体 Sakana Code（桌面版仅 macOS，CLI 支持 macOS/Linux，暂不支持 Windows），官方页确认首发额度：2027 年 1 月 31 日 23:59（日本时间）前从 Sakana Code 登录 Sakana API Platform 且符合官方条件的账号，每账号一次性得 $10 额度，新老账号均可，先到先得、满 5,000 个即提前结束；额度到账后 1 个月过期，资格由 Sakana AI 判定且不公布标准。应用与 CLI 本身免费，模型用量按量计费。已核验 2026-12-16；官方入口：sakana.ai/code。",
@@ -73,20 +136,6 @@
       ],
       "value": 0,
       "hue": 162
-    },
-    {
-      "title": "fal Seedance 周：付费套餐按月费每 $1 送 1 段 Seedance 2.5 视频（至 12 月 16 日）",
-      "desc": "fal 官方 Agent 套餐页确认 Seedance 周活动：付费套餐按月费每 1 美元一次性送 1 段 Seedance 2.5 免费视频，新订、现有订阅与升级用户均可参加，在常规积分之外另给。免费段为 720p、单段最长 15 秒（参考生视频最长 10 秒），只能在 fal.ai 或经 MCP 生成、不能走 API，须在 12 月 16 日 11:00（太平洋时间）前用完。注意需已有付费套餐，不是免费订阅。已核验 2026-12-14；官方入口：fal.ai 的 Agent 套餐页。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "fal",
-        "Seedance 2.5",
-        "视频生成"
-      ],
-      "value": 0,
-      "hue": 285
     },
     {
       "title": "Hyperset 12 月 Build Pass：免费至 2027 年 1 月 3 日，另送 100 积分",
