@@ -143,7 +143,7 @@ a.card:hover{border-color:#ea580c}
 <a class="card" href="/news/"><b>XW News 资讯站</b><span>AI、科技，每天替你筛一遍 — 每日日报 + 实时快讯</span></a>
 <a class="card" href="/ai-deals/"><b>AI 优惠情报站</b><span>免费额度、限时活动与学生优惠，每天核对官网更新</span></a>
 <a class="card" href="/podcast/"><b>熊窝说 · 播客</b><span>每天约四分钟，大熊和小窝聊透当天的 AI、科技日报</span></a>
-<a class="card" href="/skills/"><b>熊窝技能库</b><span>AI 助手日常调用的 38 个技能：内容、研究、工程与实战核验</span></a>
+<a class="card" href="/skills/"><b>熊窝技能库</b><span>AI 助手日常调用的 42 个技能：内容、研究、工程与实战核验</span></a>
 <a class="card" href="https://pool.xwlab.win/"><b>股票池</b><span>ai-stock-pool 自托管</span></a>
 <a class="card" href="/invest/"><b>股市挖掘机 · XW Invest</b><span>今日精选主题、新闻深挖与公开研究报告</span></a>
 </div>
