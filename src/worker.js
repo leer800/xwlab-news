@@ -22,6 +22,15 @@ export default {
       return env.ASSETS.fetch(request);
     }
 
+    if (url.pathname === "/invest") {
+      url.pathname = "/invest/";
+      return Response.redirect(url.toString(), 301);
+    }
+
+    if (url.pathname.startsWith("/invest/")) {
+      return env.ASSETS.fetch(request);
+    }
+
     if (url.pathname === "/skills") {
       url.pathname = "/skills/";
       return Response.redirect(url.toString(), 301);
@@ -136,7 +145,7 @@ a.card:hover{border-color:#ea580c}
 <a class="card" href="/podcast/"><b>熊窝说 · 播客</b><span>每天约四分钟，大熊和小窝聊透当天的 AI、科技日报</span></a>
 <a class="card" href="/skills/"><b>熊窝技能库</b><span>AI 助手日常调用的 38 个技能：内容、研究、工程与实战核验</span></a>
 <a class="card" href="https://pool.xwlab.win/"><b>股票池</b><span>ai-stock-pool 自托管</span></a>
-<a class="card" href="https://digger.xwlab.win/"><b>Super Digger</b><span>AI 投资分析</span></a>
+<a class="card" href="/invest/"><b>股市挖掘机 · XW Invest</b><span>今日精选主题、新闻深挖与公开研究报告</span></a>
 </div>
 <script>
 (async()=>{const el=document.getElementById('latest');const parts=[];
