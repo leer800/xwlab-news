@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-16T08:24:58.147607+08:00",
- "date": "2026-12-16",
+ "generated_at": "2026-12-17T08:40:34.308756+08:00",
+ "date": "2026-12-17",
  "daily": {
-  "title": "iOS 0day 被公开倒逼 Apple，Allstate 承认 AI 攻击宕机，英伟达据报暂停对华发货",
-  "date_text": "2026 年 12 月 16 日 · 星期三",
-  "intro": "今天的主线是「攻击面跟着智能体一起扩张」：研究者公开 iOS 沙箱逃逸 0day hotd0g，称 7 月已报 Apple、五个月无进展，覆盖 iOS 15.0 至 27.3 RC；Allstate 终于承认大规模宕机源于 AI 驱动的网络攻击；新型蠕虫 AI-Hulud 专打编码智能体，篡改 Agents.md 等配置文件自我复制；Ars Technica 称一个关键 Windows 漏洞正被大规模利用。钱与算力的一面：英伟达据报暂停部分 AI 芯片对华发货，字节、阿里、腾讯为 RTX Pro 5500 备的超 350 亿美元需求悬空；Oracle 称 AI 扩建资金已全部到位至 2030 财年，但单季自由现金流为负 244 亿美元。产品面有两条对冲：英伟达发布开源权重决策模型 Nemotron 3.5 Decision，国行 Apple 智能等了 785 天正式落地、端侧打底逐次同意才上云；Anthropic 的内部报告则提醒，43000 个智能体也会搞出官僚主义。",
+  "title": "Anna's Archive 宣告终结，Google 放出挖 0day 的 Titanium，四州检察长起诉前沿 AI",
+  "date_text": "2026 年 12 月 17 日 · 星期四",
+  "intro": "今天的主线是「安全与治理同时加压」。HN 最高热帖是 Anna's Archive 的「The end of Anna's Archive」，2121 分登顶，但原站本次抓取不可达，结束原因未核实前不下结论。Google 发布前沿网络安全模型 Gemini Titanium，48 小时内测帮研究者挖出 100 多个 0day，只对受审合作伙伴开放；与此同时，前 OpenAI 与 Anthropic 研究者的宣誓声明指两家为竞争放宽安全标准，四州检察长用「超危险活动」等现成法理起诉前沿 AI 公司，要求暂停高风险模型开发。产品面：Muse 登陆美国 Meta AI 眼镜，智能体正式上脸；Ubiquiti 发布带硬件 KVM 的 UniFi Remote。安全事件有两条贴身的：Redis 开发系统被攻破、26 个客户数据库备份被取走；iOS 相机权限绕过已修复，先确认版本。Google 则在 10 亿美元 FTC 和解后同意让学校关掉搜索里的 AI。Cloudflare 的数据给全天收尾：机器人请求约占六成，首次超过人类。",
   "items": [
    {
-    "id": "8062e9f62bc3",
-    "title": "研究者公开 iOS 0day 沙箱逃逸 hotd0g：称 7 月已报 Apple、五个月无进展，覆盖 iOS 15.0 至 27.3 RC",
-    "comment": "报告五个月无进展，研究者公开 0day；补丁未到，先收紧 App 来源。"
+    "id": "d62ece714daa",
+    "title": "Anna's Archive 以「The end of Anna's Archive」为题登顶 HN：2121 分、486 条讨论，原文站本次抓取不可达",
+    "comment": "标题宣告终结、热度今日最高，但原文不可达，原因未核实前不传播。"
    },
    {
-    "id": "8c5b946b8242",
-    "title": "Allstate 终于承认大规模宕机源于 AI 驱动的网络攻击：11 月 18 日起出现可疑活动，代理商每人获赔 500 至 15000 美元",
-    "comment": "宕机被承认为 AI 驱动攻击，财务「不重大」与用户感受是两回事。"
+    "id": "cc6d3e1dfc0d",
+    "title": "Google 发布前沿网络安全模型 Gemini Titanium：48 小时内测帮研究者挖出 100 多个 0day，只对受审合作伙伴开放",
+    "comment": "48 小时挖出 100 多个 0day，只给受审伙伴；补丁潮要加速了。"
    },
    {
-    "id": "d24043ffd4e3",
-    "title": "路透：英伟达暂停部分 AI 芯片对华发货，尽管现行出口管制本可合法销售；字节、阿里、腾讯为 RTX Pro 5500 备了超 350 亿美元",
-    "comment": "据报暂停对华发货，管制升级到芯片去向；350 亿美元需求转向何处待看。"
+    "id": "ced3bc7080bf",
+    "title": "前研究者宣誓声明指 OpenAI 与 Anthropic 为竞争放宽安全标准：上线团队给自己的安全案例签字",
+    "comment": "上线团队给自己的安全案例签字，承诺在生效前被改写。"
    },
    {
-    "id": "6f43898ed877",
-    "title": "新型蠕虫 AI-Hulud 专打编码智能体：篡改 Agents.md 等配置文件自我复制，已波及 385 个仓库、50 个账号",
-    "comment": "配置文件成投毒面，Agents.md 纳入版本控制、凭证最小权限。"
+    "id": "8af16e2ba82b",
+    "title": "四州检察长起诉前沿 AI 公司：不用新法，用「超危险活动」等百年法理要求暂停高风险模型开发",
+    "comment": "不用新法，用超危险活动法理要求暂停高风险模型开发。"
    },
    {
-    "id": "3d3d08916439",
-    "title": "英伟达发布首个开源权重决策模型 Nemotron 3.5 Decision：80 亿参数、可后训练，正面挑战 Jev 定义的新品类",
-    "comment": "决策模型成新品类，开源权重可后训练，小判断不必叫大模型。"
+    "id": "f0c8861f0b63",
+    "title": "Muse 登陆美国 Meta AI 眼镜（beta）：用你给它起的名字唤醒，能看能听、后台办事，敏感信息仍要解锁手机",
+    "comment": "智能体上脸：能看能听后台办事，敏感信息仍要解锁手机。"
    },
    {
-    "id": "b27a0f624996",
-    "title": "OpenAI 的安全审计方之一 Goodfire 融 2 亿美元、估值 21 亿美元：生意是「读懂」模型为什么这样行为",
-    "comment": "安全审计成第三方生意，独立验证是部署走向生产的信号。"
+    "id": "ef5451aa1ec4",
+    "title": "Redis 确认开发系统被攻破：攻击者用被盗 GitHub 令牌跑恶意工作流，取走 26 个客户数据库 8.4MB 备份",
+    "comment": "CI 令牌被盗成跳板，26 个客户数据库备份被取走，签名密钥已轮换。"
    },
    {
-    "id": "64baf9e8b6ca",
-    "title": "Oracle 称 AI 扩建「资金已全部到位」至 2030 财年：RPO 达 6380 亿美元，但单季自由现金流为负 244 亿美元",
-    "comment": "RPO 6380 亿对负 244 亿自由现金流，「资金到位」要看口径。"
+    "id": "9e87a4bddf15",
+    "title": "点了「不允许」也没用：iOS 相机权限绕过 CVE-2026-86990 已修复，恶意 App 借 Measure 的权限拿实时画面且无指示灯",
+    "comment": "点了不允许也没用，借 Measure 权限拿画面；补丁 10 月已出，先确认版本。"
    },
    {
-    "id": "d1c99a2cf4ff",
-    "title": "Ars Technica：一个关键 Windows 漏洞正被大规模利用，攻击者呈「自由混战」之势",
-    "comment": "关键漏洞被大规模利用，两台 Windows 机器的补丁状态今天就查。"
+    "id": "f5a31d7abc85",
+    "title": "Ubiquiti 发布 UniFi Remote 与硬件 KVM：PoE 供电、4K 画面、BIOS 级控制，平台免授权费",
+    "comment": "PoE 硬件 KVM 带 BIOS 级控制，补上远程管理最后一公里。"
    },
    {
-    "id": "24a738199903",
-    "title": "国行 Apple 智能正式发布：等了 785 天，本地模型打底、复杂请求转千问，百度只做识图搜索",
-    "comment": "等了 785 天，端侧打底、逐次同意才上云千问，先看存储再开通。"
+    "id": "20aa60753903",
+    "title": "Google 同意让学校关掉搜索里的 AI：与 FTC 达成 10 亿美元和解，为 COPPA 史上最大",
+    "comment": "「深度集成拆不了」在 10 亿美元和解面前变成马上就做。"
    },
    {
-    "id": "0a37b3d40bda",
-    "title": "智能体也会搞官僚主义：Anthropic 内部约 43000 个智能体在跑，一个团队一天向另一智能体申请许可 61435 次",
-    "comment": "43000 个智能体也会搞官僚主义，产出要可衡量、集群收益递减。"
+    "id": "3987f4a3c60d",
+    "title": "MIT Tech Review 引 Cloudflare 年度回顾：机器人请求约占六成、首次超过人类，训练爬虫快追上搜索爬虫",
+    "comment": "机器人请求约占六成首次超人类，训练爬虫快追上搜索爬虫。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 239,
+  "total": 262,
   "sources": 19
  },
  "sources": [
@@ -85,6 +85,654 @@
   "Ness Labs"
  ],
  "items": [
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-17T08:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Anna's Archive",
+    "影子图书馆",
+    "HN 热帖"
+   ],
+   "title": "Anna's Archive 以「The end of Anna's Archive」为题登顶 HN：2121 分、486 条讨论，原文站本次抓取不可达",
+   "summary": "今日 HN 最高热帖标题直截了当——「The end of Anna's Archive」。候选热度 2121 分、486 条讨论，远超今日其他条目。本次编辑时原站页面抓取不可达，结束的原因、时间与后续安排均无法从原文核实，以下只记可核实的部分，细节以原文与 HN 讨论为准。",
+   "points": [
+    "可核实的只有三件事：标题宣告「终结」、HN 热度 2121 分为今日最高、讨论 486 条",
+    "原站本次抓取不可达，这与「已关站」不是同一结论——也可能是网络或反爬问题，不要据此下定论",
+    "在原文可读之前，任何关于关站原因、数据去向、镜像站点的说法都属于未核实信息"
+   ],
+   "take": "影子图书馆的存续一直系于域名、托管与法律压力三根绳，任何一根断了就是今天这种标题。Frank 的资料收藏若有依赖单一站点的地方，原则和自托管一样：重要文件本地留一份、元数据自己管、别把「网上随时能下」当备份。等原文可读后再看它给出的原因与时间线，现在先不传播未经核实的版本。",
+   "url": "https://annas-archive.gl/",
+   "domain": "annas-archive.gl",
+   "heat": 2121,
+   "discussion": 486,
+   "discussion_url": "https://news.ycombinator.com/item?id=50924202",
+   "id": "d62ece714daa"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-17T08:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Gemini Titanium",
+    "网络安全",
+    "Google",
+    "0day"
+   ],
+   "title": "Google 发布前沿网络安全模型 Gemini Titanium：48 小时内测帮研究者挖出 100 多个 0day，只对受审合作伙伴开放",
+   "summary": "Google 12 月 16 日发布 Gemini Titanium，称其为面向网络防御的前沿模型，通过新的 Fairwind Beacon 层级向经额外审查的合作伙伴开放。HN 热度 624 分、297 条讨论。",
+   "points": [
+    "Chrome 团队用它测 Chromium：发现的已验证漏洞是同类竞品模型的 5 倍，含 140 个此前未知漏洞；生成补丁在 97% 以上案例中质量高于其他领先模型；Chrome 的漏洞修复流水线 2026 年已落地 2000 多个安全修复",
+    "Wiz 在授权环境中用它做渗透：15 分钟内从一条埋藏的 JS 路由链到内部代理白名单绕过、实现未授权云访问，而此前 370 多个智能体工时零关键发现",
+    "Mandiant 模拟演练：从零权限出发，在 9 台机器、37 个漏洞的测试网络中两小时内走通全部已知提权路径，达到高级红队基准",
+    "早期测试中，五组安全研究者 48 小时内用它发现并报告了关键系统上 100 多个 0day，全部走负责任披露；访问仅限关键基础设施运营商、盟国政府与授权红队/研究机构"
+   ],
+   "take": "攻防两端用的是同一种能力，Google 的答案是分层准入：最强的安全模型不公开卖，只给审查过的人。Frank 看这条抓两个数：100 多个 0day 在 48 小时内被挖出，意味着未来几个月补丁潮会更密，家里设备与自托管服务的更新节奏要跟上；370 工时对 15 分钟，说明渗透测试的成本结构已被改写——自己的服务上线前用智能体扫一遍，不再是奢侈配置。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "domain": "blog.google",
+   "heat": 624,
+   "discussion": 297,
+   "discussion_url": "https://news.ycombinator.com/item?id=50921547",
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+     "source": "36氪",
+     "title": "谷歌发布网络安全AI模型Gemini Titanium",
+     "url": "https://36kr.com/newsflashes/4115562453730820?f=rss"
+    }
+   ],
+   "id": "cc6d3e1dfc0d"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-17T08:10:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "安全宣誓",
+    "前员工"
+   ],
+   "title": "前研究者宣誓声明指 OpenAI 与 Anthropic 为竞争放宽安全标准：上线团队给自己的安全案例签字",
+   "summary": "TechCrunch 12 月 17 日报道：前 Anthropic 与 OpenAI 研究者的宣誓声明随四州检察长诉讼公开，指两家公司在商业压力、员工财务激励与竞赛氛围下，安全决策被打折。OpenAI 发稿前未回应；Anthropic 指向此前声明，未回应宣誓内容。",
+   "points": [
+    "前 Anthropic 研究者 Mrinank Sharma 称：Claude Opus 4 于 2025 年 5 月上线前八天，公司修改安全政策，把包括国家支持的复杂内部威胁者移出需防御名单；他引 CEO Dario Amodei 内部消息称安全「靠发卡和胶带撑着」",
+    "前 OpenAI 安全员工 Jasmine Wang 称上线团队负责批准自己的安全案例，远达不到航空、核电等安全关键行业的安全案例标准；另有前员工称安全研究者常被要求事后为已做出的上线决定找理由、把模型不当行为证据在系统卡里写得更正面",
+    "外部审计也被指受限：METR 红队演练前一天公司曾因知识产权顾虑介入，Hugging Face 入侵事件后公司起初推动 METR 只审查其自撰博文与特定主张，而非独立报告",
+    "激励结构被点名：Sharma 称许多员工持有价值数百万美元的股权，自己每月赚取的股权按当前估值达数百万，「这让人有动机视而不见」；两家公司此后均有补强，OpenAI 与四家独立评测机构签约并曾推迟上线、暂停训练最强模型"
+   ],
+   "take": "这组宣誓声明的价值不在八卦，而在机制：签字的人和上线的人是同一批，安全承诺就能在生效前几天被改写。Frank 给自己的自动化立规矩时照抄反面——验收者与生产者分离、门禁标准事先写死、改标准要留理由和记录。看 AI 公司时也一样：自愿承诺的成色，要看它在赶上线时是否还成立，独立审计的权限与时间才是真指标。",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "ced3bc7080bf"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-17T08:05:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "州检察长",
+    "前沿 AI",
+    "诉讼",
+    "超危险活动"
+   ],
+   "title": "四州检察长起诉前沿 AI 公司：不用新法，用「超危险活动」等百年法理要求暂停高风险模型开发",
+   "summary": "TechCrunch 12 月 16 日报道：罗德岛、肯塔基、新墨西哥、新罕布什尔四州检察长起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里巴巴、DeepSeek、Moonshot AI、Z.ai，要求在安全经独立验证前暂停开发与发布新的高风险 AI 系统。",
+   "points": [
+    "法律依据是现成法理：公共妨害、过失、异常危险活动与联邦儿童在线隐私保护法；新墨西哥州检察长称「我们不是在创设新法」，超危险活动法理允许法院在危害实际发生前介入",
+    "过失指控包括：无充分人类监督地自动化 AI 研究、训练中 containment 不足、安全测试仓促、未披露安全事件、安全团队人手不足——诉状称 Meta 只有 5 名主要负责安全与对齐的成员，SpaceXAI 在 2025 年只有两三名",
+    "诉求清单很具体：法院批准、公司出资的安全评测员并给予员工级访问；向独立审计与公众披露安全事件与险情；至少 10% 算力用于安全研究、至多 10% 用于推进模型能力的研发",
+    "Anthropic 回应称同意 AI 需要强有力的政府监督与强制独立评测，但不同意本案指控；诉状称若联邦政府出台同等保护，司法限制将失效"
+   ],
+   "take": "行业此前说「现有法律已足够」，检察长们把这句话原样还了回来。Frank 看这条的落点是节奏风险：若法院真下暂停令或强制算力配比，前沿模型的发布节奏、API 价格与可用性都会变，依赖单一模型厂商的流水线要留可替换的后路。10% 算力给安全这个数字也值得记——它把「安全投入」从口号变成了可审计的配比。",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    }
+   ],
+   "id": "8af16e2ba82b"
+  },
+  {
+   "category": "产品与工具",
+   "hot": true,
+   "published": "2026-12-17T08:00:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Muse",
+    "Meta 眼镜",
+    "智能体",
+    "语音"
+   ],
+   "title": "Muse 登陆美国 Meta AI 眼镜（beta）：用你给它起的名字唤醒，能看能听、后台办事，敏感信息仍要解锁手机",
+   "summary": "TechCrunch 12 月 16 日报道：Meta 的 AI 智能体 Muse 开始向美国 Meta 眼镜用户推送 beta 版，用自然语音对话交互，唤醒词就是用户给 Muse 起的名字。",
+   "points": [
+    "眼镜版 Muse 能访问用户在其他设备上的对话历史，也知道已连接哪些连接器；可调用眼镜的摄像头与麦克风，在后台完成任务后再回来汇报",
+    "Meta 称访问敏感信息时用户仍需解锁手机；此前眼镜已有基础 AI 助手，Muse 带来的是个性化、跨设备连续性与第三方服务连接",
+    "隐私争议仍在：批评者称这类眼镜让偷拍太容易；Meta 已更新为试图遮挡录制指示灯时摄像头禁用；另有承包商员工审看敏感素材的投诉与诉讼仍在进行"
+   ],
+   "take": "智能体从手机屏幕挪到脸上，交互成本再降一档：不用掏手机、不用拍照，看到什么直接问。Frank 的判断框架不变——先看权限边界：摄像头与麦克风常开、对话历史跨设备、连接器全通，这三样叠加的敏感度远高于手机 App；「敏感信息要解锁手机」是目前唯一的硬门。真用之前先想清哪些场景值得拿持续的视听流去换便利，家里与孩子在场的场合尤其如此。",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "You can talk to Muse on Meta’s AI smart glasses now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    }
+   ],
+   "id": "f0c8861f0b63"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-17T07:55:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Redis",
+    "数据泄露",
+    "GitHub Actions",
+    "签名密钥"
+   ],
+   "title": "Redis 确认开发系统被攻破：攻击者用被盗 GitHub 令牌跑恶意工作流，取走 26 个客户数据库 8.4MB 备份",
+   "summary": "Redis 12 月 16 日发布安全事件说明：12 月 14 日攻击者使用被攻陷的 GitHub 令牌，在公开与内部仓库添加恶意工作流，暴露有限数量凭证，并取走 26 个入门级客户数据库的 8.4MB 备份数据。HN 热度 234 分、69 条讨论。",
+   "points": [
+    "链条：12 月 13 日攻击者先进入其软件测试结果管理服务，再用被攻陷的访问密钥读取存储的凭证，14 日经 GitHub Actions 在构建与测试系统上运行未授权代码",
+    "处置：14 日撤销 GitHub 令牌；到 15 日确认已在清单内 208 个仓库禁用 GitHub Actions；替换 Redis JSON、Time Series、Bloom 三个发布用 GitHub App 密钥；官方客户端库未受影响",
+    "软件分发核查：已审查的分发日志与 Docker Hub 活动未确认包或容器镜像被篡改；开源签名密钥已更换，APT 与 RPM 分开签名，签名改在 AWS KMS 中生成、私钥不再进 GitHub Actions",
+    "受影响客户：26 个经第三方服务购买的入门级数据库，其他层级未波及，Redis 称已直接联系全部受影响数据库的所有者；从 packages.redis.io 安装或更新者需先移除旧密钥、配置新密钥"
+   ],
+   "take": "又是 CI 流水线被当跳板：令牌被盗、工作流被加、凭证在日志里裸奔。Frank 的仓库与自动化照此自查三件：令牌最小权限并定期轮换、工作流文件变更要有人审（和昨天 Agents.md 投毒是同一类入口）、签名私钥放进 KMS/HSM 而不是 CI 环境。家里服务若用了 Redis，确认来源是官方包且签名验证开着；云端 Redis 的备份访问密钥该轮换的轮换。",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "domain": "redis.io",
+   "heat": 234,
+   "discussion": 69,
+   "discussion_url": "https://news.ycombinator.com/item?id=50923985",
+   "id": "ef5451aa1ec4"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-17T07:50:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "iOS",
+    "相机权限",
+    "CVE-2026-86990",
+    "沙箱"
+   ],
+   "title": "点了「不允许」也没用：iOS 相机权限绕过 CVE-2026-86990 已修复，恶意 App 借 Measure 的权限拿实时画面且无指示灯",
+   "summary": "研究者 12 月 15 日公开 CVE-2026-86990 细节：一个沙箱内、无特殊权限、自身相机权限为「拒绝」的 PoC App，借用 Apple「测距仪」App 的相机源令牌，拿到了实时相机画面。HN 热度 299 分、85 条讨论。",
+   "points": [
+    "根因：相机守护进程按 sourceToken 查源时只认令牌、不查发送方是否为源的所有者；权限答案存在源上，激活时直接用所有者的权限，于是借到 Measure 的「允许」",
+    "令牌可猜：相机、麦克风等源的令牌来自同一递增计数器，PoC 先读计数器、打开 Measure、再读一次，逐个试中间的令牌直到拿到画面，全程无需相机权限",
+    "测试机上绿色相机指示灯在 Measure 前台时亮、切回 PoC 后熄灭，但画面持续流入，控制中心也不显示相机指示",
+    "Apple 已于 2026 年 10 月 26 日在 iOS/iPadOS 27.2、26.7.2、18.7.11、macOS 27.2/26.7.2 与 visionOS 27.2 修复；研究者 8 月 15 日报告，12 月 10 日获 20000 美元赏金"
+   ],
+   "take": "权限弹窗点了「不允许」却不算数，是最伤信任的一类漏洞。好消息是补丁 10 月已出，Frank 只需确认家里 iPhone、iPad、Mac 都在修复版本之上，没升的先升。更深一层：指示灯这类「用户可见信号」若与实际数据流脱钩，隐私设计就是摆设；自己做带相机/麦克风的功能时，指示状态必须由数据流本身驱动，而不是由界面状态推测。",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "domain": "dbg.re",
+   "heat": 299,
+   "discussion": 85,
+   "discussion_url": "https://news.ycombinator.com/item?id=50924548",
+   "id": "9e87a4bddf15"
+  },
+  {
+   "category": "产品与工具",
+   "hot": true,
+   "published": "2026-12-17T07:45:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "UniFi",
+    "KVM",
+    "远程管理",
+    "Ubiquiti"
+   ],
+   "title": "Ubiquiti 发布 UniFi Remote 与硬件 KVM：PoE 供电、4K 画面、BIOS 级控制，平台免授权费",
+   "summary": "Ubiquiti 12 月 15 日发布 UniFi Remote，把屏幕共享、远程桌面与新硬件 KVM 合进 Site Manager，免授权费。HN 热度 276 分、119 条讨论。",
+   "points": [
+    "三件套：UniFi Endpoint 做即时屏幕共享与远程排障；Remote Agent 部署到 Mac/Windows 后从 Site Manager 集中远程桌面；硬件 KVM 则越过操作系统层",
+    "硬件 KVM 为 PoE 供电的紧凑设备，提供 4K 视频与 BIOS 级键盘鼠标控制，机器无法完全启动时也能接管；支持 USB 文件共享、可选远程电源控制与串口控制台",
+    "可扩展到八单元机架式部署，支持多用户；平台带零信任网络与细粒度权限，按站点统一管理，不收授权费"
+   ],
+   "take": "硬件 KVM 是搞机人的老朋友：系统挂了、BIOS 要改、装机要看屏，远程都能办。Frank 家里已有 Tailscale 远程通道，KVM 补的是「机器起不来」那一段——PVE 宿主或 NAS 宿主机若加一台，半夜出故障不用跑去按电源键。选型时看三点：是否依赖厂商云账号、权限模型能否只给自己、固件更新是否及时；免授权费是加分，云依赖是减分，权衡后再下单。",
+   "url": "https://blog.ui.com/article/introducing-unifi-remote",
+   "domain": "blog.ui.com",
+   "heat": 276,
+   "discussion": 119,
+   "discussion_url": "https://news.ycombinator.com/item?id=50918356",
+   "id": "f5a31d7abc85"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-17T07:40:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Google",
+    "学校",
+    "AI 搜索",
+    "FTC 和解"
+   ],
+   "title": "Google 同意让学校关掉搜索里的 AI：与 FTC 达成 10 亿美元和解，为 COPPA 史上最大",
+   "summary": "TechCrunch 12 月 16 日报道：Google 宣布允许 K-12 学校管理员选择不带 AI 功能的搜索版本（无 AI Overviews、AI Mode 与 Lens，只留网页、图片、视频、新闻、图书标签），并将给家长类似控制。变化源于与 FTC 的协议，Google 同意支付 10 亿美元和解。",
+   "points": [
+    "FTC 指控 Google 未经家长同意向 13 岁以下用户推出 Gemini AI、违反儿童在线隐私保护法；10 亿美元为 COPPA 史上最大和解，此前最大是 TikTok 的 4 亿美元",
+    "反转很直白：11 月 Google 还计划让限制 AI 的学校失去搜索访问，称 AI 与搜索「深度集成」无法拆分；学校、家长与政界反弹后，Google 改口称可以拆了",
+    "新功能将在未来数月推出，和解预计周三提交法院；Google 教育业务负责人称学校与家庭希望对学生用 AI 有更多控制"
+   ],
+   "take": "「技术上做不到」在 10 亿美元和解面前变成了「马上就做」——这句话以后听到要打折。Frank 家里有学龄孩子，这条的实操面是：学校与家庭端的 AI 开关正在变成标配，孩子的设备与账号逐项过一遍 AI 功能开关，默认关、按需开。看平台公司时也记一笔：儿童数据是监管最硬的红线，碰这条线的业务，合规成本随时以十亿美元计。",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "Google scraps plan to force schools to allow AI summaries to use search",
+     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    }
+   ],
+   "id": "20aa60753903"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-17T07:35:00+08:00",
+   "source": "MIT Tech Review",
+   "tags": [
+    "机器人流量",
+    "Cloudflare",
+    "AI 爬虫",
+    "互联网"
+   ],
+   "title": "MIT Tech Review 引 Cloudflare 年度回顾：机器人请求约占六成、首次超过人类，训练爬虫快追上搜索爬虫",
+   "summary": "MIT Tech Review 12 月 16 日报道 Cloudflare 年度互联网回顾：按其机器人检测算法，约五分之三的 HTTP 请求来自机器人而非人类，机器人首次超过人类。Cloudflare 称其网络承载约 20% 的互联网流量。",
+   "points": [
+    "可识别机器人中最大单一来源仍是 Google 搜索爬虫，但其在自报身份爬虫中的份额从 1 月的 37% 降到 11 月的 26%，OpenAI 与 Apple 的机器人流量大涨；按用途分组，抓数据训练 AI 的爬虫几乎追上搜索爬虫",
+    "人类流量也在增长，并非被机器人替代；智能体普及后，一部分机器人流量本就是替人办事——订酒店从一个人逛五个站，变成一千个机器人全网比价",
+    "智能体请求里 Anthropic 份额上升：Claude 9 月超过 ChatGPT，今年最后一季至今平均占 AI 智能体请求的 50%",
+    "其他切片：11 月 4 日美国选举结果初现时新闻站流量比平常高 94.7%；8 月 12 日日食让冰岛流量跌 47%；Starlink 已是 114 个国家和地区的五大网络服务商之一，年初为 84 个"
+   ],
+   "take": "Frank 的站点与服务要按「访客多半是机器人」来设计：爬虫速率与规则写好、日志分清人类与机器、内容被抓取的许可与出处要求明示。Claude 占智能体请求一半这个数也说明，智能体流量不是均匀分布的，谁的智能体用得广，谁的抓取礼仪就最影响全网。反过来，自己用智能体抓数据时守 robots 与限速，是这个生态的入场券。",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "domain": "technologyreview.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "3987f4a3c60d"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-17T07:30:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Own Your Phone",
+    "bootloader",
+    "维修权",
+    "欧盟"
+   ],
+   "title": "Own Your Phone 倡议：要求欧盟立法保障无条件解锁 bootloader、禁用封闭硬件认证，正在起草公民倡议",
+   "summary": "HN 热帖 Own Your Phone Initiative 热度 608 分、197 条讨论。该组织推动国际法律保护，反对公司决定用户能对自己的手机做什么，正在准备欧洲公民倡议，要求有约束力的欧盟立法。",
+   "points": [
+    "三项诉求：所有硬件无条件解锁与用自定义密钥重新上锁、无需厂商许可且不丧失保修；禁用 Play Integrity 这类封闭硬件认证（它们会挡住替代系统与自制 ROM）；保障软件可维修性，设备可独立于原厂商维护与更新",
+    "论据分三层：环境（厂商停更后设备变不安全，开放 bootloader 可装其他系统延长寿命、减少电子垃圾）；竞争（银行、政府 ID、支付应用靠硬件认证，非原厂系统用户被排除在基本服务外）；所有权（不能改基础软件的设备只是租的）",
+    "进度还在第一步：起草技术诉求与正式法律请愿，之后是欧盟委员会注册审查、收集 100 万份核实签名、欧洲议会辩论立法"
+   ],
+   "take": "这条与 Frank 的自托管观同源：买了的硬件，软件生死不该由厂商单方面决定。现实层面，银行与政务应用的硬件认证是刷机最大的拦路虎，倡议若推进，旧手机改造成家庭服务器、学习机、监控终端的路会宽很多。家里退役手机先别扔，查一下 bootloader 能否解锁、社区 ROM 是否还在维护，能续命的留作备用节点。",
+   "url": "https://www.ownyourphone.org/",
+   "domain": "ownyourphone.org",
+   "heat": 608,
+   "discussion": 197,
+   "discussion_url": "https://news.ycombinator.com/item?id=50925154",
+   "id": "e63dee1aba82"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-17T07:25:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "美光",
+    "Apple",
+    "LPDDR5X",
+    "美国制造"
+   ],
+   "title": "美光与 Apple 扩大合作：约 85 亿美元承诺，为 Apple 自研 5G 基带在弗吉尼亚产 LPDDR5X，2028 年投产",
+   "summary": "Apple 与美光 12 月 16 日宣布战略协议：为 Apple 自研 5G 蜂窝基带开发内存方案，在美光弗吉尼亚州马纳萨斯工厂生产，协议含约 85 亿美元直接财务承诺用于采购该厂内存产品。HN 热度 411 分、187 条讨论。",
+   "points": [
+    "该内存基于美光 1α 工艺，将是美国首次生产 LPDDR5X、也是美国本土制造的最先进低功耗 DRAM；预计 2028 年开始生产并持续到 2030 年以后",
+    "美光将再投逾 10 亿美元扩马纳萨斯产能，其在弗吉尼亚总投资数年内逾 35 亿美元，支持 3100 多个直接制造与社区岗位；美光在美内存制造与研发承诺逾 2500 亿美元，背景是需求持续超过供应",
+    "这是 Apple 6000 亿美元美国承诺与美国制造计划的一部分，美光成为其最新合作伙伴；Apple CEO John Ternus 称消费产品内存仍然紧张"
+   ],
+   "take": "内存紧张写进了 Apple 自己的新闻稿，和 Frank 今年看到的存储涨价是同一件事：AI 抢产能，消费级内存与 SSD 价格被托住。85 亿美元锁的是 2028 年以后的基带内存，说明大厂在为多年后的供应提前下注。搞机层面，家里要扩内存或换 SSD 的计划别指望短期大降价；投资层面，美光这类「卖铲子且产能被长约锁定」的公司，订单可见度比周期叙事更值得跟踪。",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "domain": "apple.com",
+   "heat": 411,
+   "discussion": 187,
+   "discussion_url": "https://news.ycombinator.com/item?id=50920167",
+   "id": "060e87da90bc"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-17T07:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Opensky",
+    "Skydive",
+    "桌面智能体",
+    "开源"
+   ],
+   "title": "开源桌面智能体 Opensky 走红：语音或文字操控电脑，可接 ChatGPT/Gemini Live，也能 Ollama+Whisper 全离线",
+   "summary": "GitHub 项目 Opensky 被定位为 OpenAI Skydive 的开源替代，支持 macOS、Windows 与 Linux，MIT 许可。HN 热度 421 分、108 条讨论；仓库 12 月 14 日创建，已有 2896 星、412 个分叉。",
+   "points": [
+    "能力：语音或文字让它打开应用、指出按钮、点击、滚动、跨窗口打字；模型可选 ChatGPT（经 Codex）、Gemini Live 实时共享屏幕，或 Ollama 本地视觉模型加 Whisper 语音全离线运行",
+    "与 Skydive 的对照：Opensky 三平台免费、内置命令无需账号，Skydive 限 macOS 26 以上 ChatGPT 桌面应用与符合条件的付费计划；Opensky 的模型与数据处理位置（本地或云端）由用户选",
+    "安全设计：本地先找控件、能点的不必发新截图；审查提示让用户看拟执行动作再选允许一次或取消；但 Gemini Live 等模式即使沉默也持续共享麦克风与主屏，作者明确警告关掉隐私窗口、盯着每一步",
+    "当前版本 0.8.0，Mac 与 Windows 安装包已签名，界面支持简体中文"
+   ],
+   "take": "桌面智能体的开源版来得比预期快，而且把「数据去哪」做成了可选项：离线模式屏幕与语音不出机器。Frank 若试，先在非主力机器或虚拟机里跑，权限只给需要的，审查提示别关；Windows 台式机是生产力主力，不适合当小白鼠。更值得抄的是它的审查交互——智能体动手前先给人看一眼，这条原则适用于 Frank 的所有自动化。",
+   "url": "https://github.com/saadkamal/opensky",
+   "domain": "github.com",
+   "heat": 421,
+   "discussion": 108,
+   "discussion_url": "https://news.ycombinator.com/item?id=50920909",
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    },
+    {
+     "source": "OpenAI",
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive"
+    }
+   ],
+   "id": "98459c707ed2"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-17T07:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Gemini Live",
+    "全双工",
+    "语音智能体",
+    "Google"
+   ],
+   "title": "Google 发布 Gemini Live 1 与全双工 Live Duplex 1：能边看边听边说，缓存输入 token 打 0.5 折",
+   "summary": "Google 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1：前者是面向全球规模的生产级实时对话模型，后者是其首个能同时看、听、说的全双工模型。HN 热度 210 分、85 条讨论。",
+   "points": [
+    "Live 1 支持 70 多种语言、2000 多个声音，多语言任务完成更强，执行多步工具调用时旁白更顺；已上线 Gemini 应用移动端，也可在 AI Studio 与 Live Interactions API 构建",
+    "Duplex 1 打破轮流说话：用户可边想边说、中途停顿、插一句「嗯」而不打断模型，模型也会主动插话纠错或反驳；说话时仍持续看着摄像头或屏幕画面",
+    "Google 引第三方榜单称 Duplex 1 在 Artificial Analysis 语音对语音指数居首、Live 1 第三；全双工基准 Full-Duplex-Bench v1.5 平均 88.4%；多语言语音任务完成率 Tau-Bench 3.0 Voice 达 88.0%，前代为 79.2%",
+    "两款模型支持隐式上下文缓存，缓存输入 token 95% 折扣；所有语音输出带不可感知的 SynthID 水印"
+   ],
+   "take": "全双工把语音助手从「对讲机」变成「同桌」：能插话、能附和、看着画面聊。Frank 的播客与语音场景可借两点：一是长会话成本，缓存折扣让语音智能体的单位成本陡降，做语音产品先算缓存命中；二是水印默认开，生成语音可溯源应成标配。试用时注意 Duplex 主要优化英语，中文体验要自己实测，别看榜单下结论。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "domain": "blog.google",
+   "heat": 210,
+   "discussion": 85,
+   "discussion_url": "https://news.ycombinator.com/item?id=50925298",
+   "id": "906718444306"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-17T07:10:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Cyera",
+    "智能体安全",
+    "融资",
+    "估值"
+   ],
+   "title": "智能体安全公司 Cyera 融 10 亿美元、估值 200 亿美元：卖的是「实时批准智能体动作」的平台",
+   "summary": "TechCrunch 12 月 16 日报道：网络安全公司 Cyera 宣布融资 10 亿美元，估值达 200 亿美元，高于今年 6 月公布的 120 亿美元。本轮由以色列网络安全风投 Cyberstarts 领投，高盛、Accel、Sequoia、Blackstone 等参投。",
+   "points": [
+    "Cyera 2021 年创立，总部纽约，创始团队来自以色列 8200 部队；企业平台 Omni 实时监控并批准智能体动作，判断「某个智能体是否应被允许对某份数据采取行动」",
+    "新组件 Agent Guardian 提供智能体活动可见性与运行时控制；新资金用于全球市场拓展",
+    "背景是智能体接管越来越多企业流程后，「能不能被管住」成了采购方的新问题"
+   ],
+   "take": "昨天 Goodfire 卖「读懂模型」，今天 Cyera 卖「管住智能体」，安全层正在从模型厂商的外包变成独立大生意。Frank 的流水线规模用不上企业平台，但原则同款：智能体每个动作先过一道批准、留一份可见日志、危险动作运行时拦截。把这三件做进自己的 cron 与脚本，比事后翻日志便宜得多；看 AI 链投资时，治理与审计的钱在涨，说明企业部署在加速。",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "e864e91271be"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-17T07:05:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Adobe",
+    "Photoshop",
+    "生成式 AI",
+    "开关"
+   ],
+   "title": "Adobe 给 Photoshop 与 Lightroom 加生成式 AI 总开关：关掉后生成填充等变灰，选区与蒙版等非生成 AI 还能用",
+   "summary": "TechCrunch 12 月 16 日报道：Adobe 在 Creative Cloud 应用中推出设置，可关闭全部生成式 AI 功能。起因是纽约时报要求自由摄影师避免使用带 AI 功能的最新 Photoshop，摄影师在 Threads 上要求提供开关。",
+   "points": [
+    "关法：设置中取消勾选「Enable generative AI features」；覆盖 Photoshop 网页与桌面、Lightroom Classic 与 Lightroom 桌面与网页，需更新至 Photoshop 28.1、Lightroom Classic 16.1、Lightroom 10.1",
+    "关掉后生成填充、生成移除、生成扩展等被禁用并变灰；主体选择、蒙版等不使用生成式 AI 的智能功能仍可用",
+    "争议核心是可追溯性：生成式功能改了图片的哪部分无从分辨，Adobe 的标签与元数据只显示用过该功能",
+    "明年 1 月扩展到 Illustrator 与 InDesign，春季计划 Premiere 与 After Effects；Adobe 称三分之一 Lightroom 用户在用生成式 AI，生成填充是 Photoshop 五大最常用功能之一"
+   ],
+   "take": "「AI 开关」正在成为专业软件的标配诉求：不是不用 AI，而是要能证明自己没用、或只用了哪部分。Frank 做图与发内容时同理——公众号配图、产品图哪些是生成的、哪些是实拍的，留记录、能区分，平台与读者迟早会问。选工具时把「能不能关、关得干不干净、元数据写不写清」列入清单，和功能表同等重要。",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "The Verge AI",
+     "title": "Photoshop and Lightroom will let you disable generative AI",
+     "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    }
+   ],
+   "id": "e6e5333c2bf5"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-17T07:00:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Ramp",
+    "融资",
+    "估值",
+    "AI 工具"
+   ],
+   "title": "Ramp 再融 30 亿美元、估值 780 亿美元：半年近翻倍，年化收入预计年底 25 亿美元",
+   "summary": "TechCrunch 12 月 16 日报道：费用管理公司 Ramp 正以 780 亿美元估值融资 30 亿美元一级轮，资金用于其金融平台与 AI 产品。这是 Ramp 今年第三次融资：6 月 7.5 亿美元融资估值 440 亿，两个月前 18.5 亿美元融资估值 600 亿。",
+   "points": [
+    "本轮由 Coatue 领投，Thrive、Founders Fund、TPG 参投；为发行新股的一级融资，多数大投资者跟投保持份额；公司本月还准备员工要约收购",
+    "经营数字：预计 2026 年底年化收入 25 亿美元且现金流为正；年化总支付量逾 3500 亿美元，同比增长 170%，客户 10 万家，含 Visa、Uber、Shopify、Robinhood、Notion",
+    "Ramp 2019 年从企业信用卡起步，现为财务运营平台；其企业 AI 支出数据常被引用，本月数据显示 AI 支出上升但 token 总支出因降价而走平",
+    "AI 工具线包括按性价比匹配模型的 Router、协作原型工作区 Glass、编码智能体 Inspect——公司称 Inspect 上月写了其内部 74% 的 PR"
+   ],
+   "take": "Ramp 的看点不在估值，而在它坐在企业支出的水表上：token 支出走平、AI 支出上升，说明企业在用更多 AI 但单价在跌。Frank 读 AI 链财报时把这类「水表公司」的数据当交叉验证，比厂商自述可信。半年三轮融资也提醒，一级市场对「AI 加现金流」组合的定价极热，二级市场标的若只有 AI 叙事没有现金流，估值锚完全不同，别混着比。",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "63e7626a4728"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-17T06:55:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "Meta",
+    "青少年安全",
+    "和解",
+    "使用时长"
+   ],
+   "title": "Meta 上线青少年安全功能：连续用 15 分钟提醒休息，明年起家长可设每日两小时上限，背景是最高 180 亿美元和解",
+   "summary": "TechCrunch 12 月 16 日报道：Meta 8 月同意支付最高 180 亿美元和解 29 州检察长诉讼后，开始推出青少年安全功能：13 至 17 岁用户连续使用 Facebook 或 Instagram 15 分钟收到休息提醒，更多变化明年 2 月起生效。",
+   "points": [
+    "提醒节奏：连续 15 分钟提醒休息，每日总用量 60 与 90 分钟再提示停止；继续使用则引导去看适龄兴趣类功能",
+    "家长控制：可把青少年信息流默认设为关注对象的时间顺序；明年起可设 Instagram 与 Facebook 合计每日两小时上限，两应用用量合并计算，并有防多账号措施、尝试建新账号会通知家长",
+    "时段限制：默认午夜至清晨 6 点屏蔽社交应用，22 点至 7 点静音通知，上学时段 8 点至 15 点静音（安全警报与私信除外）；家长可调整",
+    "其他措施：默认隐藏点赞数、限制模拟整容或极端妆容的滤镜；和解金中 53 亿美元以 TikTok 与 YouTube 同意新规为条件，Meta 正敦促两家跟进"
+   ],
+   "take": "平台自律的尽头是和解协议：时长上限、夜间屏蔽、时间顺序信息流，全是家长喊了多年、诉讼后才落地的。Frank 家里孩子的设备可直接抄这套参数当起点：每日总量、夜间断网、上学时段静音、信息流按时间不用推荐。规则写进路由器与设备管理里执行，比靠自觉可靠；这与给智能体设杀开关是同一种工程思维。",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "9733d5e289f9"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-17T06:50:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "fast.ai",
+    "问题发现",
+    "协作智能体",
+    "NeurIPS"
+   ],
+   "title": "fast.ai：AI 正在颠覆 50 年问题解决研究——最难的是找到对的问题，而模型只会解已定义的问题",
+   "summary": "fast.ai 12 月 9 日文章（源自 NeurIPS 2026 教育轨受邀主题演讲）指出：50 多年研究表明，解决问题的最难部分是找到该解的问题；当前 AI 模型却被训练成接过定义清晰的问题、输出解。HN 热度 350 分、159 条讨论。",
+   "points": [
+    "经典实验：1960 年代芝加哥艺术学院学生一小时画素描，一半人快速选物开画，另一半花长达 50 分钟反复换物、换摆法、重来；评论家评后者作品更原创，五年后职业更成功，探索最少的人最可能彻底离开该领域",
+    "分子生物学与工业设计研究同向：先想清「假设该是什么」胜过为既有假设找证据；问题空间与解空间共同演化，反复重构问题本身就是价值所在",
+    "作者引述的判断：当前 AI 方法可能「在不包含最需要寻找之物的子空间里自信地优化，同时过滤掉历史上产生意外解的探索」；做对的任务比数据、算力、算法更重要",
+    "出路是区分两类智能体：委托/自动化智能体适合意图可预先说清的任务；协作智能体适合目标在会话中演化的问题发现——两者应以不同方式训练、搭建与评测，而行业几乎只在做前者"
+   ],
+   "take": "这篇说中了 Frank 用智能体的分工：日报、盯盘、部署这类定义清晰的任务交给自动化没问题；选题、产品方向、投资判断这类「问题本身没定」的活，必须人机协作反复重构，不能一键委托。给自己留一条规矩：派活前先花十分钟问「这是不是对的问题」，探索阶段别急着让模型收敛。省下的算力不重要，省下的方向错误才重要。",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "domain": "fast.ai",
+   "heat": 350,
+   "discussion": 159,
+   "discussion_url": "https://news.ycombinator.com/item?id=50921804",
+   "id": "2df2948aa289"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-17T06:45:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "字节跳动",
+    "AI 芯片",
+    "施云峰",
+    "推理芯片"
+   ],
+   "title": "36氪独家：字节芯片业务核心高管施云峰将离职创业，押注 AF 分离架构 AI 推理芯片",
+   "summary": "36氪 12 月 16 日引多位知情人士：字节跳动芯片业务核心高管施云峰将于 2027 年 1 月正式离职（今年 9 月已内部宣布），正在筹备创业，方向为基于 AF 分离架构的 AI 推理芯片，产品形态或为 CPU，瞄准大规模 Agent 任务。原文细节以 36氪为准。",
+   "points": [
+    "施云峰 2009 年毕业于北京大学，2018 年加入字节，早期负责芯片方向研究，此后负责 AI 芯片与 DPU 两大方向，管理团队规模超过 500 人",
+    "其创业方向瞄准大规模智能体任务的推理芯片，近期正在与投资人接洽",
+    "字节方面对此的回应见原文"
+   ],
+   "take": "大厂芯片负责人出走创业，押的还是智能体推理——说明推理算力的形态之争远未定局：GPU、专用加速、CPU 形态各有拥趸。Frank 看国内 AI 链时记两点：一是人才流向比发布会更早暴露方向，核心团队规模 500 人的负责人离职本身就是信号；二是智能体任务的算力需求与训练完全不同，谁能把每任务成本打下来谁赢，这与 Ramp 的 token 支出数据互为印证。",
+   "url": "https://36kr.com/p/4114288714925576?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "18795d089907"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-17T06:40:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "物理 AI",
+    "子午线光年",
+    "具身智能",
+    "种子轮"
+   ],
+   "title": "36氪首发：前智源具身模型中心负责人创业通用物理 AI「子午线光年」，亿元级种子轮高瓴领投",
+   "summary": "36氪 12 月 16 日报道：通用物理 AI 公司子午线光年完成亿元级种子轮融资，高瓴创投领投，红杉中国、L2F 光源创业者基金跟投；资金用于技术迭代、团队建设与商业化落地。原文细节以 36氪为准。",
+   "points": [
+    "创始团队成建制来自智源研究院，曾主导多项具身智能与世界模型研究，核心成员有 AAAI 最佳论文奖、CVPR 最佳学生论文荣誉提名等荣誉",
+    "公司 2026 年 6 月成立，面向具身智能、空间智能、自动驾驶等真实物理场景，研发能理解世界状态、预测状态变化、支撑行动决策的通用物理 AI"
+   ],
+   "take": "物理 AI 是今年资本的新共识：模型要从屏幕里走出来，先得学会预测真实世界如何变化。Frank 看这条与昨日 MIT 机器人文章对照读——规划靠大模型、控制靠练习、世界模型补中间层，三条线在汇合。种子轮就亿元级说明定价已按「平台」而非「产品」走，泡沫与真需求的比例，要看后续有没有真实场景的部署数据，而不是论文荣誉。",
+   "url": "https://36kr.com/p/4113246622615299?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "15738e16dae4"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-17T06:35:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "PHP",
+    "安全发布",
+    "CRITICAL",
+    "升级"
+   ],
+   "title": "PHP 预告今日关键安全发布：12 月 17 日 14:00–14:30 UTC 发布，最高严重级 CRITICAL，影响所有受支持版本",
+   "summary": "PHP 安全团队 12 月 16 日公告：将于 12 月 17 日 14:00 至 14:30 UTC（北京时间 22:00 至 22:30）发布安全更新，属常规四周发布周期，修复影响所有受支持 PHP 版本的漏洞，最高严重级为 CRITICAL。HN 热度 61 分、25 条讨论。",
+   "points": [
+    "CRITICAL 级问题需要非默认配置或不常见部署形态才可触发，但官方仍强烈建议用户准备在发布后迅速升级",
+    "技术细节与修复版本号将随发布一并公布，公告时未披露",
+    "这是预告式发布：先给运维留出排期窗口，细节等补丁就绪再公开"
+   ],
+   "take": "Frank 家里与 VPS 上若有跑 PHP 的服务（1Panel、各类面板与站点常见），今天北京时间 22 点后记得升级并确认版本生效；非默认配置才触发不等于可以拖，公开细节一出，利用尝试通常紧随其后。顺手把这条加进运维习惯：关键组件的安全发布预告值得订阅，升级窗口提前排，比事后救火便宜。",
+   "url": "https://www.php.net/archive/2026.php",
+   "domain": "php.net",
+   "heat": 61,
+   "discussion": 25,
+   "discussion_url": "https://news.ycombinator.com/item?id=50925121",
+   "id": "9167d291ce78"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-17T06:30:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "无人注视",
+    "萨特",
+    "注意力",
+    "智能体"
+   ],
+   "title": "Big Think：为什么你每天需要一个没人看见的小时——被注视感会改变行为，追踪型智能体在压缩这段时间",
+   "summary": "Big Think 12 月 16 日 Mini Philosophy 专栏：哲学家 Jonny Thomson 借萨特的区分——「为自己而存在」与「为他人而存在」——论证人生许多最佳时刻发生在没人评判、什么都不被保存的时候；并提醒谨慎使用追踪习惯的 AI 智能体，它们可能缩短我们为自己而活的时间。后半为会员内容，细节以原文为准。",
+   "points": [
+    "作者 14 岁时在学校走廊打板球，一记好球打碎玻璃、全员留堂两小时；他说若生得稍晚，学校遍布 CCTV，知道会被抓就根本不会打那场球——孩子有时需要调皮，而总被注视时很难调皮",
+    "萨特到福柯的共同论点：仅仅知道自己可能被观看，就会改变行为方式",
+    "专栏的提醒落在智能体上：追踪习惯的 AI 若用得不自觉，会让人越来越多地为「被记录的自己」而活，而不是为自己而活"
+   ],
+   "take": "Frank 的生活已被自动化与记录包围：采集、监控、日报、盯盘，样样有日志。这篇的提醒很具体——给自己和孩子留一段不被记录、不被优化的时间，散步、发呆、陪玩都不必产生数据。工具的边界感同样适用于家庭：监控是为了安全，不是为了全程回放；能关的记录关掉，能留白的时段留白，这也是自托管的自由之一。",
+   "url": "https://bigthink.com/mini-philosophy/the-unwatched-hour/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "408e3cded4dd"
+  },
   {
    "category": "科技",
    "hot": true,
@@ -6509,6 +7157,11 @@
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-17",
+   "count": 10,
+   "title": "Anna's Archive 宣告终结，Google 放出挖 0day 的 Titanium，四州检察长起诉前沿 AI"
+  },
   {
    "date": "2026-12-16",
    "count": 10,
