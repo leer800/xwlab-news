@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十三期：Mistral 5 开放权重拼效率，加拿大秘密监控法通过，1Password 邮箱还在漏</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览，95B 的 Nano 单卡可跑、输入价 0.105 美元，开放权重拼每美元智能。加拿大 Bill C-22 通过，秘密命令与六个月元数据留存成定局；美国商务部长称受限芯片将装软件 GPS、流入中国自动变砖。1Password 自动填充侧信道姓名与卡号已修、邮箱默认仍漏，需手动关开关；还有 Claude 语音派活、Lovable 做原生 App，以及机器人 2027 年将有身份证。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-mistral-5-1password-ee3ea36d-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/mistral-5-1password-ee3ea36d-2026-12-18.mp3" length="4380260" type="audio/mpeg"/>
+      <itunes:duration>04:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第十二期：Anna's Archive 宣告终结，Google 放出挖 0day 的 Titanium，四州检察长起诉前沿 AI</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Anna's Archive 以「终结」为题登顶 HN，原文不可达、原因未核实，重要资料本地留份；Google 发布 Gemini Titanium，四十八小时帮研究者挖出一百多个 0day，只对受审合作伙伴开放。四州检察长用「超危险活动」等现成法理起诉前沿 AI 公司，前研究者宣誓声明指安全标准被竞争打折。还有 Ubiquiti 硬件 KVM、Muse 登陆 Meta AI 眼镜，以及机器人请求约占六成、首次超过人类。</description>
       <link>https://xwlab.win/podcast/</link>
