@@ -1,14 +1,93 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "stats": {
-    "total": 34,
-    "active": 16,
-    "limited": 19,
-    "api": 12,
+    "total": 38,
+    "active": 19,
+    "limited": 23,
+    "api": 13,
     "student": 5,
     "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "Google Vids 季节活动：免费生成至多 25 支 AI 视频（至 2027 年 1 月 31 日）",
+      "desc": "Google 官方博客 12 月 16 日确认，2027 年 1 月 31 日前，个人 Google 账号与 Google Workspace 账号均可在 Google Vids 免费生成至多 25 支 AI 视频，高于平常每月 4 支的额度，使用 Omni 2.1 Flash 与 Lyria 3.5 模型；从 vids.new 进入开始创作即可，无需领取码。已核验 2026-12-18；官方入口：blog.google 的 Vids 25 支免费视频活动页。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Google",
+        "Google Vids",
+        "视频生成",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 210
+    },
+    {
+      "title": "Command Code：Crux Alpha 免费至 12 月 22 日，每日 500 次",
+      "desc": "Command Code 官方定价文档确认，匿名预览的推理模型 Crux Alpha（1M 上下文）免费至 12 月 22 日 00:00（UTC），输入、输出与缓存读取均不扣 Credits，每账号每日上限 500 次、UTC 零点重置；面向 Go、GOAT、Pro、Max、Ultra 与 Team Pro 付费用户，账户需至少有 $1 Credits 才能开启会话。注意官方写明提供方可能保留提示词与输出用于训练，零数据保留会话不可用，敏感代码勿用。已核验 2026-12-18；官方入口：commandcode.ai/docs/resources/pricing-limits。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Command Code",
+        "Crux Alpha",
+        "编程",
+        "限时免费"
+      ],
+      "value": 0,
+      "hue": 255
+    },
+    {
+      "title": "七牛云 Conatus Free：实名后每日 1 亿 Token 免费（至 12 月 31 日）",
+      "desc": "七牛云官方活动页确认，限时免费融合模型 Conatus Free（模型 ID qiniu/conatus-free，1M 上下文、128K 最大输出）活动至 12 月 31 日 23:59（北京时间）：登录并完成实名认证后每日可免费调用 1 亿 Token，任意一笔大于 100 元且已到账的充值后每日上限提升至 10 亿（多笔不累计，充值非必需）；额度按输入加输出计量、缓存输入也计入，同账号所有 API Key 共享，每日 00:00 重置不结转，额度用尽直接拒绝请求、不扣余额，活动结束后停止调用。已核验 2026-12-18；官方入口：qiniu.com/ai/free-models/conatus-2026。",
+      "cats": [
+        "api",
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "七牛云",
+        "Conatus",
+        "免费 API",
+        "国产"
+      ],
+      "value": 0,
+      "hue": 200
+    },
+    {
+      "title": "Kilo：Solar Mini 4.5 免费使用至 12 月 21 日",
+      "desc": "Kilo 官方博客确认，Upstage 的 Solar Mini 4.5（34B MoE、每 Token 激活 3B，512K 上下文、128K 最大输出）在 Kilo 内 12 月 14 日至 21 日完全免费，可在 Kilo Desktop、VS Code、JetBrains 与 Kilo CLI 的模型选择器中选 Kilo Gateway 的 upstage/solar-mini-4-5 免费版；免费周结束后官方标价为输入 $0.10、输出 $0.40（每百万 tokens）。已核验 2026-12-18；官方入口：blog.kilo.ai 的 Solar Mini 4.5 免费公告。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Kilo",
+        "Solar Mini",
+        "编程",
+        "限时免费"
+      ],
+      "value": 0,
+      "hue": 32
+    },
+    {
+      "title": "Qoder × Flova：每账号领 200 创作积分（12 月 22 日到期）",
+      "desc": "Qoder 官方活动文档确认，12 月 2 日至 22 日的 Qoder × Flova 联合活动，每符合条件的 Flova 账号可领一次 200 创作积分（150 积分用于 Wan 3.0、50 通用积分），总量有限先到先得；领取方式是在 Qoder 扩展插件中安装 Flova AI、完成账号授权并开启一次会话，积分自动到账，12 月 22 日 23:59（北京时间）过期。已核验 2026-12-18；官方入口：docs.qoder.com/events/flova-video-challenge。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Qoder",
+        "Flova",
+        "视频生成",
+        "免费积分"
+      ],
+      "value": 0,
+      "hue": 286
+    },
     {
       "title": "超算互联网 SCNet 新客：注册送 1,000 万 Tokens，0.1 元首单量包六选一（至 12 月 31 日）",
       "desc": "超算互联网官方 MaaS 特惠页确认，活动至 12 月 31 日 23:59：活动期间新注册用户可免费领 1,000 万 Tokens 量包（页面标注模型 GLM-5.3-Flash、1024K 上下文），每账号限领一次、总量有限先到先得，到账后 30 天有效；赠送额度用完后调用会自动扣现金余额，不想扣费需提前停用。另有新客首单 0.10 元量包，六款合计每账号限购一次、每日 10:00 开放、生效后 30 天有效，包括 DeepSeek-V4.1-Flash-1017 与 -261214 各 1 亿 Tokens、GLM-5.3-Flash 5,000 万、DeepSeek-V4.1-Flash 2,000 万、GLM-5.4 与 MiniMax-M4 各 1,000 万。已核验 2026-12-17；官方入口：scnet.cn/home/subject/maas/index.html。",
