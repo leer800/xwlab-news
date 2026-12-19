@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十四期：Anna's Archive 靠种子自救，Gemini Helium 与 GPT-Live 同日登场，基准分数被系统打假</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Anna's Archive 下线后社区用种子健康看板按濒危程度抢救做种，家庭资料按丢了就没了排序备份并真恢复验证。Gemini Helium 输入 1.50 美元、输出 7.50 美元，主打便宜快守规矩的子智能体；GPT-Live-1.2 全双工视频能同时听、说、看，开视频前先想屏幕隐私。AI 基准被系统打假，榜单只决定试谁、自家评测集决定用谁；Redis 账号被劫摸到签名密钥，Anthropic 想踩刹车、华尔街却按 2031 年万亿营收定价。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-annas-archive-gemini-helium-gpt-live-44571803-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/annas-archive-gemini-helium-gpt-live-44571803-2026-12-19.mp3" length="4440932" type="audio/mpeg"/>
+      <itunes:duration>04:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第十三期：Mistral 5 开放权重拼效率，加拿大秘密监控法通过，1Password 邮箱还在漏</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览，95B 的 Nano 单卡可跑、输入价 0.105 美元，开放权重拼每美元智能。加拿大 Bill C-22 通过，秘密命令与六个月元数据留存成定局；美国商务部长称受限芯片将装软件 GPS、流入中国自动变砖。1Password 自动填充侧信道姓名与卡号已修、邮箱默认仍漏，需手动关开关；还有 Claude 语音派活、Lovable 做原生 App，以及机器人 2027 年将有身份证。</description>
       <link>https://xwlab.win/podcast/</link>
