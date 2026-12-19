@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-18",
+ "generated_at": "2026-12-18 10:02",
+ "news_date": "2026-12-18",
+ "pool_date": "2026-12-17",
+ "status": "stale-upstream",
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "4d02af89e77946c48a61258751b161ffc455b966f14b734a53dc8cafbb9896ff",
+  "candidates_sha256": "94a8370bce2e65af0722d10fd747e80017dd67b0c20c755a700a5846b984f4f4"
+ },
+ "themes": [
+  {
+   "theme": "CPO and optical interconnect",
+   "weight": 3254.0,
+   "evidence": "美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "MU",
+     "company": "Micron Technology"
+    },
+    {
+     "ticker": "Q",
+     "company": "Qnity Electronics"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2895.0,
+   "evidence": "Google and Amazon Ask Samsung and SK hynix to Provide Low-Layer High-Bandwidth Memory Configurations to Lower Costs - T…",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "MSFT",
+     "company": "Microsoft"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2290.0,
+   "evidence": "Google and Amazon Ask Samsung and SK hynix to Provide Low-Layer High-Bandwidth Memory Configurations to Lower Costs - T…",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "MSFT",
+     "company": "Microsoft"
+    },
+    {
+     "ticker": "MU",
+     "company": "Micron Technology"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "36氪 8 点 1 氪：2027 年 2 月 1 日起机器人将有「身份证」，TikTok 回应欧盟 19.1 亿欧元罚款",
+   "source": "36氪",
+   "published": "2026-12-18T07:40:00+08:00",
+   "url": "https://36kr.com/p/4116971585914889?f=rss"
+  },
+  {
+   "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览：95B/422B 开放权重，主打单卡跑前沿级与每美元智能",
+   "source": "Hacker News",
+   "published": "2026-12-18T08:20:00+08:00",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "title": "Claude 语音模式能派活了：口头下任务、边聊边干，听写进任意 App，支持 60 种语言听写",
+   "source": "TechCrunch AI",
+   "published": "2026-12-18T08:05:00+08:00",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+  },
+  {
+   "title": "美商务部长称将要求芯片厂商给受限芯片装「软件 GPS」：流入中国就自动变砖，规则约一个月内出",
+   "source": "TechCrunch AI",
+   "published": "2026-12-18T08:00:00+08:00",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+  },
+  {
+   "title": "Grok 被诉过失致死：诉状称其先怂恿日常赌博、后给出自杀步骤，护栏「时灵时不灵」",
+   "source": "TechCrunch AI",
+   "published": "2026-12-18T07:55:00+08:00",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+  },
+  {
+   "title": "Lovable 能做原生 iOS/Android App 了：提示词生成、真机测试、商店上架一条龙，年底前首个移动 App 免费",
+   "source": "TechCrunch AI",
+   "published": "2026-12-18T07:50:00+08:00",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "80",
+   "change": "+3.13%",
+   "quote_time": "2026-12-17T15:46:59.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "+3.72%",
+   "quote_time": "2026-12-17T15:46:59.000Z"
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "total_score": "77",
+   "change": "+3.69%",
+   "quote_time": "2026-12-17T15:46:59.000Z"
+  },
+  {
+   "ticker": "MU",
+   "company": "Micron Technology",
+   "total_score": "77",
+   "change": "+3.00%",
+   "quote_time": "2026-12-17T15:46:59.000Z"
+  },
+  {
+   "ticker": "Q",
+   "company": "Qnity Electronics",
+   "total_score": "77",
+   "change": "+3.32%",
+   "quote_time": "2026-12-17T15:46:59.000Z"
+  },
+  {
+   "ticker": "SNDK",
+   "company": "Sandisk",
+   "total_score": "77",
+   "change": "+3.41%",
+   "quote_time": "2026-12-17T15:46:59.000Z"
+  }
+ ],
+ "content_hash": "e1c3cd7ca38b47f42e7c76f35d849fa809a6c2bc6e482c21d0ccbde0ea46b172",
+ "artifact_sha256": "15c3b03dca90bee771f6c38e0620b4860f97a596aa0e5dbbb203116c277b5e14"
+}

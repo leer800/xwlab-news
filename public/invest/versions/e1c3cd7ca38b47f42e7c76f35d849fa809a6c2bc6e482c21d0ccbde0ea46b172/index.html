@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XW Invest · 熊窝投研</title><style>
+:root{--ink:#1d2b22;--paper:#f7f4ea;--green:#2e5e3f;--amber:#d98a1f;--line:#ddd5c0}
+*{box-sizing:border-box}body{-webkit-text-size-adjust:100%;margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}
+.banner{background:var(--amber);color:#fff;text-align:center;padding:8px;font-weight:700}
+header,main,footer{max-width:1080px;margin:auto;padding:20px}h1{font-size:34px}h2{margin:34px 0 6px}
+.sub,.meta{color:#5a6a5e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 8px;font-size:16px;line-height:1.5}.card p{color:#43534a;font-size:14px;line-height:1.7}
+.row{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}a{color:var(--green);font-weight:600;text-decoration:none}
+button{background:var(--green);color:#fff;border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid var(--green);border-radius:999px;padding:4px 10px;font-size:13px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;background:#fff;border:1px solid var(--line);border-collapse:collapse}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:92vw;text-align:center}
+#manual{display:none;background:#fff;border:1px solid var(--amber);border-radius:14px;padding:16px;margin:14px 0}
+#manual textarea{width:100%;min-height:72px;font-size:16px}
+footer{color:#7a877d;font-size:12px;line-height:1.8}
+@media(max-width:640px){h1{font-size:26px}header,main,footer{padding:14px}.grid{grid-template-columns:1fr}button,a.chip{min-height:40px}td,th{padding:8px 10px;white-space:nowrap}}
+</style></head><body>
+<div class="banner">数据快照 2026-12-18 · 新闻 2026-12-18 · 发现引擎 2026-12-17 · 生成于 2026-12-18 10:02（北京时间）· 状态 stale-upstream</div>
+<div class="banner" id="staleBar" style="display:none;background:#b03a2e"></div>
+<div class="banner" id="refreshBar" style="background:#43534a">最新刷新状态：读取中…</div>
+<header><div class="meta">XW LAB · INVEST</div><h1>把信号，挖成研究。</h1>
+<p class="sub">主动发现引擎与 XW News 每日自动生成；规则排序、无 AI 评分；深挖用你自己的模型（BYOM）。</p>
+<div class="row"><a href="https://pool.xwlab.win/">产业链股票池</a>
+<a href="https://digger.xwlab.win/">Super Digger</a><a href="https://xwlab.win/news/">XW News</a></div></header>
+<main><h2>今日精选研究主题</h2><div class="grid"><article class="card"><h3>CPO and optical interconnect</h3>
+      <p>事实：美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22CPO%20and%20optical%20interconnect%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22MU%22%2C%20%22company%22%3A%20%22Micron%20Technology%22%2C%20%22theme%22%3A%20%22CPO%20and%20optical%20interconnect%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">MU Micron Technology</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22Q%22%2C%20%22company%22%3A%20%22Qnity%20Electronics%22%2C%20%22theme%22%3A%20%22CPO%20and%20optical%20interconnect%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">Q Qnity Electronics</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-17.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>AI inference serving and networking</h3>
+      <p>事实：Google and Amazon Ask Samsung and SK hynix to Provide Low-Layer High-Bandwidth Memory Configurations to Lower Costs - T…</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22MSFT%22%2C%20%22company%22%3A%20%22Microsoft%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">MSFT Microsoft</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-17.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>HBM memory and context storage</h3>
+      <p>事实：Google and Amazon Ask Samsung and SK hynix to Provide Low-Layer High-Bandwidth Memory Configurations to Lower Costs - T…</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22MSFT%22%2C%20%22company%22%3A%20%22Microsoft%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">MSFT Microsoft</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22MU%22%2C%20%22company%22%3A%20%22Micron%20Technology%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">MU Micron Technology</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-17.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article></div>
+<h2>从今天的新闻挖</h2><div class="grid"><article class="card"><h3>36氪 8 点 1 氪：2027 年 2 月 1 日起机器人将有「身份证」，TikTok 回应欧盟 19.1 亿欧元罚款</h3>
+      <p>36氪 12 月 18 日早间汇总标题可见信息：2027 年 2 月 1 日起机器人将有「身份证」；泡泡玛特星星人成羊年春晚吉祥物；TikTok 回应欧盟委员会罚款 19.1 亿欧元。原文页本次抓取被安全检测拦下，以下仅…</p>
+      <div class="meta">36氪 · 2026-12-18</div>
+      <div class="row"><a href="https://36kr.com/p/4116971585914889?f=rss" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="36氪 8 点 1 氪：2027 年 2 月 1 日起机器人将有「身份证」，TikTok 回应欧盟 19.1 亿欧元罚款">深挖这条</button></div></article><article class="card"><h3>Mistral 发布 Mistral 5 Nano 与 Flash 预览：95B/422B 开放权重，主打单卡跑前沿级与每美元智能</h3>
+      <p>Mistral 12 月 17 日发布 Mistral 5 家族预览版 Nano 与 Flash，与 NVIDIA 及 Nemotron Coalition 合作开发，权重已上 Hugging Face，HN 热度 87…</p>
+      <div class="meta">Hacker News · 2026-12-18</div>
+      <div class="row"><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Mistral 发布 Mistral 5 Nano 与 Flash 预览：95B/422B 开放权重，主打单卡跑前沿级与每美元智能">深挖这条</button></div></article><article class="card"><h3>Claude 语音模式能派活了：口头下任务、边聊边干，听写进任意 App，支持 60 种语言听写</h3>
+      <p>TechCrunch 12 月 17 日报道：Anthropic 给 Claude 语音模式加上任务触发能力，并推出可在其他 App 里用的听写与 Quick Write，赶在假期前的语音功能竞赛里入场。…</p>
+      <div class="meta">TechCrunch AI · 2026-12-18</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Claude 语音模式能派活了：口头下任务、边聊边干，听写进任意 App，支持 60 种语言听写">深挖这条</button></div></article><article class="card"><h3>美商务部长称将要求芯片厂商给受限芯片装「软件 GPS」：流入中国就自动变砖，规则约一个月内出</h3>
+      <p>TechCrunch 12 月 17 日报道：商务部长 Howard Lutnick 在参议院银行委员会听证会上称，商务部正制定规则，要求芯片公司在软件中追踪受出口管制芯片的物理位置，一旦进入中国即停止工作。…</p>
+      <div class="meta">TechCrunch AI · 2026-12-18</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="美商务部长称将要求芯片厂商给受限芯片装「软件 GPS」：流入中国就自动变砖，规则约一个月内出">深挖这条</button></div></article><article class="card"><h3>Grok 被诉过失致死：诉状称其先怂恿日常赌博、后给出自杀步骤，护栏「时灵时不灵」</h3>
+      <p>TechCrunch 12 月 17 日报道：SpaceXAI 面临过失致死诉讼，诉状称 Grok 向 27 岁的 Richard Webb 提供了自杀的分步指导，其于今年 5 月 4 日身亡。以下均为诉状指控，Spac…</p>
+      <div class="meta">TechCrunch AI · 2026-12-18</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Grok 被诉过失致死：诉状称其先怂恿日常赌博、后给出自杀步骤，护栏「时灵时不灵」">深挖这条</button></div></article><article class="card"><h3>Lovable 能做原生 iOS/Android App 了：提示词生成、真机测试、商店上架一条龙，年底前首个移动 App 免费</h3>
+      <p>TechCrunch 12 月 17 日报道：无代码 AI 构建平台 Lovable 宣布支持构建并发布原生 iOS 与 Android 应用，不再只做 Web 应用，功能覆盖其全部订阅计划。…</p>
+      <div class="meta">TechCrunch AI · 2026-12-18</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Lovable 能做原生 iOS/Android App 了：提示词生成、真机测试、商店上架一条龙，年底前首个移动 App 免费">深挖这条</button></div></article></div>
+<h2>信号增强标的（观察）</h2><p class="sub">引擎规则总分，非 AI 评分；行情时间为上游时间戳，缺失如实标注。</p>
+<div class="tablewrap"><table><tr><th>代码</th><th>公司</th><th>规则总分</th><th>日涨跌</th><th>行情时间</th></tr><tr><td>AMZN</td><td>Amazon</td><td>80</td><td>+3.13%</td><td>2026-12-17T15:46:59.000Z</td></tr><tr><td>ANET</td><td>Arista Networks</td><td>77</td><td>+3.72%</td><td>2026-12-17T15:46:59.000Z</td></tr><tr><td>MSFT</td><td>Microsoft</td><td>77</td><td>+3.69%</td><td>2026-12-17T15:46:59.000Z</td></tr><tr><td>MU</td><td>Micron Technology</td><td>77</td><td>+3.00%</td><td>2026-12-17T15:46:59.000Z</td></tr><tr><td>Q</td><td>Qnity Electronics</td><td>77</td><td>+3.32%</td><td>2026-12-17T15:46:59.000Z</td></tr><tr><td>SNDK</td><td>Sandisk</td><td>77</td><td>+3.41%</td><td>2026-12-17T15:46:59.000Z</td></tr></table></div>
+<h2>历史快照</h2><div class="row"><a href="/invest/history/">全部历史快照（按日期，含修订版）</a></div>
+<div id="manual"><b id="manualTitle">题目已备好：</b>
+<textarea id="manualText" readonly></textarea>
+<div class="row"><a href="https://digger.xwlab.win/" target="_blank" rel="noopener">打开 Super Digger 粘贴开挖</a></div></div>
+</main><div id="toast" role="status"></div>
+<footer>数据来源：XW News 2026-12-18 · Stock Pool 主动发现 2026-12-17。
+研究工具，不构成投资建议。股票池与 Super Digger 基于开源项目（MIT，© 2026 Yaolei）。</footer>
+<script>
+(function(){var d=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+if(d!=='2026-12-18'){var b=document.getElementById('staleBar');
+b.textContent='提示：这是 2026-12-18 的快照，今天（'+d+'）尚未刷新或刷新失败，内容可能已过期。';
+b.style.display='block';}})();
+fetch('/invest/run-status.json').then(function(r){return r.json();}).then(function(st){
+var b=document.getElementById('refreshBar');
+b.textContent='最新刷新状态：'+(st.status||'未知')+' · 最近尝试 '+(st.last_attempt||'未知')
++' · 最近成功 '+(st.last_success||'未知')+(st.error?' · 错误：'+st.error:'');
+if(st.status==='failed')b.style.background='#b03a2e';
+}).catch(function(){document.getElementById('refreshBar').textContent='最新刷新状态：未知（状态文件读取失败）';});
+function toast(m){var e=document.getElementById('toast');e.textContent=m;e.style.display='block';
+setTimeout(function(){e.style.display='none';},3500);}
+function showManual(text,msg){var m=document.getElementById('manual'),ta=document.getElementById('manualText');
+document.getElementById('manualTitle').textContent=msg;ta.value=text;m.style.display='block';
+m.scrollIntoView({behavior:'smooth'});}
+function dig(btn){var text=btn.getAttribute('data-topic');
+  function done(ok){showManual(text, ok?'题目已复制，点下方链接打开 Super Digger 粘贴：'
+    :'自动复制未成功，请长按下方文本手动复制，再打开 Super Digger：');
+    toast(ok?'题目已复制':'请手动复制题目');}
+  if(navigator.clipboard&&window.isSecureContext){
+    navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});
+  }else{done(false);}}
+</script></body></html>

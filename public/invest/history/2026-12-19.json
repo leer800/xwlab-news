@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-19",
+ "generated_at": "2026-12-19 10:02",
+ "news_date": "2026-12-19",
+ "pool_date": "2026-12-18",
+ "status": "stale-upstream",
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "fdb31adaf9a604ba48ab09617c89e533e8e2312834f0c0a3cd2474a3271859d5",
+  "candidates_sha256": "31ec91592f955a700f44a316cee21b7f46847e884d6ce0fe93c1b3197c9ce7e5"
+ },
+ "themes": [
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2240.0,
+   "evidence": "Where to split large models across GPU nodes, Part 2: Inference",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI PCB and advanced packaging",
+   "weight": 2169.0,
+   "evidence": "德科立：拟向不特定对象发行可转债，募资总额不超过12亿元，用于AI算力及数据中心光连接高端产品产业化能力提升项目、补充流",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "MRVL",
+     "company": "Marvell Technology"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 1920.0,
+   "evidence": "Where to split large models across GPU nodes, Part 2: Inference",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "CRWV",
+     "company": "CoreWeave"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "OpenAI 发布 GPT-Live-1.2：全双工视频，能同时听、说、看，Plus 以上成默认语音模型",
+   "source": "Hacker News",
+   "published": "2026-12-19T08:00:00+08:00",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+   "title": "Anthropic 开源 Rattle：类 Rust 的依赖类型语言，目标是把程序正确性证明一路做到可执行字节",
+   "source": "Hacker News",
+   "published": "2026-12-19T08:10:00+08:00",
+   "url": "https://github.com/anthropics/rattle"
+  },
+  {
+   "title": "EFF 要求 Google 让所有人能关搜索 AI，并推出扩展 Just the Links 直接屏蔽 AI 摘要",
+   "source": "TechCrunch AI",
+   "published": "2026-12-19T07:55:00+08:00",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  },
+  {
+   "title": "Anthropic 想给 AI 发展踩刹车，华尔街却按加速定价：两家投行预估 2031 年营收超 1 万亿美元",
+   "source": "TechCrunch AI",
+   "published": "2026-12-19T07:50:00+08:00",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  },
+  {
+   "title": "CockroachDB 新版本转私有开发：官方理由是 AI 让公开源码的攻击面与被复制风险变了",
+   "source": "Hacker News",
+   "published": "2026-12-19T07:45:00+08:00",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+  },
+  {
+   "title": "Thinking Machines 实时模型 Inkling Interaction 限量预览：约 4100 亿参数，美国可试免费演示",
+   "source": "TechCrunch AI",
+   "published": "2026-12-19T07:35:00+08:00",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "81",
+   "change": "+1.94%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "80",
+   "change": "+2.06%",
+   "quote_time": "2026-12-18T15:44:39.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "80",
+   "change": "-0.12%",
+   "quote_time": "2026-12-18T15:44:41.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "80",
+   "change": "+3.58%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet",
+   "total_score": "80",
+   "change": "-0.02%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell Technology",
+   "total_score": "80",
+   "change": "-2.16%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  }
+ ],
+ "content_hash": "807ea9c86b841b8111d52b43932de766cd1155260aeab10a897149aa02beeed2",
+ "artifact_sha256": "7f6807a56391d9550220819978d12371870ae4b8aefd5fe97869d9cc8238e3c6"
+}

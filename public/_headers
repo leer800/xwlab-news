@@ -1,0 +1,16 @@
+/invest/
+  Cache-Control: no-store
+/invest/index.html
+  Cache-Control: no-store
+/invest/current.json
+  Cache-Control: no-store
+/invest/run-status.json
+  Cache-Control: no-store
+/invest/history/
+  Cache-Control: no-store
+/invest/history/index.html
+  Cache-Control: no-store
+/invest/versions/*
+  Cache-Control: public, max-age=31536000, immutable
+/invest/history/2026-*
+  Cache-Control: public, max-age=86400

@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XW Invest · 熊窝投研</title><style>
+:root{--ink:#1d2b22;--paper:#f7f4ea;--green:#2e5e3f;--amber:#d98a1f;--line:#ddd5c0}
+*{box-sizing:border-box}body{-webkit-text-size-adjust:100%;margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}
+.banner{background:var(--amber);color:#fff;text-align:center;padding:8px;font-weight:700}
+header,main,footer{max-width:1080px;margin:auto;padding:20px}h1{font-size:34px}h2{margin:34px 0 6px}
+.sub,.meta{color:#5a6a5e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 8px;font-size:16px;line-height:1.5}.card p{color:#43534a;font-size:14px;line-height:1.7}
+.row{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}a{color:var(--green);font-weight:600;text-decoration:none}
+button{background:var(--green);color:#fff;border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid var(--green);border-radius:999px;padding:4px 10px;font-size:13px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;background:#fff;border:1px solid var(--line);border-collapse:collapse}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:92vw;text-align:center}
+#manual{display:none;background:#fff;border:1px solid var(--amber);border-radius:14px;padding:16px;margin:14px 0}
+#manual textarea{width:100%;min-height:72px;font-size:16px}
+footer{color:#7a877d;font-size:12px;line-height:1.8}
+@media(max-width:640px){h1{font-size:26px}header,main,footer{padding:14px}.grid{grid-template-columns:1fr}button,a.chip{min-height:40px}td,th{padding:8px 10px;white-space:nowrap}}
+</style></head><body>
+<div class="banner">数据快照 2026-12-19 · 新闻 2026-12-19 · 发现引擎 2026-12-18 · 生成于 2026-12-19 10:15（北京时间）· 状态 stale-upstream</div>
+<div class="banner" id="staleBar" style="display:none;background:#b03a2e"></div>
+<div class="banner" id="refreshBar" style="background:#43534a">最新刷新状态：读取中…</div>
+<header><div class="meta">XW LAB · INVEST</div><h1>把信号，挖成研究。</h1>
+<p class="sub">主动发现引擎与 XW News 每日自动生成；规则排序、无 AI 评分；深挖用你自己的模型（BYOM）。</p>
+<div class="row"><a href="https://pool.xwlab.win/">产业链股票池</a>
+<a href="https://digger.xwlab.win/">Super Digger</a><a href="https://xwlab.win/news/">XW News</a></div></header>
+<main><h2>今日精选研究主题</h2><div class="grid"><article class="card"><h3>AI inference serving and networking</h3>
+      <p>事实：Where to split large models across GPU nodes, Part 2: Inference</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-18.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>AI PCB and advanced packaging</h3>
+      <p>事实：德科立：拟向不特定对象发行可转债，募资总额不超过12亿元，用于AI算力及数据中心光连接高端产品产业化能力提升项目、补充流</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20PCB%20and%20advanced%20packaging%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22AI%20PCB%20and%20advanced%20packaging%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22MRVL%22%2C%20%22company%22%3A%20%22Marvell%20Technology%22%2C%20%22theme%22%3A%20%22AI%20PCB%20and%20advanced%20packaging%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">MRVL Marvell Technology</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-18.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>HBM memory and context storage</h3>
+      <p>事实：Where to split large models across GPU nodes, Part 2: Inference</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22CRWV%22%2C%20%22company%22%3A%20%22CoreWeave%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">CRWV CoreWeave</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-18.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article></div>
+<h2>从今天的新闻挖</h2><div class="grid"><article class="card"><h3>OpenAI 发布 GPT-Live-1.2：全双工视频，能同时听、说、看，Plus 以上成默认语音模型</h3>
+      <p>OpenAI 发布 GPT-Live-1.2，称其为迄今最聪明、声音最自然的语音模型，原生支持全双工视频。HN 热度 382 分、167 条讨论；TechCrunch 同日报道 ChatGPT 加入实时视频通话。…</p>
+      <div class="meta">Hacker News · 2026-12-19</div>
+      <div class="row"><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="OpenAI 发布 GPT-Live-1.2：全双工视频，能同时听、说、看，Plus 以上成默认语音模型">深挖这条</button></div></article><article class="card"><h3>Anthropic 开源 Rattle：类 Rust 的依赖类型语言，目标是把程序正确性证明一路做到可执行字节</h3>
+      <p>Anthropic 在 GitHub 发布 Rattle 研究预览（Apache-2.0，未维护、不接受贡献，未经安全审计）：类 Rust、依赖类型，函数带 requires/ensures 合约，HN 热度 550 分…</p>
+      <div class="meta">Hacker News · 2026-12-19</div>
+      <div class="row"><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Anthropic 开源 Rattle：类 Rust 的依赖类型语言，目标是把程序正确性证明一路做到可执行字节">深挖这条</button></div></article><article class="card"><h3>EFF 要求 Google 让所有人能关搜索 AI，并推出扩展 Just the Links 直接屏蔽 AI 摘要</h3>
+      <p>TechCrunch 12 月 18 日报道：Google 本周在与 FTC 的 10 亿美元和解中同意让学校可禁用 AI 功能而不失去搜索，EFF 随即要求把同样的选择给所有人，并发布免费扩展移除 Google 与 B…</p>
+      <div class="meta">TechCrunch AI · 2026-12-19</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="EFF 要求 Google 让所有人能关搜索 AI，并推出扩展 Just the Links 直接屏蔽 AI 摘要">深挖这条</button></div></article><article class="card"><h3>Anthropic 想给 AI 发展踩刹车，华尔街却按加速定价：两家投行预估 2031 年营收超 1 万亿美元</h3>
+      <p>TechCrunch 12 月 18 日报道：摩根大通与富国银行本周以增持评级开启 Anthropic 覆盖，预估其 2031 年年营收超 1 万亿美元，增长假设与 Anthropic 自身的放缓警告相冲突。…</p>
+      <div class="meta">TechCrunch AI · 2026-12-19</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Anthropic 想给 AI 发展踩刹车，华尔街却按加速定价：两家投行预估 2031 年营收超 1 万亿美元">深挖这条</button></div></article><article class="card"><h3>CockroachDB 新版本转私有开发：官方理由是 AI 让公开源码的攻击面与被复制风险变了</h3>
+      <p>Cockroach Labs 宣布新版本 CockroachDB 与存储引擎 Pebble 不再发布到公开仓库，HN 热度 178 分、116 条讨论。许可条款不变，变的是源码可见性。…</p>
+      <div class="meta">Hacker News · 2026-12-19</div>
+      <div class="row"><a href="https://www.cockroachlabs.com/blog/source-code-protection/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="CockroachDB 新版本转私有开发：官方理由是 AI 让公开源码的攻击面与被复制风险变了">深挖这条</button></div></article><article class="card"><h3>Thinking Machines 实时模型 Inkling Interaction 限量预览：约 4100 亿参数，美国可试免费演示</h3>
+      <p>TechCrunch 12 月 18 日报道：Mira Murati 的 Thinking Machines Lab 兑现春季承诺，发布实时 AI 模型 Inkling Interaction 的限量公开预览，美国用户可…</p>
+      <div class="meta">TechCrunch AI · 2026-12-19</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Thinking Machines 实时模型 Inkling Interaction 限量预览：约 4100 亿参数，美国可试免费演示">深挖这条</button></div></article></div>
+<h2>信号增强标的（观察）</h2><p class="sub">引擎规则总分，非 AI 评分；行情时间为上游时间戳，缺失如实标注。</p>
+<div class="tablewrap"><table><tr><th>代码</th><th>公司</th><th>规则总分</th><th>日涨跌</th><th>行情时间</th></tr><tr><td>AMZN</td><td>Amazon</td><td>81</td><td>+1.94%</td><td>2026-12-18T15:44:40.000Z</td></tr><tr><td>ANET</td><td>Arista Networks</td><td>80</td><td>+2.06%</td><td>2026-12-18T15:44:39.000Z</td></tr><tr><td>AVGO</td><td>Broadcom</td><td>80</td><td>-0.12%</td><td>2026-12-18T15:44:41.000Z</td></tr><tr><td>CRWV</td><td>CoreWeave</td><td>80</td><td>+3.58%</td><td>2026-12-18T15:44:40.000Z</td></tr><tr><td>GOOG</td><td>Alphabet</td><td>80</td><td>-0.02%</td><td>2026-12-18T15:44:40.000Z</td></tr><tr><td>MRVL</td><td>Marvell Technology</td><td>80</td><td>-2.16%</td><td>2026-12-18T15:44:40.000Z</td></tr></table></div>
+<h2>历史快照</h2><div class="row"><a href="/invest/history/">全部历史快照（按日期，含修订版）</a></div>
+<div id="manual"><b id="manualTitle">题目已备好：</b>
+<textarea id="manualText" readonly></textarea>
+<div class="row"><a href="https://digger.xwlab.win/" target="_blank" rel="noopener">打开 Super Digger 粘贴开挖</a></div></div>
+</main><div id="toast" role="status"></div>
+<footer>数据来源：XW News 2026-12-19 · Stock Pool 主动发现 2026-12-18。
+研究工具，不构成投资建议。股票池与 Super Digger 基于开源项目（MIT，© 2026 Yaolei）。</footer>
+<script>
+(function(){var d=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+if(d!=='2026-12-19'){var b=document.getElementById('staleBar');
+b.textContent='提示：这是 2026-12-19 的快照，今天（'+d+'）尚未刷新或刷新失败，内容可能已过期。';
+b.style.display='block';}})();
+fetch('/invest/run-status.json').then(function(r){return r.json();}).then(function(st){
+var b=document.getElementById('refreshBar');
+b.textContent='最新刷新状态：'+(st.status||'未知')+' · 最近尝试 '+(st.last_attempt||'未知')
++' · 最近成功 '+(st.last_success||'未知')+(st.error?' · 错误：'+st.error:'');
+if(st.status==='failed')b.style.background='#b03a2e';
+}).catch(function(){document.getElementById('refreshBar').textContent='最新刷新状态：未知（状态文件读取失败）';});
+function toast(m){var e=document.getElementById('toast');e.textContent=m;e.style.display='block';
+setTimeout(function(){e.style.display='none';},3500);}
+function showManual(text,msg){var m=document.getElementById('manual'),ta=document.getElementById('manualText');
+document.getElementById('manualTitle').textContent=msg;ta.value=text;m.style.display='block';
+m.scrollIntoView({behavior:'smooth'});}
+function dig(btn){var text=btn.getAttribute('data-topic');
+  function done(ok){showManual(text, ok?'题目已复制，点下方链接打开 Super Digger 粘贴：'
+    :'自动复制未成功，请长按下方文本手动复制，再打开 Super Digger：');
+    toast(ok?'题目已复制':'请手动复制题目');}
+  if(navigator.clipboard&&window.isSecureContext){
+    navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});
+  }else{done(false);}}
+</script></body></html>

@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-17",
+ "generated_at": "2026-12-17 23:26",
+ "news_date": "2026-12-17",
+ "pool_date": "2026-12-17",
+ "status": "ok",
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "86ffff02994ff7d8d431a9dc4d9c8e9576cd8e5462ebf20c9cf2db98e4491cb2",
+  "candidates_sha256": "9a5e00d1557123503ee5b5990934eb54e2f4ee802f12958c3e05727348bdbd68"
+ },
+ "themes": [
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2587.0,
+   "evidence": "Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput - LMSYS Org",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "GOOG",
+     "company": "Alphabet"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2434.0,
+   "evidence": "Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput - LMSYS Org",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "GOOG",
+     "company": "Alphabet"
+    }
+   ]
+  },
+  {
+   "theme": "Rack-scale AI factory",
+   "weight": 2029.0,
+   "evidence": "Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput - LMSYS Org",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "GOOG",
+     "company": "Alphabet"
+    },
+    {
+     "ticker": "MSFT",
+     "company": "Microsoft"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "四州检察长起诉前沿 AI 公司：不用新法，用「超危险活动」等百年法理要求暂停高风险模型开发",
+   "source": "TechCrunch AI",
+   "published": "2026-12-17T08:05:00+08:00",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+  },
+  {
+   "title": "Google 发布前沿网络安全模型 Gemini Titanium：48 小时内测帮研究者挖出 100 多个 0day，只对受审合作伙伴开放",
+   "source": "Hacker News",
+   "published": "2026-12-17T08:15:00+08:00",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "title": "前研究者宣誓声明指 OpenAI 与 Anthropic 为竞争放宽安全标准：上线团队给自己的安全案例签字",
+   "source": "TechCrunch AI",
+   "published": "2026-12-17T08:10:00+08:00",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
+   "title": "Muse 登陆美国 Meta AI 眼镜（beta）：用你给它起的名字唤醒，能看能听、后台办事，敏感信息仍要解锁手机",
+   "source": "TechCrunch AI",
+   "published": "2026-12-17T08:00:00+08:00",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+  },
+  {
+   "title": "Google 同意让学校关掉搜索里的 AI：与 FTC 达成 10 亿美元和解，为 COPPA 史上最大",
+   "source": "TechCrunch AI",
+   "published": "2026-12-17T07:40:00+08:00",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+  },
+  {
+   "title": "Redis 确认开发系统被攻破：攻击者用被盗 GitHub 令牌跑恶意工作流，取走 26 个客户数据库 8.4MB 备份",
+   "source": "Hacker News",
+   "published": "2026-12-17T07:55:00+08:00",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "-0.19%",
+   "quote_time": "2026-12-16T19:25:40.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "+3.64%",
+   "quote_time": "2026-12-16T19:25:40.000Z"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet",
+   "total_score": "77",
+   "change": "+1.26%",
+   "quote_time": "2026-12-16T19:25:40.000Z"
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "total_score": "77",
+   "change": "+0.57%",
+   "quote_time": "2026-12-16T19:25:40.000Z"
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA",
+   "total_score": "77",
+   "change": "+2.33%",
+   "quote_time": "2026-12-16T19:25:40.000Z"
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle",
+   "total_score": "77",
+   "change": "+2.13%",
+   "quote_time": "2026-12-16T19:25:40.000Z"
+  }
+ ],
+ "content_hash": "84068b8aa101a64543bc6deb8c1f46de588a203e79533cec99e84e08424a0ac9",
+ "artifact_sha256": "cf1b622daea97ba243ce92ef9ff64f16c2c5282c5a5c617971bdc9340709d569"
+}
