@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-20",
+ "generated_at": "2026-12-20 10:03",
+ "news_date": "2026-12-20",
+ "pool_date": "2026-12-18",
+ "status": "stale-upstream",
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "005b5d0ee782e8018fd5853e828021267bb4ac4f87723a8acadb1b084c563118",
+  "candidates_sha256": "31ec91592f955a700f44a316cee21b7f46847e884d6ce0fe93c1b3197c9ce7e5"
+ },
+ "themes": [
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2240.0,
+   "evidence": "Where to split large models across GPU nodes, Part 2: Inference",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI PCB and advanced packaging",
+   "weight": 2169.0,
+   "evidence": "德科立：拟向不特定对象发行可转债，募资总额不超过12亿元，用于AI算力及数据中心光连接高端产品产业化能力提升项目、补充流",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "MRVL",
+     "company": "Marvell Technology"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 1920.0,
+   "evidence": "Where to split large models across GPU nodes, Part 2: Inference",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "CRWV",
+     "company": "CoreWeave"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "Anthropic 宣布下一代 Opus 封锁预训练研究，社区炸锅：374 条回应里 291 条反对，有人连夜写了「MIT 但禁用 Claude」许可证",
+   "source": "TechCrunch AI",
+   "published": "2026-12-20T08:20:00+08:00",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  },
+  {
+   "title": "OpenAI 拆解 Intelligent UI：让模型为每个回答现做界面，Markdown+JSX+JS 混合格式加服务端编译器",
+   "source": "OpenAI",
+   "published": "2026-12-20T07:50:00+08:00",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+   "title": "Google 2026 年终回顾：Gemini 家族、第八代 TPU 分训练/推理、太空 TPU 回了句 Hello World",
+   "source": "Google AI",
+   "published": "2026-12-20T07:45:00+08:00",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  },
+  {
+   "title": "用户自述：域名转入 Wix 后被退款锁号，Wix 竟称「退款了域名就归我们」，HN 1063 分围观",
+   "source": "Hacker News",
+   "published": "2026-12-20T08:15:00+08:00",
+   "url": "https://news.ycombinator.com/item?id=50962809"
+  },
+  {
+   "title": "FAA 吹哨人：AI 工具 SMART 仓促上线，空管员「困惑又沮丧」，建议与本地专家相矛盾",
+   "source": "TechCrunch AI",
+   "published": "2026-12-20T08:10:00+08:00",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  },
+  {
+   "title": "「别付 Claude 的 API 价」：同等智能下每任务成本差数倍，元凶不是单价而是 token 消耗量",
+   "source": "Hacker News",
+   "published": "2026-12-20T08:05:00+08:00",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "81",
+   "change": "+1.94%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "80",
+   "change": "+2.06%",
+   "quote_time": "2026-12-18T15:44:39.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "80",
+   "change": "-0.12%",
+   "quote_time": "2026-12-18T15:44:41.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "80",
+   "change": "+3.58%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet",
+   "total_score": "80",
+   "change": "-0.02%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell Technology",
+   "total_score": "80",
+   "change": "-2.16%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  }
+ ],
+ "content_hash": "080da958fa966442f75524aed4475c9427833235e260add35c8e9692a59ea79b",
+ "artifact_sha256": "6917bebf05ec58b94dba82c64f00ea1ef006bfb749de156891ba95ff0d1de50c"
+}
