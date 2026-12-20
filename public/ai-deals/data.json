@@ -1,14 +1,61 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "stats": {
-    "total": 42,
-    "active": 20,
-    "limited": 26,
-    "api": 14,
+    "total": 45,
+    "active": 21,
+    "limited": 29,
+    "api": 15,
     "student": 5,
     "totalSave": 5277
   },
   "deals": [
+    {
+      "title": "Higgsfield 年付价 Plus $30/月、Ultra $45/月，Anime Studio 不限量权益今日截止购买（12 月 20 日）",
+      "desc": "Higgsfield 官方价目表（2026-12-20 更新，美国价、税费另计）确认：Plus 年付 $30/月（年付 $360，标价 $59/月，1,200 积分/月）、Ultra 3,000 积分档年付 $45/月（年付 $540，标价 $129/月），月付首月分别为 $47、$79；Plus 年付与 Ultra 含 Anime Studio 限时不限量生成（Plus 年付/Ultra 年付 1080p 分别 7/14 天，Ultra 月付 480p 7 天），官方标注该权益购买截止 12 月 20 日，年付价本身官方未公布截止日，以定价页当期显示为准。已核验 2026-12-20；官方入口：higgsfield.ai/pricing.md。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Higgsfield",
+        "Anime Studio",
+        "视频生成",
+        "年付折扣"
+      ],
+      "value": 0,
+      "hue": 300
+    },
+    {
+      "title": "蚂蚁数科 DTMaaS 冬促新客免费体验包：3,000 Credits（活动至 12 月 31 日）",
+      "desc": "蚂蚁数科大模型服务平台官方 Token Plan for Agent 活动页确认，冬促活动截止 2026 年 12 月 31 日（页面未注明具体时分与时区），新客免费体验包为 3,000 Credits（每 5 小时刷新 600、每周刷新 3,000），领取成功后有效期 3 天；页面支持模型栏列有 Qwen、GLM、Kimi、DeepSeek、MiniMax 等系列。注意页面需登录后才能领取与查看完整规则，新客定义、限领次数与免费包可用模型范围以登录后活动规则为准。已核验 2026-12-20；官方入口：maas.antdigital.com/console/token-plan-agent。",
+      "cats": [
+        "api",
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "蚂蚁数科",
+        "DTMaaS",
+        "免费 API",
+        "国产"
+      ],
+      "value": 0,
+      "hue": 212
+    },
+    {
+      "title": "Dreamina Seedance 2.6 首发优惠：指定年付档至多 30 天 720p 不限量生成",
+      "desc": "Dreamina 官方 Seedance 2.6 页面确认，符合条件的 Advanced、Ultra 与 Team 年付套餐可享至多 30 天 Seedance 2.6 与 2.6 Flash 的 720p 不限量视频生成；首发期积分价 720p 为 2.6 每秒 29 积分（常规 37）、Flash 每秒 10 积分（常规 14）。注意需付费年付套餐，官方页面未公布首发优惠领取截止日，地区与账号资格以定价页当期显示为准。已核验 2026-12-20；官方入口：dreamina.capcut.com/seedance/seedance-2-6。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Dreamina",
+        "Seedance 2.6",
+        "视频生成",
+        "不限量"
+      ],
+      "value": 0,
+      "hue": 265
+    },
     {
       "title": "ChatGPT 桌面端 Skydive 节日活动：Plus/Business 每周免费 1 小时（至 2027 年 1 月 2 日）",
       "desc": "OpenAI 帮助中心确认，ChatGPT 桌面端（Mac/Windows）的 Skydive 节日推广活动至太平洋时间 2027 年 1 月 2 日 10:00，Plus 与 Business Standard 订阅用户每周可免费使用 Skydive 1 小时，该时长独立计算、不占用常规 Codex 额度。注意需已有 Plus 或 Business Standard 订阅，不是免费订阅。已核验 2026-12-19；官方入口：help.openai.com/en/articles/20001753-skydive-holiday-promo。",
