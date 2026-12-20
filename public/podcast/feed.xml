@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十五期：Anthropic 封锁预训练研究引爆社区，Wix 被指扣域名，FAA 的 AI 让空管员困惑</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Anthropic 宣布下一代 Opus 封锁预训练研究、内部模型却不受限，374 条回应里 291 条反对，社区连夜写出禁用 Claude 的许可证。用户自述域名转入 Wix 后被退款锁号、对方称域名归其所有，FAA 的 AI 工具 SMART 仓促上线让空管员困惑沮丧。Claude API 每任务成本差数倍，元凶是 token 消耗量；PBS 电台 50TB 数据因云服务商消失失联，今天的主线是控制权。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-anthropic-wix-faa-ai-11419922-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/anthropic-wix-faa-ai-11419922-2026-12-20.mp3" length="4501220" type="audio/mpeg"/>
+      <itunes:duration>04:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第十四期：Anna's Archive 靠种子自救，Gemini Helium 与 GPT-Live 同日登场，基准分数被系统打假</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Anna's Archive 下线后社区用种子健康看板按濒危程度抢救做种，家庭资料按丢了就没了排序备份并真恢复验证。Gemini Helium 输入 1.50 美元、输出 7.50 美元，主打便宜快守规矩的子智能体；GPT-Live-1.2 全双工视频能同时听、说、看，开视频前先想屏幕隐私。AI 基准被系统打假，榜单只决定试谁、自家评测集决定用谁；Redis 账号被劫摸到签名密钥，Anthropic 想踩刹车、华尔街却按 2031 年万亿营收定价。</description>
       <link>https://xwlab.win/podcast/</link>
