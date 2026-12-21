@@ -156,4 +156,4 @@ const m=t.match(/<item>[\s\S]*?<title>([^<]+)<\/title>/);
 if(m)parts.push('最新播客 <a href="/podcast/">'+m[1]+'</a>');}catch(e){}
 el.innerHTML=parts.length?('最近更新：'+parts.join(' · ')):'资讯站与播客每日自动更新中';})();
 </script>
-</body></html>`;
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>`;
