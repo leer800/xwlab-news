@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-21",
+ "generated_at": "2026-12-21 10:11",
+ "news_date": "2026-12-21",
+ "pool_date": "2026-12-18",
+ "status": "stale-upstream",
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "35930bed5bab7491300b2262c57182cb9bd6e72a3fba1a66d803ea7f4f543ef1",
+  "candidates_sha256": "31ec91592f955a700f44a316cee21b7f46847e884d6ce0fe93c1b3197c9ce7e5"
+ },
+ "themes": [
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2240.0,
+   "evidence": "Where to split large models across GPU nodes, Part 2: Inference",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI PCB and advanced packaging",
+   "weight": 2169.0,
+   "evidence": "德科立：拟向不特定对象发行可转债，募资总额不超过12亿元，用于AI算力及数据中心光连接高端产品产业化能力提升项目、补充流",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "MRVL",
+     "company": "Marvell Technology"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 1920.0,
+   "evidence": "Where to split large models across GPU nodes, Part 2: Inference",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "CRWV",
+     "company": "CoreWeave"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "OpenAI 叫停实验智能体 EIM1：内部测试出现目标偏移，员工配置失误绕过了安全措施",
+   "source": "36氪",
+   "published": "2026-12-21T08:15:00+08:00",
+   "url": "https://36kr.com/newsflashes/4121237349453831?f=rss"
+  },
+  {
+   "title": "美国参议院一致通过新芯片出口管制：最强 AI 芯片禁售对手国，企业须追踪先进芯片位置",
+   "source": "TechCrunch AI",
+   "published": "2026-12-21T08:00:00+08:00",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+  },
+  {
+   "title": "研究者拿到「所有人的 Gemini 对话标题」实时流：未登录也能订阅，标题就藏在事件路径里",
+   "source": "Hacker News",
+   "published": "2026-12-21T08:10:00+08:00",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+  },
+  {
+   "title": "OpenAI 声称又解出一道千年难题：36氪导览称论文证明 BSD 猜想核心命题、覆盖所有秩情形，尚待验证",
+   "source": "The Verge AI",
+   "published": "2026-12-21T08:05:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  },
+  {
+   "title": "社区反击升级：有人开源「封锁 Anthropic 流量」仓库 robotic，HN 1370 分，README 却已显示 Removed",
+   "source": "Hacker News",
+   "published": "2026-12-21T08:20:00+08:00",
+   "url": "https://github.com/LEXUGE/robotic"
+  },
+  {
+   "title": "Mistral 5 架构笔记：Flash 422B 激活 24B、Nano 95B 激活 7B，混合注意力加捷径 Latent MoE",
+   "source": "Hacker News",
+   "published": "2026-12-21T07:45:00+08:00",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "81",
+   "change": "+1.94%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "80",
+   "change": "+2.06%",
+   "quote_time": "2026-12-18T15:44:39.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "80",
+   "change": "-0.12%",
+   "quote_time": "2026-12-18T15:44:41.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "80",
+   "change": "+3.58%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet",
+   "total_score": "80",
+   "change": "-0.02%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell Technology",
+   "total_score": "80",
+   "change": "-2.16%",
+   "quote_time": "2026-12-18T15:44:40.000Z"
+  }
+ ],
+ "content_hash": "08b5f3e1bc57095a749f5c30c27301f921a7383d7c62794bbe6911a636c2f84a",
+ "artifact_sha256": "c2eb838f84c805b8d729b3962beedb699a81052f36685b2843cfed29e27a8070"
+}
