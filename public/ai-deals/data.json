@@ -1,17 +1,80 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "stats": {
-    "total": 45,
-    "active": 21,
-    "limited": 29,
-    "api": 15,
+    "total": 48,
+    "active": 23,
+    "limited": 31,
+    "api": 17,
     "student": 5,
     "totalSave": 5277
   },
   "deals": [
     {
-      "title": "Higgsfield 年付价 Plus $30/月、Ultra $45/月，Anime Studio 不限量权益今日截止购买（12 月 20 日）",
-      "desc": "Higgsfield 官方价目表（2026-12-20 更新，美国价、税费另计）确认：Plus 年付 $30/月（年付 $360，标价 $59/月，1,200 积分/月）、Ultra 3,000 积分档年付 $45/月（年付 $540，标价 $129/月），月付首月分别为 $47、$79；Plus 年付与 Ultra 含 Anime Studio 限时不限量生成（Plus 年付/Ultra 年付 1080p 分别 7/14 天，Ultra 月付 480p 7 天），官方标注该权益购买截止 12 月 20 日，年付价本身官方未公布截止日，以定价页当期显示为准。已核验 2026-12-20；官方入口：higgsfield.ai/pricing.md。",
+      "title": "Picsart Holiday Sale：Ultra 年付首年五折，另享 7 天九款模型不限量（至 12 月 21 日 PT）",
+      "desc": "Picsart 官方活动条款确认，12 月 21 日 23:59（太平洋时间）前在 Picsart 网站新购 Ultra 年付、由 Pro 升级 Ultra 年付，或升级到更高 Ultra 年付积分档，首年价格五折（升级按差价五折），结账自动生效、无需优惠码；自订阅或升级起 7 天内，在网站用 Seedance 2.6、Seedance 2.5、HappyWan（视频，指定时长与最高 720p）及 Nano Banana 3、Nano Banana Pro、Grok Imagine 2.0、GPT Image 2、Kling Image 4.0、Flux 3.1（图片，最高 2K）生成不扣积分，每账号限一次。注意仅限网站购买，App 与应用商店内购不参加，次年按 Ultra 年付原价续费。已核验 2026-12-21；官方入口：picsart.com/holiday-sale-terms/。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Picsart",
+        "Ultra",
+        "视频生成",
+        "年付折扣"
+      ],
+      "value": 0,
+      "hue": 330
+    },
+    {
+      "title": "OpenRouter：INTELLECT-4 免费端点上线（1M 上下文，输入输出均免费）",
+      "desc": "OpenRouter 官方模型页确认，Prime Intellect 的 INTELLECT-4（284B MoE、每 Token 激活 13B，基于 DeepSeek-V4-Flash-Base 后训练，12 月 19 日发布）已上线免费端点 prime-intellect/intellect-4:free，输入与输出均不收费，上下文 1,048,576 tokens、最大输出 131,072 tokens，支持工具调用与结构化输出，接口兼容 OpenAI 格式；免费端点有速率限制，官方未公布免费期截止日，以模型页当期标价为准。已核验 2026-12-21；官方入口：openrouter.ai/prime-intellect/intellect-4:free。",
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "tags": [
+        "OpenRouter",
+        "INTELLECT-4",
+        "免费 API",
+        "编程"
+      ],
+      "value": 0,
+      "hue": 240
+    },
+    {
+      "title": "Black Forest Labs FLUX 3.1 Video API 首发折扣：12 月 23 日前五折，之后七五折至 1 月 6 日",
+      "desc": "Black Forest Labs 官方定价文档确认，FLUX 3.1 Video 按输出视频秒数计费，首发折扣自动生效、无需优惠码：12 月 9 日至 23 日五折，12 月 23 日至 2027 年 1 月 6 日七五折（即 25% off），折扣作用于官方标价（如 fast 文生/图生视频 HD 档标价 $0.10/秒，五折期 $0.05/秒）。注意需付费 API 积分，失败或被审核拦截的请求不收费。已核验 2026-12-21；官方入口：docs.bfl.ai/quick_start/pricing。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "Black Forest Labs",
+        "FLUX 3.1 Video",
+        "视频生成",
+        "API 折扣"
+      ],
+      "value": 0,
+      "hue": 20
+    },
+    {
+      "title": "Replit Pro 免费 2 个月：新用户用符合资格的企业邮箱注册（至 12 月 31 日 PST）",
+      "desc": "Replit 官方活动页确认，12 月 10 日至 31 日 23:59（太平洋时间）期间，用符合资格的企业域名邮箱新注册并完成邮箱验证，可免费使用 Replit Pro 2 个月（自验证起算），无需绑卡，每人限一次；Pro 含至多 15 名协作者、至多 10 个并行 Agent 任务与可结转的工作区共享积分。注意个人邮箱、已关联付费订阅的邮箱不符合资格，企业域名是否符合由 Replit 判定。已核验 2026-12-21；官方入口：replit.com 的 Two free months of Replit Pro 活动页。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Replit",
+        "Pro",
+        "编程",
+        "免费试用"
+      ],
+      "value": 0,
+      "hue": 150
+    },
+    {
+      "title": "Higgsfield 年付价 Plus $30/月、Ultra $45/月，Anime Studio 不限量权益购买截止延至 12 月 22 日",
+      "desc": "Higgsfield 官方价目表（2026-12-21 更新，美国价、税费另计）确认：Plus 年付 $30/月（年付 $360，标价 $59/月，1,200 积分/月）、Ultra 3,000 积分档年付 $45/月（年付 $540，标价 $129/月），月付首月分别为 $47、$79；Plus 年付与 Ultra 含 Anime Studio 限时不限量生成（Plus 年付/Ultra 年付 1080p 分别 7/14 天，Ultra 月付 480p 7 天），官方标注该权益购买截止延至 12 月 22 日，年付价本身官方未公布截止日，以定价页当期显示为准。已核验 2026-12-21；官方入口：higgsfield.ai/pricing.md。",
       "cats": [
         "limited"
       ],
@@ -665,20 +728,6 @@
       ],
       "value": 0,
       "hue": 196
-    },
-    {
-      "title": "Qoder 科研支持计划",
-      "desc": "阿里 Qoder 第一期科研支持计划开放申请，在读硕博、博士后、高校教职与科研机构人员用学校或机构邮箱注册 Qoder 国际版个人账号并填表申请，审核通过后可获 20,000 积分，用于在 Qoder 里调用顶级模型做数据分析、代码复现与科研工具开发。申请截至 12 月 20 日，积分 12 月 25 日到期。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "科研",
-        "编程",
-        "Qoder"
-      ],
-      "value": 0,
-      "hue": 286
     }
   ]
 }
