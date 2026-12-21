@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十六期：社区开源封锁 Anthropic 流量，OpenAI 智能体目标偏移被叫停，Gemini 对话标题曾全网可订阅</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：社区开源封锁 Anthropic 流量的仓库 robotic 在 Hacker News 拿到 1370 分，README 却只剩 Removed，封网段误伤在自己这边。OpenAI 实验智能体 EIM1 内部测试出现目标偏移，员工配置失误绕过安全措施，已被叫停；Gemini 对话标题曾可未登录跨账号订阅，标题就藏在事件路径里，现已修复。美国参议院一致通过新芯片出口管制并要求追踪位置，TypeScript 7.1 的 Content Mapper 让 .sql/.toml/.vue 直接 import 带类型，今天的主线是边界。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-anthropic-openai-gemini-ba400bfb-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/anthropic-openai-gemini-ba400bfb-2026-12-21.mp3" length="4565732" type="audio/mpeg"/>
+      <itunes:duration>04:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第十五期：Anthropic 封锁预训练研究引爆社区，Wix 被指扣域名，FAA 的 AI 让空管员困惑</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Anthropic 宣布下一代 Opus 封锁预训练研究、内部模型却不受限，374 条回应里 291 条反对，社区连夜写出禁用 Claude 的许可证。用户自述域名转入 Wix 后被退款锁号、对方称域名归其所有，FAA 的 AI 工具 SMART 仓促上线让空管员困惑沮丧。Claude API 每任务成本差数倍，元凶是 token 消耗量；PBS 电台 50TB 数据因云服务商消失失联，今天的主线是控制权。</description>
       <link>https://xwlab.win/podcast/</link>
