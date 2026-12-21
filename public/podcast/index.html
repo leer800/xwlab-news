@@ -19,6 +19,13 @@ audio{width:100%;margin-top:8px}
 .btns a:hover,.btns button:hover{border-color:#ea580c}
 details{margin-top:12px}summary{cursor:pointer;color:#ea580c;font-size:14px}
 .transcript{white-space:pre-wrap;line-height:1.8;color:#44403c;font-size:14px;margin-top:10px}
+.dlwrap{position:relative;display:flex;justify-content:flex-end;margin-top:2px}
+.dlbtn{border:0;background:none;color:#78716c;font-size:13px;cursor:pointer;padding:4px 2px}
+.dlbtn:hover{color:#ea580c}
+.dlmenu{display:none;position:absolute;right:0;top:100%;background:#fff;border:1px solid #e7e2da;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.12);z-index:5;min-width:150px;padding:6px 0}
+.dlmenu.open{display:block}
+.dlmenu a{display:block;padding:9px 16px;color:#1c1917;text-decoration:none;font-size:14px}
+.dlmenu a:hover{background:#faf8f4}
 .foot{color:#a8a29e;font-size:13px;margin-top:32px;line-height:1.7}
 </style></head><body><div class="wrap">
 <a class="back" href="/">← 熊窝实验室</a>
@@ -581,4 +588,22 @@ details{margin-top:12px}summary{cursor:pointer;color:#ea580c;font-size:14px}
 </div>
 
 <p class="foot">熊窝实验室 · XW Lab<br>日报全文见 <a href="/news/" style="color:#ea580c">XW News 资讯站</a></p>
-</div><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+</div><script>
+document.querySelectorAll('a[href$=".srt"]').forEach(function(link){
+  var card=link.closest('.card'); if(!card) return;
+  var audio=card.querySelector('audio'); if(!audio) return;
+  var wrap=document.createElement('div'); wrap.className='dlwrap';
+  wrap.innerHTML='<button class="dlbtn" type="button">⬇ 下载</button><div class="dlmenu">'
+    +'<a href="'+audio.getAttribute('src')+'" download>下载音频</a>'
+    +'<a href="'+link.getAttribute('href')+'" download>下载 SRT 字幕</a></div>';
+  audio.after(wrap);
+  var btn=wrap.querySelector('.dlbtn'), menu=wrap.querySelector('.dlmenu');
+  btn.addEventListener('click',function(e){e.stopPropagation();
+    document.querySelectorAll('.dlmenu.open').forEach(function(m){if(m!==menu)m.classList.remove('open')});
+    menu.classList.toggle('open');});
+  var holder=link.closest('p'); (holder||link).remove();
+});
+document.addEventListener('click',function(){
+  document.querySelectorAll('.dlmenu.open').forEach(function(m){m.classList.remove('open')});});
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>
