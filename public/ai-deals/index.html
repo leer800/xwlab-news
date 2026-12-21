@@ -157,6 +157,12 @@
       .chip .n { font-variant-numeric: tabular-nums; opacity: .75; font-weight: 700; }
       .chip:hover { border-color: var(--brand); color: var(--brand-ink); }
       .chip.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+      .scene-label { margin: 20px 0 0; font-size: 13px; font-weight: 700; color: var(--ink-3); }
+      .chips.scenes { margin-top: 10px; }
+      .chip.scene { border-style: dashed; }
+      .chip.scene.active { border-style: solid; }
+      .report-link { margin-left: auto; font-size: 12px; color: var(--ink-3); text-decoration: none; white-space: nowrap; }
+      .report-link:hover { color: var(--brand-ink); text-decoration: underline; }
 
       .searchbox { position: relative; margin-top: 14px; }
       .searchbox svg {
@@ -273,6 +279,9 @@
           <span class="sub">学生优惠 · 免费额度 · 限时活动，持续整理中 · 更新于 <span id="updatedAt">—</span></span>
         </div>
 
+        <p class="scene-label">按场景找优惠</p>
+        <div class="chips scenes" id="sceneChips" role="group" aria-label="场景筛选"></div>
+
         <div class="chips" id="chips" role="group" aria-label="分类筛选"></div>
 
         <div class="searchbox">
@@ -292,7 +301,7 @@
         </div>
       </section>
 
-      <footer>优惠以各产品官网为准，本站只做情报整理。</footer>
+      <footer>优惠以各产品官网为准，本站只做情报整理。发现某条已失效或过期，点卡片右下角「回报失效」告诉我们，每日更新时会复核下架。</footer>
     </div>
 
     <script>
@@ -308,8 +317,30 @@
         { key: "student", label: "学生优惠" }
       ];
 
+      // 场景路径（2026-12-21 吸收 Monk 找书「场景路径」打法）：按使用场景一键筛选，
+      // 规则只看 cats/tags/标题关键词，数据文件不用改，每日新条目自动归入。
+      var SCENES = [
+        { key: "code", label: "我要写代码", tags: ["编程"], words: ["copilot", "cursor", "编程", "代码", "ide"] },
+        { key: "media", label: "做视频 / 图片", tags: ["视频生成"], words: ["视频", "图片", "图像", "设计", "绘画"] },
+        { key: "student", label: "学生党", cats: ["student"], tags: ["学生"], words: ["学生"] },
+        { key: "free", label: "薅免费额度", cats: ["api"], tags: ["免费额度", "免费积分", "免费 api", "推广额度"], words: ["免费额度", "免费积分"] },
+        { key: "limited", label: "限时别错过", cats: ["limited"], words: [] },
+        { key: "cn", label: "国产模型", tags: ["国产"], words: [] }
+      ];
+      function sceneMatches(scene, d) {
+        if (scene.cats && scene.cats.some(function (c) { return d.cats.indexOf(c) !== -1; })) return true;
+        if (scene.tags && scene.tags.some(function (t) {
+          return d.tags.some(function (x) { return x.toLowerCase() === t.toLowerCase(); });
+        })) return true;
+        if (scene.words && scene.words.length) {
+          var hay = (d.title + " " + d.tags.join(" ")).toLowerCase();
+          return scene.words.some(function (w) { return hay.indexOf(w) !== -1; });
+        }
+        return false;
+      }
+
       var DEALS = [];
-      var state = { filter: "all", query: "" };
+      var state = { filter: "all", query: "", scene: "" };
 
       function fmt(n) { return n.toLocaleString("zh-CN"); }
       function countCat(key) {
@@ -323,6 +354,7 @@
       }
 
       var chipsEl = document.getElementById("chips");
+      var sceneChipsEl = document.getElementById("sceneChips");
       var dealsEl = document.getElementById("deals");
       var emptyEl = document.getElementById("emptyState");
       var resultLine = document.getElementById("resultLine");
@@ -334,6 +366,18 @@
         document.getElementById("statActive").textContent = fmt(countCat("claim"));
         document.getElementById("statLimited").textContent = fmt(countCat("limited"));
         document.getElementById("statApi").textContent = fmt(countCat("api"));
+
+        sceneChipsEl.innerHTML = "";
+        SCENES.forEach(function (s) {
+          var n = DEALS.filter(function (d) { return sceneMatches(s, d); }).length;
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "chip scene" + (s.key === state.scene ? " active" : "");
+          b.dataset.scene = s.key;
+          b.innerHTML = escapeHtml(s.label) + ' <span class="n">' + n + "</span>";
+          b.addEventListener("click", function () { setScene(s.key); });
+          sceneChipsEl.appendChild(b);
+        });
 
         chipsEl.innerHTML = "";
         FILTERS.forEach(function (f) {
@@ -348,6 +392,10 @@
       }
 
       function matches(d) {
+        if (state.scene) {
+          var scene = SCENES.filter(function (s) { return s.key === state.scene; })[0];
+          if (scene && !sceneMatches(scene, d)) return false;
+        }
         if (state.filter !== "all" && d.cats.indexOf(state.filter) === -1) return false;
         if (!state.query) return true;
         var q = state.query.toLowerCase();
@@ -378,13 +426,29 @@
             '<p class="deal-desc">' + escapeHtml(d.desc) + "</p>" +
             '<div class="deal-meta">' + catsHtml + tagsHtml +
               '<span class="verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4.5"/></svg>以官网为准</span>' +
+              '<a class="report-link" target="_blank" rel="noopener" href="https://github.com/leer800/xwlab-news/issues/new?title=' +
+                encodeURIComponent("[AI优惠情报站] 回报失效：" + d.title) +
+                "&body=" + encodeURIComponent("这条优惠可能已失效或过期，请复核：\n\n" + d.title + "\n\n我看到的情况（可选）：") +
+              '">回报失效</a>' +
             "</div>";
           dealsEl.appendChild(card);
         });
         emptyEl.classList.toggle("show", list.length === 0);
         var label = state.filter === "all" ? "全部" : CAT_LABEL[state.filter];
-        resultLine.innerHTML = "当前显示 <b>" + list.length + "</b> 条 · 分类「" + label + "」" +
+        var sceneLabel = "";
+        if (state.scene) {
+          var sc = SCENES.filter(function (s) { return s.key === state.scene; })[0];
+          if (sc) sceneLabel = " · 场景「" + sc.label + "」";
+        }
+        resultLine.innerHTML = "当前显示 <b>" + list.length + "</b> 条 · 分类「" + label + "」" + sceneLabel +
           (state.query ? " · 关键词「" + escapeHtml(state.query) + "」" : "");
+      }
+
+      function setScene(key) {
+        state.scene = state.scene === key ? "" : key;
+        var chips = sceneChipsEl.querySelectorAll(".chip");
+        chips.forEach(function (c) { c.classList.toggle("active", c.dataset.scene === state.scene); });
+        render();
       }
 
       function setFilter(key) {
@@ -412,6 +476,8 @@
         searchInput.value = "";
         state.query = "";
         searchClear.classList.remove("show");
+        state.scene = "";
+        sceneChipsEl.querySelectorAll(".chip").forEach(function (c) { c.classList.remove("active"); });
         setFilter("all");
       });
 
