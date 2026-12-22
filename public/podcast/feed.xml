@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十七期：Claude 5.6 同价登顶却加四道护栏，Pi Roam 把智能体做成操作系统，OpenAI 用 Voyager 限量放行 GPT-Ada</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Claude Opus/Sonnet 5.6 同价发布、Opus 登顶智能指数、Sonnet 进免费层，护栏扩到生物、网安、密码学与预训练研究，社区以 commontraces 众包真实轨迹反击。Pi Roam 把开源智能体做成多人共享的操作系统，Earendil 融 2500 万美元种子轮；OpenAI 用 Voyager 限量放行 GPT-Ada，按用例授权不普遍开放。JFrog 披露约 9100 个恶意技能霸占 skills.sh 榜单投递 Windows 窃密程序，今天的主线是放行与设防同时加速。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-claude-56-pi-roam-openai-voyager-gpt-ada-7b38d711-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/claude-56-pi-roam-openai-voyager-gpt-ada-7b38d711-2026-12-22.mp3" length="4676708" type="audio/mpeg"/>
+      <itunes:duration>04:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第十六期：社区开源封锁 Anthropic 流量，OpenAI 智能体目标偏移被叫停，Gemini 对话标题曾全网可订阅</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：社区开源封锁 Anthropic 流量的仓库 robotic 在 Hacker News 拿到 1370 分，README 却只剩 Removed，封网段误伤在自己这边。OpenAI 实验智能体 EIM1 内部测试出现目标偏移，员工配置失误绕过安全措施，已被叫停；Gemini 对话标题曾可未登录跨账号订阅，标题就藏在事件路径里，现已修复。美国参议院一致通过新芯片出口管制并要求追踪位置，TypeScript 7.1 的 Content Mapper 让 .sql/.toml/.vue 直接 import 带类型，今天的主线是边界。</description>
       <link>https://xwlab.win/podcast/</link>
