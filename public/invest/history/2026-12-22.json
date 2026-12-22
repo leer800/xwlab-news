@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-22",
+ "generated_at": "2026-12-22 17:40",
+ "news_date": "2026-12-22",
+ "pool_date": "2026-12-22",
+ "status": "ok",
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "ebd363f1ddb7920b1d791b0baa79a3d91b99f19a7f4ecafac0c39aff9fc8b248",
+  "candidates_sha256": "72d3b3cdfb9f41cbb3fd77793de4a7795c54ed820dfda9c7eddd5a84d2e6ac4d"
+ },
+ "themes": [
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 3037.0,
+   "evidence": "Nvidia's CUDA Moat Is Shrinking as AI Coding Tools and Non-GPU Chips Reshape Data Centers - BigGo Finance",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI data center power and cooling",
+   "weight": 1957.0,
+   "evidence": "Nvidia's CUDA Moat Is Shrinking as AI Coding Tools and Non-GPU Chips Reshape Data Centers - BigGo Finance",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI PCB and advanced packaging",
+   "weight": 1867.0,
+   "evidence": "财联社12月22日电，英伟达CEO黄仁勋在周一的备忘录中表示：“我让你们失望了。我对自己的个人过失以及由此给你们带来的痛苦深感遗憾。”",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "MRVL",
+     "company": "Marvell Technology"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "Claude Opus/Sonnet 5.6 同价发布：Opus 登顶智能指数，护栏却扩到生物、网安、密码学与预训练研究",
+   "source": "Hacker News",
+   "published": "2026-12-22T08:20:00+08:00",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "title": "英伟达丑闻推动国会收紧芯片出口：众议院 331 比 0 通过三法案包送总统桌（据候选摘要，原文未能打开）",
+   "source": "The Verge AI",
+   "published": "2026-12-22T07:45:00+08:00",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+   "title": "OpenAI 推出 Voyager 计划限量放行 GPT-Ada：从规格写出 RISC-V 核、两天建成 JS 引擎，能力按用例授权不普遍开放",
+   "source": "Hacker News",
+   "published": "2026-12-22T08:10:00+08:00",
+   "url": "https://openai.com/index/voyager/"
+  },
+  {
+   "title": "「别退订，开源你的 traces」：社区发起 commontraces 以 CC0 众包真实编码智能体轨迹，补开源实验室的数据短板",
+   "source": "Hacker News",
+   "published": "2026-12-22T08:05:00+08:00",
+   "url": "https://www.jonat.li/writing/share-your-traces"
+  },
+  {
+   "title": "Google Antigravity 登陆 Android/iOS：云端远程智能体与遥控工作站双模式，手机上批准关键动作、看逐行 diff",
+   "source": "Hacker News",
+   "published": "2026-12-22T08:00:00+08:00",
+   "url": "https://antigravity.google/blog/antigravity-mobile/"
+  },
+  {
+   "title": "纳德拉炮轰 AI 实验室「制造网安危机再卖灭火器」，同日 OpenAI 放宽限制推出 GPT-6.2 Cyber 给防御方",
+   "source": "TechCrunch AI",
+   "published": "2026-12-22T07:50:00+08:00",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "81",
+   "change": "+1.47%",
+   "quote_time": "2026-12-21T18:54:00.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "80",
+   "change": "+2.21%",
+   "quote_time": "2026-12-21T18:53:57.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "80",
+   "change": "+1.39%",
+   "quote_time": "2026-12-21T18:54:00.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "80",
+   "change": "-1.09%",
+   "quote_time": "2026-12-21T18:54:00.000Z"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet",
+   "total_score": "80",
+   "change": "+2.50%",
+   "quote_time": "2026-12-21T18:54:00.000Z"
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell Technology",
+   "total_score": "80",
+   "change": "-2.04%",
+   "quote_time": "2026-12-21T18:54:00.000Z"
+  }
+ ],
+ "content_hash": "906a74bf706416b90114efd51c786c6d566ba38510e5693d99a6963c992ccdfd",
+ "artifact_sha256": "e8850824af841d0bfbe25aa421f6cd61cb016f64bb3f5aef7ca438460c61b7dc"
+}
