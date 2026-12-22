@@ -1,14 +1,30 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "stats": {
-    "total": 48,
+    "total": 46,
     "active": 23,
-    "limited": 31,
+    "limited": 29,
     "api": 17,
     "student": 5,
     "totalSave": 5277
   },
   "deals": [
+    {
+      "title": "Claude 节日活动：付费计划用量按半价计至 2027 年 1 月 3 日，老用户另有一次额度重置（12 月 24 日前用）",
+      "desc": "Claude 官方帮助中心确认，2026 年 12 月 21 日 11:00 至 2027 年 1 月 3 日 16:00（太平洋时间），Pro、Max、Ultra、Team 与按席位计费的 Enterprise 计划用量只按一半计入 5 小时与每周限额，自动生效、无需领取，覆盖网页、桌面、移动端与 Claude Code；个人账号或组织须在 12 月 21 日 10:00（太平洋时间）前已创建。12 月 21 日 10:00 前已开始的计划或已添加的席位另得一次额度重置，可在 Settings > Usage 中使用，须在 12 月 24 日 23:59（太平洋时间）前用掉，过期作废。注意免费版、API 与用量积分不在活动范围内，官方可能提前结束或调整。已核验 2026-12-22；官方入口：support.claude.com 的 Holiday 2026 usage promotion。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Claude Code",
+        "编程",
+        "节日活动"
+      ],
+      "value": 0,
+      "hue": 25
+    },
     {
       "title": "Picsart Holiday Sale：Ultra 年付首年五折，另享 7 天九款模型不限量（至 12 月 21 日 PT）",
       "desc": "Picsart 官方活动条款确认，12 月 21 日 23:59（太平洋时间）前在 Picsart 网站新购 Ultra 年付、由 Pro 升级 Ultra 年付，或升级到更高 Ultra 年付积分档，首年价格五折（升级按差价五折），结账自动生效、无需优惠码；自订阅或升级起 7 天内，在网站用 Seedance 2.6、Seedance 2.5、HappyWan（视频，指定时长与最高 720p）及 Nano Banana 3、Nano Banana Pro、Grok Imagine 2.0、GPT Image 2、Kling Image 4.0、Flux 3.1（图片，最高 2K）生成不扣积分，每账号限一次。注意仅限网站购买，App 与应用商店内购不参加，次年按 Ultra 年付原价续费。已核验 2026-12-21；官方入口：picsart.com/holiday-sale-terms/。",
@@ -213,21 +229,6 @@
       "hue": 210
     },
     {
-      "title": "Command Code：Crux Alpha 免费至 12 月 22 日，每日 500 次",
-      "desc": "Command Code 官方定价文档确认，匿名预览的推理模型 Crux Alpha（1M 上下文）免费至 12 月 22 日 00:00（UTC），输入、输出与缓存读取均不扣 Credits，每账号每日上限 500 次、UTC 零点重置；面向 Go、GOAT、Pro、Max、Ultra 与 Team Pro 付费用户，账户需至少有 $1 Credits 才能开启会话。注意官方写明提供方可能保留提示词与输出用于训练，零数据保留会话不可用，敏感代码勿用。已核验 2026-12-18；官方入口：commandcode.ai/docs/resources/pricing-limits。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "Command Code",
-        "Crux Alpha",
-        "编程",
-        "限时免费"
-      ],
-      "value": 0,
-      "hue": 255
-    },
-    {
       "title": "七牛云 Conatus Free：实名后每日 1 亿 Token 免费（至 12 月 31 日）",
       "desc": "七牛云官方活动页确认，限时免费融合模型 Conatus Free（模型 ID qiniu/conatus-free，1M 上下文、128K 最大输出）活动至 12 月 31 日 23:59（北京时间）：登录并完成实名认证后每日可免费调用 1 亿 Token，任意一笔大于 100 元且已到账的充值后每日上限提升至 10 亿（多笔不累计，充值非必需）；额度按输入加输出计量、缓存输入也计入，同账号所有 API Key 共享，每日 00:00 重置不结转，额度用尽直接拒绝请求、不扣余额，活动结束后停止调用。已核验 2026-12-18；官方入口：qiniu.com/ai/free-models/conatus-2026。",
       "cats": [
@@ -243,21 +244,6 @@
       ],
       "value": 0,
       "hue": 200
-    },
-    {
-      "title": "Kilo：Solar Mini 4.5 免费使用至 12 月 21 日",
-      "desc": "Kilo 官方博客确认，Upstage 的 Solar Mini 4.5（34B MoE、每 Token 激活 3B，512K 上下文、128K 最大输出）在 Kilo 内 12 月 14 日至 21 日完全免费，可在 Kilo Desktop、VS Code、JetBrains 与 Kilo CLI 的模型选择器中选 Kilo Gateway 的 upstage/solar-mini-4-5 免费版；免费周结束后官方标价为输入 $0.10、输出 $0.40（每百万 tokens）。已核验 2026-12-18；官方入口：blog.kilo.ai 的 Solar Mini 4.5 免费公告。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "Kilo",
-        "Solar Mini",
-        "编程",
-        "限时免费"
-      ],
-      "value": 0,
-      "hue": 32
     },
     {
       "title": "Qoder × Flova：每账号领 200 创作积分（12 月 22 日到期）",
@@ -291,21 +277,6 @@
       ],
       "value": 25,
       "hue": 212
-    },
-    {
-      "title": "Qoder 国际版 Ultimate 档限时免费额度：Pro/Pro+/Ultra 每日免扣 Credits（至 12 月 21 日）",
-      "desc": "Qoder 官方活动页确认，12 月 16 日至 21 日 23:59（UTC+8），国际版个人付费订阅 Pro、Pro+、Ultra（不含 Lite）自动获得 Ultimate 档每日免费额度，额度内按 0 倍计费、不扣 Credits，余额为零也能用；额度每日零点重置、不结转，具体数额以产品内通知为准。超出免费额度后可按 0.8 倍继续（常规 2 倍，相当于六折，该折扣面向所有个人用户）。注意需已有付费订阅，Free、Lite、Teams 与 Enterprise 不享免费额度。已核验 2026-12-17；官方入口：docs.qoder.com/events/ultimatefreedec。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "Qoder",
-        "Ultimate",
-        "编程",
-        "限时"
-      ],
-      "value": 0,
-      "hue": 286
     },
     {
       "title": "GitHub Copilot Fusion：付费计划模型成本七折（至 12 月 31 日）",
