@@ -1,14 +1,65 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "stats": {
-    "total": 46,
-    "active": 23,
+    "total": 47,
+    "active": 24,
     "limited": 29,
-    "api": 17,
+    "api": 18,
     "student": 5,
     "totalSave": 5277
   },
   "deals": [
+    {
+      "title": "Devin Holiday Bots：创业团队得 $1,000 工作额度 + $1,000 个人额度，另送 1 个月个人 Max（至 1 月 3 日）",
+      "desc": "Cognition 官方 Devin for Startups 页面确认，Holiday Bots 节日活动至 2027 年 1 月 3 日（官方页面只写 Through Jan 3，未注明时区）：符合资格的创业团队可得 $1,000 的工作场景 Bot 额度，另有 1 个月免费个人版 Devin Max 与 $1,000 个人 Bot 额度。注意这是申请制计划，面向早期 VC 背景创业公司或已有显著市场牵引的自力更生团队，滚动评审、邮件回复；计划本身另有获批后 $15,000 额度与最高 $50,000 的 1:1 充值匹配。已核验 2026-12-23；官方入口：devin.ai/startups。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Devin",
+        "Cognition",
+        "编程",
+        "创业团队",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 150
+    },
+    {
+      "title": "阿里云百炼 Token Plan 低至五折，150+ 模型通享抵扣包月包五折、季包四五折",
+      "desc": "阿里云官方活动页确认，Token Plan 首发上线 Qwen4-Max 与 HappyWan，订阅低至五折，个人版额度提升 78%、覆盖 20+ 旗舰模型，Harness 权益每月免费送；个人版月 Credits 分 20,000、45,000、80,000 三档。另有大模型通享抵扣包，可抵扣 Qwen、HappyWan、GLM、DeepSeek 等 150+ 款百炼直供模型，月包五折、季包四五折，购买后自动抵扣、无需手动激活。官方活动页未公布上述折扣的截止日，价格与资格以活动页和结算页当期显示为准。已核验 2026-12-23；官方入口：aliyun.com/benefit/scene/ai-discount 与 aliyun.com/benefit/scene/tokenplan。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "阿里云",
+        "百炼",
+        "Token Plan",
+        "Qwen4-Max",
+        "国产",
+        "API 折扣"
+      ],
+      "value": 0,
+      "hue": 28
+    },
+    {
+      "title": "黄龙岛「Token 自由岛」：预约登岛住宿可申领千问办公一年会员，长期旅居创业者全年约 10 亿 Token",
+      "desc": "12 月 22 日浙江嵊泗县联合阿里公益、千问办公宣布在黄龙岛打造「Token 自由岛」：数字游民与旅居游客按规则预约登岛、住宿后可免费申领千问办公一年会员，离岛后仍可使用；长期旅居的创业者可另行申请专项 AI 权益，个人全年可申领约 10 亿千问办公 Token，参与岛上 AI 改造公益任务还有额外 Token 支持。注意需实际登岛并按规则核验，不是线上领取，名额、预约与核验细则以活动方公告为准，公开报道未公布活动截止日。已核验 2026-12-23；来源：浙江新闻 zjnews.zjol.com.cn 12 月 22 日报道。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "千问办公",
+        "阿里",
+        "国产",
+        "数字游民",
+        "免费会员"
+      ],
+      "value": 0,
+      "hue": 190
+    },
     {
       "title": "Claude 节日活动：付费计划用量按半价计至 2027 年 1 月 3 日，老用户另有一次额度重置（12 月 24 日前用）",
       "desc": "Claude 官方帮助中心确认，2026 年 12 月 21 日 11:00 至 2027 年 1 月 3 日 16:00（太平洋时间），Pro、Max、Ultra、Team 与按席位计费的 Enterprise 计划用量只按一半计入 5 小时与每周限额，自动生效、无需领取，覆盖网页、桌面、移动端与 Claude Code；个人账号或组织须在 12 月 21 日 10:00（太平洋时间）前已创建。12 月 21 日 10:00 前已开始的计划或已添加的席位另得一次额度重置，可在 Settings > Usage 中使用，须在 12 月 24 日 23:59（太平洋时间）前用掉，过期作废。注意免费版、API 与用量积分不在活动范围内，官方可能提前结束或调整。已核验 2026-12-22；官方入口：support.claude.com 的 Holiday 2026 usage promotion。",
@@ -24,21 +75,6 @@
       ],
       "value": 0,
       "hue": 25
-    },
-    {
-      "title": "Picsart Holiday Sale：Ultra 年付首年五折，另享 7 天九款模型不限量（至 12 月 21 日 PT）",
-      "desc": "Picsart 官方活动条款确认，12 月 21 日 23:59（太平洋时间）前在 Picsart 网站新购 Ultra 年付、由 Pro 升级 Ultra 年付，或升级到更高 Ultra 年付积分档，首年价格五折（升级按差价五折），结账自动生效、无需优惠码；自订阅或升级起 7 天内，在网站用 Seedance 2.6、Seedance 2.5、HappyWan（视频，指定时长与最高 720p）及 Nano Banana 3、Nano Banana Pro、Grok Imagine 2.0、GPT Image 2、Kling Image 4.0、Flux 3.1（图片，最高 2K）生成不扣积分，每账号限一次。注意仅限网站购买，App 与应用商店内购不参加，次年按 Ultra 年付原价续费。已核验 2026-12-21；官方入口：picsart.com/holiday-sale-terms/。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "Picsart",
-        "Ultra",
-        "视频生成",
-        "年付折扣"
-      ],
-      "value": 0,
-      "hue": 330
     },
     {
       "title": "OpenRouter：INTELLECT-4 免费端点上线（1M 上下文，输入输出均免费）",
@@ -89,14 +125,13 @@
       "hue": 150
     },
     {
-      "title": "Higgsfield 年付价 Plus $30/月、Ultra $45/月，Anime Studio 不限量权益购买截止延至 12 月 22 日",
-      "desc": "Higgsfield 官方价目表（2026-12-21 更新，美国价、税费另计）确认：Plus 年付 $30/月（年付 $360，标价 $59/月，1,200 积分/月）、Ultra 3,000 积分档年付 $45/月（年付 $540，标价 $129/月），月付首月分别为 $47、$79；Plus 年付与 Ultra 含 Anime Studio 限时不限量生成（Plus 年付/Ultra 年付 1080p 分别 7/14 天，Ultra 月付 480p 7 天），官方标注该权益购买截止延至 12 月 22 日，年付价本身官方未公布截止日，以定价页当期显示为准。已核验 2026-12-21；官方入口：higgsfield.ai/pricing.md。",
+      "title": "Higgsfield 年付价：Plus $30/月、Ultra $45/月（Anime Studio 不限量权益已结束）",
+      "desc": "Higgsfield 官方价目表（2026-12-23 更新，美国价、税费另计）确认：Plus 年付 $30/月（年付 $360，标价 $59/月，1,200 积分/月）、Ultra 3,000 积分档年付 $45/月（年付 $540，标价 $129/月），月付首月分别为 $47、$79；此前 Anime Studio 限时不限量权益的购买截止为 12 月 22 日，现行价目表已不再列该权益。年付价官方未公布截止日，以定价页当期显示为准。已核验 2026-12-23；官方入口：higgsfield.ai/pricing.md。",
       "cats": [
         "limited"
       ],
       "tags": [
         "Higgsfield",
-        "Anime Studio",
         "视频生成",
         "年付折扣"
       ],
@@ -244,22 +279,6 @@
       ],
       "value": 0,
       "hue": 200
-    },
-    {
-      "title": "Qoder × Flova：每账号领 200 创作积分（12 月 22 日到期）",
-      "desc": "Qoder 官方活动文档确认，12 月 2 日至 22 日的 Qoder × Flova 联合活动，每符合条件的 Flova 账号可领一次 200 创作积分（150 积分用于 Wan 3.0、50 通用积分），总量有限先到先得；领取方式是在 Qoder 扩展插件中安装 Flova AI、完成账号授权并开启一次会话，积分自动到账，12 月 22 日 23:59（北京时间）过期。已核验 2026-12-18；官方入口：docs.qoder.com/events/flova-video-challenge。",
-      "cats": [
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "Qoder",
-        "Flova",
-        "视频生成",
-        "免费积分"
-      ],
-      "value": 0,
-      "hue": 286
     },
     {
       "title": "超算互联网 SCNet 新客：注册送 1,000 万 Tokens，0.1 元首单量包六选一（至 12 月 31 日）",
