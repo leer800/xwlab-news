@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-23",
+ "generated_at": "2026-12-23 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-23 10:02",
+ "news_date": "2026-12-23",
+ "pool_date": "2026-12-23",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-23",
+  "expected_pool_date": "2026-12-22",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "74c8fe5a3040d6f10175f075038c09023a96e3381dd4f256f4814f9e589b7b21",
+  "candidates_sha256": "03911a4f8b379bdb421bfbdd380c2d776f335e4da892fd4419c340a5078e45c2"
+ },
+ "themes": [
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2625.0,
+   "evidence": "Nvidia CEO Jensen Huang Apologizes in Year-End Letter: Vera Rubin in Full Production, CPO Silicon Photonics Products Sh…",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "MU",
+     "company": "Micron Technology"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2105.0,
+   "evidence": "Unpacking the chip packaging problem - SDxCentral",
+   "tickers": [
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "MU",
+     "company": "Micron Technology"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    }
+   ]
+  },
+  {
+   "theme": "Rack-scale AI factory",
+   "weight": 2084.0,
+   "evidence": "国家发改委等8部门：推动民营企业深度参与新兴产业和未来产业重大项目",
+   "tickers": [
+    {
+     "ticker": "TSLA",
+     "company": "Tesla"
+    },
+    {
+     "ticker": "AMAT",
+     "company": "Applied Materials"
+    },
+    {
+     "ticker": "AMKR",
+     "company": "Amkor Technology"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "新一轮「密码战争」：AI 发现椭圆曲线加密弱点后实验室加护栏，近 300 名密码学家联名反对政府独占密码分析能力",
+   "source": "TechCrunch AI",
+   "published": "2026-12-23T08:00:00+08:00",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+  },
+  {
+   "title": "Google 承认 AI 搜索让「远更少的人」访问网站（据候选摘要，原文被拦）；被删的云博客文章被称「编辑失误」",
+   "source": "The Verge AI",
+   "published": "2026-12-23T07:55:00+08:00",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+  },
+  {
+   "title": "Mistral 成立 Discovery 科研团队主打开放科学：前沿推理要便宜到笔记本能跑，方法、数据、思维轨迹全公开",
+   "source": "Hacker News",
+   "published": "2026-12-23T08:20:00+08:00",
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  {
+   "title": "Meta 上线 Muse Network：让你的 Muse 和家人朋友的 Muse 直接对话协作，对日历、定计划、共享 Spaces",
+   "source": "TechCrunch AI",
+   "published": "2026-12-23T08:05:00+08:00",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+  },
+  {
+   "title": "Devin 登陆 iPhone 与 iPad：手机上开编码会话、收推送、审 PR 并合并，Pro 25.99 美元/月",
+   "source": "TechCrunch AI",
+   "published": "2026-12-23T07:45:00+08:00",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  {
+   "title": "Aurora Silicon 发布 Beta：Apple Silicon Mac 从 M1 到 M6 都能装 Linux，Fedora/Arch/Debian/NixOS 任选，Windows 驱动在路上",
+   "source": "Hacker News",
+   "published": "2026-12-23T08:10:00+08:00",
+   "url": "https://aurorasilicon.org/"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "80",
+   "change": "-2.96%",
+   "quote_time": "2026-12-22T16:41:40.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "80",
+   "change": "-3.91%",
+   "quote_time": "2026-12-22T16:41:40.000Z"
+  },
+  {
+   "ticker": "MU",
+   "company": "Micron Technology",
+   "total_score": "80",
+   "change": "-3.72%",
+   "quote_time": "2026-12-22T16:41:40.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "-3.95%",
+   "quote_time": "2026-12-22T16:41:39.000Z"
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA",
+   "total_score": "77",
+   "change": "-4.26%",
+   "quote_time": "2026-12-22T16:41:40.000Z"
+  },
+  {
+   "ticker": "TSLA",
+   "company": "Tesla",
+   "total_score": "77",
+   "change": "-0.42%",
+   "quote_time": "2026-12-22T16:41:40.000Z"
+  }
+ ],
+ "content_hash": "8535beeb9832b7feff551dc230ed59657b48a597c0573d28ca88df3788c8e5d6",
+ "artifact_sha256": "0e436fcd70145b9750053ebfcd9c8c38dbc88bcad697c4d8bc5cc3f8e9b23068"
+}
