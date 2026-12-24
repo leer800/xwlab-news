@@ -66,6 +66,10 @@ export default {
       return res;
     }
 
+    if (["/llms.txt", "/llms-full.txt", "/robots.txt", "/sitemap.xml"].includes(url.pathname)) {
+      return env.ASSETS.fetch(request);
+    }
+
     if (url.pathname === "/") {
       return new Response(PORTAL_HTML, {
         headers: { "content-type": "text/html; charset=utf-8" },
