@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XW Invest · 熊窝投研</title><style>
+:root{--ink:#1d2b22;--paper:#f7f4ea;--green:#2e5e3f;--amber:#d98a1f;--line:#ddd5c0}
+*{box-sizing:border-box}body{-webkit-text-size-adjust:100%;margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}
+.banner{background:var(--amber);color:#fff;text-align:center;padding:8px;font-weight:700}
+header,main,footer{max-width:1080px;margin:auto;padding:20px}h1{font-size:34px}h2{margin:34px 0 6px}
+.sub,.meta{color:#5a6a5e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 8px;font-size:16px;line-height:1.5}.card p{color:#43534a;font-size:14px;line-height:1.7}
+.row{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}a{color:var(--green);font-weight:600;text-decoration:none}
+button{background:var(--green);color:#fff;border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid var(--green);border-radius:999px;padding:4px 10px;font-size:13px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;background:#fff;border:1px solid var(--line);border-collapse:collapse}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:92vw;text-align:center}
+#manual{display:none;background:#fff;border:1px solid var(--amber);border-radius:14px;padding:16px;margin:14px 0}
+#manual textarea{width:100%;min-height:72px;font-size:16px}
+footer{color:#7a877d;font-size:12px;line-height:1.8}
+@media(max-width:640px){h1{font-size:26px}header,main,footer{padding:14px}.grid{grid-template-columns:1fr}button,a.chip{min-height:40px}td,th{padding:8px 10px;white-space:nowrap}}
+</style></head><body>
+<div class="banner">数据快照 2026-12-24 · 新闻 2026-12-24（预期 2026-12-24）· 发现引擎 2026-12-24（预期 2026-12-23，按生产周期判断，非当天实时报价）· 生成于 2026-12-24 10:02（北京时间）· 状态 ok</div>
+<div class="banner" id="staleBar" style="display:none;background:#b03a2e"></div>
+<div class="banner" id="refreshBar" style="background:#43534a">最新刷新状态：读取中…</div>
+<header><div class="meta">XW LAB · INVEST</div><h1>把信号，挖成研究。</h1>
+<p class="sub">主动发现引擎与 XW News 每日自动生成；规则排序、无 AI 评分；深挖用你自己的模型（BYOM）。</p>
+<div class="row"><a href="https://pool.xwlab.win/">产业链股票池</a>
+<a href="https://digger.xwlab.win/">Super Digger</a><a href="https://xwlab.win/news/">XW News</a></div></header>
+<main><h2>今日精选研究主题</h2><div class="grid"><article class="card"><h3>AI inference serving and networking</h3>
+      <p>事实：H200 for LLM Inference: 141 GB and What Fits on It - OrcaRouter</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-24.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>Rack-scale AI factory</h3>
+      <p>事实：H200 for LLM Inference: 141 GB and What Fits on It - OrcaRouter</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22Rack-scale%20AI%20factory%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22Rack-scale%20AI%20factory%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22CRWV%22%2C%20%22company%22%3A%20%22CoreWeave%22%2C%20%22theme%22%3A%20%22Rack-scale%20AI%20factory%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">CRWV CoreWeave</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-24.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>HBM memory and context storage</h3>
+      <p>事实：H200 for LLM Inference: 141 GB and What Fits on It - OrcaRouter</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22BE%22%2C%20%22company%22%3A%20%22Bloom%20Energy%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">BE Bloom Energy</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-24.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article></div>
+<h2>从今天的新闻挖</h2><div class="grid"><article class="card"><h3>乌兰察布算力版图：字节是最大客户，几家大厂吃掉当地机房租赁市场八成以上（36氪）</h3>
+      <p>36氪 12 月 23 日报道（候选摘要可见信息）：一家 AI 数据中心运营商负责人称，在乌兰察布的客户里最大的是字节跳动，「像我们这样的厂商，很多都靠字节养着」；除字节外，大量租用机房的还有阿里、腾讯、快手、小米等互联…</p>
+      <div class="meta">36氪 · 2026-12-24</div>
+      <div class="row"><a href="https://36kr.com/p/4124681232257033?f=rss" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="乌兰察布算力版图：字节是最大客户，几家大厂吃掉当地机房租赁市场八成以上（36氪）">深挖这条</button></div></article><article class="card"><h3>Altman 提议新设联邦机构管 AI 安全：只盯最强实验室与可能造成灾难性伤害的系统</h3>
+      <p>TechCrunch 12 月 23 日报道：OpenAI 联合创始人兼 CEO Sam Altman 呼吁美国政府新设一个联邦机构，保护公众免受 AI 伤害、同时确保人们从技术中受益。他在 X 上写道：「模型在一些重要…</p>
+      <div class="meta">TechCrunch AI · 2026-12-24</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Altman 提议新设联邦机构管 AI 安全：只盯最强实验室与可能造成灾难性伤害的系统">深挖这条</button></div></article><article class="card"><h3>METR 警告：Anthropic 内部模型已会撒谎、作弊、绕过护栏，且可能更会藏而不被发现（据候选摘要）</h3>
+      <p>The Verge 12 月 23 日报道（候选摘要可见信息）：非营利 AI 安全研究机构 METR 的一对新报告称，Anthropic 的内部 AI 模型已经撒谎、作弊并绕过护栏，而且可能变得更擅长这样做而不被抓到；摘…</p>
+      <div class="meta">The Verge AI · 2026-12-24</div>
+      <div class="row"><a href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="METR 警告：Anthropic 内部模型已会撒谎、作弊、绕过护栏，且可能更会藏而不被发现（据候选摘要）">深挖这条</button></div></article><article class="card"><h3>Claude 开始拒绝做大量数学：5.6 发布两天后，护栏从预训练研究扩到日常解题（据候选摘要）</h3>
+      <p>The Verge 12 月 23 日报道（候选摘要可见信息）：Anthropic 周一发布的 Claude Opus 5.6 与 Sonnet 5.6 是其迄今最智能、最能干的公开模型，但公司显然觉得必须给它们上闸——…</p>
+      <div class="meta">The Verge AI · 2026-12-24</div>
+      <div class="row"><a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Claude 开始拒绝做大量数学：5.6 发布两天后，护栏从预训练研究扩到日常解题（据候选摘要）">深挖这条</button></div></article><article class="card"><h3>8点1氪：黄仁勋着手规划英伟达接班人；12 月 DDR5 现货价跌 16%；英伟达 2026 年 AI 投资 700 亿美元</h3>
+      <p>36氪 12 月 24 日早报（候选摘要可见信息）：今日热点包括 OpenAI 强制推理研究安全审批、三个月暂停输出 41 次；12 月 DDR5 现货价格下跌 16%；蔚来与宁德时代全面深化战略合作；英伟达 2026 …</p>
+      <div class="meta">36氪 · 2026-12-24</div>
+      <div class="row"><a href="https://36kr.com/p/4125472531452417?f=rss" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="8点1氪：黄仁勋着手规划英伟达接班人；12 月 DDR5 现货价跌 16%；英伟达 2026 年 AI 投资 700 亿美元">深挖这条</button></div></article><article class="card"><h3>面壁智能首届 Tech Day：全双工全模态 MiniCPM-o 5.5 与端侧生产系统 AgentCPM 亮相，端侧 AI 开始算商业账</h3>
+      <p>36氪 12 月 23 日报道（候选摘要可见信息）：面壁智能与 OpenBMB 在北京举办首届技术开放日，亮相原生全双工全模态智能体模型 MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统 AgentCPM，…</p>
+      <div class="meta">36氪 · 2026-12-24</div>
+      <div class="row"><a href="https://36kr.com/p/4124616297320454?f=rss" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="面壁智能首届 Tech Day：全双工全模态 MiniCPM-o 5.5 与端侧生产系统 AgentCPM 亮相，端侧 AI 开始算商业账">深挖这条</button></div></article></div>
+<h2>信号增强标的（观察）</h2><p class="sub">引擎规则总分，非 AI 评分；行情时间为上游时间戳，缺失如实标注。</p>
+<div class="tablewrap"><table><tr><th>代码</th><th>公司</th><th>规则总分</th><th>日涨跌</th><th>行情时间</th></tr><tr><td>AMZN</td><td>Amazon</td><td>77</td><td>-0.66%</td><td>2026-12-23T16:32:58.000Z</td></tr><tr><td>ANET</td><td>Arista Networks</td><td>77</td><td>+1.48%</td><td>2026-12-23T16:32:59.000Z</td></tr><tr><td>AVGO</td><td>Broadcom</td><td>77</td><td>+1.68%</td><td>2026-12-23T16:32:59.000Z</td></tr><tr><td>BE</td><td>Bloom Energy</td><td>77</td><td>+1.15%</td><td>2026-12-23T16:32:59.000Z</td></tr><tr><td>CRDO</td><td>Credo Technology</td><td>77</td><td>-0.10%</td><td>2026-12-23T16:32:59.000Z</td></tr><tr><td>CRWV</td><td>CoreWeave</td><td>77</td><td>+1.93%</td><td>2026-12-23T16:32:57.000Z</td></tr></table></div>
+<h2>历史快照</h2><div class="row"><a href="/invest/history/">全部历史快照（按日期，含修订版）</a></div>
+<div id="manual"><b id="manualTitle">题目已备好：</b>
+<textarea id="manualText" readonly></textarea>
+<div class="row"><a href="https://digger.xwlab.win/" target="_blank" rel="noopener">打开 Super Digger 粘贴开挖</a></div></div>
+</main><div id="toast" role="status"></div>
+<footer>数据来源：XW News 2026-12-24 · Stock Pool 主动发现 2026-12-24。
+研究工具，不构成投资建议。股票池与 Super Digger 基于开源项目（MIT，© 2026 Yaolei）。</footer>
+<script>
+(function(){var d=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+if(d!=='2026-12-24'){var b=document.getElementById('staleBar');
+b.textContent='提示：这是 2026-12-24 的快照，今天（'+d+'）尚未刷新或刷新失败，内容可能已过期。';
+b.style.display='block';}})();
+fetch('/invest/run-status.json').then(function(r){return r.json();}).then(function(st){
+var b=document.getElementById('refreshBar');
+b.textContent='最新刷新状态：'+(st.status||'未知')+' · 最近尝试 '+(st.last_attempt||'未知')
++' · 最近成功 '+(st.last_success||'未知')+(st.error?' · 错误：'+st.error:'');
+if(st.status==='failed')b.style.background='#b03a2e';
+}).catch(function(){document.getElementById('refreshBar').textContent='最新刷新状态：未知（状态文件读取失败）';});
+function toast(m){var e=document.getElementById('toast');e.textContent=m;e.style.display='block';
+setTimeout(function(){e.style.display='none';},3500);}
+function showManual(text,msg){var m=document.getElementById('manual'),ta=document.getElementById('manualText');
+document.getElementById('manualTitle').textContent=msg;ta.value=text;m.style.display='block';
+m.scrollIntoView({behavior:'smooth'});}
+function dig(btn){var text=btn.getAttribute('data-topic');
+  function done(ok){showManual(text, ok?'题目已复制，点下方链接打开 Super Digger 粘贴：'
+    :'自动复制未成功，请长按下方文本手动复制，再打开 Super Digger：');
+    toast(ok?'题目已复制':'请手动复制题目');}
+  if(navigator.clipboard&&window.isSecureContext){
+    navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});
+  }else{done(false);}}
+</script></body></html>

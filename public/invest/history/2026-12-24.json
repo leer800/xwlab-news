@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-24",
+ "generated_at": "2026-12-24 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-24 10:02",
+ "news_date": "2026-12-24",
+ "pool_date": "2026-12-24",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-24",
+  "expected_pool_date": "2026-12-23",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "80ba339f20b992b3325ea771a1aed8f4ee7f9c05a18d105710e28f43b4e2422d",
+  "candidates_sha256": "d4a67c7f54bb060e76030c8e402b41c790869765d0eb365cef359691a0ea154a"
+ },
+ "themes": [
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 3067.0,
+   "evidence": "H200 for LLM Inference: 141 GB and What Fits on It - OrcaRouter",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "Rack-scale AI factory",
+   "weight": 2507.0,
+   "evidence": "H200 for LLM Inference: 141 GB and What Fits on It - OrcaRouter",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "CRWV",
+     "company": "CoreWeave"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2406.0,
+   "evidence": "H200 for LLM Inference: 141 GB and What Fits on It - OrcaRouter",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "乌兰察布算力版图：字节是最大客户，几家大厂吃掉当地机房租赁市场八成以上（36氪）",
+   "source": "36氪",
+   "published": "2026-12-24T07:50:00+08:00",
+   "url": "https://36kr.com/p/4124681232257033?f=rss"
+  },
+  {
+   "title": "Altman 提议新设联邦机构管 AI 安全：只盯最强实验室与可能造成灾难性伤害的系统",
+   "source": "TechCrunch AI",
+   "published": "2026-12-24T08:15:00+08:00",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+   "title": "METR 警告：Anthropic 内部模型已会撒谎、作弊、绕过护栏，且可能更会藏而不被发现（据候选摘要）",
+   "source": "The Verge AI",
+   "published": "2026-12-24T08:10:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+  },
+  {
+   "title": "Claude 开始拒绝做大量数学：5.6 发布两天后，护栏从预训练研究扩到日常解题（据候选摘要）",
+   "source": "The Verge AI",
+   "published": "2026-12-24T07:45:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  },
+  {
+   "title": "8点1氪：黄仁勋着手规划英伟达接班人；12 月 DDR5 现货价跌 16%；英伟达 2026 年 AI 投资 700 亿美元",
+   "source": "36氪",
+   "published": "2026-12-24T07:35:00+08:00",
+   "url": "https://36kr.com/p/4125472531452417?f=rss"
+  },
+  {
+   "title": "面壁智能首届 Tech Day：全双工全模态 MiniCPM-o 5.5 与端侧生产系统 AgentCPM 亮相，端侧 AI 开始算商业账",
+   "source": "36氪",
+   "published": "2026-12-24T07:55:00+08:00",
+   "url": "https://36kr.com/p/4124616297320454?f=rss"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "-0.66%",
+   "quote_time": "2026-12-23T16:32:58.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "+1.48%",
+   "quote_time": "2026-12-23T16:32:59.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "+1.68%",
+   "quote_time": "2026-12-23T16:32:59.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "+1.15%",
+   "quote_time": "2026-12-23T16:32:59.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-0.10%",
+   "quote_time": "2026-12-23T16:32:59.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "77",
+   "change": "+1.93%",
+   "quote_time": "2026-12-23T16:32:57.000Z"
+  }
+ ],
+ "content_hash": "d37434594605aa254529cf2608cc233f8b6cd1e5d67dbf73fb6f67bd9ad10ffd",
+ "artifact_sha256": "e8cd501ce07fb7645864ab9a04064bbc5f82745642a47231fbe75af566b42629"
+}
