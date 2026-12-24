@@ -706,4 +706,16 @@ document.querySelectorAll('a[href$=".srt"]').forEach(function(link){
 document.addEventListener('click',function(){
   document.querySelectorAll('.dlmenu.open').forEach(function(m){m.classList.remove('open')});});
 </script>
+<div style="max-width:560px;margin:28px auto;padding:20px;border:1px solid rgba(128,128,128,.35);border-radius:14px;text-align:center;font-family:inherit">
+<div style="font-weight:700;font-size:17px;margin-bottom:6px">📬 订阅熊窝日报</div>
+<div style="opacity:.75;font-size:14px;margin-bottom:14px">每天一封：AI 日报要点 + 《熊窝说》播客更新。免费，随时退订。</div>
+<form id="xw-sub" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+<input type="email" required placeholder="你的邮箱" style="flex:1;min-width:200px;padding:10px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.5);background:transparent;color:inherit;font-size:15px">
+<button type="submit" style="padding:10px 22px;border-radius:10px;border:0;background:#f59e0b;color:#111;font-weight:700;font-size:15px;cursor:pointer">订阅</button>
+</form>
+<div id="xw-sub-msg" style="font-size:14px;margin-top:10px;min-height:20px"></div>
+</div>
+<script>
+document.getElementById('xw-sub').addEventListener('submit',async function(e){e.preventDefault();var m=document.getElementById('xw-sub-msg');var em=this.querySelector('input').value;m.textContent='提交中…';try{var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em})});var d=await r.json();m.textContent=d.ok?(d.duplicate?'这个邮箱已经订阅过了 ✓':'订阅成功，欢迎加入熊窝 ✓'):'提交失败，请稍后再试';if(d.ok)this.reset();}catch(_){m.textContent='网络异常，请稍后再试';}});
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>

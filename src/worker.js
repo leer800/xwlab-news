@@ -66,6 +66,11 @@ export default {
       return res;
     }
 
+
+    if (url.pathname === "/api/subscribe" && request.method === "POST") {
+      return subscribe(request, env);
+    }
+
     if (["/llms.txt", "/llms-full.txt", "/robots.txt", "/sitemap.xml"].includes(url.pathname)) {
       return env.ASSETS.fetch(request);
     }
@@ -79,6 +84,24 @@ export default {
     return new Response("Not Found", { status: 404 });
   },
 };
+
+
+async function subscribe(request, env) {
+  const json = (obj, status) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json" } });
+  if (!env.RESEND_API_KEY) return json({ ok: false, error: "not_configured" }, 503);
+  let email = "";
+  try { email = String((await request.json()).email || "").trim().toLowerCase(); } catch { return json({ ok: false, error: "bad_request" }, 400); }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) return json({ ok: false, error: "invalid_email" }, 400);
+  const res = await fetch("https://api.resend.com/contacts", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
+    body: JSON.stringify({ email, unsubscribed: false }),
+  });
+  if (res.ok) return json({ ok: true }, 200);
+  const text = await res.text();
+  if (res.status === 409 || /already exists/i.test(text)) return json({ ok: true, duplicate: true }, 200);
+  return json({ ok: false, error: "upstream", status: res.status }, 502);
+}
 
 async function serveAudio(request, env) {
   const assetRequest = new Request(request.url, { method: "GET" });
