@@ -1,14 +1,99 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "stats": {
-    "total": 47,
-    "active": 24,
-    "limited": 29,
-    "api": 18,
+    "total": 52,
+    "active": 27,
+    "limited": 34,
+    "api": 21,
     "student": 5,
     "totalSave": 5277
   },
   "deals": [
+    {
+      "title": "TRAE 中国版新用户限免 Kimi-K3.2-Flash（至 12 月 26 日 00:00）",
+      "desc": "TRAE 官方中文社区 12 月 22 日公告确认，TRAE 中国版已同步接入 Kimi 首款 Flash 模型 Kimi-K3.2-Flash 并向全量用户开放体验；新注册用户即日起至 2026 年 12 月 26 日 00:00 可免费体验该模型（官方公告未注明时区与免费额度上限）。老用户不在限免范围内，升级 TRAE 中国版至最新版本后在模型列表中选择即可。已核验 2026-12-24；官方入口：forum.trae.cn 的 TRAE 官方公告帖。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "TRAE",
+        "Kimi",
+        "编程",
+        "国产",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 210
+    },
+    {
+      "title": "MOSS-MOVA-1.1 音画同步视频生成限时 0 积分（截止日官方未公布）",
+      "desc": "MOSS API 官方模型文档确认，MOSS-MOVA-1.1 现限时免费，不冻结也不扣除积分（0 credits），后续定价另行公布，官方未公布免费截止日。模型支持文生视频及首帧、尾帧、首尾双帧生成，输出带同步对白、音效与音乐的 MP4，时长 4–15 秒、480p/768p，水印可关；每用户同时运行 1 个任务、运行加排队合计上限 3 个。需 MOSS API 账号与 Key，模型 ID 为 moss-mova-1.1。已核验 2026-12-24；官方入口：platform.moss.cn 的 MOSS-MOVA-1.1 模型文档。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "MOSS",
+        "视频生成",
+        "国产",
+        "免费 API",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 265
+    },
+    {
+      "title": "OpenRouter：Inworld 三款实时语音模型免费端点（STT-1.5 / TTS-2 / TTS-2 Flash）",
+      "desc": "OpenRouter 官方 Inworld 模型页确认，Realtime STT-1.5 (free)、Realtime TTS-2 Flash (free) 与 Realtime TTS-2 (free) 三个端点输入输出均标 $0，付费版对应价分别为 $0.10/小时、$15/百万字符、$20/百万字符；官方模型页未公布免费截止日，免费端点有速率限制，须选用带 (free) 的模型 ID、走 Realtime WebSocket 接口。已核验 2026-12-24；官方入口：openrouter.ai/inworld。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "OpenRouter",
+        "Inworld",
+        "语音",
+        "免费 API"
+      ],
+      "value": 0,
+      "hue": 175
+    },
+    {
+      "title": "微信小程序成长计划二期：10 亿 Token + 10 万张生图，报名至 12 月 31 日",
+      "desc": "腾讯云开发 CloudBase 官方文档确认，小程序成长计划二期（2026 年 7 月 1 日至 12 月 31 日）AI 资源包含 10 亿 Token 与 10 万张图片生成额度，自申请成功起 6 个月有效，一个小程序账号只能参与一次。注意额度仅限小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源使用，12 月 24 日起平台已启动来源治理，其他来源不再消耗成长计划额度，不能当通用 API Key 用。报名入口在微信公众平台「行业能力 → 小程序成长计划」。已核验 2026-12-24；官方入口：docs.cloudbase.net/ai/ai-inspire-plan。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "微信小程序",
+        "腾讯云",
+        "国产",
+        "免费额度",
+        "生图"
+      ],
+      "value": 0,
+      "hue": 140
+    },
+    {
+      "title": "腾讯云 TokenHub 新人体验包：每款语言模型 100 万 Token，领取至 12 月 31 日",
+      "desc": "腾讯云官方文档确认，TokenHub 为每个主账号提供一次免费体验额度，本期活动截至 2026 年 12 月 31 日：所有语言模型每款给 100 万 Token、有效期 1 年（自领取日起算），Hy3D 系列模型每款给 100 积分；每账号每模型限领一次，在模型广场「新用户福利免费体验」勾选领取或首次调用时自动领取。注意每领取一款模型会冻结账户余额（混元语言模型 30 美元、其他语言模型 10 美元），余额或授信不足会领取失败，建议只领近期要用的模型。已核验 2026-12-24；官方入口：tencentcloud.com 的 TokenHub 新人免费体验包文档。",
+      "cats": [
+        "api",
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "腾讯云",
+        "TokenHub",
+        "国产",
+        "免费 API",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 200
+    },
     {
       "title": "Devin Holiday Bots：创业团队得 $1,000 工作额度 + $1,000 个人额度，另送 1 个月个人 Max（至 1 月 3 日）",
       "desc": "Cognition 官方 Devin for Startups 页面确认，Holiday Bots 节日活动至 2027 年 1 月 3 日（官方页面只写 Through Jan 3，未注明时区）：符合资格的创业团队可得 $1,000 的工作场景 Bot 额度，另有 1 个月免费个人版 Devin Max 与 $1,000 个人 Bot 额度。注意这是申请制计划，面向早期 VC 背景创业公司或已有显著市场牵引的自力更生团队，滚动评审、邮件回复；计划本身另有获批后 $15,000 额度与最高 $50,000 的 1:1 充值匹配。已核验 2026-12-23；官方入口：devin.ai/startups。",
