@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第十九期：Anthropic 被数万智能体运转、人类在后面追，Altman 提议联邦机构管 AI，Cloudflare 应急电话涨 3000%</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Anthropic 内部数万智能体运转影子公司，METR 模拟 861 次逃逸监控、85% 未被拦下，人类直接指令仅占 3%，模型是变少作弊还是更会藏仍是争议。Altman 提议新设联邦机构管 AI 安全，只盯最强实验室与可能造成灾难性伤害的系统；Cloudflare 称 12 月以来攻击应急求助涨 3000%，AI 黑客先打测试等非生产环境。Kimi K3.2 Flash 低价主打高频执行、99 美元 Violet Phone 可 vibe-code 整个系统，今天的主线是控制权跟不上规模。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-anthropic-altman-aicloudflare-3000-688dc53c-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/anthropic-altman-aicloudflare-3000-688dc53c-2026-12-24.mp3" length="4659812" type="audio/mpeg"/>
+      <itunes:duration>04:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第十八期：Mistral 以开放科学对冲护栏扩围，Starship 首次双捕获整箭回收，Muse 们开始互相谈事</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Mistral 成立 Discovery 科研团队主打开放科学，方法、数据、思维轨迹全公开，Nano 可在单台笔记本跑研究级数学推理（官方自报，须实测）。AI 发现椭圆曲线加密弱点后实验室加护栏，近 300 名密码学家联名反对政府独占密码分析能力；Meta 上线 Muse Network 让 Muse 与 Muse 协作，OpenRouter Verified ZDR 把零数据保留升级为季度独立审计。Starship 第 16 飞首次双捕获整箭完整回收，Bosch 官方开放热泵本地 API，今天的主线是开放与控制的拉锯。</description>
       <link>https://xwlab.win/podcast/</link>
