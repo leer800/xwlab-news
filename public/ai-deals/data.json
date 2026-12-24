@@ -1,14 +1,66 @@
 {
   "updated": "2026-12-24",
   "stats": {
-    "total": 52,
-    "active": 27,
-    "limited": 34,
-    "api": 21,
+    "total": 55,
+    "active": 29,
+    "limited": 35,
+    "api": 24,
     "student": 5,
     "totalSave": 5277
   },
   "deals": [
+    {
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "desc": "Voyage AI 官方定价文档确认，每账号在 voyage-4-large、voyage-4、voyage-4-lite、voyage-context-4、voyage-code-4 及 rerank-3、rerank-3-lite 上各有前 2 亿 Token 免费，超出后按 $0.02–$0.12/百万 Token 计费；免费额度不适用于 Batch API。适合 RAG 向量检索与文档重排长期使用，非限时活动。已核验 2026-12-24；官方入口：docs.voyageai.com/docs/pricing。",
+      "hue": 160,
+      "tags": [
+        "Voyage AI",
+        "向量",
+        "Rerank",
+        "免费 API",
+        "免费额度"
+      ],
+      "title": "Voyage AI：每模型前 2 亿 Token 免费（向量 + 重排）",
+      "value": 0
+    },
+    {
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "desc": "Jina AI 新 API Key 自带 1,000 万免费 Token，一份额度共用 Reader 网页转 Markdown、Search 搜索、向量与重排等 API；免费额度仅限非商用，Search 每次至少扣 1 万 Token。Reader 无 Key 也可 20 次/分钟免费调用。已核验 2026-12-24；官方入口：jina.ai。",
+      "hue": 280,
+      "tags": [
+        "Jina",
+        "Reader",
+        "搜索",
+        "免费 API",
+        "免费额度"
+      ],
+      "title": "Jina AI：新 API Key 送 1,000 万 Token（Reader/搜索/向量共用）",
+      "value": 0
+    },
+    {
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "desc": "小米 MiMo 官方确认，mimo-v2.5-tts、mimo-v2.5-tts-voicedesign（音色设计）、mimo-v2.5-tts-voiceclone（音色克隆）三款语音合成模型在 Xiaomi MiMo API 开放平台限时免费，官方未公布截止日；每款每分钟限 100 次请求。适合中文配音与播客音色试用，别把长期流程押在限时免费上。已核验 2026-12-24；官方入口：mimo.mi.com。",
+      "hue": 25,
+      "tags": [
+        "小米",
+        "MiMo",
+        "TTS",
+        "语音",
+        "国产",
+        "免费 API"
+      ],
+      "title": "小米 MiMo TTS 三款语音合成模型限时免费（含音色克隆）",
+      "value": 0
+    },
     {
       "title": "TRAE 中国版新用户限免 Kimi-K3.2-Flash（至 12 月 26 日 00:00）",
       "desc": "TRAE 官方中文社区 12 月 22 日公告确认，TRAE 中国版已同步接入 Kimi 首款 Flash 模型 Kimi-K3.2-Flash 并向全量用户开放体验；新注册用户即日起至 2026 年 12 月 26 日 00:00 可免费体验该模型（官方公告未注明时区与免费额度上限）。老用户不在限免范围内，升级 TRAE 中国版至最新版本后在模型列表中选择即可。已核验 2026-12-24；官方入口：forum.trae.cn 的 TRAE 官方公告帖。",
