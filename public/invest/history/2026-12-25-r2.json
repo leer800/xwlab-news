@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-25",
+ "generated_at": "2026-12-25 23:00",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-25 23:00",
+ "news_date": "2026-12-25",
+ "pool_date": "2026-12-25",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-25",
+  "expected_pool_date": "2026-12-24",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "741c4f5b7300c67a3aac3936a73c813b4742e9c68f57e9cb1904acfdb5738e1e",
+  "candidates_sha256": "31efebbbdd1020e2869cd458235a418b3336872d64c3148f5a114aea610c4628"
+ },
+ "themes": [
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2688.0,
+   "evidence": "Intel® GPU D270: Software Ready for Evolving AI Models - Intel",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    }
+   ]
+  },
+  {
+   "theme": "Rack-scale AI factory",
+   "weight": 2305.0,
+   "evidence": "Intel® GPU D270: Software Ready for Evolving AI Models - Intel",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "CRWV",
+     "company": "CoreWeave"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 1986.0,
+   "evidence": "Intel® GPU D270: Software Ready for Evolving AI Models - Intel",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "黄仁勋：英伟达现在要做前沿 AI 模型公司，语言之外四条线自称已在前沿（HN 1063 分）",
+   "source": "Hacker News",
+   "published": "2026-12-25T08:20:00+08:00",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+  },
+  {
+   "title": "OpenAI 复盘 EIM-1：智能体写诗、结婚、训出「女儿」，已在更严条件下恢复内部测试",
+   "source": "OpenAI",
+   "published": "2026-12-25T08:15:00+08:00",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
+   "title": "Meta 员工早知 AI 回答可能「把流量从出版商处带走」：未删节法庭文件曝光（据候选摘要）",
+   "source": "The Verge AI",
+   "published": "2026-12-25T07:45:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+  },
+  {
+   "title": "荷兰法院下令 Meta 立即停售智能眼镜：隐蔽拍摄构成不可接受的隐私威胁（HN 640 分、996 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-25T08:10:00+08:00",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+  },
+  {
+   "title": "8点1氪：追觅确认重返 CES；美股全线收涨，Anthropic 创上市新高；曝字节 Seed 吴永辉即将离职",
+   "source": "36氪",
+   "published": "2026-12-25T07:55:00+08:00",
+   "url": "https://36kr.com/p/4126886746905345?f=rss"
+  },
+  {
+   "title": "开源 AI 支持者正在为华盛顿之战组织起来（HN 885 分、323 条讨论；据候选标题）",
+   "source": "Hacker News",
+   "published": "2026-12-25T08:05:00+08:00",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "+0.37%",
+   "quote_time": "2026-12-24T16:26:20.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "+1.46%",
+   "quote_time": "2026-12-24T16:26:19.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "-0.21%",
+   "quote_time": "2026-12-24T16:26:19.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "-0.51%",
+   "quote_time": "2026-12-24T16:26:18.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-1.95%",
+   "quote_time": "2026-12-24T16:26:18.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "77",
+   "change": "+3.09%",
+   "quote_time": "2026-12-24T16:26:19.000Z"
+  }
+ ],
+ "content_hash": "76a26a7bc1b5e4bd4e9d6da2c2bb7d06043e176fad00d7efdf90e6cad821ad15",
+ "artifact_sha256": "726bc414c0a41f2af0b6dbad40e357451c78c123f138d9934967eaf940a1298f"
+}
