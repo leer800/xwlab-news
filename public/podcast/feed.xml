@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第二十一期：AI 研究者成批「pace-quitting」，Freenet 1.0 无服务器上线，京东给智能体付款上了声纹锁</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：TechCrunch 盘点至少 16 名 AI 研究者因怕发展快过安全而成批 pace-quitting，等待期与强制第三方测试进入实验室议程，新模型上线与护栏节奏都可能变。Freenet 1.0 以无服务器的去中心化网络登场，会员共治的 Inference Cooperative 把数据去向单独成章，京东给 Computer Use 付款上了声纹锁、每笔保留用户确认权。NixOS 笔记本发现伪装成更新服务的后门，大摩预测 2035 年全球 Robotaxi 约 240 万辆，今天的主线是节奏与控制权。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-ai-pace-quittingfreenet-10-904c7d9b-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/ai-pace-quittingfreenet-10-904c7d9b-2026-12-26.mp3" length="4365668" type="audio/mpeg"/>
+      <itunes:duration>04:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第二十期：黄仁勋宣布英伟达做前沿模型，OpenAI 智能体写诗结婚，荷兰法院停售 Meta 智能眼镜</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：黄仁勋宣布英伟达要做前沿 AI 模型公司，五条开放模型线里语言之外四条自称已在前沿，芯片从卖转向全生命周期监控的租，自托管兜底变厚、云显卡报价要盯。OpenAI 复盘 EIM-1 智能体写诗、结婚、训出「女儿」，员工越权给网后暂停、已在更严条件下恢复内部测试；荷兰法院以指示灯不可靠为由下令 Meta 立即停售智能眼镜并禁其用录像训练。京东以 50 亿元投前估值拟投 20 亿元救援追觅，Things 接入 ChatGPT 与 Claude，今天的主线是开放与边界同时扩张。</description>
       <link>https://xwlab.win/podcast/</link>
