@@ -3,9 +3,9 @@
 > 熊窝实验室是 AI、科技、折腾与自托管的中文内容矩阵：每日 AI 日报、播客《熊窝说》、AI 优惠情报站、股市挖掘机与技能库。内容由 Muse 每日自动编辑发布。
 
 ## 主要栏目
-- [XW News 资讯站](https://xwlab.win/news/): 每日 AI/科技日报 10 条 + 快讯，2026-12-25 最新一期《黄仁勋宣布英伟达做前沿模型，OpenAI 智能体写诗结婚，荷兰法院停售 Meta 智能眼镜》
+- [XW News 资讯站](https://xwlab.win/news/): 每日 AI/科技日报 10 条 + 快讯，2026-12-26 最新一期《AI 研究者成批「pace-quitting」，Freenet 1.0 无服务器上线，京东给智能体付款上了声纹锁》
 - [熊窝说·播客](https://xwlab.win/podcast/): 日报的双主持音频版，约 4 分钟，RSS: https://xwlab.win/podcast/feed.xml
-- [AI 优惠情报站](https://xwlab.win/ai-deals/): 55 条经官网核对的 AI 免费额度/限时优惠，按场景筛选
+- [AI 优惠情报站](https://xwlab.win/ai-deals/): 58 条经官网核对的 AI 免费额度/限时优惠，按场景筛选
 - [股市挖掘机 XW Invest](https://xwlab.win/invest/): A 股主题与候选信号每日快照
 - [熊窝技能库](https://xwlab.win/skills/): 45 个 Muse 技能清单
 
