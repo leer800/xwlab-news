@@ -1,14 +1,49 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "stats": {
     "total": 58,
     "active": 32,
     "limited": 38,
-    "api": 24,
+    "api": 25,
     "student": 5,
-    "totalSave": 5277
+    "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "智谱 ZCode 圣诞礼包：每账号领 1 亿 GLM-5.4 Token，第二轮 12 月 27 日 0 时开抢",
+      "desc": "智谱 ZCode 12 月 25 日宣布发放 GLM-5.4 圣诞 Token 礼包，每账号可领 1 亿 Token，分两轮限量发放：首轮已于北京时间 12 月 25 日 21 时开启，第二轮于 12 月 27 日 0 时开启，须在最新版 ZCode 应用内通过自动弹窗领取，每账号、每设备限领一次，先到先得。所领额度限北京时间 12 月 25 日 23 时至 12 月 28 日 9 时在 ZCode 的 Start Plan 中使用，逾期失效，领取后注意确认当前套餐为 Start Plan。已核验 2026-12-26；来源：IT之家 12 月 25 日报道智谱 ZCode 宣布，官方入口 zcode.z.ai。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "ZCode",
+        "智谱",
+        "GLM-5.4",
+        "国产",
+        "编程",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 250
+    },
+    {
+      "title": "Sybil 全部开放模型限时免费：网页对话与 API 均不收费（至 2027 年 1 月 1 日 PT）",
+      "desc": "Sybil 官方定价页确认，其全部开放模型用量免费至 2027 年 1 月 1 日 9:00（太平洋时间，约北京时间 1 月 2 日 1:00），同一账号可在网页对话中使用，也可通过 OpenAI 兼容 API（api.hub.sybil.com/v1）调用；免费期结束后须购买套餐或额度，官方明示届时没有免费档。官方定价页未公布免费期速率与并发上限，以账号内实际限制为准，别把长期流程押在这段免费期上。已核验 2026-12-26；官方入口：sybil.com/pricing。",
+      "cats": [
+        "api",
+        "limited"
+      ],
+      "tags": [
+        "Sybil",
+        "免费 API",
+        "免费额度",
+        "开源模型",
+        "编程"
+      ],
+      "value": 0,
+      "hue": 190
+    },
     {
       "title": "腾讯 WorkBuddy 限时免费 Hy4.1 flash（至 2027 年 1 月 31 日）",
       "desc": "腾讯混元 12 月 24 日发布 Hy4.1 flash，WorkBuddy 首发接入并限时免费提供至 2027 年 1 月 31 日（官方未公布免费额度上限与时区）；在 WorkBuddy 桌面端模型选择中切换到 Hy4.1 flash 即可使用，自动电脑操作同步上线。注意免费仅限 WorkBuddy 产品内，API 调用仍按每百万 Token 输入 0.5 元、输出 2 元、缓存命中 0.02 元计费。已核验 2026-12-25；来源：腾讯 WorkBuddy 公众号公告（IT之家 12 月 24 日报道）。",
@@ -109,23 +144,6 @@
       ],
       "title": "小米 MiMo TTS 三款语音合成模型限时免费（含音色克隆）",
       "value": 0
-    },
-    {
-      "title": "TRAE 中国版新用户限免 Kimi-K3.2-Flash（至 12 月 26 日 00:00）",
-      "desc": "TRAE 官方中文社区 12 月 22 日公告确认，TRAE 中国版已同步接入 Kimi 首款 Flash 模型 Kimi-K3.2-Flash 并向全量用户开放体验；新注册用户即日起至 2026 年 12 月 26 日 00:00 可免费体验该模型（官方公告未注明时区与免费额度上限）。老用户不在限免范围内，升级 TRAE 中国版至最新版本后在模型列表中选择即可。已核验 2026-12-24；官方入口：forum.trae.cn 的 TRAE 官方公告帖。",
-      "cats": [
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "TRAE",
-        "Kimi",
-        "编程",
-        "国产",
-        "免费额度"
-      ],
-      "value": 0,
-      "hue": 210
     },
     {
       "title": "MOSS-MOVA-1.1 音画同步视频生成限时 0 积分（截止日官方未公布）",
@@ -402,21 +420,6 @@
       ],
       "value": 0,
       "hue": 210
-    },
-    {
-      "title": "JetBrains PyCharm for Python 筹款：PyCharm Pro 个人年付七折（至 12 月 25 日）",
-      "desc": "JetBrains 官方活动页确认，PyCharm Pro 个人年付订阅新购与续订均享 30% 折扣，页面标价由 $109 降至 $76.30/年（税费可能另加），购买金额 100% 捐给 Python Software Foundation；活动至 12 月 25 日，官方未注明截止时区。已核验 2026-12-19；官方入口：jetbrains.com/pycharm/promo/support-python。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "JetBrains",
-        "PyCharm",
-        "编程",
-        "年付折扣"
-      ],
-      "value": 218,
-      "hue": 280
     },
     {
       "title": "OpenArt：个人工作区完成 MCP 授权后 7 天内生成少扣 10% 积分",
