@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XW Invest · 熊窝投研</title><style>
+:root{--ink:#1d2b22;--paper:#f7f4ea;--green:#2e5e3f;--amber:#d98a1f;--line:#ddd5c0}
+*{box-sizing:border-box}body{-webkit-text-size-adjust:100%;margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}
+.banner{background:var(--amber);color:#fff;text-align:center;padding:8px;font-weight:700}
+header,main,footer{max-width:1080px;margin:auto;padding:20px}h1{font-size:34px}h2{margin:34px 0 6px}
+.sub,.meta{color:#5a6a5e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 8px;font-size:16px;line-height:1.5}.card p{color:#43534a;font-size:14px;line-height:1.7}
+.row{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}a{color:var(--green);font-weight:600;text-decoration:none}
+button{background:var(--green);color:#fff;border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid var(--green);border-radius:999px;padding:4px 10px;font-size:13px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;background:#fff;border:1px solid var(--line);border-collapse:collapse}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:92vw;text-align:center}
+#manual{display:none;background:#fff;border:1px solid var(--amber);border-radius:14px;padding:16px;margin:14px 0}
+#manual textarea{width:100%;min-height:72px;font-size:16px}
+footer{color:#7a877d;font-size:12px;line-height:1.8}
+@media(max-width:640px){h1{font-size:26px}header,main,footer{padding:14px}.grid{grid-template-columns:1fr}button,a.chip{min-height:40px}td,th{padding:8px 10px;white-space:nowrap}}
+</style></head><body>
+<div class="banner">数据快照 2026-12-26 · 新闻 2026-12-26（预期 2026-12-26）· 发现引擎 2026-12-26（预期 2026-12-25，按生产周期判断，非当天实时报价）· 生成于 2026-12-26 10:02（北京时间）· 状态 ok</div>
+<div class="banner" id="staleBar" style="display:none;background:#b03a2e"></div>
+<div class="banner" id="refreshBar" style="background:#43534a">最新刷新状态：读取中…</div>
+<header><div class="meta">XW LAB · INVEST</div><h1>把信号，挖成研究。</h1>
+<p class="sub">主动发现引擎与 XW News 每日自动生成；规则排序、无 AI 评分；深挖用你自己的模型（BYOM）。</p>
+<div class="row"><a href="https://pool.xwlab.win/">产业链股票池</a>
+<a href="https://digger.xwlab.win/">Super Digger</a><a href="https://xwlab.win/news/">XW News</a></div></header>
+<main><h2>今日精选研究主题</h2><div class="grid"><article class="card"><h3>HBM memory and context storage</h3>
+      <p>事实：【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22BE%22%2C%20%22company%22%3A%20%22Bloom%20Energy%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">BE Bloom Energy</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-26.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>AI inference serving and networking</h3>
+      <p>事实：【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AVGO%22%2C%20%22company%22%3A%20%22Broadcom%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AVGO Broadcom</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-26.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>AI data center power and cooling</h3>
+      <p>事实：Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20data%20center%20power%20and%20cooling%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22BE%22%2C%20%22company%22%3A%20%22Bloom%20Energy%22%2C%20%22theme%22%3A%20%22AI%20data%20center%20power%20and%20cooling%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">BE Bloom Energy</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22CRDO%22%2C%20%22company%22%3A%20%22Credo%20Technology%22%2C%20%22theme%22%3A%20%22AI%20data%20center%20power%20and%20cooling%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">CRDO Credo Technology</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-26.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article></div>
+<h2>从今天的新闻挖</h2><div class="grid"><article class="card"><h3>TechCrunch：2026 年成了 AI「pace-quitting」之年——至少 16 名研究者因怕发展快过安全而离开</h3>
+      <p>TechCrunch 12 月 25 日长文（已核原文）：作者把一种新型离职称为 pace-quitting——自 2 月以来至少 16 名研究者与工程师离开或被迫离开科技圈最抢手的工作，许多人警告 AI 进展快于人类想…</p>
+      <div class="meta">TechCrunch AI · 2026-12-26</div>
+      <div class="row"><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="TechCrunch：2026 年成了 AI「pace-quitting」之年——至少 16 名研究者因怕发展快过安全而离开">深挖这条</button></div></article><article class="card"><h3>Inference Cooperative 上 HN：会员共治的 AI 推理合作社，滑动会费换聊天与 API（269 分、105 条讨论）</h3>
+      <p>HN 帖（269 分、105 条讨论）指向 Inference Cooperative 文档站（已核原文）：这是一个会员共治项目，提供「更合乎伦理的 AI 推理」——会员按滑动尺度交会费，换取通过共享、合作治理的基础设施…</p>
+      <div class="meta">Hacker News · 2026-12-26</div>
+      <div class="row"><a href="https://docs.inference.coop/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Inference Cooperative 上 HN：会员共治的 AI 推理合作社，滑动会费换聊天与 API（269 分、105 条讨论）">深挖这条</button></div></article><article class="card"><h3>Freenet 1.0 发布：无服务器的去中心化万维网替代品，承诺应用向后兼容（HN 630 分、200 条讨论）</h3>
+      <p>Freenet 创始人 Ian Clarke 12 月 25 日宣布发布 1.0 版（已核原文，HN 630 分、200 条讨论）：Freenet 是万维网的去中心化替代品，让开发者构建无需服务器的实时应用，且不给任何人…</p>
+      <div class="meta">Hacker News · 2026-12-26</div>
+      <div class="row"><a href="https://freenet.org/about/news/freenet-1-0/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Freenet 1.0 发布：无服务器的去中心化万维网替代品，承诺应用向后兼容（HN 630 分、200 条讨论）">深挖这条</button></div></article><article class="card"><h3>HF 论文 RSIBench：AI 智能体能改进自己的脚手架吗？（101 分，为本日 HF 候选最高）</h3>
+      <p>Hugging Face Papers 12 月 23 日论文（101 分，候选摘要可见）：递归自我改进（RSI）建立在一个简单循环上——AI 系统改进自己，每个更新版本重复这一过程。随着智能体脚手架（harness）日…</p>
+      <div class="meta">Hugging Face Papers · 2026-12-26</div>
+      <div class="row"><a href="https://huggingface.co/papers/2612.41450" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="HF 论文 RSIBench：AI 智能体能改进自己的脚手架吗？（101 分，为本日 HF 候选最高）">深挖这条</button></div></article><article class="card"><h3>Ask HN：Anthropic 会用用户已选择退出的 Claude 对话轨迹来构建 RL 环境吗？（244 分、163 条讨论）</h3>
+      <p>Ask HN 帖（244 分、163 条讨论）：提问者问 Anthropic 是否会使用用户已 opt-out 的 Claude 轨迹来构建强化学习环境。候选仅有标题与讨论链接，提问依据、官方回应与讨论结论以原帖为准——…</p>
+      <div class="meta">Hacker News · 2026-12-26</div>
+      <div class="row"><a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="Ask HN：Anthropic 会用用户已选择退出的 Claude 对话轨迹来构建 RL 环境吗？（244 分、163 条讨论）">深挖这条</button></div></article><article class="card"><h3>京东上线行业首个 Computer Use 语音支付：声纹核验 + 风控检查，每笔保留用户确认权（36氪）</h3>
+      <p>36氪 12 月 25 日快讯（候选摘要可见信息）：京东 PC 端上线语音支付功能，称是行业首个面向 AI 操作电脑（Computer Use）场景的语音支付。用户按提示语音确认，经声纹核验及风控检查后完成付款，无需手动…</p>
+      <div class="meta">36氪 · 2026-12-26</div>
+      <div class="row"><a href="https://36kr.com/newsflashes/4127570968451846?f=rss" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="京东上线行业首个 Computer Use 语音支付：声纹核验 + 风控检查，每笔保留用户确认权（36氪）">深挖这条</button></div></article></div>
+<h2>信号增强标的（观察）</h2><p class="sub">引擎规则总分，非 AI 评分；行情时间为上游时间戳，缺失如实标注。</p>
+<div class="tablewrap"><table><tr><th>代码</th><th>公司</th><th>规则总分</th><th>日涨跌</th><th>行情时间</th></tr><tr><td>AMZN</td><td>Amazon</td><td>77</td><td>+0.35%</td><td>2026-12-24T18:00:01.000Z</td></tr><tr><td>ANET</td><td>Arista Networks</td><td>77</td><td>+1.17%</td><td>2026-12-24T18:02:55.000Z</td></tr><tr><td>AVGO</td><td>Broadcom</td><td>77</td><td>-0.32%</td><td>2026-12-24T18:00:01.000Z</td></tr><tr><td>BE</td><td>Bloom Energy</td><td>77</td><td>-2.34%</td><td>2026-12-24T18:02:55.000Z</td></tr><tr><td>CRDO</td><td>Credo Technology</td><td>77</td><td>-2.93%</td><td>2026-12-24T18:00:01.000Z</td></tr><tr><td>CRWV</td><td>CoreWeave</td><td>77</td><td>+2.35%</td><td>2026-12-24T18:00:01.000Z</td></tr></table></div>
+<h2>历史快照</h2><div class="row"><a href="/invest/history/">全部历史快照（按日期，含修订版）</a></div>
+<div id="manual"><b id="manualTitle">题目已备好：</b>
+<textarea id="manualText" readonly></textarea>
+<div class="row"><a href="https://digger.xwlab.win/" target="_blank" rel="noopener">打开 Super Digger 粘贴开挖</a></div></div>
+</main><div id="toast" role="status"></div>
+<footer>数据来源：XW News 2026-12-26 · Stock Pool 主动发现 2026-12-26。
+研究工具，不构成投资建议。股票池与 Super Digger 基于开源项目（MIT，© 2026 Yaolei）。</footer>
+<script>
+(function(){var d=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+if(d!=='2026-12-26'){var b=document.getElementById('staleBar');
+b.textContent='提示：这是 2026-12-26 的快照，今天（'+d+'）尚未刷新或刷新失败，内容可能已过期。';
+b.style.display='block';}})();
+fetch('/invest/run-status.json').then(function(r){return r.json();}).then(function(st){
+var b=document.getElementById('refreshBar');
+b.textContent='最新刷新状态：'+(st.status||'未知')+' · 最近尝试 '+(st.last_attempt||'未知')
++' · 最近成功 '+(st.last_success||'未知')+(st.error?' · 错误：'+st.error:'');
+if(st.status==='failed')b.style.background='#b03a2e';
+}).catch(function(){document.getElementById('refreshBar').textContent='最新刷新状态：未知（状态文件读取失败）';});
+function toast(m){var e=document.getElementById('toast');e.textContent=m;e.style.display='block';
+setTimeout(function(){e.style.display='none';},3500);}
+function showManual(text,msg){var m=document.getElementById('manual'),ta=document.getElementById('manualText');
+document.getElementById('manualTitle').textContent=msg;ta.value=text;m.style.display='block';
+m.scrollIntoView({behavior:'smooth'});}
+function dig(btn){var text=btn.getAttribute('data-topic');
+  function done(ok){showManual(text, ok?'题目已复制，点下方链接打开 Super Digger 粘贴：'
+    :'自动复制未成功，请长按下方文本手动复制，再打开 Super Digger：');
+    toast(ok?'题目已复制':'请手动复制题目');}
+  if(navigator.clipboard&&window.isSecureContext){
+    navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});
+  }else{done(false);}}
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>

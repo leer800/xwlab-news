@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-26",
+ "generated_at": "2026-12-26 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-26 10:02",
+ "news_date": "2026-12-26",
+ "pool_date": "2026-12-26",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-26",
+  "expected_pool_date": "2026-12-25",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "fb7d7dbc05dc2fa8f07e008c3ca10277c1349b79fb6e0e6d2f6aee8712645154",
+  "candidates_sha256": "37b9e0c49ea643fdefd233347f2a5d3eb8bbfa314c748b5fda00e4560b9cd4bf"
+ },
+ "themes": [
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2614.0,
+   "evidence": "【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 1937.0,
+   "evidence": "【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI data center power and cooling",
+   "weight": 1928.0,
+   "evidence": "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    },
+    {
+     "ticker": "CRDO",
+     "company": "Credo Technology"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "TechCrunch：2026 年成了 AI「pace-quitting」之年——至少 16 名研究者因怕发展快过安全而离开",
+   "source": "TechCrunch AI",
+   "published": "2026-12-26T08:20:00+08:00",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
+  {
+   "title": "Inference Cooperative 上 HN：会员共治的 AI 推理合作社，滑动会费换聊天与 API（269 分、105 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-26T08:05:00+08:00",
+   "url": "https://docs.inference.coop/"
+  },
+  {
+   "title": "Freenet 1.0 发布：无服务器的去中心化万维网替代品，承诺应用向后兼容（HN 630 分、200 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-26T08:15:00+08:00",
+   "url": "https://freenet.org/about/news/freenet-1-0/"
+  },
+  {
+   "title": "HF 论文 RSIBench：AI 智能体能改进自己的脚手架吗？（101 分，为本日 HF 候选最高）",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-26T07:45:00+08:00",
+   "url": "https://huggingface.co/papers/2612.41450"
+  },
+  {
+   "title": "Ask HN：Anthropic 会用用户已选择退出的 Claude 对话轨迹来构建 RL 环境吗？（244 分、163 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-26T08:00:00+08:00",
+   "url": "https://news.ycombinator.com/item?id=51050528"
+  },
+  {
+   "title": "京东上线行业首个 Computer Use 语音支付：声纹核验 + 风控检查，每笔保留用户确认权（36氪）",
+   "source": "36氪",
+   "published": "2026-12-26T07:55:00+08:00",
+   "url": "https://36kr.com/newsflashes/4127570968451846?f=rss"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "+0.35%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "+1.17%",
+   "quote_time": "2026-12-24T18:02:55.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "-0.32%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "-2.34%",
+   "quote_time": "2026-12-24T18:02:55.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-2.93%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "77",
+   "change": "+2.35%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  }
+ ],
+ "content_hash": "7e38f1202f8e23d1d3aaf592afb5edf225a84229c498c87dc3e93a25666c29da",
+ "artifact_sha256": "bdc9b00bde434d00a2a4a236c139273954fc4621299452a1c6506c9fd3acee40"
+}
