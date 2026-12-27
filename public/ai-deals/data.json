@@ -1,14 +1,82 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "stats": {
-    "total": 58,
-    "active": 32,
-    "limited": 38,
-    "api": 25,
+    "total": 62,
+    "active": 36,
+    "limited": 40,
+    "api": 27,
     "student": 5,
     "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "Perplexity 付费用户节日积分：Mac/Windows/CLI 编程额度 10 万积分（至 2027 年 1 月 2 日 PT）",
+      "desc": "Perplexity CEO 12 月 24 日在 X 宣布，给付费的 Mac 应用与 CLI 用户发放 10 万 Computer 编程积分，随后补充 Windows 应用用户同样包含在内；按官方 100 积分 = 1 美元口径约值 1,000 美元，须在 2027 年 1 月 2 日 23:59（太平洋时间，约北京时间 1 月 3 日 15:59）前用完，过期不结转。积分只用于 Perplexity Computer/编程任务，不是 API 额度；官方未公布新订阅是否触发发放，付费前先在账号 Usage 页确认余额。已核验 2026-12-27；来源：CEO 官方 X 宣布（IT之家 12 月 25 日报道），积分口径见 Perplexity 帮助中心。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Perplexity",
+        "编程",
+        "免费额度",
+        "限时"
+      ],
+      "value": 0,
+      "hue": 185
+    },
+    {
+      "title": "OpenRouter：智谱 GLM-5.4 免费端点（z-ai/glm-5.4:free，1M 上下文）",
+      "desc": "OpenRouter 模型页显示 GLM-5.4 免费版（z-ai/glm-5.4:free）价格为 0，输入与输出 Token 均不收费，上下文约 1,048,576 Token，支持文本、图片、视频输入；免费端点有速率限制且官方未公布具体上限与免费截止日，可能随时调整，别把长期生产流程押在上面。另注意该模型暂不支持欧盟区域内路由。已核验 2026-12-27；官方入口：openrouter.ai/z-ai/glm-5.4:free。",
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "tags": [
+        "OpenRouter",
+        "GLM-5.4",
+        "智谱",
+        "国产",
+        "免费 API",
+        "编程"
+      ],
+      "value": 0,
+      "hue": 250
+    },
+    {
+      "title": "小红书 Dots：dots3-note-prev API 当前免费体验（恢复收费前提前告知）",
+      "desc": "小红书 Dots API 开放平台文档确认，dots3-note-prev 当前免费体验、暂不收费，标价为输入 $0.14、输出 $0.28 每百万 Token，恢复收费前会通过官网与 API 页面提前告知，未公布截止日。模型上下文 512K，支持文本、图片、视频、音频输入与工具调用，兼容 OpenAI 与 Anthropic 两种接口格式；注意认证走 api-key 请求头而非 Bearer，接网关前确认支持自定义请求头，单 Key 默认限流 60 RPM / 150 万 TPM。已核验 2026-12-27；官方入口：dots.ai/platform/docs。",
+      "cats": [
+        "api",
+        "claim"
+      ],
+      "tags": [
+        "Dots",
+        "小红书",
+        "国产",
+        "免费 API",
+        "多模态",
+        "编程"
+      ],
+      "value": 0,
+      "hue": 350
+    },
+    {
+      "title": "Kiro 节日活动：免费档升级付费个人计划得 10,000 积分（12 月 31 日 UTC 前；中国大陆与香港居民除外）",
+      "desc": "AWS 旗下 Kiro 官方条款确认：2026 年 12 月 21 日至 12 月 31 日 23:59（UTC）期间，新老 Kiro Free 用户升级到付费个人计划可得 10,000 奖励积分，升级后 3 个工作日内到账，2027 年 1 月 31 日 23:59（UTC）过期；仅限 18 岁以上、使用社交登录或 AWS Builder ID 的个人账号，组织/企业/创业账号除外，每账号限一次。重要限制：官方排除名单明确包含居住在中国大陆与香港的用户，国内用户不符合资格，不要为此订阅。已核验 2026-12-27；官方条款：kiro.dev/2026/holiday-terms。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Kiro",
+        "AWS",
+        "编程",
+        "限时"
+      ],
+      "value": 0,
+      "hue": 265
+    },
     {
       "title": "智谱 ZCode 圣诞礼包：每账号领 1 亿 GLM-5.4 Token，第二轮 12 月 27 日 0 时开抢",
       "desc": "智谱 ZCode 12 月 25 日宣布发放 GLM-5.4 圣诞 Token 礼包，每账号可领 1 亿 Token，分两轮限量发放：首轮已于北京时间 12 月 25 日 21 时开启，第二轮于 12 月 27 日 0 时开启，须在最新版 ZCode 应用内通过自动弹窗领取，每账号、每设备限领一次，先到先得。所领额度限北京时间 12 月 25 日 23 时至 12 月 28 日 9 时在 ZCode 的 Start Plan 中使用，逾期失效，领取后注意确认当前套餐为 Start Plan。已核验 2026-12-26；来源：IT之家 12 月 25 日报道智谱 ZCode 宣布，官方入口 zcode.z.ai。",
