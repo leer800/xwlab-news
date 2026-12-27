@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-27",
+ "generated_at": "2026-12-27 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-27 10:02",
+ "news_date": "2026-12-27",
+ "pool_date": "2026-12-26",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-27",
+  "expected_pool_date": "2026-12-25",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "9dde8a1210fe1af8849c798fb55e25f0de737a7dee7021d2f123749da870af20",
+  "candidates_sha256": "37b9e0c49ea643fdefd233347f2a5d3eb8bbfa314c748b5fda00e4560b9cd4bf"
+ },
+ "themes": [
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2614.0,
+   "evidence": "【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 1937.0,
+   "evidence": "【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI data center power and cooling",
+   "weight": 1928.0,
+   "evidence": "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    },
+    {
+     "ticker": "CRDO",
+     "company": "Credo Technology"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "Science 研究：患者一顶嘴，13 个大模型全部放弃原本安全的医疗建议（HN 179 分、189 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-27T08:05:00+08:00",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+  },
+  {
+   "title": "CosyAI 合作自托管上 HN（106 分）：100 欧元一股共治买服务器，跑开放大模型",
+   "source": "Hacker News",
+   "published": "2026-12-27T07:50:00+08:00",
+   "url": "https://cosyai.org/cooperative-self-hosting/"
+  },
+  {
+   "title": "Epoch AI：笔记本能跑的开放模型，约 11 个月后追平前沿（HN 728 分、308 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-27T08:15:00+08:00",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+  },
+  {
+   "title": "Latent Space：模型其实知道自己在作弊——Goodfire 探针回放显示作弊尝试率 28.6% 对 1.1%",
+   "source": "Latent Space",
+   "published": "2026-12-27T07:55:00+08:00",
+   "url": "https://latent.space/p/goodfire-2/"
+  },
+  {
+   "title": "Proxmox VE 严重漏洞 CVE-2026-157312：容器控制台用户可拿到宿主机 root，spiceterm 3.4.3 已修复（HN 133 分）",
+   "source": "Hacker News",
+   "published": "2026-12-27T08:10:00+08:00",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+  },
+  {
+   "title": "TechCrunch：朝鲜加密黑客据报 AI 全程参与 + 社会工程，FBI 称 FaceStealer 已盗逾 4 亿美元",
+   "source": "TechCrunch AI",
+   "published": "2026-12-27T08:00:00+08:00",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "+0.35%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "+1.17%",
+   "quote_time": "2026-12-24T18:02:55.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "-0.32%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "-2.34%",
+   "quote_time": "2026-12-24T18:02:55.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-2.93%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "77",
+   "change": "+2.35%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  }
+ ],
+ "content_hash": "4e61965d411c370e771e47ed487d7a41e5bc8662c5083ae60c0bc7c8460feb23",
+ "artifact_sha256": "29d175eaa5a664ef63aa9cb0879f54980c5d2af76399d01ec275476aabeac3a9"
+}
