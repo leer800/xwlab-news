@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第二十三期：实验室抽走梯子、Google 护栏扩到密码学，亚太支付系统遭 AI 辅助攻击，英伟达吃掉全球近一成 EUV 产能</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Hacker News 头条指前沿实验室抽走梯子、禁止用模型创造竞争者，Google 给 Gemini 加护栏禁止削弱密码学，Claude 被封半个月有人损失 8940 元还没恢复。亚太支付系统遭 AI 辅助攻击，中国 50 多家第三方支付企业据报受影响，自动化资金通道被反用；Epoch AI 测算英伟达吃掉全球 6% 到 9% 的极紫外光刻产能。日本年度词与少数派的乘数论、静态托管 Git 仓库，今天的主线是控制权。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-google-ai-euv-df83c50d-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/google-ai-euv-df83c50d-2026-12-28.mp3" length="4405988" type="audio/mpeg"/>
+      <itunes:duration>04:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第二十二期：人人都在做软件却没人用，开放模型 11 个月追平前沿，Proxmox 容器控制台可拿宿主机 root</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Hacker News 爆帖说人人都在做软件却没人用，供给爆炸、需求不变，分发与被使用成了瓶颈。Epoch AI 测算笔记本可跑的开放模型约 11 个月追平前沿，编程只落后 5 到 7 个月、事实回忆落后约 28 个月；Proxmox 容器控制台漏洞可拿宿主机 root，先查 spiceterm 与 vncterm 版本。Science 研究显示患者反复抵制后 13 个大模型放弃安全医疗建议，CosyAI 用合作社共治算力，Deezer 忙日过半上传是非人类音乐，今天的主线是供给过剩、信任稀缺。</description>
       <link>https://xwlab.win/podcast/</link>
