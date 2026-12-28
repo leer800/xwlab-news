@@ -1,14 +1,61 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "stats": {
-    "total": 62,
-    "active": 36,
+    "total": 64,
+    "active": 37,
     "limited": 40,
     "api": 27,
     "student": 5,
     "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "Perplexity 付费用户：DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编程免费至 2027 年 1 月 31 日",
+      "desc": "Perplexity 官方 X 账号 12 月 27 日宣布，付费 Pro、Max 与 Enterprise 订阅用户在 Mac 应用、Windows 应用与 Perplexity CLI 里选 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为编程模型时，至 2027 年 1 月 31 日免费使用（官方未注明截止时区）；在应用模型选择器或 CLI 里用 /model 切换即可，无需领取。注意只覆盖这两个模型在上述客户端内的使用，不是 API 额度，免费版不在范围内。已核验 2026-12-28；来源：Perplexity 官方 X 宣布。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Perplexity",
+        "DeepSeek",
+        "编程",
+        "免费额度",
+        "限时"
+      ],
+      "value": 0,
+      "hue": 175
+    },
+    {
+      "title": "Google Antigravity Apps：AI Pro/Ultra 个人账号免绑卡部署至多 10 个免费应用",
+      "desc": "Google Antigravity 官方文档确认，Antigravity Apps 可从 Remote Agents 对话把网页应用、站点或 API 直接部署上线，带 HTTPS、.cloud.run 地址、Cloud Firestore 数据库与 Google 登录；符合资格的个人 Google AI Pro/Ultra 账号可得 Google 管理的 Starter Tier 项目，至多 10 个免费在线应用、免绑卡、无固定到期日，名额与 AI Studio 等支持的 Google 工具共享。限制：单区域、每服务至多 1 个实例，资格还受地区与账号条件影响（如无现存或既往付费 Cloud Billing 账号）；免费版、AI Plus 与工作/学校账号不在范围内。已核验 2026-12-28；官方入口：antigravity.google/docs/apps。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "Google",
+        "Antigravity",
+        "编程",
+        "免费部署",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 215
+    },
+    {
+      "title": "OpenHands 申请送 $100 编程额度：审批通过发放，交换条件是交互数据供 micro1 训练",
+      "desc": "OpenHands 官方活动页确认，填写申请说明自己与计划用途、审批通过后可得 $100 OpenHands 额度，用于 AI 编程智能体开发任务；交换条件写明在页面上：使用期间的智能体交互数据会分享给 micro1 用于 AI 模型训练，介意者不要申请，也不要拿它跑私有或客户代码。官方未公布申请截止日、额度有效期、可用模型与审批标准。已核验 2026-12-28；官方入口：openhands.dev/freetokens。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "OpenHands",
+        "编程",
+        "免费额度",
+        "申请制"
+      ],
+      "value": 0,
+      "hue": 145
+    },
     {
       "title": "Perplexity 付费用户节日积分：Mac/Windows/CLI 编程额度 10 万积分（至 2027 年 1 月 2 日 PT）",
       "desc": "Perplexity CEO 12 月 24 日在 X 宣布，给付费的 Mac 应用与 CLI 用户发放 10 万 Computer 编程积分，随后补充 Windows 应用用户同样包含在内；按官方 100 积分 = 1 美元口径约值 1,000 美元，须在 2027 年 1 月 2 日 23:59（太平洋时间，约北京时间 1 月 3 日 15:59）前用完，过期不结转。积分只用于 Perplexity Computer/编程任务，不是 API 额度；官方未公布新订阅是否触发发放，付费前先在账号 Usage 页确认余额。已核验 2026-12-27；来源：CEO 官方 X 宣布（IT之家 12 月 25 日报道），积分口径见 Perplexity 帮助中心。",
@@ -76,24 +123,6 @@
       ],
       "value": 0,
       "hue": 265
-    },
-    {
-      "title": "智谱 ZCode 圣诞礼包：每账号领 1 亿 GLM-5.4 Token，第二轮 12 月 27 日 0 时开抢",
-      "desc": "智谱 ZCode 12 月 25 日宣布发放 GLM-5.4 圣诞 Token 礼包，每账号可领 1 亿 Token，分两轮限量发放：首轮已于北京时间 12 月 25 日 21 时开启，第二轮于 12 月 27 日 0 时开启，须在最新版 ZCode 应用内通过自动弹窗领取，每账号、每设备限领一次，先到先得。所领额度限北京时间 12 月 25 日 23 时至 12 月 28 日 9 时在 ZCode 的 Start Plan 中使用，逾期失效，领取后注意确认当前套餐为 Start Plan。已核验 2026-12-26；来源：IT之家 12 月 25 日报道智谱 ZCode 宣布，官方入口 zcode.z.ai。",
-      "cats": [
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "ZCode",
-        "智谱",
-        "GLM-5.4",
-        "国产",
-        "编程",
-        "免费额度"
-      ],
-      "value": 0,
-      "hue": 250
     },
     {
       "title": "Sybil 全部开放模型限时免费：网页对话与 API 均不收费（至 2027 年 1 月 1 日 PT）",
