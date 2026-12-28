@@ -3,6 +3,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>熊窝说 · 播客 — 熊窝实验室</title>
 <meta name="description" content="熊窝实验室出品：每天约四分钟，大熊和小窝聊透当天的 XW News 日报。">
+<link rel="canonical" href="https://xwlab.win/podcast/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="熊窝实验室">
+<meta property="og:title" content="熊窝说 · 播客 — 熊窝实验室">
+<meta property="og:description" content="每天约四分钟，大熊和小窝聊透当天的 XW News 日报。">
+<meta property="og:url" content="https://xwlab.win/podcast/">
+<meta property="og:image" content="https://xwlab.win/podcast/studio.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastSeries","name":"熊窝说","url":"https://xwlab.win/podcast/","webFeed":"https://xwlab.win/podcast/feed.xml","inLanguage":"zh-CN"}</script>
 <style>
 body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#faf8f4;color:#1c1917}
 .wrap{max-width:720px;margin:0 auto;padding:48px 20px 64px}
@@ -851,4 +859,19 @@ document.addEventListener('click',function(){
 <script>
 document.getElementById('xw-sub').addEventListener('submit',async function(e){e.preventDefault();var m=document.getElementById('xw-sub-msg');var em=this.querySelector('input').value;m.textContent='提交中…';try{var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em})});var d=await r.json();m.textContent=d.ok?(d.duplicate?'这个邮箱已经订阅过了 ✓':'订阅成功，欢迎加入熊窝 ✓'):'提交失败，请稍后再试';if(d.ok)this.reset();}catch(_){m.textContent='网络异常，请稍后再试';}});
 </script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --><script>
+// 每集链回当日日报 + ?ep=日期 定位
+document.querySelectorAll(".card").forEach(c=>{
+  const m=c.querySelector(".meta"); if(!m)return;
+  const mm=m.textContent.match(/(\d{4}) 年 (\d{1,2}) 月 (\d{1,2}) 日/); if(!mm)return;
+  const iso=mm[1]+"-"+String(mm[2]).padStart(2,"0")+"-"+String(mm[3]).padStart(2,"0");
+  c.dataset.ep=iso;
+  const a=document.createElement("p");a.className="meta";
+  a.innerHTML='<a href="/news/?date='+iso+'">📰 看当天的日报 →</a>';
+  m.after(a);
+});
+const ep=new URLSearchParams(location.search).get("ep");
+if(ep){const c=document.querySelector('.card[data-ep="'+ep+'"]');
+  if(c){c.scrollIntoView({behavior:"smooth"});c.style.outline="2px solid #ea580c";}}
+</script>
+</body></html>

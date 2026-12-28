@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>XW News · AI、科技，每天替你筛一遍</title>
 <meta name="description" content="每天从 Hacker News、Product Hunt、Hugging Face 论文、AI 实验室博客和科技媒体里捞一遍，筛掉噪音，写成中文要点和「熊窝解读」。每天早上，一期 XW 日报。">
+<link rel="canonical" href="https://xwlab.win/news/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="熊窝实验室">
+<meta property="og:title" content="XW News · AI、科技，每天替你筛一遍">
+<meta property="og:description" content="每日 AI 日报 10 条 + 快讯，中文要点和熊窝解读，附《熊窝说》播客音频版。">
+<meta property="og:url" content="https://xwlab.win/news/">
+<meta property="og:image" content="https://xwlab.win/podcast/studio.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="XW News" href="feed.xml">
 <style>
 :root{
@@ -94,7 +101,7 @@ footer.site a{text-decoration:none}
 <header class="top"><div class="wrap top-in">
   <a class="logo" href="/news/">XW<em>NEWS</em></a>
   <nav class="main">
-    <a href="#daily">日报</a><a href="#feed">快讯</a>
+    <a href="#daily">日报</a><a href="#feed">快讯</a><a href="/podcast/">🎧 播客</a>
     <a href="https://xwlab.win/">熊窝实验室</a>
     <a href="feed.xml">RSS</a>
   </nav>
@@ -121,7 +128,7 @@ footer.site a{text-decoration:none}
       <div>
         <h2 id="dTitle">加载中…</h2>
         <p class="d-date" id="dDate"></p>
-        <p class="d-intro" id="dIntro"></p>
+        <p class="d-intro" id="dIntro"></p><div id="listenBox" style="margin-top:14px"></div>
       </div>
       <ol class="daily-list" id="dList"></ol>
     </div>
@@ -185,7 +192,30 @@ function renderTabs(){
   $("#tabs").innerHTML = CATS.map(c =>
     `<button data-cat="${c}" class="${c===curCat?'on':''}">${c}</button>`).join("");
   document.querySelectorAll("#tabs button").forEach(b =>
-    b.onclick = ()=>{ curCat = b.dataset.cat; shown = 12; renderTabs(); renderCards(); });
+    b.onclick = ()=>{ curCat = b.dataset.cat; shown = 12; renderTabs(); renderCards();
+// 日报↔播客互通：拉播客 feed，匹配当日集
+fetch("/podcast/feed.xml").then(r=>r.text()).then(t=>{
+  const doc=new DOMParser().parseFromString(t,"text/xml");
+  const items=[...doc.querySelectorAll("item")];
+  const today=DATA?DATA.date:null;
+  const it=items.find(i=>{const d=new Date(i.querySelector("pubDate").textContent);
+    return today && d.toLocaleDateString("sv-SE",{timeZone:"Asia/Shanghai"})===today;})||items[0];
+  if(!it)return;
+  const enc=it.querySelector("enclosure").getAttribute("url");
+  const pub=new Date(it.querySelector("pubDate").textContent).toLocaleDateString("sv-SE",{timeZone:"Asia/Shanghai"});
+  const isToday=pub===today;
+  document.getElementById("listenBox").innerHTML=
+    `<div style="font-weight:700;margin-bottom:6px">🎧 ${isToday?"听这一期":"听最新一期"}《熊窝说》</div>
+     <audio controls preload="none" src="${enc}" style="width:100%"></audio>
+     <div style="font-size:13px;margin-top:4px"><a href="/podcast/?ep=${pub}">去播客页看文稿与往期 →</a></div>`;
+}).catch(()=>{});
+// ?date= 往期定位提示
+const qd=new URLSearchParams(location.search).get("date");
+if(qd&&DATA&&qd!==DATA.date){const a=(DATA.archive||[]).find(x=>x.date===qd);
+  if(a){document.getElementById("dTitle").textContent=a.title;
+    document.getElementById("dDate").textContent=qd+" · 往期日报（"+a.count+" 条）";
+    document.getElementById("dIntro").innerHTML='往期日报详情在快讯流中按日期保留；<a href="/podcast/?ep='+qd+'">听当天播客</a> · <a href="/news/">看今日日报</a>';}}
+ });
 }
 function cardHTML(it){
   const time = new Date(it.published).toLocaleTimeString("zh-CN",{hour:"2-digit",minute:"2-digit",hour12:false});
@@ -255,6 +285,29 @@ fetch("data.json").then(r=>r.json()).then(d=>{
     `<a href="?date=${a.date}">${a.date} · ${a.count} 条<span>${esc(a.title)}</span></a>`).join("");
   $("#srcList").textContent = "来源：" + d.sources.join("、");
   renderTabs(); renderCards();
+// 日报↔播客互通：拉播客 feed，匹配当日集
+fetch("/podcast/feed.xml").then(r=>r.text()).then(t=>{
+  const doc=new DOMParser().parseFromString(t,"text/xml");
+  const items=[...doc.querySelectorAll("item")];
+  const today=DATA?DATA.date:null;
+  const it=items.find(i=>{const d=new Date(i.querySelector("pubDate").textContent);
+    return today && d.toLocaleDateString("sv-SE",{timeZone:"Asia/Shanghai"})===today;})||items[0];
+  if(!it)return;
+  const enc=it.querySelector("enclosure").getAttribute("url");
+  const pub=new Date(it.querySelector("pubDate").textContent).toLocaleDateString("sv-SE",{timeZone:"Asia/Shanghai"});
+  const isToday=pub===today;
+  document.getElementById("listenBox").innerHTML=
+    `<div style="font-weight:700;margin-bottom:6px">🎧 ${isToday?"听这一期":"听最新一期"}《熊窝说》</div>
+     <audio controls preload="none" src="${enc}" style="width:100%"></audio>
+     <div style="font-size:13px;margin-top:4px"><a href="/podcast/?ep=${pub}">去播客页看文稿与往期 →</a></div>`;
+}).catch(()=>{});
+// ?date= 往期定位提示
+const qd=new URLSearchParams(location.search).get("date");
+if(qd&&DATA&&qd!==DATA.date){const a=(DATA.archive||[]).find(x=>x.date===qd);
+  if(a){document.getElementById("dTitle").textContent=a.title;
+    document.getElementById("dDate").textContent=qd+" · 往期日报（"+a.count+" 条）";
+    document.getElementById("dIntro").innerHTML='往期日报详情在快讯流中按日期保留；<a href="/podcast/?ep='+qd+'">听当天播客</a> · <a href="/news/">看今日日报</a>';}}
+
 }).catch(()=>{ $("#dTitle").textContent = "数据加载失败，请稍后刷新"; });
 </script>
 <div style="max-width:560px;margin:28px auto;padding:20px;border:1px solid rgba(128,128,128,.35);border-radius:14px;text-align:center;font-family:inherit">
