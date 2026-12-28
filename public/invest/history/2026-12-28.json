@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-28",
+ "generated_at": "2026-12-28 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-28 10:02",
+ "news_date": "2026-12-28",
+ "pool_date": "2026-12-26",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-28",
+  "expected_pool_date": "2026-12-25",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "12f00245d213cc78cb75afaf41f60a67181b701a5d331c8da01b328e28d90336",
+  "candidates_sha256": "37b9e0c49ea643fdefd233347f2a5d3eb8bbfa314c748b5fda00e4560b9cd4bf"
+ },
+ "themes": [
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2614.0,
+   "evidence": "【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 1937.0,
+   "evidence": "【中国AI公司宣布：拒绝向美国Anthropic及其关联方授权】中国AI公司原点星辉（StartLux）正式发布并开源了",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI data center power and cooling",
+   "weight": 1928.0,
+   "evidence": "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
+   "tickers": [
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    },
+    {
+     "ticker": "CRDO",
+     "company": "Credo Technology"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "TechCrunch：Google 给 Gemini 加护栏，禁止用来削弱密码学",
+   "source": "TechCrunch AI",
+   "published": "2026-12-28T08:15:00+08:00",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "title": "HN 头条：前沿实验室「抽走梯子、锁死未来」（906 分、409 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-28T08:20:00+08:00",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+  },
+  {
+   "title": "Epoch AI：英伟达 AI 芯片吃掉全球 6–9% 的 EUV 产能，2023 年只有约 1%（HN 340 分、269 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-28T08:05:00+08:00",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+  },
+  {
+   "title": "TechCrunch：亚太以高度网络警戒结束 2026——中国 50 多家第三方支付企业据报遭 AI 辅助攻击",
+   "source": "TechCrunch AI",
+   "published": "2026-12-28T08:10:00+08:00",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+  },
+  {
+   "title": "TechCrunch：特朗普警告共和党人，芯片出口法案会让攻击台湾「不可避免」",
+   "source": "TechCrunch AI",
+   "published": "2026-12-28T08:00:00+08:00",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+   "title": "HN：日本年度词是「gyurareru」——被 AI 抢走工作（497 分、248 条讨论；据候选标题）",
+   "source": "Hacker News",
+   "published": "2026-12-28T07:50:00+08:00",
+   "url": "https://www.nippon.com/en/articles/-/58275"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "+0.35%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "+1.17%",
+   "quote_time": "2026-12-24T18:02:55.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "-0.32%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "-2.34%",
+   "quote_time": "2026-12-24T18:02:55.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-2.93%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "77",
+   "change": "+2.35%",
+   "quote_time": "2026-12-24T18:00:01.000Z"
+  }
+ ],
+ "content_hash": "541564132bc05bc2711367c56fdab6a56a2724f845bf2d3014445c80554dc7a6",
+ "artifact_sha256": "c5545f4e53fe242e882c970fc4cd932794807af7fc37bcf2195e7b977bd0719c"
+}
