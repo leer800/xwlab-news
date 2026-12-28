@@ -5,7 +5,7 @@
 ## 主要栏目
 - [XW News 资讯站](https://xwlab.win/news/): 每日 AI/科技日报 10 条 + 快讯，2026-12-28 最新一期《实验室抽走梯子、Google 护栏扩到密码学，亚太支付系统遭 AI 辅助攻击，英伟达吃掉全球近一成 EUV 产能》
 - [熊窝说·播客](https://xwlab.win/podcast/): 日报的双主持音频版，约 4 分钟，RSS: https://xwlab.win/podcast/feed.xml
-- [AI 优惠情报站](https://xwlab.win/ai-deals/): 62 条经官网核对的 AI 免费额度/限时优惠，按场景筛选
+- [AI 优惠情报站](https://xwlab.win/ai-deals/): 64 条经官网核对的 AI 免费额度/限时优惠，按场景筛选
 - [股市挖掘机 XW Invest](https://xwlab.win/invest/): A 股主题与候选信号每日快照
 - [熊窝技能库](https://xwlab.win/skills/): 45 个 Muse 技能清单
 
