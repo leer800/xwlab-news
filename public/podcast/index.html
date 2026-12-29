@@ -111,8 +111,9 @@ async function select(ep,push=true){
 }
 au.ontimeupdate=()=>{if(!cur)return;localStorage.setItem("xw-pod-"+cur.date,Math.floor(au.currentTime));
  if(!lines.length)return;let idx=-1;lines.forEach((l,i)=>{if(au.currentTime>=l.start)idx=i;});
+ const box=$("#lines");
  document.querySelectorAll(".line").forEach((el,i)=>{const on=i===idx;
-  if(on&&!el.classList.contains("cur"))el.scrollIntoView({block:"nearest"});
+  if(on&&!el.classList.contains("cur")){box.scrollTop=el.offsetTop-box.offsetTop-box.clientHeight/2+el.clientHeight/2;}
   el.classList.toggle("cur",on);});};
 $("#back15").onclick=()=>au.currentTime=Math.max(0,au.currentTime-15);
 $("#fwd30").onclick=()=>au.currentTime+=30;
