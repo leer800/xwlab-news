@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-29",
+ "generated_at": "2026-12-29 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-29 10:02",
+ "news_date": "2026-12-29",
+ "pool_date": "2026-12-29",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-29",
+  "expected_pool_date": "2026-12-28",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "45e3dd628d43011bf6e70b804f709ae002c6c5d78206ffc54b1ce8f5c03a62b8",
+  "candidates_sha256": "9a5baf4451a299417d633d5ca53be422856efd201a3768b0f2f09f4735753187"
+ },
+ "themes": [
+  {
+   "theme": "AI data center power and cooling",
+   "weight": 2649.0,
+   "evidence": "摩尔线程：拟发布MTT S6000、MTT T1000等新产品",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2488.0,
+   "evidence": "摩尔线程：拟发布MTT S6000、MTT T1000等新产品",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 2450.0,
+   "evidence": "摩尔线程：拟发布MTT S6000、MTT T1000等新产品",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    },
+    {
+     "ticker": "CRWV",
+     "company": "CoreWeave"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "TechCrunch：当 OpenAI 发布了你的路线图——AI 创始人 2027 的五条经验",
+   "source": "TechCrunch AI",
+   "published": "2026-12-29T07:35:00+08:00",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+  },
+  {
+   "title": "HN：长帖指控 Anthropic「偷研究者工作并封号」，学术界 DeClaude 浪潮发酵（1770 分、520 条讨论；指控未经独立核实）",
+   "source": "Hacker News",
+   "published": "2026-12-29T08:15:00+08:00",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+  },
+  {
+   "title": "HN：Ansible 官方注册表 Galaxy 遭重大入侵，12 月 7 日后下载的集合都要验完整性（421 分、95 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-29T08:10:00+08:00",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise"
+  },
+  {
+   "title": "36氪 8点1氪：中国境内发现针对 AI 开发环境的木马，人工智能法草案提请人大常委会初审",
+   "source": "36氪",
+   "published": "2026-12-29T08:05:00+08:00",
+   "url": "https://36kr.com/p/4132535926433283?f=rss"
+  },
+  {
+   "title": "TechCrunch：AI 给打工人的 2027 礼物，可能是更多要补的安全漏洞",
+   "source": "TechCrunch AI",
+   "published": "2026-12-29T08:00:00+08:00",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+  },
+  {
+   "title": "The Verge：特朗普拒绝签署更严的 AI 出口管制法案，但会让它成为法律",
+   "source": "The Verge AI",
+   "published": "2026-12-29T07:55:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "-0.14%",
+   "quote_time": "2026-12-28T19:58:59.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "-0.02%",
+   "quote_time": "2026-12-28T19:58:59.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "+0.60%",
+   "quote_time": "2026-12-28T19:59:00.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "-0.08%",
+   "quote_time": "2026-12-28T19:58:59.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-1.88%",
+   "quote_time": "2026-12-28T19:58:59.000Z"
+  },
+  {
+   "ticker": "CRWV",
+   "company": "CoreWeave",
+   "total_score": "77",
+   "change": "+0.16%",
+   "quote_time": "2026-12-28T19:58:59.000Z"
+  }
+ ],
+ "content_hash": "64fd00830bb9aa6e2b7df38130809b1bb3c0b501e9eb21a796526fcad0cf8e69",
+ "artifact_sha256": "0d2a6c488fe20c20891725ae596b69a03d2901e593d383eec4cdadeef70e4c61"
+}

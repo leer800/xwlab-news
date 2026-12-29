@@ -1,7 +1,7 @@
 {
- "version": "541564132bc05bc2711367c56fdab6a56a2724f845bf2d3014445c80554dc7a6",
- "content_hash": "541564132bc05bc2711367c56fdab6a56a2724f845bf2d3014445c80554dc7a6",
- "artifact_sha256": "c5545f4e53fe242e882c970fc4cd932794807af7fc37bcf2195e7b977bd0719c",
- "snapshot_date": "2026-12-28",
+ "version": "64fd00830bb9aa6e2b7df38130809b1bb3c0b501e9eb21a796526fcad0cf8e69",
+ "content_hash": "64fd00830bb9aa6e2b7df38130809b1bb3c0b501e9eb21a796526fcad0cf8e69",
+ "artifact_sha256": "0d2a6c488fe20c20891725ae596b69a03d2901e593d383eec4cdadeef70e4c61",
+ "snapshot_date": "2026-12-29",
  "status": "ok"
 }
