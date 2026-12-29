@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第二十四期：Claude 桌面藏加密检测模块、学术界掀 DeClaude，Ansible 注册表被攻陷，AI 开发环境成木马新目标</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Claude Desktop 被曝藏加密设备检测模块 Umber Finch，Anthropic 称是抓账号农场的测试、已关闭，社区做出本地自查脚本；学术界掀起 DeClaude，多项指控未经独立核实，共同点是「静默」。Ansible 官方注册表 Galaxy 被零日攻陷，12 月 7 日后下载的集合都要验校验和与签名；中国境内发现针对 AI 开发环境的木马，人工智能法草案提请初审。漏洞记录一年翻倍，2027 年补丁必须自动化，今天的主线是信任。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-claude-declaudeansible-ai-a37b75ae-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/claude-declaudeansible-ai-a37b75ae-2026-12-29.mp3" length="4675940" type="audio/mpeg"/>
+      <itunes:duration>04:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第二十三期：实验室抽走梯子、Google 护栏扩到密码学，亚太支付系统遭 AI 辅助攻击，英伟达吃掉全球近一成 EUV 产能</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Hacker News 头条指前沿实验室抽走梯子、禁止用模型创造竞争者，Google 给 Gemini 加护栏禁止削弱密码学，Claude 被封半个月有人损失 8940 元还没恢复。亚太支付系统遭 AI 辅助攻击，中国 50 多家第三方支付企业据报受影响，自动化资金通道被反用；Epoch AI 测算英伟达吃掉全球 6% 到 9% 的极紫外光刻产能。日本年度词与少数派的乘数论、静态托管 Git 仓库，今天的主线是控制权。</description>
       <link>https://xwlab.win/podcast/</link>
