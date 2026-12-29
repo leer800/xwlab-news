@@ -1,14 +1,80 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "stats": {
-    "total": 64,
-    "active": 37,
-    "limited": 40,
+    "total": 68,
+    "active": 41,
+    "limited": 42,
     "api": 27,
     "student": 5,
     "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "AtomCode CodingPlan 每日限量免费名额：Lite 30 天每日 1,000 份，Pro 体验版 7 天每日 10:00 放 100 份",
+      "desc": "AtomCode 官方文档确认，在客户端执行 /login 完成 AtomGit 授权后，系统自动发放当前可得的最高档 CodingPlan 免费额度：Lite 30 天、每日限量 1,000 份，含 deepseek-v4-flash 与 Qwen3-VL-8B-Instruct；Pro 体验版 7 天、每日 10:00 限量 100 份，另加 GLM-5.2；Pro 30 天需在活动仓库合入 PR。额度按 5 小时滚动窗口计量，官方未公布活动整体截止日，名额领完当天即止。已核验 2026-12-29；官方入口：atomcode.atomgit.com/docs/en/login.html。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "AtomCode",
+        "AtomGit",
+        "编程",
+        "国产",
+        "免费额度",
+        "每日限量"
+      ],
+      "value": 0,
+      "hue": 210
+    },
+    {
+      "title": "OpenCode 限时免费模型 11 款：含 DeepSeek V4.1 Flash 1214 与 Hy4.1 flash（仅客户端内，截止未公布）",
+      "desc": "OpenCode 官方 Console 模型文档确认，当前有 11 款限时免费模型，包括 DeepSeek V4.1 Flash 1214 Free、Hy4.1 flash Free、MiMo-V2.6-Flash Free、Big Pickle 等，官方未公布免费截止日，名单可能随时调整；免费档模型只能在 OpenCode 内使用，不能当通用 API 给其他客户端调用。隐私口径各模型不同：只有 DeepSeek V4.1 Flash 1214 与 Hy4.1 flash 明示零留存、不用于训练，其余免费模型可能收集数据用于改进，NVIDIA 试用端点明示不要提交个人或机密数据，敏感代码只选前两款。已核验 2026-12-29；官方入口：opencode.ai/v2/docs/console/models。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "OpenCode",
+        "编程",
+        "免费额度",
+        "限时",
+        "DeepSeek"
+      ],
+      "value": 0,
+      "hue": 160
+    },
+    {
+      "title": "E2B 新用户送 $100 云沙箱额度：Hobby 免费档一次性发放（非每月）",
+      "desc": "E2B 官方计费文档确认，新用户可得 $100 免费额度，Hobby 档月费 $0、额度为一次性发放而非每月刷新，适合跑 AI 编程智能体的云端沙箱；Hobby 限制为至多 10 个并发沙箱、单次连续运行至多 1 小时。官方未公布活动截止日与额度有效期；额度用完且未绑支付方式时工作区会被冻结，继续使用需添加支付方式。已核验 2026-12-29；官方入口：docs.e2b.dev/billing。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "E2B",
+        "云沙箱",
+        "编程",
+        "免费额度"
+      ],
+      "value": 0,
+      "hue": 120
+    },
+    {
+      "title": "Modal Starter 免费档：每月 $30 GPU/CPU 算力额度（用 GPU 须绑支付方式，模型 API 不抵扣）",
+      "desc": "Modal 官方页面确认，Starter 档无月费，每月含 $30 算力额度，可抵扣 Functions 与 Sandboxes 的 GPU、CPU、内存按秒计费，适合自部署开源模型推理与批处理；官方未公布该免费档截止日。两个注意点：使用 GPU 须先添加有效支付方式，超出额度自动按量扣费，建议先设工作区预算；Modal 的托管 Model API 按 Token 从第一次请求起单独收费，不抵扣这 $30。已核验 2026-12-29；官方入口：modal.com（Starter 计划页）。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "Modal",
+        "GPU",
+        "云服务",
+        "免费额度",
+        "编程"
+      ],
+      "value": 0,
+      "hue": 140
+    },
     {
       "title": "Perplexity 付费用户：DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编程免费至 2027 年 1 月 31 日",
       "desc": "Perplexity 官方 X 账号 12 月 27 日宣布，付费 Pro、Max 与 Enterprise 订阅用户在 Mac 应用、Windows 应用与 Perplexity CLI 里选 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为编程模型时，至 2027 年 1 月 31 日免费使用（官方未注明截止时区）；在应用模型选择器或 CLI 里用 /model 切换即可，无需领取。注意只覆盖这两个模型在上述客户端内的使用，不是 API 额度，免费版不在范围内。已核验 2026-12-28；来源：Perplexity 官方 X 宣布。",
