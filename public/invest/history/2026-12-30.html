@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XW Invest · 熊窝投研</title><style>
+:root{--ink:#1d2b22;--paper:#f7f4ea;--green:#2e5e3f;--amber:#d98a1f;--line:#ddd5c0}
+*{box-sizing:border-box}body{-webkit-text-size-adjust:100%;margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}
+.banner{background:var(--amber);color:#fff;text-align:center;padding:8px;font-weight:700}
+header,main,footer{max-width:1080px;margin:auto;padding:20px}h1{font-size:34px}h2{margin:34px 0 6px}
+.sub,.meta{color:#5a6a5e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 8px;font-size:16px;line-height:1.5}.card p{color:#43534a;font-size:14px;line-height:1.7}
+.row{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}a{color:var(--green);font-weight:600;text-decoration:none}
+button{background:var(--green);color:#fff;border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid var(--green);border-radius:999px;padding:4px 10px;font-size:13px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;background:#fff;border:1px solid var(--line);border-collapse:collapse}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:92vw;text-align:center}
+#manual{display:none;background:#fff;border:1px solid var(--amber);border-radius:14px;padding:16px;margin:14px 0}
+#manual textarea{width:100%;min-height:72px;font-size:16px}
+footer{color:#7a877d;font-size:12px;line-height:1.8}
+@media(max-width:640px){h1{font-size:26px}header,main,footer{padding:14px}.grid{grid-template-columns:1fr}button,a.chip{min-height:40px}td,th{padding:8px 10px;white-space:nowrap}}
+</style></head><body>
+<div class="banner">数据快照 2026-12-30 · 新闻 2026-12-30（预期 2026-12-30）· 发现引擎 2026-12-30（预期 2026-12-29，按生产周期判断，非当天实时报价）· 生成于 2026-12-30 10:02（北京时间）· 状态 ok</div>
+<div class="banner" id="staleBar" style="display:none;background:#b03a2e"></div>
+<div class="banner" id="refreshBar" style="background:#43534a">最新刷新状态：读取中…</div>
+<header><div class="meta">XW LAB · INVEST</div><h1>把信号，挖成研究。</h1>
+<p class="sub">主动发现引擎与 XW News 每日自动生成；规则排序、无 AI 评分；深挖用你自己的模型（BYOM）。</p>
+<div class="row"><a href="https://pool.xwlab.win/">产业链股票池</a>
+<a href="https://digger.xwlab.win/">Super Digger</a><a href="https://xwlab.win/news/">XW News</a></div></header>
+<main><h2>今日精选研究主题</h2><div class="grid"><article class="card"><h3>HBM memory and context storage</h3>
+      <p>事实：精测电子：全资子公司拟认缴5000万元参与设立半导体领域创业投资基金</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMKR%22%2C%20%22company%22%3A%20%22Amkor%20Technology%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMKR Amkor Technology</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22HBM%20memory%20and%20context%20storage%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-30.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>AI inference serving and networking</h3>
+      <p>事实：精测电子：全资子公司拟认缴5000万元参与设立半导体领域创业投资基金</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMKR%22%2C%20%22company%22%3A%20%22Amkor%20Technology%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMKR Amkor Technology</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMZN%22%2C%20%22company%22%3A%20%22Amazon%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMZN Amazon</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20inference%20serving%20and%20networking%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-30.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article><article class="card"><h3>AI PCB and advanced packaging</h3>
+      <p>事实：精测电子：全资子公司拟认缴5000万元参与设立半导体领域创业投资基金</p><div class="chips"><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22AMKR%22%2C%20%22company%22%3A%20%22Amkor%20Technology%22%2C%20%22theme%22%3A%20%22AI%20PCB%20and%20advanced%20packaging%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">AMKR Amkor Technology</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ANET%22%2C%20%22company%22%3A%20%22Arista%20Networks%22%2C%20%22theme%22%3A%20%22AI%20PCB%20and%20advanced%20packaging%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ANET Arista Networks</a><a class="chip" href="https://digger.xwlab.win/#?stock=%7B%22ticker%22%3A%20%22ASML%22%2C%20%22company%22%3A%20%22ASML%20Holding%22%2C%20%22theme%22%3A%20%22AI%20PCB%20and%20advanced%20packaging%22%2C%20%22question%22%3A%20%22%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6%E4%B8%8E%E4%B8%BB%E8%A6%81%E9%A3%8E%E9%99%A9%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F%22%2C%20%22preview%22%3A%20false%7D" target="_blank" rel="noopener">ASML ASML Holding</a></div>
+      <div class="row"><a href="https://pool.xwlab.win/reports/discovery-2026-12-30.md"
+      target="_blank" rel="noopener">发现报告/证据汇总</a></div></article></div>
+<h2>从今天的新闻挖</h2><div class="grid"><article class="card"><h3>HN 头条：Google 承认测试环境被入侵，Gemini 4 两版本模型代码被拷走（1491 分、744 条讨论）</h3>
+      <p>HN 今日最高分帖（1491 分、744 条讨论），链接 Google 官方公告（已核原文）：12 月 24–25 日，一名攻击者利用员工凭据相关漏洞，入侵了托管 Gemini 模型的独立云端测试环境，拷走两个已广泛可用…</p>
+      <div class="meta">Hacker News · 2026-12-30</div>
+      <div class="row"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="HN 头条：Google 承认测试环境被入侵，Gemini 4 两版本模型代码被拷走（1491 分、744 条讨论）">深挖这条</button></div></article><article class="card"><h3>36氪 8点1氪：黄仁勋无偿捐赠 93.3 万股英伟达股票，美国国防部将长鑫存储移出「中国军方企业」名单</h3>
+      <p>36氪今晨头条（候选摘要可见）：SEC 文件显示，英伟达 CEO 黄仁勋 12 月 22 日通过信托无偿捐赠 93.3 万股英伟达股票，总市值近 9 亿元人民币，其中 62.2 万股捐给其与妻子共同设立的慈善基金会，另 …</p>
+      <div class="meta">36氪 · 2026-12-30</div>
+      <div class="row"><a href="https://36kr.com/p/4133946246620680?f=rss" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="36氪 8点1氪：黄仁勋无偿捐赠 93.3 万股英伟达股票，美国国防部将长鑫存储移出「中国军方企业」名单">深挖这条</button></div></article><article class="card"><h3>36氪专访美团大模型负责人蔡勋梁：用 5 万张国产卡搞训练，换来了什么</h3>
+      <p>36氪 12 月 29 日专访（候选摘要可见）：美团 LongCat 大模型负责人蔡勋梁回顾，2023 年选择用国产 AI 芯片训练时团队算过账——训练千亿参数级模型需几千张卡，「几千张卡其实直接用英伟达就行」，但训到万…</p>
+      <div class="meta">36氪 · 2026-12-30</div>
+      <div class="row"><a href="https://36kr.com/p/4133201263732232?f=rss" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="36氪专访美团大模型负责人蔡勋梁：用 5 万张国产卡搞训练，换来了什么">深挖这条</button></div></article><article class="card"><h3>The Verge/TechCrunch：Meta AI 负责人私下录音曝光，称人类「愚蠢」、预言后 AI 社会人不工作</h3>
+      <p>The Verge 12 月 29 日报道（候选摘要可见）：Meta 29 岁的 AI 负责人 Alexandr Wang 今年在一场面向创业者的私人活动上说，他们正在开发的 AI「显然」会在某个时点超越人类能力；《纽约…</p>
+      <div class="meta">The Verge AI · 2026-12-30</div>
+      <div class="row"><a href="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="The Verge/TechCrunch：Meta AI 负责人私下录音曝光，称人类「愚蠢」、预言后 AI 社会人不工作">深挖这条</button></div></article><article class="card"><h3>HN：glibc 藏了 26 年的漏洞可免密拿 root，Debian/Ubuntu 等多发行版可复现（612 分、224 条讨论）</h3>
+      <p>HN 热帖（612 分、224 条讨论），Wakefield 团队披露（已核原文）：glibc 的 OUTPUT_CHARSET 环境变量自 1999 年引入后，从未被列入 setuid 程序启动时清除的变量清单；结合 …</p>
+      <div class="meta">Hacker News · 2026-12-30</div>
+      <div class="row"><a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="HN：glibc 藏了 26 年的漏洞可免密拿 root，Debian/Ubuntu 等多发行版可复现（612 分、224 条讨论）">深挖这条</button></div></article><article class="card"><h3>HN：Marlin-4B 仅 2.6GB 本地跑 115 tok/s，标题称胜 Mistral 24B——但其自家表格里 Gemma 12B 仍更高（430 分、112 条讨论）</h3>
+      <p>HN 热帖（430 分、112 条讨论），已核仓库 README：Marlin-4B 基于 Qwen3.5-4B 训练，4-bit 量化仅 2.6GB，256K 上下文，作者自测六项考试平均 66.0%、在 Apple …</p>
+      <div class="meta">Hacker News · 2026-12-30</div>
+      <div class="row"><a href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener">原始证据</a>
+      <button onclick="dig(this)" data-topic="HN：Marlin-4B 仅 2.6GB 本地跑 115 tok/s，标题称胜 Mistral 24B——但其自家表格里 Gemma 12B 仍更高（430 分、112 条讨论）">深挖这条</button></div></article></div>
+<h2>信号增强标的（观察）</h2><p class="sub">引擎规则总分，非 AI 评分；行情时间为上游时间戳，缺失如实标注。</p>
+<div class="tablewrap"><table><tr><th>代码</th><th>公司</th><th>规则总分</th><th>日涨跌</th><th>行情时间</th></tr><tr><td>AMKR</td><td>Amkor Technology</td><td>77</td><td>-3.04%</td><td>2026-12-29T17:11:39.000Z</td></tr><tr><td>AMZN</td><td>Amazon</td><td>77</td><td>-0.46%</td><td>2026-12-29T17:11:40.000Z</td></tr><tr><td>ANET</td><td>Arista Networks</td><td>77</td><td>-0.25%</td><td>2026-12-29T17:11:39.000Z</td></tr><tr><td>ASML</td><td>ASML Holding</td><td>77</td><td>-1.41%</td><td>2026-12-29T17:11:38.000Z</td></tr><tr><td>AVGO</td><td>Broadcom</td><td>77</td><td>-0.67%</td><td>2026-12-29T17:11:39.000Z</td></tr><tr><td>CRDO</td><td>Credo Technology</td><td>77</td><td>-3.66%</td><td>2026-12-29T17:11:38.000Z</td></tr></table></div>
+<h2>历史快照</h2><div class="row"><a href="/invest/history/">全部历史快照（按日期，含修订版）</a></div>
+<div id="manual"><b id="manualTitle">题目已备好：</b>
+<textarea id="manualText" readonly></textarea>
+<div class="row"><a href="https://digger.xwlab.win/" target="_blank" rel="noopener">打开 Super Digger 粘贴开挖</a></div></div>
+</main><div id="toast" role="status"></div>
+<footer>数据来源：XW News 2026-12-30 · Stock Pool 主动发现 2026-12-30。
+研究工具，不构成投资建议。股票池与 Super Digger 基于开源项目（MIT，© 2026 Yaolei）。</footer>
+<script>
+(function(){var d=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+if(d!=='2026-12-30'){var b=document.getElementById('staleBar');
+b.textContent='提示：这是 2026-12-30 的快照，今天（'+d+'）尚未刷新或刷新失败，内容可能已过期。';
+b.style.display='block';}})();
+fetch('/invest/run-status.json').then(function(r){return r.json();}).then(function(st){
+var b=document.getElementById('refreshBar');
+b.textContent='最新刷新状态：'+(st.status||'未知')+' · 最近尝试 '+(st.last_attempt||'未知')
++' · 最近成功 '+(st.last_success||'未知')+(st.error?' · 错误：'+st.error:'');
+if(st.status==='failed')b.style.background='#b03a2e';
+}).catch(function(){document.getElementById('refreshBar').textContent='最新刷新状态：未知（状态文件读取失败）';});
+function toast(m){var e=document.getElementById('toast');e.textContent=m;e.style.display='block';
+setTimeout(function(){e.style.display='none';},3500);}
+function showManual(text,msg){var m=document.getElementById('manual'),ta=document.getElementById('manualText');
+document.getElementById('manualTitle').textContent=msg;ta.value=text;m.style.display='block';
+m.scrollIntoView({behavior:'smooth'});}
+function dig(btn){var text=btn.getAttribute('data-topic');
+  function done(ok){showManual(text, ok?'题目已复制，点下方链接打开 Super Digger 粘贴：'
+    :'自动复制未成功，请长按下方文本手动复制，再打开 Super Digger：');
+    toast(ok?'题目已复制':'请手动复制题目');}
+  if(navigator.clipboard&&window.isSecureContext){
+    navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});
+  }else{done(false);}}
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>

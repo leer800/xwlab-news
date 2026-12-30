@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-30",
+ "generated_at": "2026-12-30 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-30 10:02",
+ "news_date": "2026-12-30",
+ "pool_date": "2026-12-30",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-30",
+  "expected_pool_date": "2026-12-29",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "f853ee643b2448c97b8c13a68e008b5567df306a24cdc65bd67c307755127d48",
+  "candidates_sha256": "5cb5803f724c793aa33426e64e88ada7bceb2450b7cbf86731a217c79ba86064"
+ },
+ "themes": [
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 3355.0,
+   "evidence": "精测电子：全资子公司拟认缴5000万元参与设立半导体领域创业投资基金",
+   "tickers": [
+    {
+     "ticker": "AMKR",
+     "company": "Amkor Technology"
+    },
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2325.0,
+   "evidence": "精测电子：全资子公司拟认缴5000万元参与设立半导体领域创业投资基金",
+   "tickers": [
+    {
+     "ticker": "AMKR",
+     "company": "Amkor Technology"
+    },
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    }
+   ]
+  },
+  {
+   "theme": "AI PCB and advanced packaging",
+   "weight": 2265.0,
+   "evidence": "精测电子：全资子公司拟认缴5000万元参与设立半导体领域创业投资基金",
+   "tickers": [
+    {
+     "ticker": "AMKR",
+     "company": "Amkor Technology"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "ASML",
+     "company": "ASML Holding"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "HN 头条：Google 承认测试环境被入侵，Gemini 4 两版本模型代码被拷走（1491 分、744 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-30T08:20:00+08:00",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "title": "36氪 8点1氪：黄仁勋无偿捐赠 93.3 万股英伟达股票，美国国防部将长鑫存储移出「中国军方企业」名单",
+   "source": "36氪",
+   "published": "2026-12-30T08:00:00+08:00",
+   "url": "https://36kr.com/p/4133946246620680?f=rss"
+  },
+  {
+   "title": "36氪专访美团大模型负责人蔡勋梁：用 5 万张国产卡搞训练，换来了什么",
+   "source": "36氪",
+   "published": "2026-12-30T07:55:00+08:00",
+   "url": "https://36kr.com/p/4133201263732232?f=rss"
+  },
+  {
+   "title": "The Verge/TechCrunch：Meta AI 负责人私下录音曝光，称人类「愚蠢」、预言后 AI 社会人不工作",
+   "source": "The Verge AI",
+   "published": "2026-12-30T08:10:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+  },
+  {
+   "title": "HN：glibc 藏了 26 年的漏洞可免密拿 root，Debian/Ubuntu 等多发行版可复现（612 分、224 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-30T08:15:00+08:00",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+  },
+  {
+   "title": "HN：Marlin-4B 仅 2.6GB 本地跑 115 tok/s，标题称胜 Mistral 24B——但其自家表格里 Gemma 12B 仍更高（430 分、112 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-30T08:05:00+08:00",
+   "url": "https://github.com/simeronAI/marlin"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMKR",
+   "company": "Amkor Technology",
+   "total_score": "77",
+   "change": "-3.04%",
+   "quote_time": "2026-12-29T17:11:39.000Z"
+  },
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "-0.46%",
+   "quote_time": "2026-12-29T17:11:40.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "-0.25%",
+   "quote_time": "2026-12-29T17:11:39.000Z"
+  },
+  {
+   "ticker": "ASML",
+   "company": "ASML Holding",
+   "total_score": "77",
+   "change": "-1.41%",
+   "quote_time": "2026-12-29T17:11:38.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "-0.67%",
+   "quote_time": "2026-12-29T17:11:39.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-3.66%",
+   "quote_time": "2026-12-29T17:11:38.000Z"
+  }
+ ],
+ "content_hash": "c99ad4dc46a1fc61d5714dbc4f48f96331cfe6e0decaeda72c24a589dcbe2b21",
+ "artifact_sha256": "3ce8ee314039c34b83de90c6be210a107101456b2f6bff81017e80a691707de1"
+}
