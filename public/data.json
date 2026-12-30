@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-29T08:37:44.006145+08:00",
- "date": "2026-12-29",
+ "generated_at": "2026-12-30T08:24:02.292584+08:00",
+ "date": "2026-12-30",
  "daily": {
-  "title": "Claude 桌面藏加密检测模块、学术界掀 DeClaude，Ansible 注册表被攻陷，AI 开发环境成木马新目标",
-  "date_text": "2026 年 12 月 29 日 · 星期二",
-  "intro": "周二的主线是「信任」。HN 最高分帖（2852 分、754 条讨论）曝出 Claude Desktop 藏有加密设备检测模块 Umber Finch，Anthropic 工程师称是抓账号农场与转售者的测试、没读聊天、已关闭，社区则连夜做出本地自查脚本；第二高分帖汇总学术界对 Anthropic 的多项指控（未经独立核实），DeClaude 从口号变成迁移行动。工具链一侧同样承压：Ansible 官方注册表 Galaxy 被零日攻陷、12 月 7 日后下载的集合都要验完整性，36氪报中国境内发现针对 AI 开发环境的木马，人工智能法草案提请人大常委会初审。TechCrunch 的年末账本说 AI 没带来失业海啸，却让漏洞记录一年翻倍、2027 年要补的安全洞更多；Linux man-pages 因缺资金停更，OpenSSH 10.7 发布，FastAPI 原生支持 MCP。给 Frank 的一句话：2027 年守住三样东西——本地权限的边界、供应链的校验和、和不单押一家的退路。",
+  "title": "Google 测试环境被入侵拷走 Gemini 代码，glibc 26 年老洞可免密拿 root，Meta AI 负责人私下录音曝光",
+  "date_text": "2026 年 12 月 30 日 · 星期三",
+  "intro": "周三的主线是「边界被穿透」。HN 头条（1491 分、744 条讨论）是 Google 官方承认：12 月 24–25 日攻击者借员工凭据漏洞入侵独立测试环境，拷走 Gemini 4 Hydrogen 与 Carbon 的代码，官方称未发布模型与用户数据未受影响；第二条是 glibc 藏了 26 年的漏洞，本地免密拿 root、修复已出三周而多数系统未打。Meta AI 负责人私下录音曝光、PlayStation 先训练后通知，与昨日的 Claude 模块连成一条「静默」线。另一侧是效率与供给：Marlin-4B 以 2.6GB 本地跑 115 tok/s（标题夸大处已按其自家表格纠正），美团用 5 万张国产卡训练，长鑫存储被移出名单，TechCrunch 说 2027 年 AI 用起来更便宜、建起来更贵。给 Frank 的一句话：年末先做三件小事——查 glibc 更新、核对各账户的 AI 训练开关、给测试环境与生产密钥划清界线。",
   "items": [
    {
-    "id": "279a0dce2647",
-    "title": "HN 头条：Claude Desktop 被曝藏加密设备检测模块，Anthropic 称是抓账号农场的测试、已关闭（2852 分、754 条讨论）",
-    "comment": "隐藏加密模块加服务器解锁，官方说是抓账号农场——桌面智能体的本地权限要重新划线。"
+    "id": "63cef4fba863",
+    "title": "HN 头条：Google 承认测试环境被入侵，Gemini 4 两版本模型代码被拷走（1491 分、744 条讨论）",
+    "comment": "员工凭据成入口，测试环境也不是隔离区——按会被攻陷来设计。"
    },
    {
-    "id": "332e4e3d0c10",
-    "title": "HN：长帖指控 Anthropic「偷研究者工作并封号」，学术界 DeClaude 浪潮发酵（1770 分、520 条讨论；指控未经独立核实）",
-    "comment": "指控未经核实，但「静默」二字最伤信任；未公开想法别只存一家云端。"
+    "id": "c9b34351c543",
+    "title": "HN：glibc 藏了 26 年的漏洞可免密拿 root，Debian/Ubuntu 等多发行版可复现（612 分、224 条讨论）",
+    "comment": "26 年老洞修复已出三周，多数系统还没打——今天查 glibc 更新。"
    },
    {
-    "id": "331d22111f91",
-    "title": "HN：Ansible 官方注册表 Galaxy 遭重大入侵，12 月 7 日后下载的集合都要验完整性（421 分、95 条讨论）",
-    "comment": "锁版本不等于锁内容，12 月 7 日后下载的集合逐个核校验和。"
+    "id": "1b859f3aee46",
+    "title": "The Verge/TechCrunch：Meta AI 负责人私下录音曝光，称人类「愚蠢」、预言后 AI 社会人不工作",
+    "comment": "私下录音与对外阳光故事对照，信任账户年末集中承压。"
    },
    {
-    "id": "64f5db60140c",
-    "title": "36氪 8点1氪：中国境内发现针对 AI 开发环境的木马，人工智能法草案提请人大常委会初审",
-    "comment": "攻击者盯上 AI 开发环境，开发机按放密钥的保险柜标准加固。"
+    "id": "6fd7d68b9577",
+    "title": "HN：Marlin-4B 仅 2.6GB 本地跑 115 tok/s，标题称胜 Mistral 24B——但其自家表格里 Gemma 12B 仍更高（430 分、112 条讨论）",
+    "comment": "2.6GB 跑 115 tok/s 是真效率，「胜 Gemma 12B」看自家表格不成立。"
    },
    {
-    "id": "299ab4d00e35",
-    "title": "TechCrunch：AI 给打工人的 2027 礼物，可能是更多要补的安全漏洞",
-    "comment": "漏洞年增一倍多，补丁节奏必须自动化，对外暴露面越小越省心。"
+    "id": "a51758d90159",
+    "title": "36氪 8点1氪：黄仁勋无偿捐赠 93.3 万股英伟达股票，美国国防部将长鑫存储移出「中国军方企业」名单",
+    "comment": "捐赠不是减持，长鑫移出名单与 OpenAI 芯片传闻等确认再评估。"
    },
    {
-    "id": "bb69dc8111a6",
-    "title": "The Verge：特朗普拒绝签署更严的 AI 出口管制法案，但会让它成为法律",
-    "comment": "不签但成法，看条文与执行细则，不据标题调仓囤货。"
+    "id": "af9ba31bc8f2",
+    "title": "36氪专访美团大模型负责人蔡勋梁：用 5 万张国产卡搞训练，换来了什么",
+    "comment": "提前三年押国产卡，买的是供应确定性——5 万张卡的账值得看。"
    },
    {
-    "id": "4a8479704a8a",
-    "title": "HN：Linux man-pages 因缺资金停止维护（530 分、247 条讨论；据候选标题）",
-    "comment": "手册页也会因没钱停更，关键运维知识沉淀到自己手里。"
+    "id": "763a5727c95f",
+    "title": "TechCrunch：2027 年 AI 用起来更便宜，建起来更贵",
+    "comment": "用价降建价升，价值向分发与应用层迁移，小产品吃红利。"
    },
    {
-    "id": "e72943c31c2a",
-    "title": "HN：OpenSSH 10.7 发布（494 分、128 条讨论；据候选标题）",
-    "comment": "门锁软件出新版，先看安全修复，快照后分批升级。"
+    "id": "cc4d886dbbf7",
+    "title": "TechCrunch：何小鹏称人形机器人三四年内可能比汽车更赚钱",
+    "comment": "机器人比汽车赚钱是 CEO 预期，等交付量与回本周期三个数。"
    },
    {
-    "id": "c060a35fecd1",
-    "title": "HN：FastAPI 现支持 MCP（由 FastMCP 驱动）（193 分、44 条讨论；据候选标题）",
-    "comment": "存量 API 变智能体工具的成本再降，权限边界仍要自己设计。"
+    "id": "353659255172",
+    "title": "The Verge：PlayStation 数月来已在用你的个人数据训练 AI，上周才通知用户",
+    "comment": "先训练后通知，PlayStation 账户的 AI 训练开关去核对一遍。"
    },
    {
-    "id": "3352176bbec7",
-    "title": "TechCrunch：当 OpenAI 发布了你的路线图——AI 创始人 2027 的五条经验",
-    "comment": "平台会顺手做掉你的功能，护城河建在它不去的地方。"
+    "id": "c4dfd2e9f475",
+    "title": "V2EX：花半年做浏览器本地编辑 PDF 的工具 LumosPDF，送 20 个终身 License（175 条回复）",
+    "comment": "本地运行不上传，是 PDF 工具最硬的卖点，垂直小产品样本。"
    }
   ]
  },
  "stats": {
   "today": 10,
-  "total": 343,
+  "total": 341,
   "sources": 19
  },
  "sources": [
@@ -85,6 +85,556 @@
   "Ness Labs"
  ],
  "items": [
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-30T08:20:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Google",
+    "Gemini",
+    "模型外泄",
+    "HN"
+   ],
+   "title": "HN 头条：Google 承认测试环境被入侵，Gemini 4 两版本模型代码被拷走（1491 分、744 条讨论）",
+   "summary": "HN 今日最高分帖（1491 分、744 条讨论），链接 Google 官方公告（已核原文）：12 月 24–25 日，一名攻击者利用员工凭据相关漏洞，入侵了托管 Gemini 模型的独立云端测试环境，拷走两个已广泛可用模型版本——Gemini 4 Hydrogen 与 Gemini 4 Carbon——的代码副本。Google 称已封堵访问，未发现模型被篡改、内部人员参与，或客户/用户/训练数据被未授权访问的迹象，也未见攻击者触及其他模型（含未发布的下一代产品），产品与运营正常，正与执法部门合作调查。公告还称，业界正出现多起试图访问、蒸馏或外泄 AI 模型代码的行动，Google 以自动检测、反蒸馏采样与快速封号应对。",
+   "points": [
+    "被拷走的是已广泛可用版本的代码，官方口径下未发布模型与用户数据未受影响——但员工凭据成为入口，说明测试环境也不是隔离区",
+    "1491 分、744 条讨论为今日候选最高，模型权重与代码已成与源码同级的被盗目标",
+    "「蒸馏」被与入侵并列点名：通过 API 大量查询复制能力的路径同样在被封堵"
+   ],
+   "take": "Frank 的自托管面同理：测试环境、临时 VPS、演示站不要放生产密钥与真实数据，员工/个人凭据一律开两步验证、按最小权限发放。给自家流水线留一条纪律：任何「只是测试」的环境，默认按会被攻陷来设计隔离。",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "domain": "blog.google",
+   "heat": 1491,
+   "discussion": 744,
+   "discussion_url": "https://news.ycombinator.com/item?id=51104011",
+   "id": "63cef4fba863"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-30T08:15:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "glibc",
+    "Linux",
+    "提权漏洞",
+    "HN"
+   ],
+   "title": "HN：glibc 藏了 26 年的漏洞可免密拿 root，Debian/Ubuntu 等多发行版可复现（612 分、224 条讨论）",
+   "summary": "HN 热帖（612 分、224 条讨论），Wakefield 团队披露（已核原文）：glibc 的 OUTPUT_CHARSET 环境变量自 1999 年引入后，从未被列入 setuid 程序启动时清除的变量清单；结合 UTF-7 转换不保留空终止符的特性，攻击者可控内容进入 fprintf 的格式串参数，在 su 询问密码之前就拿到 root shell。团队称已在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 与 Arch 上复现，11 月 11 日向 glibc 安全团队报告并附各支持分支补丁，glibc 团队与各发行版于 12 月 8 日发布修复；原文同时提醒多数系统仍未打补丁、处于易受攻击状态。漏洞编号 CVE-2026-136270（据原文标题）。",
+   "points": [
+    "这是本地提权而非远程入侵：前提是攻击者已能在机器上以普通用户运行代码，容器与多用户机器风险最高",
+    "26 年老洞的成因是两次「没赶上」：1999 年变量引入时没做 setuid 检查，2000 年清除清单也没补上它",
+    "修复已发布三周多，原文称多数系统仍未更新——补丁落地速度才是真实防线"
+   ],
+   "take": "Frank 的 PVE、NAS 上的 Debian 系系统与各 LXC/VM 今天就查 glibc 更新：先快照再升级，升级后按发行版提示重启相关服务或机器。给自家机器定死规矩：基础库（glibc/OpenSSH）的安全更新不等月底，看到就排窗口。",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "domain": "wakefield.co",
+   "heat": 612,
+   "discussion": 224,
+   "discussion_url": "https://news.ycombinator.com/item?id=51109070",
+   "id": "c9b34351c543"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-30T08:10:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "Meta",
+    "Alexandr Wang",
+    "The Verge",
+    "TechCrunch"
+   ],
+   "title": "The Verge/TechCrunch：Meta AI 负责人私下录音曝光，称人类「愚蠢」、预言后 AI 社会人不工作",
+   "summary": "The Verge 12 月 29 日报道（候选摘要可见）：Meta 29 岁的 AI 负责人 Alexandr Wang 今年在一场面向创业者的私人活动上说，他们正在开发的 AI「显然」会在某个时点超越人类能力；《纽约时报》获得的录音中他称「我们太……」（摘要截断），标题概括其称人类「愚蠢」、预言后 AI 社会人类不再工作。TechCrunch 同日跟进，称 Meta 对外讲 AI 的阳光故事，私下其首席 AI 官描绘的是另一幅图景。原话全貌与语境以原文及录音为准。",
+   "points": [
+    "私下表态与对外叙事的落差被录音坐实，是这条新闻的杀伤力所在",
+    "「后 AI 社会人不工作」是实验室负责人的长期信念表达，不是产品路线图",
+    "与本期 Google 外泄、Anthropic 争议连看：前沿实验室的信任账户年末集中承压"
+   ],
+   "take": "Frank 只进观察：这类录音不改变任何可执行决策，别据此调整持仓或产品路线。倒是提醒自家对外文案与私下判断保持一致——录音时代，阳光故事经不起对照。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "domain": "theverge.com",
+   "heat": 0,
+   "discussion": 0,
+   "also": [
+    {
+     "source": "TechCrunch AI",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+   ],
+   "id": "1b859f3aee46"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-30T08:05:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Marlin-4B",
+    "本地模型",
+    "开放权重",
+    "HN"
+   ],
+   "title": "HN：Marlin-4B 仅 2.6GB 本地跑 115 tok/s，标题称胜 Mistral 24B——但其自家表格里 Gemma 12B 仍更高（430 分、112 条讨论）",
+   "summary": "HN 热帖（430 分、112 条讨论），已核仓库 README：Marlin-4B 基于 Qwen3.5-4B 训练，4-bit 量化仅 2.6GB，256K 上下文，作者自测六项考试平均 66.0%、在 Apple M4 Max 上 114.9 tok/s，称领先所有 4GB 以下模型并胜过 Devstral Small 2 24B、Ministral 3 系列与 Gemma 4 E2B。须纠正标题：其自家基准表里 Gemma 4 12B 平均 78.0%、Qwen3.5-9B 68.8%，均高于 Marlin-4B——「胜 Gemma 12B」不成立，成立的是体积与速度效率。方法为零额外参数的循环 KV 记忆，原始评测 JSON 随仓库公开，Apache-2.0 许可。",
+   "points": [
+    "小模型的竞争轴正在从分数转向「每 GB、每瓦的分数」，2.6GB 能进普通笔记本与迷你主机",
+    "作者把原始评测数据全公开、标题却夸大——读仓库先看表格，再看标题",
+    "零额外参数的记忆机制若可复现，本地智能体的长任务成本会再降一档"
+   ],
+   "take": "Frank 可在台式机或迷你主机上用 Ollama/llama.cpp 试跑 Marlin-4B，与现有本地模型用自家固定题（日报编辑、审计扫描）对照验收，再决定进不进流水线。别据标题下结论，表格才是证据。",
+   "url": "https://github.com/simeronAI/marlin",
+   "domain": "github.com",
+   "heat": 430,
+   "discussion": 112,
+   "discussion_url": "https://news.ycombinator.com/item?id=51105330",
+   "id": "6fd7d68b9577"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-30T08:00:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "36氪",
+    "英伟达",
+    "黄仁勋",
+    "长鑫存储"
+   ],
+   "title": "36氪 8点1氪：黄仁勋无偿捐赠 93.3 万股英伟达股票，美国国防部将长鑫存储移出「中国军方企业」名单",
+   "summary": "36氪今晨头条（候选摘要可见）：SEC 文件显示，英伟达 CEO 黄仁勋 12 月 22 日通过信托无偿捐赠 93.3 万股英伟达股票，总市值近 9 亿元人民币，其中 62.2 万股捐给其与妻子共同设立的慈善基金会，另 31.1 万股转入捐赠者建议基金（摘要截断）。标题另提：多地婚姻登记处元旦不打烊、美国国防部将长鑫存储移出「中国军方企业」名单；导览还包括曝 OpenAI 拟卖自研芯片、预计广告收入覆盖免费用户，复旦大学能吃的面条电池每条可供电 24 小时，法国财政部遭黑客攻击。各项细节以原文为准。",
+   "points": [
+    "黄仁勋捐赠是慈善安排而非减持信号，读持仓新闻先分清交易性质",
+    "长鑫存储被移出名单若属实，存储国产替代的外部环境边际改善",
+    "OpenAI 卖芯片与广告覆盖免费用户若成真，前沿实验室的收入结构将再变一层"
+   ],
+   "take": "Frank 只进观察：捐赠新闻不指导交易，长鑫与 OpenAI 芯片两条等原文与后续确认再评估对持仓与硬件采购的影响。年末新闻密度高，标题先过一遍证据层级再进决策。",
+   "url": "https://36kr.com/p/4133946246620680?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "a51758d90159"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-30T07:55:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "36氪",
+    "美团",
+    "LongCat",
+    "国产芯片"
+   ],
+   "title": "36氪专访美团大模型负责人蔡勋梁：用 5 万张国产卡搞训练，换来了什么",
+   "summary": "36氪 12 月 29 日专访（候选摘要可见）：美团 LongCat 大模型负责人蔡勋梁回顾，2023 年选择用国产 AI 芯片训练时团队算过账——训练千亿参数级模型需几千张卡，「几千张卡其实直接用英伟达就行」，但训到万亿参数需几万张卡，当时海外高端 GPU 供应限制日趋严格，凑齐几万张同型号卡没有把握，于是提前押注国产卡。标题称如今用 5 万张国产卡训练；国产卡单卡算力、集群效率与模型成果的完整账目以原文为准。",
+   "points": [
+    "提前三年押注国产卡的本质是供应确定性换单卡效率，规模越大这笔账越划算",
+    "5 万张国产卡的集群若稳定运转，国产训练栈的可用性已过「能跑」阶段",
+    "与本期长鑫移出名单对照：国产算力链的供给与政策面同时在松动"
+   ],
+   "take": "Frank 只进观察：国产卡训练的进展影响的是云端模型供给与价格，间接利好用模型的人。选模型与供应商时把「供给确定性」列进评估，不单押一家。",
+   "url": "https://36kr.com/p/4133201263732232?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "af9ba31bc8f2"
+  },
+  {
+   "category": "AI",
+   "hot": true,
+   "published": "2026-12-30T07:50:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "TechCrunch",
+    "AI 成本",
+    "2027 预测"
+   ],
+   "title": "TechCrunch：2027 年 AI 用起来更便宜，建起来更贵",
+   "summary": "TechCrunch 12 月 29 日文章（候选摘要可见）：AI 投资者与创始人预测，2027 年智能本身更便宜、基础设施走向整合，前沿实验室的定价权承压，重塑 AI 公司的竞争方式与投资者的下注方向。具体预测与受访者观点以原文为准。",
+   "points": [
+    "用价降、建价升意味着价值向拥有分发与数据的应用层迁移",
+    "定价权承压对买家是好消息：多供应商比价与切换的筹码变大",
+    "基础设施整合提示小团队别自建重资产，租用与开放模型更划算"
+   ],
+   "take": "Frank 的 2027 现金流路线正吃这个红利：模型与工具成本下降时，拼的是分发与产品完成度。预算纪律不变——工具订阅按月复盘利用率，免费额度优先，付费只买已验证的产能。",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "763a5727c95f"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-30T07:45:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "TechCrunch",
+    "小鹏",
+    "人形机器人"
+   ],
+   "title": "TechCrunch：何小鹏称人形机器人三四年内可能比汽车更赚钱",
+   "summary": "TechCrunch 12 月 29 日报道（候选摘要可见）：小鹏创始人兼 CEO 何小鹏告诉 TechCrunch，他预计公司的人形机器人业务将在三到四年内产生超过汽车业务的利润。机器人产品、订单与财务口径以原文为准。",
+   "points": [
+    "车企把机器人利润时间表说到三四年内，是量产叙事从演示转向财务的信号",
+    "「比汽车更赚钱」是 CEO 预期而非指引，兑现要看交付量与单机毛利",
+    "与昨日优必选茶饮店对照：机器人落地正在多场景同时试账"
+   ],
+   "take": "Frank 只进观察：不据 CEO 预期调仓。看机器人赛道守三个数——实际交付台数、故障率、单机回本周期，三个数齐了再谈估值。",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "cc4d886dbbf7"
+  },
+  {
+   "category": "科技",
+   "hot": true,
+   "published": "2026-12-30T07:40:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "The Verge",
+    "PlayStation",
+    "隐私",
+    "AI 训练"
+   ],
+   "title": "The Verge：PlayStation 数月来已在用你的个人数据训练 AI，上周才通知用户",
+   "summary": "The Verge 12 月 29 日报道（候选摘要可见）：索尼可能数月来一直在用 PlayStation 账户自动收集的个人数据训练其 AI 系统，却直到上周才通知用户变更；据发给 PlayStation 用户（包括 Verge 编辑 Tom Warren）的通知，相关安排自 12 月 2 日起（摘要截断）。数据范围、退出方式与索尼回应以原文为准。",
+   "points": [
+    "先训练、后通知的顺序是争议核心，与本期多条「静默」主题同构",
+    "游戏账户数据含行为与社交图谱，训练用途的边界需要明示与可退出",
+    "平台默认开启、用户后知后觉，正在成为 2026 年末的集体记忆"
+   ],
+   "take": "Frank 若有 PlayStation 账户，去隐私设置里核对 AI 训练相关开关与数据共享选项，能关则关并截图留档。自家产品做数据收集时反着来：先明示、再征得同意、给退出。",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "domain": "theverge.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "353659255172"
+  },
+  {
+   "category": "产品与工具",
+   "hot": true,
+   "published": "2026-12-30T07:35:00+08:00",
+   "source": "V2EX",
+   "tags": [
+    "V2EX",
+    "PDF",
+    "本地工具",
+    "独立开发"
+   ],
+   "title": "V2EX：花半年做浏览器本地编辑 PDF 的工具 LumosPDF，送 20 个终身 License（175 条回复）",
+   "summary": "V2EX 12 月 29 日帖（175 条回复，候选摘要可见）：作者称试过十余款在线/免费开源 PDF 编辑工具，共同问题是像 Demo 而非正式产品——排版错乱、字体变形、导出与修改不一致；于是花半年打磨 LumosPDF，完全在浏览器本地运行、不上传文件，自评达到 90% 可用，日常改文档不用担心排版崩掉。帖中送 20 个终身 License、三端通用，macOS 与 iOS 端开发中。功能边界与价格以原帖及官网为准。",
+   "points": [
+    "「本地运行、不上传」是 PDF 工具最硬的卖点：合同与证件类文件没人愿意传云端",
+    "独立开发者用半年磨一个垂直工具并在社区冷启动，是小产品分发的标准样本",
+    "175 条回复说明 PDF 编辑的痛点真实且未被大厂好好解决"
+   ],
+   "take": "Frank 可把 LumosPDF 放进工具清单试用：拿一份带表格与中文的 PDF 验排版与导出一致性，敏感文件优先本地工具。做自家产品时记住这条样本——垂直、本地、可验证，比大而全更容易被记住。",
+   "url": "https://www.v2ex.com/t/1268435",
+   "domain": "v2ex.com",
+   "heat": 0,
+   "discussion": 175,
+   "id": "c4dfd2e9f475"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-30T07:30:00+08:00",
+   "source": "TechCrunch AI",
+   "tags": [
+    "TechCrunch",
+    "英伟达",
+    "创业投资"
+   ],
+   "title": "TechCrunch：英伟达自 2023 年以来最大的创业押注，从 AI 实验室到机器人",
+   "summary": "TechCrunch 12 月 29 日文章（候选摘要可见）：过去几年英伟达用膨胀的财力投资了 100 多家 AI 初创公司，文章盘点其最大手笔的投资。名单、金额与持股细节以原文为准。",
+   "points": [
+    "英伟达既是卖铲人又是股东，生态绑定从供货扩到资本",
+    "被投名单本身就是一张 AI 产业链地图，值得当观察清单",
+    "与本期黄仁勋捐赠对照：公司与个人两个层面的资本动作分开看"
+   ],
+   "take": "Frank 只进观察：盘点文适合建观察名单，不适合追单。看英伟达生态投资守一条——被投公司的订单是否反哺英伟达的定价权，而不是只看金额大小。",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "domain": "techcrunch.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "c169023a145a"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-30T07:25:00+08:00",
+   "source": "The Verge AI",
+   "tags": [
+    "The Verge",
+    "Claude",
+    "办公套件"
+   ],
+   "title": "The Verge：Claude 的办公套件，是职场「劣质化」的合理一步",
+   "summary": "The Verge 12 月 29 日评论（候选摘要可见）：作者称 Claude 版 Google Docs 完全说得通——整天在工作中用 Claude 的人，自然想在聊天机器人旁有个做可分享文档的地方；但试用 Claude 办公套件时某种滑腻感挥之不去。论证与体验细节以原文为准。",
+   "points": [
+    "办公套件是模型公司抢占工作流入口的必争之地，文档即上下文",
+    "「劣质化」批评指向生成内容量升质降，与昨日 AI 写作信任文同题",
+    "入口之争的另一面：用户文档被锁进单一供应商的生态"
+   ],
+   "take": "Frank 用 AI 办公套件守一条：重要文档保留本地或开放格式副本，供应商可换、文件不丢。生成内容交付前人工过一遍，量产不等于免检。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "domain": "theverge.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "c07af37e6d26"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-30T07:20:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "36氪",
+    "Seedance",
+    "AI 视频",
+    "字节跳动"
+   ],
+   "title": "36氪测评 Seedance 2.6：完整版比 Flash 贵 160%，但文戏根本不用花这笔钱",
+   "summary": "36氪 12 月 29 日测评（候选摘要可见）：字节跳动新一代视频生成模型 Seedance 2.6 与轻量版 Flash 同时登场，在高动态表现、画面美感与指令遵循上进一步提升；标题结论称完整版比 Flash 贵 160%，但实测文戏场景根本不用花这笔钱。价格口径、测试方法与样片以原文为准。",
+   "points": [
+    "视频模型的选型正在细化到场景级：打戏用完整版、文戏用轻量版",
+    "贵 160% 的差价提醒创作者按镜头预算，而不是整片统一档位",
+    "国产视频模型迭代速度仍快，价格战与分档会同时发生"
+   ],
+   "take": "Frank 做播客竖屏与视频实验时可借这个分档思路：先用轻量版跑通脚本与节奏，关键镜头再升档。生成预算按条记账，免费额度优先的纪律不变。",
+   "url": "https://36kr.com/p/4133103957550852?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "e8b2f2819111"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-30T07:15:00+08:00",
+   "source": "36氪",
+   "tags": [
+    "36氪",
+    "AI 游戏",
+    "WorldOS"
+   ],
+   "title": "36氪：玩家不按剧本走，AI 游戏怎么接招？WorldOS 年化营收达千万美元级",
+   "summary": "36氪 12 月 29 日报道（候选摘要可见）：美国创业公司 Entropia 的应用 WorldOS 在美日 Google Play「图书与工具书」分类畅销榜出现——创作者设定人物与规则，玩家说出想做什么，AI 推演后果，可带兵打仗、上恋爱综艺、当 CEO 追讨货款。据 SensorTower 等平台数据推算，上线数月年化营收已达千万美元水平，日本是表现最突出的市场之一。数据口径与产品细节以原文为准。",
+   "points": [
+    "AI 游戏的卖点从画面转向「自由行动有后果」，叙事引擎成为核心",
+    "千万美元年化营收若属实，互动叙事已跑通付费闭环",
+    "日本市场突出提示：内容形态与本地文化适配比模型参数更重要"
+   ],
+   "take": "Frank 只进观察：互动叙事是内容产品的新形态，自家播客与公众号暂不跟进，但可记下「让用户做选择、系统给后果」的结构，未来做互动内容时复用。",
+   "url": "https://36kr.com/p/4133022027245058?f=rss",
+   "domain": "36kr.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "cc399599cb67"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-30T07:10:00+08:00",
+   "source": "Hacker News",
+   "tags": [
+    "Linux",
+    "内核漏洞",
+    "ConfusedTCP",
+    "HN"
+   ],
+   "title": "HN：ConfusedTCP——默认配置下 Linux 远程内核内存损坏（135 分、22 条讨论；据候选标题）",
+   "summary": "HN 帖（135 分、22 条讨论）：标题称 ConfusedTCP 为默认配置下 Linux 的远程内核内存损坏问题，链接指向 oss-security 邮件列表 12 月 29 日的披露。候选仅有标题与链接，影响版本、触发条件与补丁状态以原文为准，未经核实前不扩散细节结论。",
+   "points": [
+    "「远程+默认配置+内核」三词叠加，值得自托管者第一时间核对",
+    "披露走 oss-security 说明已进入协调披露流程，发行版补丁通常随后",
+    "135 分热度不高但性质敏感，安全新闻不能只看分数"
+   ],
+   "take": "Frank 今天顺手查 PVE 宿主机与各 VM 的内核版本与发行版安全公告：有补丁先快照再升，对外暴露的服务优先。细节未明前不改防火墙与网络配置，等官方口径。",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "domain": "openwall.com",
+   "heat": 135,
+   "discussion": 22,
+   "discussion_url": "https://news.ycombinator.com/item?id=51109304",
+   "id": "b710b61dbc4d"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-30T07:05:00+08:00",
+   "source": "Hugging Face Papers",
+   "tags": [
+    "Hugging Face",
+    "开放权重",
+    "模型可信度"
+   ],
+   "title": "HF Papers：中国开放权重模型能在生产环境被信任吗？五对五受控对比",
+   "summary": "Hugging Face Papers 12 月 27 日论文（候选摘要可见）：美国机构与公司正以数据回传中国、隐藏后门、对部分用户弱化代码、国家叙事等风险为由限制中国开放权重语言模型；作者对五款中国开放权重模型（DeepSeek V4.1 Flash、GLM-5.3、Kimi K3、MiniMax 等，摘要截断）与五款美国模型做受控对比，检验这些说法。测试方法、结果与结论以论文为准。",
+   "points": [
+    "把「信任」拆成可测项做受控对比，比立场争论更有信息量",
+    "开放权重可本地运行、可审计，本身就是对数据回传担忧的结构性回应",
+    "结论无论方向如何，都会被双方引用——读方法部分再读结论"
+   ],
+   "take": "Frank 选本地与云端模型守可验证原则：本地跑的查权重来源与校验和，云端用的看数据条款。这类对比研究可作评估清单的素材，不作采购结论。",
+   "url": "https://huggingface.co/papers/2612.45073",
+   "domain": "huggingface.co",
+   "heat": 1,
+   "discussion": 0,
+   "id": "db4b40d4c4ed"
+  },
+  {
+   "category": "研究",
+   "hot": false,
+   "published": "2026-12-30T07:00:00+08:00",
+   "source": "Hugging Face Papers",
+   "tags": [
+    "Hugging Face",
+    "人形机器人",
+    "世界模型"
+   ],
+   "title": "HF Papers：Gamma-Zero——人形机器人移动与操作的粗到细世界-动作模型",
+   "summary": "Hugging Face Papers 12 月 27 日论文（候选摘要可见）：人形机器人全身移动-操作需要连续协调「如何穿过环境」与「如何与物体互动」，跨任务跨环境学习这种协调很难，尤其真实全身数据采集成本高；作者提出 Gamma-Zero 粗到细世界-动作模型。方法与实验结果以论文为准。",
+   "points": [
+    "世界模型与动作生成的结合，是具身智能的主流路线之一",
+    "数据采集成本被点名为瓶颈，与昨日世界模型融资文互为注脚",
+    "粗到细的分层规划对应人类先想路线再动手手的直觉"
+   ],
+   "take": "Frank 只进观察：机器人论文看趋势不看单篇。记住瓶颈在数据与真实环境验证，演示视频与论文指标都不能替代运营数据。",
+   "url": "https://huggingface.co/papers/2612.44265",
+   "domain": "huggingface.co",
+   "heat": 8,
+   "discussion": 0,
+   "id": "935c46388ee1"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-30T06:55:00+08:00",
+   "source": "Simon Willison",
+   "tags": [
+    "Simon Willison",
+    "Datasette",
+    "开源"
+   ],
+   "title": "Simon Willison：Datasette 视频降临历回顾——25 天每天一条短视频讲一个新功能",
+   "summary": "Simon Willison 12 月 29 日文章（候选摘要可见）：12 月 1–25 日他每天发布一条短视频，演示 2026 年 Datasette 生态新增的一个功能，其中 22 条由他录制、3 条由 Alex Garcia 制作；本文是这次降临历项目的回顾。做法与收获以原文为准。",
+   "points": [
+    "把一年更新拆成 25 条短视频，是开源项目低成本分发的教科书动作",
+    "每天一条的节奏靠提前批量生产，与本期「不一致的坚持」同理",
+    "功能演示视频比发布说明更易传播，也更易被搜索到"
+   ],
+   "take": "Frank 做实验 A/B 的分发可借这个格式：把产品功能拆成一条一条短演示，批量录制、定时发布。先验证完播与转化，再决定是否常态化。",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "domain": "simonwillison.net",
+   "heat": 0,
+   "discussion": 0,
+   "id": "c85e0fadca95"
+  },
+  {
+   "category": "产品与工具",
+   "hot": false,
+   "published": "2026-12-30T06:50:00+08:00",
+   "source": "Simon Willison",
+   "tags": [
+    "Simon Willison",
+    "Git",
+    "静态托管",
+    "自托管"
+   ],
+   "title": "Simon Willison：用静态站点生成器发布 Git 仓库——Alex Chan 把公开项目迁离 GitHub 自托管",
+   "summary": "Simon Willison 12 月 27 日文章（候选摘要可见）：他称赞 Alex Chan 的做法——利用 Git 的「dumb protocol」（可通过静态文件 HTTP 提供只读仓库副本），把公开项目从 GitHub 迁移到自己的静态托管。迁移细节与取舍以原文为准。",
+   "points": [
+    "只读镜像用静态文件就能托管，成本与攻击面都极低",
+    "平台依赖的退路不一定要自建全套服务，静态镜像就够保底",
+    "与本期多条平台信任新闻对照：可迁移性正在变成刚需"
+   ],
+   "take": "Frank 的 xwlab 站群与仓库可评估给关键仓库加一份静态只读镜像，平台出问题时内容还在。先做最小版本：定时同步加静态页面，验证可克隆再谈全量迁移。",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "domain": "simonwillison.net",
+   "heat": 0,
+   "discussion": 0,
+   "id": "800611a46db4"
+  },
+  {
+   "category": "科技",
+   "hot": false,
+   "published": "2026-12-30T06:45:00+08:00",
+   "source": "MIT Tech Review",
+   "tags": [
+    "MIT Tech Review",
+    "网络安全",
+    "2027 预测"
+   ],
+   "title": "MIT Tech Review：2027 年网络安全的四个预测",
+   "summary": "MIT Tech Review 12 月 29 日文章（候选摘要可见）：2026 年最后阶段几乎每天都有宕机、泄露、漏洞或网络攻击新闻，连最大公司也不能幸免；11 月某一周内就出现多起与软件更新相关的宕机，其中一些是为修复 AI 发现的问题而仓促发布的更新。四个预测的具体内容以原文为准。",
+   "points": [
+    "AI 加速漏洞发现与修复的双刃剑，在年末被集中演示",
+    "仓促补丁引发宕机，提示变更管理与灰度发布比速度更重要",
+    "与昨日 TechCrunch 安全就业文同题：2027 年安全是主线"
+   ],
+   "take": "Frank 的自托管更新守三步：快照、灰度（一台先升）、留回滚。补丁要快，但不能裸奔式全量升级——宕机与被攻陷同样是事故。",
+   "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+   "domain": "technologyreview.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "a7914a6ef4e9"
+  },
+  {
+   "category": "AI",
+   "hot": false,
+   "published": "2026-12-30T06:40:00+08:00",
+   "source": "Latent Space",
+   "tags": [
+    "Latent Space",
+    "Deepgram",
+    "语音 AI"
+   ],
+   "title": "Latent Space：计算的未来是一场对话——Deepgram 的 Kwindla Hultman Kramer",
+   "summary": "Latent Space 12 月 29 日访谈（候选摘要可见）：受访者 Kwindla Hultman Kramer 是 Daily 联合创始人、Deepgram 开源负责人；文章以「问会议礼宾下一场听什么，它找对场次并告诉你房间号——你听了多久的静默？」切入，讨论语音交互的延迟与体验。观点与细节以原文为准。",
+   "points": [
+    "语音智能体的体验瓶颈在延迟与打断处理，不在模型智商",
+    "「对话即界面」若成立，入口形态将从屏幕转向声音",
+    "开源负责人的视角提示：语音栈的开放组件正在成熟"
+   ],
+   "take": "Frank 的 AgentPhone 与播客可借这个判断：语音产品先测延迟与打断，再谈功能。给自家语音流水线留一个延迟指标，超标就优化而不是加功能。",
+   "url": "https://latent.space/p/dailygram/",
+   "domain": "latent.space",
+   "heat": 0,
+   "discussion": 0,
+   "id": "11ea5e64e0fc"
+  },
+  {
+   "category": "自我成长",
+   "hot": false,
+   "published": "2026-12-30T06:35:00+08:00",
+   "source": "Big Think",
+   "tags": [
+    "Big Think",
+    "新年计划",
+    "伊壁鸠鲁"
+   ],
+   "title": "Big Think：2027 年的伊壁鸠鲁式决心——每天早上问自己三个问题",
+   "summary": "Big Think 12 月 27 日文章（候选摘要可见）：作者自称「美德喜鹊」——遇到体现某种美德的人就记下来、试着称赞对方并努力模仿；若对方诚实，就把诚实带回自己的巢。标题主张以伊壁鸠鲁式方式定 2027 年决心：每天早上问自己三个问题。三个问题的具体内容以原文为准。",
+   "points": [
+    "把新年决心换成每日三问，是把大目标拆成可执行仪式的老智慧",
+    "「美德喜鹊」式的收集模仿，比空想自律更可操作",
+    "年末定计划的季节，方法比雄心更重要"
+   ],
+   "take": "Frank 定 2027 计划可借这个结构：现金流目标拆成每周可交付的动作，每天早上三问只占一分钟。系统跑得久，靠的是仪式而不是意志力。",
+   "url": "https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning/",
+   "domain": "bigthink.com",
+   "heat": 0,
+   "discussion": 0,
+   "id": "a091411bcff3"
+  },
   {
    "category": "AI",
    "hot": true,
@@ -846,31 +1396,6 @@
    "id": "1362d353de89"
   },
   {
-   "category": "产品与工具",
-   "hot": true,
-   "published": "2026-12-28T07:40:00+08:00",
-   "source": "Simon Willison",
-   "tags": [
-    "Simon Willison",
-    "Git",
-    "静态托管",
-    "自托管"
-   ],
-   "title": "Simon Willison：用静态站点生成器发布 Git 仓库——Alex Chan 把项目迁出 GitHub",
-   "summary": "Simon Willison 12 月 27 日短文（候选摘要可见）：他称赞 Alex Chan 的做法——利用 Git 的「dumb protocol」（可通过静态文件经 HTTP 提供只读仓库副本），把公开项目从 GitHub 迁到自己的静态托管，并用静态站点生成器发布。细节以原文为准。",
-   "points": [
-    "只读 Git 仓库可以纯静态托管，克隆入口不必绑在大平台上",
-    "这是「抽梯子」议题的工程回应：把分发面收回自己域名下",
-    "静态文件托管便宜且抗折腾，与 Frank 现有的 Cloudflare 静态站路线同构"
-   ],
-   "take": "Frank 的 xwlab.win 已是静态站，可评估给公开仓库（如免费清单仓库）加一个自有域名的只读镜像页，GitHub 只作协作面。先小范围试点，确认克隆与更新流程顺畅再推广。",
-   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-   "domain": "simonwillison.net",
-   "heat": 0,
-   "discussion": 0,
-   "id": "800611a46db4"
-  },
-  {
    "category": "自我成长",
    "hot": true,
    "published": "2026-12-28T07:35:00+08:00",
@@ -1146,30 +1671,6 @@
    "heat": 0,
    "discussion": 0,
    "id": "a92a4fc61493"
-  },
-  {
-   "category": "自我成长",
-   "hot": false,
-   "published": "2026-12-28T06:40:00+08:00",
-   "source": "Big Think",
-   "tags": [
-    "Big Think",
-    "伊壁鸠鲁",
-    "2027",
-    "晨间问题"
-   ],
-   "title": "Big Think：2027 伊壁鸠鲁式决心——每天早上问自己三个问题",
-   "summary": "Big Think 12 月 27 日文章（候选摘要可见）：作者自称「美德喜鹊」——遇到 身上有某种美德的人就记下来、试着夸赞并努力模仿，把诚实等品质叼回自己的巢。标题提出以伊壁鸠鲁式决心迎接 2027：每天早上问自己三个问题。三个问题本身以原文为准。",
-   "points": [
-    "年末决心的正确粒度：不是宏大目标，而是每天可重复的三个问题",
-    "向具体的人学具体美德，比抽象自律更可执行"
-   ],
-   "take": "Frank 可借这个框架定 2027 晨间三问，例如：今天哪件事推进现金流？哪件事可交给流水线？哪件事该拒绝？写在日历上，比写在愿望清单上管用。",
-   "url": "https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning/",
-   "domain": "bigthink.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "a091411bcff3"
   },
   {
    "category": "研究",
@@ -8481,642 +8982,14 @@
    "heat": 0,
    "discussion": 0,
    "id": "9827172c656f"
-  },
-  {
-   "category": "AI",
-   "hot": true,
-   "published": "2026-12-15T08:20:00+08:00",
-   "source": "Hacker News",
-   "tags": [
-    "DeepSeek",
-    "V4.1 Flash",
-    "Computer Use",
-    "昇腾"
-   ],
-   "title": "DeepSeek V4.1 Flash 更新至 1214 版：英伟达 GPU 与昇腾 950DT 联合训练，主攻自动操作电脑",
-   "summary": "DeepSeek 12 月 14 日更新日志：V4.1 Flash 迭代至 DeepSeek-V4.1-Flash-1214，官方网页端、App 与 API 同步切换，API 调用方式与价格不变，仍用 deepseek-flash 访问。HN 热度 1821 分、790 条讨论，为今日最高。",
-   "points": [
-    "官方称新版由英伟达 GPU 和昇腾 950DT 联合训练；基准上 Terminal Bench 4.1 为 61.1、OSWorld V2.1 为 83.3（官方无网子集 82 题）、THU-ResearchMath 为 65.7，coding agent 分数经 Claude Code 框架测得",
-    "总输出长度与前代相近，靠并行工具调用减少等待工具返回的次数与时间，缩短端到端任务耗时",
-    "重点强化自动电脑操作（Computer Use）：授权并给出明确指令后，模型可在后台操作电脑、读取屏幕完成长程任务；可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用",
-    "项目构建与自我改进能力增强，包括 3D 建模与视频动态场景重建，以及自我训练所需的算子编写、基础设施与框架设计"
-   ],
-   "take": "对 Frank 的直接用法：deepseek-flash 接口不变、价格不变，等于免费换了更强的执行模型——自己流水线里凡是走这个模型名的任务，今天起跑的已经是新版，验收标准要跟着重测一遍，别拿旧版的通过率当新版的保证。Computer Use 这条与本期 Skydive、Gemini agent 放在一起看：三家同一天都在把「操作电脑」做成主产品，差别只在入口与权限模型。给智能体开电脑操作权限前，先想好它能碰哪些目录、哪些动作必须人工确认。",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "domain": "api-docs.deepseek.com",
-   "heat": 1821,
-   "discussion": 790,
-   "discussion_url": "https://news.ycombinator.com/item?id=50889013",
-   "id": "8095b13f43ec"
-  },
-  {
-   "category": "AI",
-   "hot": true,
-   "published": "2026-12-15T08:15:00+08:00",
-   "source": "Hacker News",
-   "tags": [
-    "OpenAI",
-    "Skydive",
-    "Computer Use",
-    "语音"
-   ],
-   "title": "OpenAI 发布 Skydive：语音指挥 ChatGPT 实时操作 Mac，官方称比现有电脑操作快 10 倍以上",
-   "summary": "OpenAI 12 月 14 日推出 Skydive，ChatGPT macOS 桌面 App 内的新界面：打字或说话下指令，实时看着它点击、输入、导航，并可中途改方向。HN 热度 946 分、896 条讨论。",
-   "points": [
-    "速度口径：响应时间在 Default 档为现有 ChatGPT 电脑操作的 17 倍、Fastest 档 26 倍（对比同为 GPT-6.1 Terra）；OSWorld 2.1 上每任务约 2 分钟、此前约 11 分钟，准确率与原电脑操作相近，官方给的人类中位时间为每任务 1.6 小时",
-    "技术路线换代：不再是「截图—等模型—再截图」的循环，而是把整个桌面以实时视频流喂给模型，语音以音频 token 流直达；官方称屏幕图像、视频与麦克风音频不存储不保留",
-    "可用范围：先向欧洲经济区、英国、瑞士以外的全部 Pro 用户与全球 Business Premium 用户推出，Windows 版「即将」到来；用量从现有 ChatGPT 与 Codex 额度里扣，Pro 100 若全花在 Skydive 上约 5 小时/周，Pro 500 Default 约 25 小时/周、Fastest 约 2.7 小时/周",
-    "安全设计：实时护栏可在动作发生前拦截；用户动鼠标即接管；发送消息、永久删除文件等动作会先请用户复核并暂停数秒；安全检查标记时可能保留转录、屏幕文字摘要与动作记录"
-   ],
-   "take": "这是「派活方式」的换代：从异步派单变成坐在旁边指挥。Frank 的流水线里，适合 Skydive 的是那些「说得清、看得见、错了能立刻纠正」的桌面活——整理文件、批量改名、网页表单、软件里重复点击；不适合的是需要留痕审计的长任务，那类仍走脚本与日志。额度账要先算：Pro 档每周几小时的量级，Fastest 档烧得极快，默认档先用。隐私口径写得明确，但「不存储」是厂商承诺，敏感屏幕（密码库、持仓）仍别让它看。",
-   "url": "https://openai.com/index/meet-skydive/",
-   "domain": "openai.com",
-   "heat": 946,
-   "discussion": 896,
-   "discussion_url": "https://news.ycombinator.com/item?id=50895017",
-   "also": [
-    {
-     "source": "TechCrunch AI",
-     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-    },
-    {
-     "source": "The Verge AI",
-     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-    },
-    {
-     "source": "OpenAI",
-     "title": "Meet Skydive",
-     "url": "https://openai.com/index/meet-skydive"
-    }
-   ],
-   "id": "de96ba16ac64"
-  },
-  {
-   "category": "AI",
-   "hot": true,
-   "published": "2026-12-15T08:10:00+08:00",
-   "source": "Hacker News",
-   "tags": [
-    "Google",
-    "Gemini agent",
-    "个人智能体",
-    "UCP"
-   ],
-   "title": "Google 推出 Gemini agent：一个对话线程串起 Gmail、日历、云盘，还能替你打电话问价订位",
-   "summary": "Google 12 月 14 日发布 Gemini agent，TechCrunch 称其目标是正面对标 Muse 与 Instinct：单一对话线程转发此前消息的上下文，住在新的「Agent」标签页里。HN 热度 376 分、201 条讨论。",
-   "points": [
-    "连接 Google 应用：可查日历、翻邮件、读云盘，一次请求跨 Gmail、Calendar、Drive、Docs、Sheets 与网页启动多个任务，锁屏后继续工作并通知进度",
-    "能替用户给商家打电话：查库存、问服务价格、订位，并给出任务摘要；还能通过 Universal Commerce Protocol（UCP）下单购物",
-    "美国 Android 新增 Google Messages 连接器：可从短信里提取细节、总结聊天、起草并发送回复",
-    "推出范围：美国、加拿大、澳大利亚、韩国的 Android、iOS、网页、macOS、Windows 全部用户，明年扩到更多国家；Gemini Live 同步新增 70 多种语言的视频理解等功能",
-    "TechCrunch 吐槽 Google 的智能体阵容令人困惑：企业版 Gemini agent、Minis、Tasks（原 Sparks）功能重叠，难以分清哪个在哪可用"
-   ],
-   "take": "三家同日亮剑的格局很清楚：OpenAI 卖「操作你的电脑」，Google 卖「住在你的账号里」，DeepSeek 卖「便宜的执行模型」。Google 这条的护城河是 Gmail/日历/云盘的存量数据，代价是把邮件、短信、购物全交给一个智能体——Frank 的数据分工（关键数据在自己盘上、云端只做分发）正是对这种全托管的对冲。真要用，先用非主力账号试打电话与下单这类不可逆动作，确认与复核环节在哪一步，别一上来就绑主邮箱。",
-   "url": "https://gemini.google/overview/agent/",
-   "domain": "gemini.google",
-   "heat": 376,
-   "discussion": 201,
-   "discussion_url": "https://news.ycombinator.com/item?id=50893169",
-   "also": [
-    {
-     "source": "TechCrunch AI",
-     "title": "Google’s new Gemini agent takes on Muse and Instinct",
-     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-    },
-    {
-     "source": "The Verge AI",
-     "title": "Gemini AI is getting a Muse-like agentic makeover",
-     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
-    }
-   ],
-   "id": "f7656b844e05"
-  },
-  {
-   "category": "AI",
-   "hot": true,
-   "published": "2026-12-15T08:05:00+08:00",
-   "source": "TechCrunch AI",
-   "tags": [
-    "Perplexity",
-    "融资",
-    "英伟达",
-    "企业 AI"
-   ],
-   "title": "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与；企业业务已占收入 48%",
-   "summary": "TechCrunch 12 月 14 日报道：Perplexity CEO Aravind Srinivas 在 LinkedIn 公布，公司最近以 350 亿美元估值关闭一轮融资，获英伟达「大力支持」，但未披露融资金额。上一轮是 2025 年 9 月以 200 亿美元估值融 2 亿美元。",
-   "points": [
-    "转型数据：企业业务占收入 48%，含财富 100 强中的 52 家；今年迄今处理超过 1 千万亿（1 quadrillion）token，其中 74% 是 Computer 或 Teammates 里的智能体任务",
-    "背景是 AI 浏览器市场热度消退、消费级 AI 经济账难看时外界对 Perplexity 的质疑，企业智能体的钱仍在流入",
-    "估值一年多从 200 亿涨到 350 亿美元，但本轮金额未披露——估值与实际到账现金是两回事"
-   ],
-   "take": "读这条要分开两个数：350 亿是估值，不是融到的钱；48% 企业收入与 74% 智能体 token 才是经营信号。给 Frank 的投资视角：AI 应用层的钱正从「消费订阅」切到「企业智能体按任务付费」，谁能证明任务完成率与留存，谁拿下一轮。对自己选工具也一样——Perplexity 这类产品若企业化加速，消费版的功能与价格政策可能跟着变，重要工作流别单点依赖一家。",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "domain": "techcrunch.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "cd24a8143497"
-  },
-  {
-   "category": "AI",
-   "hot": true,
-   "published": "2026-12-15T08:00:00+08:00",
-   "source": "36氪",
-   "tags": [
-    "Anthropic",
-    "TeraWulf",
-    "数据中心",
-    "融资成本"
-   ],
-   "title": "AI 融资成本飙升：Anthropic 罕见出手，为数据中心出租方 TeraWulf 分担 52.5 亿美元融资的利息",
-   "summary": "36氪 12 月 15 日早间快讯（引新浪财经）：Anthropic PBC 已同意承担 TeraWulf Inc. 一笔 52.5 亿美元融资的部分利息支出，资金用于建设一座由 Anthropic 向 TeraWulf 租赁的数据中心。",
-   "points": [
-    "这是首个已知的 AI 算力客户出面为数据中心出租方分担借贷成本的案例",
-    "知情人士称，TeraWulf 已告知投资者，公司在此次垃圾债发行中承担的收益率将不超过约 8.6%，超出部分由 Anthropic 承担",
-    "信号很直白：算力需求强到租户愿意替房东付利息，也说明数据中心融资的利率已经高到需要租户信用背书才能发得出去"
-   ],
-   "take": "这条是给 AI 链估值看的温度计：当模型公司开始替基础设施的债务成本兜底，算力扩张就从「有钱就能建」变成「要拿未来收入质押」。Frank 看 AI 相关持仓与 NOK 这类期权仓位时，把融资成本当先行指标——利率每上一个台阶，数据中心项目的回报门槛就抬一截。家里层面同理：VPS 与云服务的续费价若开始普涨，就是上游资金成本在往下传导，提前锁长周期低价套餐的价值上升。",
-   "url": "https://36kr.com/newsflashes/4112737489471234?f=rss",
-   "domain": "36kr.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "6a682e8350ee"
-  },
-  {
-   "category": "AI",
-   "hot": true,
-   "published": "2026-12-15T07:55:00+08:00",
-   "source": "Hacker News",
-   "tags": [
-    "TRACE 法案",
-    "开源模型",
-    "KYC",
-    "Hugging Face"
-   ],
-   "title": "反 TRACE 法案动员升温：下载开源模型要交姓名电话、上传要政府 ID，V2EX 称对 GitHub 亦是灭顶之灾",
-   "summary": "OSAI Defense 发起「告诉国会：开源模型不要 ID 检查」活动，反对 12 月 9 日由众议员 Josh Gottheimer 与 John Moolenaar 提出的 H.R. 11301《TRACE 法案》。HN 热度 416 分、82 条讨论；V2EX 同题帖 86 条回复。",
-   "points": [
-    "法案内容：托管受覆盖 AI 模型的网站，须在下载前收集姓名、国家、所属机构及经验证的邮箱与电话；个人上传受覆盖模型须提供政府 ID。覆盖范围是「外国关注实体」的模型及其一切衍生品，目前在众议院能源与商业委员会，尚未成法",
-    "反对者论点：微调、合并、量化出的衍生版也算覆盖，美国开发者自己的版本可能被纳入；商务部可随时指定新模型、设定规模门槛；网站要留存谁下载了什么（含日期、时间、IP）的记录，小托管方与大平台同责",
-    "V2EX 的担忧更具体：若 Hugging Face 与 GitHub 被迫做 KYC，开发代理协议与客户端的开发者也可能被迫实名，这类项目如何继续存疑",
-    "OSAI 的立场：外国模型的安全关切应认真对待，但登记每个下载者是错的答案，应针对有害行为而非下载与分享本身"
-   ],
-   "take": "这条与 Frank 的日常直接相关：本地跑的开源权重、GitHub 上的自托管项目、代理工具链，全在法案的辐射半径里。现阶段它只是提案，不必恐慌，但值得做两件小事：一是常用开源模型权重在本地留一份带校验和的副本，下载渠道收紧时不受影响；二是 GitHub/HF 账号的安全与恢复方式自查一遍。12 月 12 日日报已报法案瞄准中国开源模型，今天的新增量是反对动员与 V2EX 的 KYC 担忧——事态在发酵，盯委员会进展即可。",
-   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-   "domain": "osaidefense.org",
-   "heat": 416,
-   "discussion": 82,
-   "discussion_url": "https://news.ycombinator.com/item?id=50892409",
-   "also": [
-    {
-     "source": "V2EX",
-     "title": "美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？",
-     "url": "https://www.v2ex.com/t/1264395"
-    },
-    {
-     "source": "Latent Space",
-     "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-     "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
-    }
-   ],
-   "id": "488f748a8da7"
-  },
-  {
-   "category": "产品与工具",
-   "hot": true,
-   "published": "2026-12-15T07:50:00+08:00",
-   "source": "Hacker News",
-   "tags": [
-    "Antigravity",
-    "SSD 磨损",
-    "写放大",
-    "日志"
-   ],
-   "title": "Google Antigravity CLI 被曝写盘放大：25 MB 后台任务日志约 3.5 小时写了 287 GB",
-   "summary": "GitHub issue #1641 报告：Antigravity CLI（agy）的后台任务输出文件在命令运行期间每秒被全量重写，25 MB 日志在约 3.5 小时内写出 287 GB。HN 热度 480 分、203 条讨论；issue 下已有 Linux、Windows 11、macOS 多平台复现报告。",
-   "points": [
-    "根因已定位：LogProgress 例程两个分支都不用追加写——要么直接全量 WriteFile，要么读回整个文件再全量写回；日志每涨一点，每秒重写的量就涨一点，是平方级写放大",
-    "受控复现：日志约 4 MB、每秒只新增 2 字节时，磁盘写入仍以约 4 MB/s 持续，即每秒重写一整个日志；40 字节新输出在后台任务里造成 2.78 MB 落盘，约 7 万倍写放大",
-    "真实影响：有报告者 1 TB Apple NVMe 在 558 小时通电内已写入 79.17 TB（寿命用掉 5%），并找到单个 534 MB 的任务日志；另一台 Windows 机器上 11,481 个任务日志共 352.84 MB，27 个超过 1 MB",
-    "建议修复：改 O_APPEND 只写增量，并给任务日志设可配置的上限或头尾截断；transcript 类文件也不应在每个进度 tick 全量重写"
-   ],
-   "take": "这条是给所有用智能体跑长任务的人敲的警钟：日志写放大烧的是 SSD 寿命，而且无声无息。Frank 的机器上凡是跑编码智能体后台任务的，先查两件事——任务日志目录有没有异常大的文件、SSD 的 SMART 总写入量最近涨了多少。通用原则：长任务的输出要么限长、要么落到不心疼的盘上；工具选型时把「日志怎么写的」也列入检查项，和昨天技能规则那条是一对——一个管行为，一个管副作用。",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-   "domain": "github.com",
-   "heat": 480,
-   "discussion": 203,
-   "discussion_url": "https://news.ycombinator.com/item?id=50888073",
-   "id": "4a85b45cc508"
-  },
-  {
-   "category": "科技",
-   "hot": true,
-   "published": "2026-12-15T07:45:00+08:00",
-   "source": "TechCrunch AI",
-   "tags": [
-    "Apple",
-    "Siri",
-    "iOS 27.3",
-    "延期"
-   ],
-   "title": "Apple 推送 iOS 27.3 扩大 Siri AI，但 Siri Recap 与 Live Rewind 延期：常听功能先缓一缓",
-   "summary": "TechCrunch 与 The Verge 12 月 14 日报道：Apple 发布 iOS 27.3，扩大 Siri AI 能力并更新 Safari、健康与 Apple TV 等 App；但原定随本次更新推出的 Siri Recap 与 Live Rewind 不会如期上线。",
-   "points": [
-    "延期的两个功能本可把 Apple Watch Series 12 与 Ultra 4 变成常听设备（always-listening）；Apple 称将继续打磨 Audio Intelligence 功能、听取用户与开发者反馈后再发布",
-    "iOS 27.3 是 9 月 iOS 27 上线 Siri AI 大改版之后的又一次大更新，Siri AI 工具继续向各 App 与设备铺开",
-    "Apple CEO John Ternus 同日受访称自己每天多次使用 AI、且不止 Siri，并称 Apple 不想「为技术而发布技术」；报道同时指出其 AI 功能推出节奏偏慢仍是新 CEO 的主要难题之一"
-   ],
-   "take": "常听功能延期，表面是打磨不足，实质是隐私与误触发的账没算平——这与本期 MacBook 传感器读键、TRACE 登记下载者是同一条线：感知能力跑在授权与信任前面时，厂商只能踩刹车。Frank 家里给孩子与家人开 AI 功能的顺序可照此：先开「你叫它才动」的，缓开「它一直听着」的；每次系统大更新后，花五分钟过一遍隐私设置里新增的开关。",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "domain": "techcrunch.com",
-   "heat": 0,
-   "discussion": 0,
-   "also": [
-    {
-     "source": "The Verge AI",
-     "title": "Apple is delaying Siri Recap and Live Rewind",
-     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
-    },
-    {
-     "source": "The Verge AI",
-     "title": "Apple’s iOS 27.3 update expands Siri AI",
-     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
-    }
-   ],
-   "id": "487d5a039db6"
-  },
-  {
-   "category": "AI",
-   "hot": true,
-   "published": "2026-12-15T07:40:00+08:00",
-   "source": "MIT Tech Review",
-   "tags": [
-    "AI 分身",
-    "医生",
-    "市场调研",
-    "数字孪生"
-   ],
-   "title": "医生时薪 500 美元训练自己的 AI 分身，药企花钱采访分身代替真人",
-   "summary": "MIT Tech Review 12 月 14 日报道：药企每年花数十亿美元向医生做市场调研，一批初创公司押注更便宜更快的做法——付钱采访医生的 AI 分身，而不是医生本人。",
-   "points": [
-    "做法：先访谈各专科医生如何做决策（如权衡疗效与副作用），用回答训练出尽量按该医生方式回应的模型，药企再付费向分身做民调，问从癌症治疗偏好到 GLP-1 处方习惯的各种问题",
-    "规模与价格：Brox 已签约 1,000 多名医生，肿瘤科医生训练一个分身约赚 3,000 美元、皮肤科略少；其客户含辉瑞，最高档访问年费 200 万美元；该公司还有患者分身，包括疫苗怀疑者与偏头痛患者",
-    "准确性存疑：哥伦比亚商学院教授 Olivier Toubia 做过 2,000 个数字孪生的对照，答案虽准，却不比喂了基本人口学数据的通用 AI 模型准多少；Brox 自称分身与真人答案一致率 87%、通用 AI 基线 48%，且每条回答带「多大程度源于本人访谈」的评级",
-    "行业背景：Simile、Aaru 等模拟人群与个体的初创公司已吸引数亿美元投资；Listen Labs 据报以 20 亿美元被 Salesforce 收购，Simile 今年估值也达 20 亿美元"
-   ],
-   "take": "这条的投资与认知含义分开看：钱在涌入「合成受访者」，但核心问题没解决——分身答对，究竟是学到了这个人，还是模型本来就知道医生一般怎么想。Frank 做任何调研、看任何「AI 模拟用户」的结论时，先问对照组：和通用模型直接答相比，增量在哪。反过来，分身经济也提示一种新资产：个人专业判断的数字化副本开始有市场价，授权范围与退出机制要在签约前谈清，别把自己的判断廉价卖成永久训练数据。",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "domain": "technologyreview.com",
-   "heat": 0,
-   "discussion": 0,
-   "also": [
-    {
-     "source": "MIT Tech Review",
-     "title": "The AI clone economy",
-     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
-    }
-   ],
-   "id": "1b9ca41ad256"
-  },
-  {
-   "category": "科技",
-   "hot": true,
-   "published": "2026-12-15T07:35:00+08:00",
-   "source": "Hacker News",
-   "tags": [
-    "HashiCorp",
-    "Terraform",
-    "未授权访问",
-    "云故障"
-   ],
-   "title": "HCP Terraform 因未授权访问停服跨周末：HashiCorp 称预计 12 月 14 日晚间（美东）恢复",
-   "summary": "HN 热帖「HashiCorp HCP Terraform 周末过后仍未恢复」热度 537 分、326 条讨论。HashiCorp 状态页显示：其在 HCP Terraform（原 Terraform Cloud）环境中发现未授权访问，服务已暂停，正在准备恢复。",
-   "points": [
-    "状态页口径：预计 12 月 14 日周一美东时间晚 8 点/太平洋时间下午 5 点恢复服务；该事件已持续 5 天，同时影响 HCP Waypoint",
-    "恢复方式有讲究：服务暂停后将上线一个功能，要求客户自行重新启用其租户的操作，让客户按自己的节奏与控制恢复——即恢复不是自动全开，而是逐户手动放行",
-    "连带降级：HCP Infragraph 快照调度失败（已有数据可查）、HCP Vault Dedicated 不能从备份恢复集群、不能切回原集群、不能新建/扩容/升级（现有集群与灾备切换可用），两项均已持续 3 天"
-   ],
-   "take": "继昨日 Azure 存储故障之后，今天轮到基础设施即代码的托管层——云的单点清单又添一笔，而且这次是安全事件不是单纯故障。Frank 的自托管路线再次占便宜：自己的服务跑在自己的 PVE 与 NAS 上，不受这类托管停服牵连。要补的功课是凭证面：凡是把云凭证、状态文件托管在第三方 SaaS 的，事件后要轮换密钥、核对状态文件有没有被动过。恢复时「逐户手动放行」的设计值得学：大故障后分批恢复，比一键全开安全。",
-   "url": "https://status.hashicorp.com",
-   "domain": "status.hashicorp.com",
-   "heat": 537,
-   "discussion": 326,
-   "discussion_url": "https://news.ycombinator.com/item?id=50889233",
-   "id": "7bd61af8f82f"
-  },
-  {
-   "category": "科技",
-   "hot": false,
-   "published": "2026-12-15T07:30:00+08:00",
-   "source": "TechCrunch AI",
-   "tags": [
-    "Kara",
-    "金刚石散热",
-    "AI 芯片",
-    "种子轮"
-   ],
-   "title": "Kara 融 820 万美元用实验室培育金刚石给 AI 芯片散热：导热约为铜的 5 倍",
-   "summary": "TechCrunch 12 月 14 日报道：YC 初创公司 Kara 完成 820 万美元种子轮，由 Initialized Capital 领投，Paul Graham 等天使参与，计划用金刚石把 AI 计算芯片的热量导走。",
-   "points": [
-    "原理：金刚石是已知最好的导热材料之一，约为铜的 5 倍，但过去太贵、制造太挑剔；Kara 不重建整个数据中心，而是把芯片外包的铜换成金刚石薄片，热点热量被快速摊开，再由常规风冷或液冷带走",
-    "制造用化学气相沉积（CVD）：把甲烷、氢气等气体加热成等离子体，碳原子逐层沉积成金刚石；难点在金刚石与硅膨胀率不同，贴合处只要有微小缝隙就会困住热量，公司同时在做金刚石层与键合工艺",
-    "进展：已在出样品（从厘米级小片到数英寸晶圆），有试点协议与采购订单；但尚未公布自有性能数据，独立研究中 2026 年 6 月一项 chiplet 研究显示金刚石散热片降温超过 20°C",
-    "融资用途：扩团队、在美国建厂把生长金刚石与贴芯片都放在自家；远期想直接用金刚石做芯片，目标市场还包括航空航天、国防与量子硬件"
-   ],
-   "take": "散热是 AI 算力的硬约束之一，这条与 Anthropic 替数据中心付利息是同一本账的另一面：电、热、钱，三者互相卡。Frank 看硬件与算力链时记住这个顺序——先有散热与供电，才有芯片利用率。家里搞机同理：小主机与 NAS 的长期稳定性，散热设计比峰值性能更重要，夏天高温时先查温度曲线再谈超频与满载。",
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "domain": "techcrunch.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "a9a887eaf72b"
-  },
-  {
-   "category": "科技",
-   "hot": false,
-   "published": "2026-12-15T07:25:00+08:00",
-   "source": "Hacker News",
-   "tags": [
-    "MacBook",
-    "运动传感器",
-    "侧信道",
-    "keytremor"
-   ],
-   "title": "MacBook 能「感觉」你在打什么字：开源项目 keytremor 用内置运动传感器读键，字符恢复率 87.9%",
-   "summary": "GitHub 项目 keytremor 12 月 14 日发布：Apple Silicon MacBook 内置加速度计与陀螺仪，任何 App 都能以每秒 800 次读取，无需权限弹窗、无指示灯；项目训练小神经网络从振动中读回按键。HN 热度 142 分、50 条讨论。",
-   "points": [
-    "原理：每次按键让机身弯曲扭转约百分之几 g；每个键位置不同、扭转方式不同，陀螺仪测扭转、加速度计测敲击；模型学几分钟打字后，从每个键的 130 毫秒振动猜键，再由语言模型拼成词",
-    "数字要带条件读：已知按键时刻（键盘提供时序）时，未见过的打字会话字符恢复率 87.9%、首猜正确率 68%（盲猜 3%）；纯靠传感器找按键并读字，字符恢复率降到 39%。评测为一人、一台 MacBook Air M5、约 17,458 次标注按键，跨天表现未测",
-    "防御工具一并开源：whoreads 列出正在打开运动传感器的进程（无需 root），shield 实验性地用触控板触觉马达震动干扰传感器，但尚未测过攻击者带干扰重训的效果",
-    "项目声明：全部本地运行、不上传，教学轮次的录制存在本机 data/ 目录；攻击思路源自 BRUTUS 论文，keytremor 是其独立开源实现"
-   ],
-   "take": "传感器权限是隐私清单里最容易漏的一项：摄像头麦克风有指示灯，运动传感器没有。Frank 的设备自查可加一条——哪些 App 在读传感器、有没有必要。更一般的教训是：任何「无权限可读」的硬件信号，迟早会被机器学习榨出信息，选设备与装软件时把这类面算进去。密码输入有安全输入保护，但日常打字内容没有，敏感文本别在不可信软件常驻的机器上敲。",
-   "url": "https://github.com/ds-kimi/keytremor",
-   "domain": "github.com",
-   "heat": 142,
-   "discussion": 50,
-   "discussion_url": "https://news.ycombinator.com/item?id=50896804",
-   "id": "7d47863c36b0"
-  },
-  {
-   "category": "AI",
-   "hot": false,
-   "published": "2026-12-15T07:20:00+08:00",
-   "source": "OpenAI",
-   "tags": [
-    "OpenAI",
-    "人类理解",
-    "递归自我改进",
-    "安全"
-   ],
-   "title": "OpenAI 发文：不追求完全递归自我改进，宁可慢一点也要保住人类对研究的理解与指挥",
-   "summary": "OpenAI 12 月 14 日发布《在超级智能时代保住人类理解》：随着模型变强，把越来越重要的决策委托给它们能换来竞争优势，但委托会滑向依赖，侵蚀独立判断与保持控制所需的能力。",
-   "points": [
-    "核心主张：人类理解应是明确目标，愿意接受更慢的进展与效率较低的系统，以保住理解与塑造世界的能力；验证可以够用（如临床试验），但仍要持续投入理解，模型应解释输出并帮人形成可推理的抽象",
-    "五项投入：弱监督下训练（让较弱 AI 或人能可靠评估的产出）、可读性与沟通训练、透明的测试时计算扩展、可解释性与监控、研究监督工具；并承认内部已在与冗长低质的模型产出作斗争",
-    "问责机制：安全案例由人类署名与显式复核，负责人须能解释证据为何支持结论、什么会改变判断；明确表示不追求完全递归自我改进——即 AI 自行设计、训练、使用下一代模型而无人评估取舍的闭环",
-    "未解问题也写明了：谁的理解才算数、研究自动化后新人如何积累判断力、理解如何转化为民主治理意义上的能动性"
-   ],
-   "take": "这篇是立场文件，不是产品发布，读的时候分清「承诺」与「机制」：署名复核、弱监督训练是机制，不追求完全 RSI 是承诺，兑现要看后续披露。落到 Frank 自己的流水线，同一原则可直接搬：智能体产出必须有人能解释、能验收，解释不了的自动化就是把判断力外包。给每个自动任务留一个「人能看懂的验收面」，和昨日脚本门禁那条正好配套——脚本验结果，人验理解。",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "domain": "openai.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "920a014b607f"
-  },
-  {
-   "category": "AI",
-   "hot": false,
-   "published": "2026-12-15T07:15:00+08:00",
-   "source": "The Verge AI",
-   "tags": [
-    "Meta",
-    "图书扫描",
-    "训练数据",
-    "版权"
-   ],
-   "title": "出版商指 Meta 曾计划买数百万册实体书工业扫描训 AI，扫描过程可能毁掉原书",
-   "summary": "The Verge 12 月 14 日报道（引 Politico）：Meta 为避开图书盗版争议，计划购买数百万册实体书，用工业扫描仪批量扫描来训练 AI 模型，扫描过程可能损坏甚至毁掉这些书；相关内部文件在针对 Meta 的版权诉讼中被披露（摘要至此，细节以原文为准）。",
-   "points": [
-    "争议焦点从「用了盗版数据」变成「买了正版书再毁书扫描算不算合理使用」——购买行为与复制行为的法律评价并不等同",
-    "内部文件经诉讼披露这一路径本身值得注意：大公司的训练数据决策，迟早会在法庭上被摊开看"
-   ],
-   "take": "训练数据的合规成本正在显性化：买书、扫描、应诉，都是真金白银。Frank 做内容与案例库时，素材来源留痕（出处、授权、购买记录）就是给自己买保险；用 AI 生成内容对外发布时，来源链越干净，越不怕平台与版权方追问。这条也提醒：大模型厂商的「数据优势」里有一部分是法律风险敞口，看估值时要打折。",
-   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "domain": "theverge.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "2ec8b6a502e4"
-  },
-  {
-   "category": "科技",
-   "hot": false,
-   "published": "2026-12-15T07:10:00+08:00",
-   "source": "36氪",
-   "tags": [
-    "充电宝",
-    "3C 认证",
-    "贾跃亭",
-    "消费税"
-   ],
-   "title": "36氪早报：仅 3C 认证的充电宝明年或不能登机，贾跃亭宣布放弃造车",
-   "summary": "36氪「8点1氪」12 月 15 日导览：民航局就旅客携带充电宝乘机规定征求意见，明年仅有 3C 认证的充电宝或不能登机；贾跃亭 12 年花费近 40 亿美元后宣布放弃造车；小汽车等 5 类商品将迎消费税调整。",
-   "points": [
-    "充电宝新规：民航局官网发布征求意见稿，进一步抬高乘机安全门槛；新国标计划 2027 年 4 月 1 日实施。少数派派早报同日称，民航局已将充电宝 3C 要求扩大到境内始发国际航班",
-    "导览其他条目：苹果计划 2027 年推出史上最大规模新品潮；Anthropic CEO 称公司尚无危险到无法发布的 AI 模型；美团王兴连续 8 个交易日减持理想汽车，套现超 8 亿港元（细节以原文为准）"
-   ],
-   "take": "充电宝这条最贴身：家里与出差包里的充电宝先看有没有 3C 标识，没有的提前规划替换，别到机场被拦下。贾跃亭放弃造车是给新能源叙事的一个注脚——12 年近 40 亿美元烧完，造车是资本与交付的双重长跑，Frank 看汽车链持仓时把「融资续命能力」放在故事前面。消费税调整涉及小汽车等 5 类商品，买车计划若在近期，先等细则再下单。",
-   "url": "https://36kr.com/p/4112722419681033?f=rss",
-   "domain": "36kr.com",
-   "heat": 0,
-   "discussion": 0,
-   "also": [
-    {
-     "source": "少数派",
-     "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-     "url": "https://sspai.com/post/120643"
-    }
-   ],
-   "id": "44a194aa48f6"
-  },
-  {
-   "category": "AI",
-   "hot": false,
-   "published": "2026-12-15T07:05:00+08:00",
-   "source": "36氪",
-   "tags": [
-    "AI 数学",
-    "北大",
-    "论文效率",
-    "智能涌现"
-   ],
-   "title": "36氪：AI 摧毁数学一间屋，但数学还有一个宇宙——北大博士生论文效率从数年一篇到一月两篇",
-   "summary": "36氪 12 月 14 日晚转发智能涌现访谈：在北大未名湖畔，数学系博士生围坐讨论前沿难题，每人电脑上都开着最新版 ChatGPT，聊天框里是自己新课题的推导过程。",
-   "points": [
-    "一位博士生花一个多月研究出的数学算法，AI 几小时就做到且方法更优；过去几个月其发论文效率从数年一篇变成一月两篇——两篇是 arXiv 的投递上限，不是他与 AI 的生产上限",
-    "标题的判断是双面的：AI 摧毁的是数学的「一间屋」（可被代码与搜索替代的推理劳作），数学本身还有一个宇宙（问题选择、结构理解与品味）"
-   ],
-   "take": "这条和 OpenAI 保理解那篇互为注脚：产出速度被 AI 拉满之后，稀缺的变成选题与判断。Frank 给孩子与自己的学习安排都适用——用 AI 把执行环节加速，省下的时间投到「问对问题」与「验对答案」上，而不是继续堆量。内容生产同理：日报的价值在筛选与解读，不在字数。",
-   "url": "https://36kr.com/p/4112243841779465?f=rss",
-   "domain": "36kr.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "2aead9306162"
-  },
-  {
-   "category": "AI",
-   "hot": false,
-   "published": "2026-12-15T07:00:00+08:00",
-   "source": "36氪",
-   "tags": [
-    "微面科技",
-    "生理情绪模型",
-    "融资",
-    "清华团队"
-   ],
-   "title": "清华团队做「扫脸读心」基座模型：普通摄像头 3–5 秒测心率，获蚂蚁与英诺领投超亿元天使轮",
-   "summary": "36氪首发 12 月 14 日：北京微面科技有限公司完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与。",
-   "points": [
-    "定位是人类感知与理解基座模型：不只理解人说了什么，还通过面部视频、身体动作等非接触信号，实时感知生理状态、情绪乃至意图，实现主动式交互",
-    "直观说法是「扫脸读心术」：面对手机或电脑的普通摄像头，最快 3 至 5 秒得到首次心率（摘要至此，后续指标以原文为准）"
-   ],
-   "take": "生理与情绪感知是最敏感的一类 AI 能力：心率、情绪、意图一旦能被普通摄像头实时读出，面试、课堂、客服场景的权力关系都会变。Frank 看这类项目先问三件事——数据存哪、用户知不知情、误判谁负责。家里若有带摄像头的智能设备，物理遮挡与权限开关仍是最可靠的防线；投资侧则记住，感知类模型的护城河在合规与场景准入，不只在精度。",
-   "url": "https://36kr.com/p/4111461511071235?f=rss",
-   "domain": "36kr.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "1ebfbae028a0"
-  },
-  {
-   "category": "产品与工具",
-   "hot": false,
-   "published": "2026-12-15T06:55:00+08:00",
-   "source": "V2EX",
-   "tags": [
-    "PokoShot",
-    "macOS",
-    "截图录屏",
-    "独立开发"
-   ],
-   "title": "V2EX：iShot 又要续订阅，他自己做了截图录屏工具 PokoShot，一个 App 替代 iShot + Snipaste + Screen Studio",
-   "summary": "V2EX 开发者 12 月 14 日发布其第一个 App PokoShot，Mac 上的截图加录屏工具，帖子 117 条回复。作者自述：AI 开发者最爱做的就是待办、截图和记账，自己也没免俗，但不想拿着锤子找钉子，而是从日常不顺手处入手。",
-   "points": [
-    "动机很具体：一直在用 iShot，每年续订阅、最近又快到期，且缺几个需要的功能、有些设计不顺手，干脆自己写一个",
-    "定位是一个 App 替代 iShot + Snipaste + Screen Studio 三件套（功能细节与定价以帖子与官网为准）"
-   ],
-   "take": "这是独立开发的经典切口：订阅续费的痛点加自己天天用的场景，SOTA 模型把实现成本压到一个人能交付。Frank 的工具箱可照此盘一遍——哪些订阅工具其实只用到两成功能、能不能自研或换开源替代；但也要算维护账，自研工具的后续适配（系统升级、签名公证）是长期成本，截图这类高频小工具值得，低频的就别折腾。",
-   "url": "https://www.v2ex.com/t/1264572",
-   "domain": "v2ex.com",
-   "heat": 0,
-   "discussion": 117,
-   "id": "c6c3e2a6e5bf"
-  },
-  {
-   "category": "产品与工具",
-   "hot": false,
-   "published": "2026-12-15T06:50:00+08:00",
-   "source": "Simon Willison",
-   "tags": [
-    "sqlite-utils",
-    "Datasette",
-    "数据重构",
-    "Astra"
-   ],
-   "title": "Simon Willison 发布 sqlite-utils 4.4：新回调由 GPT-6.3 Astra 提议，Datasette 迎来「抽列」重构界面",
-   "summary": "Simon Willison 12 月 14 日发布 sqlite-utils 4.4：table.transform() 与 table.extract() 新增 before_swap= 回调，可在行复制完成、替换表接管之前检查或修改替换表。",
-   "points": [
-    "这个功能由 GPT-6.3 Astra 提议，用来解决 Datasette 列抽取实现中的一个边界情况——模型开始参与工具库的 API 设计，而不只是写应用代码",
-    "同日 Datasette Advent 第 14 天演示 extract columns：给 Datasette 加 UI，把非规范化表的一列或多列抽出重构；功能刚落地、尚未进 alpha 发布"
-   ],
-   "take": "Frank 的数据都在 SQLite 与文件里打转，这条是现成的工具升级：表结构重构时能在切换前检查替换表，等于给迁移加了一道人工验收口。更值得记的是协作方式——让模型提 API 设计、人来把关边界情况，比让模型直接写实现更耐用。自己的脚本库也可以这样迭代：先问设计，再写代码，最后脚本验收。",
-   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-   "domain": "simonwillison.net",
-   "heat": 0,
-   "discussion": 0,
-   "also": [
-    {
-     "source": "Simon Willison",
-     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-     "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
-    }
-   ],
-   "id": "bb0f88f07083"
-  },
-  {
-   "category": "研究",
-   "hot": false,
-   "published": "2026-12-15T06:45:00+08:00",
-   "source": "Hugging Face Papers",
-   "tags": [
-    "自我意识",
-    "模型评测",
-    "Self-Awareness Index"
-   ],
-   "title": "HF 论文：给前沿模型测「自我意识」——预测自己行为的准不准，应与鲁棒性、泛化并列为评测维度",
-   "summary": "Hugging Face Papers 收录《前沿语言模型中的自我意识》：能预测自身行为的模型，能帮用户决定何时可依赖它，也能帮研究者监控其行为；作者主张把这种自我意识作为模型评测的顶层维度，与鲁棒性、泛化并列。",
-   "points": [
-    "提出 Self-Awareness Index：可扩展框架，衡量模型预测与实际行为的一致性，不需要参考答案，可推广到新行为、新任务、新模型",
-    "评测覆盖 18 个前沿模型、5 类行为、12 个数据集、6 个任务领域，测准确性、区分度与特权性（privilege）",
-    "三条规律：模型常能预测行为差异的方向，哪怕数值预测不准；单任务结果波动大，合并任务与行为后模型排序稳定；擅长预测一类行为的模型往往也擅长其他类，提示存在一个通用的自我意识成分"
-   ],
-   "take": "这条给 Frank 用模型的习惯加一个可测的维度：模型「知不知道自己会不会」——派活前先让它预估成功率与风险点，事后对照实际，长期就能摸清每个模型的自知之明。编排多智能体时，自知之明高的模型适合做规划与分诊，低的只适合执行明确任务。评测维度从「答得对不对」扩到「知不知道自己答不对」，是智能体可靠性的关键一步。",
-   "url": "https://huggingface.co/papers/2612.18003",
-   "domain": "huggingface.co",
-   "heat": 6,
-   "discussion": 0,
-   "id": "2c1d2d3c681b"
-  },
-  {
-   "category": "科技",
-   "hot": false,
-   "published": "2026-12-15T06:40:00+08:00",
-   "source": "Lobsters",
-   "tags": [
-    "RustSec",
-    "ECDSA",
-    "P-521",
-    "私钥泄露"
-   ],
-   "title": "RustSec 公告：ecdsa 库 P-521 预哈希签名复用 RFC 6979 nonce，可泄露私钥",
-   "summary": "Lobsters 12 月 14 日收录 RustSec 安全公告 RUSTSEC-2026-0675：ecdsa 库的 P-521 预哈希签名复用了 RFC 6979 nonce，从而泄露私钥（细节与受影响版本以公告为准）。",
-   "points": [
-    "ECDSA 的老教训再次应验：签名 nonce 一旦重复或可预测，私钥可被反推——这次出问题的是预哈希签名路径",
-    "公告编号 RUSTSEC-2026-0675，用到 Rust ecdsa 库且涉及 P-521 的项目应按公告核对版本与升级"
-   ],
-   "take": "Frank 自托管服务里若有 Rust 组件或涉及签名的功能，这条值得顺手排查：依赖清单里搜 ecdsa、确认曲线与版本。更一般的原则是把依赖漏洞公告当日常巡检项——和家里服务的更新节奏绑定，每月过一遍自己栈的公告源，比出事后补救便宜得多。",
-   "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
-   "domain": "rustsec.org",
-   "heat": 0,
-   "discussion": 0,
-   "id": "8c4aa2808a64"
-  },
-  {
-   "category": "自我成长",
-   "hot": false,
-   "published": "2026-12-15T06:35:00+08:00",
-   "source": "Big Think",
-   "tags": [
-    "阅读",
-    "故事",
-    "逃避主义",
-    "舒适小说"
-   ],
-   "title": "Big Think：伟大故事时代教我们的事——为快乐而读，不是逃避，是给梦想留一条路",
-   "summary": "Big Think 12 月 11 日文章借 Michael Dirda 新书《The Great Age of Storytelling》谈阅读之乐：维多利亚时代孕育了狄更斯《远大前程》、勃朗特《呼啸山庄》等名作，但评论家 Andrew Lang 嫌当时的现实主义小说满是「寒酸的爱情与廉价的悔恨」，转而力推史蒂文森、吉普林、柯南·道尔的冒险与侦探故事。",
-   "points": [
-    "故事时代的物质基础：1870 年英国教育法、新印刷技术与全国铁路，让识字不再与阶级绑定，书变便宜、能运到每个村镇",
-    "它在 1930 年前后消退：一战后逃避成了奢侈品，严肃文学回归现实主义；二战后虽有回潮，又被电视分走注意力",
-    "Dirda 的反驳有两层：阅读不必二选一，神秘小说与《尤利西斯》可以换着读；为快乐而读与为目的而读也不对立，逃避式阅读同样能激发梦想与行动——如今 comfort fiction 与 romantasy 的走红，正是注意力经济下正向情感需求未被满足的结果"
-   ],
-   "take": "周二的自我成长份额给阅读本身：给自己和孩子都留一段「不带目的」的阅读时间，读冒险、读侦探、读纯粹好看的。学习站里课文之外若能加一格故事阅读，孩子对英语的亲近感会比多刷十道题来得实在。把阅读当恢复精力的方式而不是任务，长期主义在书架上同样成立。",
-   "url": "https://bigthink.com/books/the-great-age-of-storytelling/",
-   "domain": "bigthink.com",
-   "heat": 0,
-   "discussion": 0,
-   "id": "f2aa89d9fc1d"
   }
  ],
  "archive": [
+  {
+   "date": "2026-12-30",
+   "count": 10,
+   "title": "Google 测试环境被入侵拷走 Gemini 代码，glibc 26 年老洞可免密拿 root，Meta AI 负责人私下录音曝光"
+  },
   {
    "date": "2026-12-29",
    "count": 10,
@@ -9181,11 +9054,6 @@
    "date": "2026-12-17",
    "count": 10,
    "title": "Anna's Archive 宣告终结，Google 放出挖 0day 的 Titanium，四州检察长起诉前沿 AI"
-  },
-  {
-   "date": "2026-12-16",
-   "count": 10,
-   "title": "iOS 0day 被公开倒逼 Apple，Allstate 承认 AI 攻击宕机，英伟达据报暂停对华发货"
   }
  ]
 }
