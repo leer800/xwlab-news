@@ -1,14 +1,47 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "stats": {
-    "total": 68,
+    "total": 69,
     "active": 41,
-    "limited": 42,
-    "api": 27,
+    "limited": 43,
+    "api": 26,
     "student": 5,
     "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "Higgsfield GPU 云电脑租赁五折：Starter/Plus/Ultra 均含，至 1 月 1 日（页面未写年份与时区）",
+      "desc": "Higgsfield 官方定价页确认，个人计划 Starter、Plus、Ultra 的计划权益中均列有 GPU 租赁五折，标注至 1 月 1 日（官方未写年份、时区与具体时刻，Free 计划未列此项）；月付与年付视图下三档均显示该权益。官网 GPU 页显示按小时扣积分，例如 L40S 五折后 35.5 积分/小时（原价 71）、H100 五折后 60 积分/小时（原价 120）、B300 五折后 98.5 积分/小时（原价 197），可租云电脑跑开源模型、LoRA 训练或 3D 渲染；不用时记得停机，避免积分继续消耗。已核验 2026-12-30；官方入口：higgsfield.ai/pricing 与 higgsfield.ai/gpu。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "Higgsfield",
+        "GPU",
+        "云电脑",
+        "视频生成",
+        "限时",
+        "五折"
+      ],
+      "value": 0,
+      "hue": 280
+    },
+    {
+      "title": "ElevenLabs 首月价：Starter $1、Creator $11（月付，横幅标注至 1 月 12 日）",
+      "desc": "ElevenLabs 官方定价页确认，月付视图下 Starter 首月 $1、之后 $6/月，每月 30,000 积分；Creator 首月 $11、之后 $22/月，每月 121,000 积分；页面横幅标注首月活动至 1 月 12 日（官方未写年份、时区与具体时刻），定价页未显示需输入优惠码。年付视图不显示首月价，Starter 年付 $60、Creator 年付 $220；价格不含税费，只想试一个月记得在第二次扣费前取消。已核验 2026-12-30；官方入口：elevenlabs.io/pricing。",
+      "cats": [
+        "limited"
+      ],
+      "tags": [
+        "ElevenLabs",
+        "语音合成",
+        "配音",
+        "限时",
+        "首月优惠"
+      ],
+      "value": 0,
+      "hue": 30
+    },
     {
       "title": "AtomCode CodingPlan 每日限量免费名额：Lite 30 天每日 1,000 份，Pro 体验版 7 天每日 10:00 放 100 份",
       "desc": "AtomCode 官方文档确认，在客户端执行 /login 完成 AtomGit 授权后，系统自动发放当前可得的最高档 CodingPlan 免费额度：Lite 30 天、每日限量 1,000 份，含 deepseek-v4-flash 与 Qwen3-VL-8B-Instruct；Pro 体验版 7 天、每日 10:00 限量 100 份，另加 GLM-5.2；Pro 30 天需在活动仓库合入 PR。额度按 5 小时滚动窗口计量，官方未公布活动整体截止日，名额领完当天即止。已核验 2026-12-29；官方入口：atomcode.atomgit.com/docs/en/login.html。",
@@ -307,23 +340,6 @@
       ],
       "title": "小米 MiMo TTS 三款语音合成模型限时免费（含音色克隆）",
       "value": 0
-    },
-    {
-      "title": "MOSS-MOVA-1.1 音画同步视频生成限时 0 积分（截止日官方未公布）",
-      "desc": "MOSS API 官方模型文档确认，MOSS-MOVA-1.1 现限时免费，不冻结也不扣除积分（0 credits），后续定价另行公布，官方未公布免费截止日。模型支持文生视频及首帧、尾帧、首尾双帧生成，输出带同步对白、音效与音乐的 MP4，时长 4–15 秒、480p/768p，水印可关；每用户同时运行 1 个任务、运行加排队合计上限 3 个。需 MOSS API 账号与 Key，模型 ID 为 moss-mova-1.1。已核验 2026-12-24；官方入口：platform.moss.cn 的 MOSS-MOVA-1.1 模型文档。",
-      "cats": [
-        "api",
-        "limited"
-      ],
-      "tags": [
-        "MOSS",
-        "视频生成",
-        "国产",
-        "免费 API",
-        "免费额度"
-      ],
-      "value": 0,
-      "hue": 265
     },
     {
       "title": "OpenRouter：Inworld 三款实时语音模型免费端点（STT-1.5 / TTS-2 / TTS-2 Flash）",
