@@ -1,14 +1,64 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "stats": {
-    "total": 69,
-    "active": 41,
+    "total": 71,
+    "active": 43,
     "limited": 43,
-    "api": 26,
+    "api": 27,
     "student": 5,
     "totalSave": 5059
   },
   "deals": [
+    {
+      "title": "Rime 语音 API 免费档：每月 $50 用量额度，免绑卡（不结转）",
+      "desc": "Rime 官方定价页确认，Free 档月费 $0、无需绑卡，每月含 $50 用量额度并按月刷新，覆盖 Prism 语音转语音、Mist v3 与 Coda v2 文本转语音及 Rime STT 语音转文字，适合做语音智能体与电话场景测试；额度不结转到下月，官方未公布该免费档截止日。超出后可转 Flex 按分钟付费（Mist v3 $0.030/分钟、Coda v2 $0.050/分钟、Prism $0.080/分钟）。已核验 2026-12-31；官方入口：rime.ai/pricing。",
+      "cats": [
+        "claim",
+        "api"
+      ],
+      "tags": [
+        "Rime",
+        "语音合成",
+        "语音识别",
+        "免费额度",
+        "API"
+      ],
+      "value": 0,
+      "hue": 340
+    },
+    {
+      "title": "Databricks 试用：最高 $400 额度用 4 周，免绑卡（工作邮箱权益更全）",
+      "desc": "Databricks 官方试用页确认，Databricks Trial 提供完整平台 4 周商业评估、最高 $400 免费额度，开始试用无需绑卡；官方建议用工作邮箱以获得完整试用权益，个人邮箱额度与限制以注册页显示为准。注意与永久免费的 Free Edition 区分：Free Edition 是每日限额的学习版、不含这 $400，且官方保留用其数据训练的权利。官方未公布该试用活动的领取截止日。已核验 2026-12-31；官方入口：databricks.com/try-databricks。",
+      "cats": [
+        "claim"
+      ],
+      "tags": [
+        "Databricks",
+        "云服务",
+        "数据平台",
+        "免费额度",
+        "试用"
+      ],
+      "value": 0,
+      "hue": 15
+    },
+    {
+      "title": "七牛云 Conatus Free 延期：实名后每日 1 亿 Token 免费（至 2027 年 1 月 31 日）",
+      "desc": "七牛云官方活动页确认，限时免费融合模型 Conatus Free（模型 ID qiniu/conatus-free，1M 上下文、128K 最大输出）活动期已延至 2027 年 1 月 31 日 23:59（原定 2026 年 12 月 31 日截止）：登录并完成实名认证后每日可免费调用 1 亿 Token，任意一笔大于 100 元且已到账的充值后每日上限提升至 10 亿（多笔不累计，充值非必需）；同账号所有 API Key 共享额度，每日 00:00 重置不结转，额度用尽直接拒绝请求、不扣余额，活动结束后停止调用。已核验 2026-12-31；官方入口：qiniu.com/ai/free-models/conatus-2026。",
+      "cats": [
+        "api",
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "七牛云",
+        "Conatus",
+        "免费 API",
+        "国产"
+      ],
+      "value": 0,
+      "hue": 200
+    },
     {
       "title": "Higgsfield GPU 云电脑租赁五折：Starter/Plus/Ultra 均含，至 1 月 1 日（页面未写年份与时区）",
       "desc": "Higgsfield 官方定价页确认，个人计划 Starter、Plus、Ultra 的计划权益中均列有 GPU 租赁五折，标注至 1 月 1 日（官方未写年份、时区与具体时刻，Free 计划未列此项）；月付与年付视图下三档均显示该权益。官网 GPU 页显示按小时扣积分，例如 L40S 五折后 35.5 积分/小时（原价 71）、H100 五折后 60 积分/小时（原价 120）、B300 五折后 98.5 积分/小时（原价 197），可租云电脑跑开源模型、LoRA 训练或 3D 渲染；不用时记得停机，避免积分继续消耗。已核验 2026-12-30；官方入口：higgsfield.ai/pricing 与 higgsfield.ai/gpu。",
@@ -630,23 +680,6 @@
       ],
       "value": 0,
       "hue": 210
-    },
-    {
-      "title": "七牛云 Conatus Free：实名后每日 1 亿 Token 免费（至 12 月 31 日）",
-      "desc": "七牛云官方活动页确认，限时免费融合模型 Conatus Free（模型 ID qiniu/conatus-free，1M 上下文、128K 最大输出）活动至 12 月 31 日 23:59（北京时间）：登录并完成实名认证后每日可免费调用 1 亿 Token，任意一笔大于 100 元且已到账的充值后每日上限提升至 10 亿（多笔不累计，充值非必需）；额度按输入加输出计量、缓存输入也计入，同账号所有 API Key 共享，每日 00:00 重置不结转，额度用尽直接拒绝请求、不扣余额，活动结束后停止调用。已核验 2026-12-18；官方入口：qiniu.com/ai/free-models/conatus-2026。",
-      "cats": [
-        "api",
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "七牛云",
-        "Conatus",
-        "免费 API",
-        "国产"
-      ],
-      "value": 0,
-      "hue": 200
     },
     {
       "title": "超算互联网 SCNet 新客：注册送 1,000 万 Tokens，0.1 元首单量包六选一（至 12 月 31 日）",
