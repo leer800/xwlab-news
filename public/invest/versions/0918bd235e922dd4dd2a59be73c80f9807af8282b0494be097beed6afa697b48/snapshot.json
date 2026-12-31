@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2026-12-31",
+ "generated_at": "2026-12-31 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2026-12-31 10:02",
+ "news_date": "2026-12-31",
+ "pool_date": "2026-12-31",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2026-12-31",
+  "expected_pool_date": "2026-12-30",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "4c06b8845bfdd0140bab828cd4f2f9c78fe26a13241ee8ac53bf27bb6e4ca7de",
+  "candidates_sha256": "9a8a549bcab4b55757354f8b6e9bc76992e043d552d0cfd66014d0d220a18663"
+ },
+ "themes": [
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 3239.0,
+   "evidence": "Sandisk Is Helping To Scale Inference (NASDAQ:SNDK) - Seeking Alpha",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    },
+    {
+     "ticker": "BE",
+     "company": "Bloom Energy"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2541.0,
+   "evidence": "Sandisk Is Helping To Scale Inference (NASDAQ:SNDK) - Seeking Alpha",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  },
+  {
+   "theme": "AI data center power and cooling",
+   "weight": 2291.0,
+   "evidence": "Sandisk Is Helping To Scale Inference (NASDAQ:SNDK) - Seeking Alpha",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "ANET",
+     "company": "Arista Networks"
+    },
+    {
+     "ticker": "AVGO",
+     "company": "Broadcom"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "The Verge：英伟达扶起了一批 AI 算力租赁公司，如今可能让它们自生自灭",
+   "source": "The Verge AI",
+   "published": "2026-12-31T07:55:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+  },
+  {
+   "title": "36氪 8点1氪：手机国补多平台提前下架，阿里发布 Qwen-Audio-4，小米发布机器人基座模型",
+   "source": "36氪",
+   "published": "2026-12-31T08:00:00+08:00",
+   "url": "https://36kr.com/p/4135387000366600?f=rss"
+  },
+  {
+   "title": "HN：SpaceX 用 Anthropic 的 AI 训练 Grok（424 分、359 条讨论）",
+   "source": "Hacker News",
+   "published": "2026-12-31T08:10:00+08:00",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+  },
+  {
+   "title": "The Verge：FBI 据报已介入调查 Google Gemini 代码被盗案",
+   "source": "The Verge AI",
+   "published": "2026-12-31T08:05:00+08:00",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  },
+  {
+   "title": "36氪：RoboSense 发布全球最小空间相机 SC1，已进入硅谷多家 AI 企业供应链",
+   "source": "36氪",
+   "published": "2026-12-31T07:45:00+08:00",
+   "url": "https://36kr.com/p/4134662244574726?f=rss"
+  },
+  {
+   "title": "36氪：前美团高管创业做「机器人原生平台」原子跳动，累计融资破亿元",
+   "source": "36氪",
+   "published": "2026-12-31T07:40:00+08:00",
+   "url": "https://36kr.com/p/4124254097051912?f=rss"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "77",
+   "change": "-0.27%",
+   "quote_time": "2026-12-30T16:58:40.000Z"
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "total_score": "77",
+   "change": "+1.19%",
+   "quote_time": "2026-12-30T16:58:40.000Z"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom",
+   "total_score": "77",
+   "change": "-0.36%",
+   "quote_time": "2026-12-30T16:58:40.000Z"
+  },
+  {
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "total_score": "77",
+   "change": "+0.35%",
+   "quote_time": "2026-12-30T16:58:40.000Z"
+  },
+  {
+   "ticker": "CRDO",
+   "company": "Credo Technology",
+   "total_score": "77",
+   "change": "-0.46%",
+   "quote_time": "2026-12-30T16:58:40.000Z"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet",
+   "total_score": "77",
+   "change": "-1.32%",
+   "quote_time": "2026-12-30T16:58:40.000Z"
+  }
+ ],
+ "content_hash": "0918bd235e922dd4dd2a59be73c80f9807af8282b0494be097beed6afa697b48",
+ "artifact_sha256": "b04cde602edf13610d61020f2df56f697ca90b85e5da28f2df26067b9621ae62"
+}
