@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第二十六期：编程测试索要完全磁盘访问引爆 HN，Ladybird 登陆 Windows，FBI 据报介入 Gemini 代码被盗案</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：编程测试要求候选人授予完全磁盘访问权限，在 Hacker News 冲到 1082 分、730 条讨论，权限与一道题的风险完全不成比例，真要跑就放虚拟机或一次性环境。The Verge 报道 FBI 据报已介入调查 Google Gemini 代码被盗案，Helen Toner 点名追问模型权重到底有没有被拿走，代码与权重是两个量级。独立浏览器 Ladybird 登陆 Windows 仍是 alpha，先试兼容不当主力；英伟达扶起的 neocloud 算力租赁公司 2027 年可能被放手，手机国补多平台提前下架，阿里 Qwen-Audio-4 与小米机器人基座模型同日发布。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-hnladybird-windowsfbi-gemini-2448013b-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/hnladybird-windowsfbi-gemini-2448013b-2026-12-31.mp3" length="4498148" type="audio/mpeg"/>
+      <itunes:duration>04:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第二十五期：Google 测试环境被入侵拷走 Gemini 代码，glibc 26 年老洞可免密拿 root，Meta AI 负责人私下录音曝光</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：Google 官方承认测试环境被入侵，攻击者借员工凭据漏洞拷走 Gemini 4 Hydrogen 与 Carbon 的代码，官方称未发布模型与用户数据未受影响；glibc 藏了 26 年的漏洞可本地免密拿 root，12 月 8 日修复已发布、多数系统仍未打补丁。Marlin-4B 仅 2.6GB 本地跑 115 tok/s，标题夸大处按其自家表格纠正；美团用 5 万张国产卡训练买供应确定性，TechCrunch 预测 2027 年 AI 用起来更便宜、建起来更贵，PlayStation 先用个人数据训练 AI 后通知用户。</description>
       <link>https://xwlab.win/podcast/</link>
