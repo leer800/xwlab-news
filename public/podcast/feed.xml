@@ -12,6 +12,16 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>第二十七期：ChatGPT 桌面版被指关训练仍上传本地代码引爆 HN，Grok 5 与 2.66 万亿参数开源权重模型压哨发布</title>
+      <description>大熊和小窝用四分钟聊透今天的 XW News 日报：ChatGPT 桌面版被指在关闭训练与分析后仍上传本地代码，在 Hacker News 冲到 1277 分，隐私开关的语义必须可验证，私有代码不默认喂给桌面智能体；Claude Sift Beacon 证据仓库以 531 条讨论居首，社区用公开证据对质后台行为。Grok 5 与 2.66 万亿参数开源权重模型 River-1-Base 年末压哨发布，先核许可证、权重链接与独立复现；阿里 Qwen 图像与语音据称登顶榜单却不再开源，Meta 数据中心预计耗电达新奥尔良市三倍，AI 游戏元年之问收尾。</description>
+      <link>https://xwlab.win/podcast/</link>
+      <guid isPermaLink="false">xwlab-podcast-chatgpt-hngrok-5-266-a1dfc6d0-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 09:10:00 +0800</pubDate>
+      <enclosure url="https://xwlab.win/podcast/audio/chatgpt-hngrok-5-266-a1dfc6d0-2027-01-01.mp3" length="4478180" type="audio/mpeg"/>
+      <itunes:duration>04:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>第二十六期：编程测试索要完全磁盘访问引爆 HN，Ladybird 登陆 Windows，FBI 据报介入 Gemini 代码被盗案</title>
       <description>大熊和小窝用四分钟聊透今天的 XW News 日报：编程测试要求候选人授予完全磁盘访问权限，在 Hacker News 冲到 1082 分、730 条讨论，权限与一道题的风险完全不成比例，真要跑就放虚拟机或一次性环境。The Verge 报道 FBI 据报已介入调查 Google Gemini 代码被盗案，Helen Toner 点名追问模型权重到底有没有被拿走，代码与权重是两个量级。独立浏览器 Ladybird 登陆 Windows 仍是 alpha，先试兼容不当主力；英伟达扶起的 neocloud 算力租赁公司 2027 年可能被放手，手机国补多平台提前下架，阿里 Qwen-Audio-4 与小米机器人基座模型同日发布。</description>
       <link>https://xwlab.win/podcast/</link>
