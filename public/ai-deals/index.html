@@ -239,6 +239,10 @@
         html { scroll-behavior: auto; }
         * { transition: none !important; }
       }
+      /* XW-FX 卡片聚光 */
+      .deal { position: relative; overflow: hidden; }
+      .deal::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s ease; background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(139, 92, 246, 0.16), transparent 65%); }
+      .deal:hover::before { opacity: 1; }
     </style>
   </head>
   <body>
@@ -496,5 +500,15 @@
           resultLine.textContent = "数据加载失败，请稍后刷新重试。";
         });
     </script>
+  <script>/* XW-FX 聚光跟随（事件委托，卡片动态渲染） */
+  if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    document.getElementById('deals').addEventListener('pointermove', function (e) {
+      var c = e.target.closest && e.target.closest('.deal'); if (!c) return;
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  }
+  </script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body>
 </html>

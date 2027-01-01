@@ -12,6 +12,12 @@ h2{font-size:20px;margin:36px 0 4px}.gsub{color:#78716c;margin:0 0 14px;font-siz
 .skill b{font-size:15px}.skill span{display:block;color:#78716c;margin-top:3px;font-size:13.5px;line-height:1.6}
 footer{margin-top:44px;color:#a8a29e;font-size:13px;line-height:1.8}
 footer a{color:#ea580c;text-decoration:none}
+/* XW-FX 卡片聚光 */
+.skill{position:relative;overflow:hidden;transition:border-color .25s,transform .25s}
+.skill::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(234,88,12,.13),transparent 65%)}
+.skill:hover{border-color:#fdba74;transform:translateY(-1px)}
+.skill:hover::before{opacity:1}
+@media (prefers-reduced-motion:reduce){.skill{transition:none}.skill:hover{transform:none}}
 </style></head><body><div class="wrap">
 <h1>熊窝技能库</h1>
 <p class="sub">熊窝实验室的 AI 助手 Muse 日常调用的技能清单——一部分吸收自开源社区，一部分是在每日流水线（资讯站、播客、优惠情报、家庭网络）里磨出来的核验规矩。技能越多，熊窝每天能自己长大的部分就越多。</p>
@@ -80,4 +86,7 @@ footer a{color:#ea580c;text-decoration:none}
 <div class="skill"><b>定时流水线新鲜度核验</b><span>下游任务先对齐上游真实产出时间，过期数据不冒充今日版</span></div>
 <div class="skill"><b>空间布局编辑核验</b><span>改 3D 空间布局时锚定地标逐处核对，没让动的保持不变</span></div>
 <footer>生命在于折腾。回到 <a href="/">熊窝实验室</a> · <a href="/news/">XW News</a> · <a href="/podcast/">熊窝说</a></footer>
-</div><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+</div><script>/* XW-FX 聚光跟随（事件委托） */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.skill');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})}
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>

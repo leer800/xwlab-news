@@ -95,6 +95,20 @@ footer.site a{text-decoration:none}
   h1{font-size:31px}
   aside{order:2}
 }
+/* XW-FX 标题入场 */
+@keyframes xwRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.hero .kicker{animation:xwRise .7s cubic-bezier(.22,1,.36,1) both}
+.hero h1{animation:xwRise .8s cubic-bezier(.22,1,.36,1) .08s both}
+.hero .sub{animation:xwRise .8s cubic-bezier(.22,1,.36,1) .18s both}
+.hero .stats{animation:xwRise .8s cubic-bezier(.22,1,.36,1) .28s both}
+#dTitle.xw-in{animation:xwRise .75s cubic-bezier(.22,1,.36,1) both}
+ol.daily-list li{animation:xwRise .6s cubic-bezier(.22,1,.36,1) both}
+ol.daily-list li:nth-child(2){animation-delay:.05s}ol.daily-list li:nth-child(3){animation-delay:.1s}
+ol.daily-list li:nth-child(4){animation-delay:.15s}ol.daily-list li:nth-child(5){animation-delay:.2s}
+ol.daily-list li:nth-child(6){animation-delay:.25s}ol.daily-list li:nth-child(7){animation-delay:.3s}
+ol.daily-list li:nth-child(8){animation-delay:.35s}ol.daily-list li:nth-child(9){animation-delay:.4s}
+ol.daily-list li:nth-child(10){animation-delay:.45s}
+@media (prefers-reduced-motion:reduce){.hero .kicker,.hero h1,.hero .sub,.hero .stats,#dTitle.xw-in,ol.daily-list li{animation:none}}
 </style>
 </head>
 <body>
@@ -321,6 +335,10 @@ if(qd&&DATA&&qd!==DATA.date){const a=(DATA.archive||[]).find(x=>x.date===qd);
 </div>
 <script>
 document.getElementById('xw-sub').addEventListener('submit',async function(e){e.preventDefault();var m=document.getElementById('xw-sub-msg');var em=this.querySelector('input').value;m.textContent='提交中…';try{var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em})});var d=await r.json();m.textContent=d.ok?(d.duplicate?'这个邮箱已经订阅过了 ✓':'订阅成功，欢迎加入熊窝 ✓'):'提交失败，请稍后再试';if(d.ok)this.reset();}catch(_){m.textContent='网络异常，请稍后再试';}});
+</script>
+<script>/* XW-FX 日报标题入场触发 */
+(function(){var t=document.getElementById('dTitle');if(!t)return;
+new MutationObserver(function(){if(t.textContent&&t.textContent!=='加载中…'){t.classList.remove('xw-in');void t.offsetWidth;t.classList.add('xw-in')}}).observe(t,{childList:true,characterData:true,subtree:true});})();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body>
 </html>

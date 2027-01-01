@@ -45,6 +45,16 @@ details{margin-top:12px}summary{cursor:pointer;color:#ea580c;font-size:14px}
 .line{padding:5px 8px;border-radius:6px;line-height:1.75;color:#44403c;font-size:14.5px}
 .line.seek{cursor:pointer}.line.seek:hover{background:#fff7ed}.line.cur{background:#ffedd5;color:#1c1917}
 #lines{max-height:420px;overflow-y:auto;margin-top:8px}
+/* XW-FX 播放光晕 + 均衡器 */
+#player{position:relative;transition:border-color .4s,box-shadow .4s}
+body.playing #player{border-color:#fdba74;box-shadow:0 0 0 1px #fed7aa,0 18px 44px -18px rgba(234,88,12,.45)}
+.eq{display:inline-flex;align-items:flex-end;gap:3px;height:16px;margin-left:10px;vertical-align:-2px;opacity:.25;transition:opacity .4s}
+body.playing .eq{opacity:1}
+.eq i{width:3.5px;border-radius:2px;background:linear-gradient(#f59e0b,#ea580c);transform-origin:bottom;animation:eqb 1.1s ease-in-out infinite;animation-play-state:paused}
+body.playing .eq i{animation-play-state:running}
+.eq i:nth-child(1){height:45%}.eq i:nth-child(2){height:90%;animation-delay:.15s}.eq i:nth-child(3){height:60%;animation-delay:.3s}.eq i:nth-child(4){height:100%;animation-delay:.45s}.eq i:nth-child(5){height:55%;animation-delay:.6s}
+@keyframes eqb{50%{transform:scaleY(.35)}}
+@media (prefers-reduced-motion:reduce){.eq i{animation:none}#player{transition:none}}
 </style></head><body><div class="wrap">
 <a class="back" href="/">← 熊窝实验室</a>
 <img class="banner" src="studio.webp" alt="大熊和小窝在熊窝实验室演播室">
@@ -54,7 +64,7 @@ details{margin-top:12px}summary{cursor:pointer;color:#ea580c;font-size:14px}
 <p class="sub">每天约四分钟，大熊和小窝聊透当天的 XW News 日报。<br>AI、科技、产品与研究，只讲跟你有关的。每期由当日日报自动生成。</p><div class="hosts"><figure><img src="daxiong.webp" alt="大熊"><figcaption>大熊</figcaption></figure><figure><img src="xiaowo.webp" alt="小窝"><figcaption>小窝</figcaption></figure></div></div>
 </div>
 <div class="btns"><a href="feed.xml">📡 RSS 订阅</a><a href="/news/">📰 XW News 日报</a></div>
-<div class="card" id="player"><b id="pTitle">加载中…</b><div class="meta" id="pMeta"></div>
+<div class="card" id="player"><b id="pTitle">加载中…</b><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><div class="meta" id="pMeta"></div>
 <p id="pDesc"></p><audio id="au" controls preload="metadata"></audio>
 <div class="ctrl"><button id="back15">⏪ 15 秒</button><button id="fwd30">30 秒 ⏩</button>
 <button id="speed">倍速 1×</button><span id="dl"></span></div>
@@ -126,5 +136,11 @@ fetch("episodes.json").then(r=>r.json()).then(eps=>{EPS=eps;
  const want=new URLSearchParams(location.search).get("ep");
  select(EPS.find(e=>e.date===want)||EPS[0],false);
 });
+</script>
+<script>/* XW-FX 播放状态光晕 */
+(function(){var a=document.getElementById('au');if(!a)return;
+a.addEventListener('play',function(){document.body.classList.add('playing')});
+a.addEventListener('pause',function(){document.body.classList.remove('playing')});
+a.addEventListener('ended',function(){document.body.classList.remove('playing')});})();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics --></body></html>

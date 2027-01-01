@@ -152,6 +152,7 @@ function rangeNotSatisfiable(total) {
 const PORTAL_HTML = `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var t=localStorage.getItem("xw-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>熊窝实验室 · XW Lab</title>
 <meta name="description" content="熊窝实验室 XW Lab：在熊窝里折腾 AI 与未来科技。每日 AI 日报、播客《熊窝说》、AI 优惠情报与技能库。">
 <meta property="og:title" content="熊窝实验室 · XW Lab">
@@ -170,6 +171,10 @@ const PORTAL_HTML = `<!DOCTYPE html>
  --card:rgba(255,255,255,.045);--card-solid:#141a16;--line:rgba(255,255,255,.09);
  --acc:#fb923c;--acc2:#facc15;--green:#4ade80;--glow:rgba(251,146,60,.16);
  --grid:rgba(255,255,255,.035);--shadow:0 16px 40px -18px rgba(0,0,0,.75)}}
+html[data-theme="light"]{--bg:#faf8f4;--ink:#1c1917;--muted:#78716c;--faint:#a8a29e;--card:rgba(255,255,255,.72);--card-solid:#fffdf9;--line:#e7e2da;--acc:#ea580c;--acc2:#f59e0b;--green:#16a34a;--glow:rgba(234,88,12,.14);--grid:rgba(28,25,23,.05);--shadow:0 1px 2px rgba(28,25,23,.04),0 14px 34px -18px rgba(28,25,23,.22)}
+html[data-theme="dark"]{--bg:#0a0f0d;--ink:#f2efe9;--muted:#a3a89f;--faint:#6b7168;--card:rgba(255,255,255,.045);--card-solid:#141a16;--line:rgba(255,255,255,.09);--acc:#fb923c;--acc2:#facc15;--green:#4ade80;--glow:rgba(251,146,60,.16);--grid:rgba(255,255,255,.035);--shadow:0 16px 40px -18px rgba(0,0,0,.75)}
+#themeBtn{position:fixed;top:16px;right:16px;z-index:10;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 15px;font-size:13.5px;cursor:pointer;backdrop-filter:blur(10px);box-shadow:var(--shadow)}
+#themeBtn:hover{border-color:var(--acc);color:var(--acc)}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
 .bg{position:fixed;inset:0;z-index:-1;background:
@@ -245,6 +250,7 @@ footer .proto{border:1px dashed var(--line);border-radius:10px;padding:10px 14px
  *,*::before,*::after{animation:none!important;transition:none!important}
  h1 .line>span{transform:none}a.card{opacity:1;translate:0 0}}
 </style></head><body>
+<button id="themeBtn" title="切换深色 / 浅色">🌙 深色</button>
 <div class="aurora a"></div><div class="aurora b"></div><div class="bg"></div>
 <div class="wrap">
   <span class="eyebrow"><span class="dot"></span>XW LAB · 每日自动更新中</span>
@@ -298,6 +304,11 @@ footer .proto{border:1px dashed var(--line);border-radius:10px;padding:10px 14px
   </div>
 </div>
 <script>
+const themeBtn=document.getElementById('themeBtn');
+function effTheme(){return document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+function paintBtn(){themeBtn.textContent=effTheme()==='dark'?'☀️ 浅色':'🌙 深色'}
+paintBtn();
+themeBtn.onclick=()=>{const next=effTheme()==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('xw-theme',next)}catch(e){}paintBtn()};
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
 function countUp(el,target){
