@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """抓取各源候选资讯，输出 data/candidates.json（只抓取，不做编辑加工）。"""
-import json, re, sys, time, urllib.request, xml.etree.ElementTree as ET
+import json, re, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 UA = {"User-Agent": "Mozilla/5.0 (XWNewsBot; +https://xwlab.win/news/)"}
@@ -81,6 +81,36 @@ def v2ex(limit=10):
         print(f"[warn] V2EX failed: {ex}", file=sys.stderr)
     return out
 
+def bilibili_hot(limit=15):
+    # 中文热榜线索源（2027-01-01 Frank 批准）：经 newsnow 公共实例只读抓 B站热搜快照，
+    # 无凭证/不登录。只进候选池作选题线索、不直接成稿，进稿前须回源复核；
+    # 公共实例是单点依赖，任何失败/结构异常/链接域名不合规都整源丢弃、静默跳过，不拖垮日报。
+    out = []
+    try:
+        data = json.loads(get("https://newsnow.busiyi.world/api/s?id=bilibili-hot-search&latest", 10))
+        if data.get("status") not in ("success", "cache") or data.get("id") != "bilibili-hot-search":
+            raise ValueError(f"unexpected payload status={data.get('status')!r} id={data.get('id')!r}")
+        items = data.get("items")
+        if not isinstance(items, list) or not items:
+            raise ValueError("items missing or empty")
+        updated = data.get("updatedTime")
+        fetched = (datetime.fromtimestamp(updated / 1000, timezone.utc).isoformat()
+                   if isinstance(updated, (int, float)) and updated > 0 else "")
+        for rank, it in enumerate(items[:limit], 1):
+            title = (it.get("title") or "").strip()
+            url = (it.get("url") or "").strip()
+            parsed = urllib.parse.urlparse(url)
+            host = parsed.hostname or ""
+            if not title or parsed.scheme != "https" or not (host == "bilibili.com" or host.endswith(".bilibili.com")):
+                raise ValueError(f"non-compliant item rank={rank} title={title!r} url={url!r}")
+            out.append({"source": "B站热搜", "title": title, "url": url, "time": fetched,
+                        "desc": f"B站热搜第{rank}名；中文热榜线索源（newsnow 公共实例），仅作选题线索，进稿前须回源复核。",
+                        "hot_rank": rank})
+    except Exception as ex:
+        print(f"[warn] B站热搜 (newsnow) failed, skipped: {ex}", file=sys.stderr)
+        return []
+    return out
+
 all_items = []
 all_items += hn()
 all_items += hf_papers()
@@ -93,6 +123,7 @@ all_items += rss("https://www.producthunt.com/feed", "Product Hunt", 10)
 # 36氪必须带 www：裸域名 36kr.com/feed 返回的是反爬 HTML 页，不是 RSS（2026-12-06 实测）
 all_items += rss("https://www.36kr.com/feed", "36氪", 12)
 all_items += rss("https://sspai.com/feed", "少数派", 8)
+all_items += bilibili_hot()
 all_items += rss("https://openai.com/news/rss.xml", "OpenAI", 8)
 all_items += rss("https://blog.google/technology/ai/rss/", "Google AI", 8)
 all_items += rss("https://www.technologyreview.com/feed/", "MIT Tech Review", 8)
