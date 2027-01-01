@@ -1,14 +1,50 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "stats": {
-    "total": 71,
-    "active": 43,
-    "limited": 43,
-    "api": 27,
-    "student": 5,
-    "totalSave": 5059
+    "total": 65,
+    "active": 40,
+    "limited": 37,
+    "api": 23,
+    "student": 4,
+    "totalSave": 3304
   },
   "deals": [
+    {
+      "title": "Perplexity 验证 GitHub 送 Computer 积分：Pro/Max 得 $50、免费账号得 $25（至 2027 年 1 月 31 日）",
+      "desc": "Perplexity 官方开发者账号 12 月 31 日在 X 宣布，验证 GitHub 账号可得 Perplexity Computer 积分：Pro 与 Max 订阅用户得 $50，免费账号得 $25 且限 Light 模式，活动至 2027 年 1 月 31 日（官方未公布具体时刻与时区，也未说明该日期是领取截止还是积分过期日）。GitHub 账号须至少满 90 天，验证只查公开资料、不要求仓库访问权限。已核验 2027-01-01；官方入口：perplexity.ai/auth/computer/github-trial。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "Perplexity",
+        "GitHub",
+        "编程",
+        "免费额度",
+        "限时"
+      ],
+      "value": 0,
+      "hue": 190
+    },
+    {
+      "title": "腾讯 WorkBuddy 双模型限免两周：DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 每日赠额度（至 2027 年 1 月 14 日）",
+      "desc": "腾讯 WorkBuddy 12 月 31 日宣布，DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 在客户端内同步开启两周限时免费，至 2027 年 1 月 14 日，活动期内每日赠送免费额度、订阅用户配额更高（官方未公布每日具体额度）；个人版与企业旗舰版已全量开放，企业专享版稍后上线，客户端模型列表中两款均标注「限时免费」。注意免费仅限 WorkBuddy 客户端内使用，不是可导出的 API Key，自备 Key 调用仍按各家 API 价计费；同期的 Hy4.1 flash 限免至 1 月 31 日。已核验 2027-01-01；来源：腾讯 WorkBuddy 官方宣布（IT之家 12 月 31 日报道），官方入口：workbuddy.cn。",
+      "cats": [
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "WorkBuddy",
+        "腾讯",
+        "DeepSeek",
+        "GLM",
+        "国产",
+        "免费额度",
+        "限时"
+      ],
+      "value": 0,
+      "hue": 210
+    },
     {
       "title": "Rime 语音 API 免费档：每月 $50 用量额度，免绑卡（不结转）",
       "desc": "Rime 官方定价页确认，Free 档月费 $0、无需绑卡，每月含 $50 用量额度并按月刷新，覆盖 Prism 语音转语音、Mist v3 与 Coda v2 文本转语音及 Rime STT 语音转文字，适合做语音智能体与电话场景测试；额度不结转到下月，官方未公布该免费档截止日。超出后可转 Flex 按分钟付费（Mist v3 $0.030/分钟、Coda v2 $0.050/分钟、Prism $0.080/分钟）。已核验 2026-12-31；官方入口：rime.ai/pricing。",
@@ -258,22 +294,6 @@
       "hue": 350
     },
     {
-      "title": "Kiro 节日活动：免费档升级付费个人计划得 10,000 积分（12 月 31 日 UTC 前；中国大陆与香港居民除外）",
-      "desc": "AWS 旗下 Kiro 官方条款确认：2026 年 12 月 21 日至 12 月 31 日 23:59（UTC）期间，新老 Kiro Free 用户升级到付费个人计划可得 10,000 奖励积分，升级后 3 个工作日内到账，2027 年 1 月 31 日 23:59（UTC）过期；仅限 18 岁以上、使用社交登录或 AWS Builder ID 的个人账号，组织/企业/创业账号除外，每账号限一次。重要限制：官方排除名单明确包含居住在中国大陆与香港的用户，国内用户不符合资格，不要为此订阅。已核验 2026-12-27；官方条款：kiro.dev/2026/holiday-terms。",
-      "cats": [
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "Kiro",
-        "AWS",
-        "编程",
-        "限时"
-      ],
-      "value": 0,
-      "hue": 265
-    },
-    {
       "title": "Sybil 全部开放模型限时免费：网页对话与 API 均不收费（至 2027 年 1 月 1 日 PT）",
       "desc": "Sybil 官方定价页确认，其全部开放模型用量免费至 2027 年 1 月 1 日 9:00（太平洋时间，约北京时间 1 月 2 日 1:00），同一账号可在网页对话中使用，也可通过 OpenAI 兼容 API（api.hub.sybil.com/v1）调用；免费期结束后须购买套餐或额度，官方明示届时没有免费档。官方定价页未公布免费期速率与并发上限，以账号内实际限制为准，别把长期流程押在这段免费期上。已核验 2026-12-26；官方入口：sybil.com/pricing。",
       "cats": [
@@ -408,41 +428,6 @@
       "hue": 175
     },
     {
-      "title": "微信小程序成长计划二期：10 亿 Token + 10 万张生图，报名至 12 月 31 日",
-      "desc": "腾讯云开发 CloudBase 官方文档确认，小程序成长计划二期（2026 年 7 月 1 日至 12 月 31 日）AI 资源包含 10 亿 Token 与 10 万张图片生成额度，自申请成功起 6 个月有效，一个小程序账号只能参与一次。注意额度仅限小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源使用，12 月 24 日起平台已启动来源治理，其他来源不再消耗成长计划额度，不能当通用 API Key 用。报名入口在微信公众平台「行业能力 → 小程序成长计划」。已核验 2026-12-24；官方入口：docs.cloudbase.net/ai/ai-inspire-plan。",
-      "cats": [
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "微信小程序",
-        "腾讯云",
-        "国产",
-        "免费额度",
-        "生图"
-      ],
-      "value": 0,
-      "hue": 140
-    },
-    {
-      "title": "腾讯云 TokenHub 新人体验包：每款语言模型 100 万 Token，领取至 12 月 31 日",
-      "desc": "腾讯云官方文档确认，TokenHub 为每个主账号提供一次免费体验额度，本期活动截至 2026 年 12 月 31 日：所有语言模型每款给 100 万 Token、有效期 1 年（自领取日起算），Hy3D 系列模型每款给 100 积分；每账号每模型限领一次，在模型广场「新用户福利免费体验」勾选领取或首次调用时自动领取。注意每领取一款模型会冻结账户余额（混元语言模型 30 美元、其他语言模型 10 美元），余额或授信不足会领取失败，建议只领近期要用的模型。已核验 2026-12-24；官方入口：tencentcloud.com 的 TokenHub 新人免费体验包文档。",
-      "cats": [
-        "api",
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "腾讯云",
-        "TokenHub",
-        "国产",
-        "免费 API",
-        "免费额度"
-      ],
-      "value": 0,
-      "hue": 200
-    },
-    {
       "title": "Devin Holiday Bots：创业团队得 $1,000 工作额度 + $1,000 个人额度，另送 1 个月个人 Max（至 1 月 3 日）",
       "desc": "Cognition 官方 Devin for Startups 页面确认，Holiday Bots 节日活动至 2027 年 1 月 3 日（官方页面只写 Through Jan 3，未注明时区）：符合资格的创业团队可得 $1,000 的工作场景 Bot 额度，另有 1 个月免费个人版 Devin Max 与 $1,000 个人 Bot 额度。注意这是申请制计划，面向早期 VC 背景创业公司或已有显著市场牵引的自力更生团队，滚动评审、邮件回复；计划本身另有获批后 $15,000 额度与最高 $50,000 的 1:1 充值匹配。已核验 2026-12-23；官方入口：devin.ai/startups。",
       "cats": [
@@ -572,23 +557,6 @@
       "hue": 300
     },
     {
-      "title": "蚂蚁数科 DTMaaS 冬促新客免费体验包：3,000 Credits（活动至 12 月 31 日）",
-      "desc": "蚂蚁数科大模型服务平台官方 Token Plan for Agent 活动页确认，冬促活动截止 2026 年 12 月 31 日（页面未注明具体时分与时区），新客免费体验包为 3,000 Credits（每 5 小时刷新 600、每周刷新 3,000），领取成功后有效期 3 天；页面支持模型栏列有 Qwen、GLM、Kimi、DeepSeek、MiniMax 等系列。注意页面需登录后才能领取与查看完整规则，新客定义、限领次数与免费包可用模型范围以登录后活动规则为准。已核验 2026-12-20；官方入口：maas.antdigital.com/console/token-plan-agent。",
-      "cats": [
-        "api",
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "蚂蚁数科",
-        "DTMaaS",
-        "免费 API",
-        "国产"
-      ],
-      "value": 0,
-      "hue": 212
-    },
-    {
       "title": "Dreamina Seedance 2.6 首发优惠：指定年付档至多 30 天 720p 不限量生成",
       "desc": "Dreamina 官方 Seedance 2.6 页面确认，符合条件的 Advanced、Ultra 与 Team 年付套餐可享至多 30 天 Seedance 2.6 与 2.6 Flash 的 720p 不限量视频生成；首发期积分价 720p 为 2.6 每秒 29 积分（常规 37）、Flash 每秒 10 积分（常规 14）。注意需付费年付套餐，官方页面未公布首发优惠领取截止日，地区与账号资格以定价页当期显示为准。已核验 2026-12-20；官方入口：dreamina.capcut.com/seedance/seedance-2-6。",
       "cats": [
@@ -682,38 +650,6 @@
       "hue": 210
     },
     {
-      "title": "超算互联网 SCNet 新客：注册送 1,000 万 Tokens，0.1 元首单量包六选一（至 12 月 31 日）",
-      "desc": "超算互联网官方 MaaS 特惠页确认，活动至 12 月 31 日 23:59：活动期间新注册用户可免费领 1,000 万 Tokens 量包（页面标注模型 GLM-5.3-Flash、1024K 上下文），每账号限领一次、总量有限先到先得，到账后 30 天有效；赠送额度用完后调用会自动扣现金余额，不想扣费需提前停用。另有新客首单 0.10 元量包，六款合计每账号限购一次、每日 10:00 开放、生效后 30 天有效，包括 DeepSeek-V4.1-Flash-1017 与 -261214 各 1 亿 Tokens、GLM-5.3-Flash 5,000 万、DeepSeek-V4.1-Flash 2,000 万、GLM-5.4 与 MiniMax-M4 各 1,000 万。已核验 2026-12-17；官方入口：scnet.cn/home/subject/maas/index.html。",
-      "cats": [
-        "api",
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "SCNet",
-        "超算互联网",
-        "免费额度",
-        "国产"
-      ],
-      "value": 25,
-      "hue": 212
-    },
-    {
-      "title": "GitHub Copilot Fusion：付费计划模型成本七折（至 12 月 31 日）",
-      "desc": "GitHub 官方文档确认，2026 年 12 月 31 日前，付费 Copilot 计划用户在模型选择器选用 Copilot Fusion（智能路由与编排的公开预览功能）时，模型成本享 30% 折扣；折扣作用于 Fusion 的模型用量成本。已核验 2026-12-17；官方入口：docs.github.com/en/copilot/concepts/models/copilot-fusion。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "GitHub Copilot",
-        "Copilot Fusion",
-        "编程",
-        "折扣"
-      ],
-      "value": 0,
-      "hue": 222
-    },
-    {
       "title": "Sakana Code 首发额度：前 5,000 个账号各得 $10（至 2027 年 1 月 31 日）",
       "desc": "Sakana AI 12 月 15 日发布开源编程智能体 Sakana Code（桌面版仅 macOS，CLI 支持 macOS/Linux，暂不支持 Windows），官方页确认首发额度：2027 年 1 月 31 日 23:59（日本时间）前从 Sakana Code 登录 Sakana API Platform 且符合官方条件的账号，每账号一次性得 $10 额度，新老账号均可，先到先得、满 5,000 个即提前结束；额度到账后 1 个月过期，资格由 Sakana AI 判定且不公布标准。应用与 CLI 本身免费，模型用量按量计费。已核验 2026-12-16；官方入口：sakana.ai/code。",
       "cats": [
@@ -728,22 +664,6 @@
       ],
       "value": 67,
       "hue": 200
-    },
-    {
-      "title": "ScaleDown 五款任务模型 12 月全月免费不限量（至 12 月 31 日）",
-      "desc": "ScaleDown 12 月 15 日官方公告确认：Classify、Extract、Toolcall、Summarize、Compress 五款单任务模型经 ScaleDown API 免费且不限量开放至 12 月 31 日；其中 Toolcall 在 OpenRouter 与 Vercel 上也限时免费，其余四款在第三方网关仍按输入 $0.05/百万 tokens 计费（输出免费）。这类模型只做分类、抽取、摘要、压缩、选工具等单一任务，不生成正文；官网另有新账号 5,000 万免费起步 tokens、无需绑卡。已核验 2026-12-16；官方入口：scaledown.ai。",
-      "cats": [
-        "api",
-        "limited"
-      ],
-      "tags": [
-        "ScaleDown",
-        "免费 API",
-        "工具调用",
-        "限时"
-      ],
-      "value": 0,
-      "hue": 199
     },
     {
       "title": "Nebius Builder Program：免费加入得合计 $125 额度（GPU/推理/搜索/评测）",
@@ -971,20 +891,6 @@
       ],
       "value": 0,
       "hue": 262
-    },
-    {
-      "title": "Google Gemini 学生计划（1 年免费）",
-      "desc": "美国学生 1 年免费 Google AI Pro（$19.99/月），140+ 市场为 AI Plus；需 SheerID 验证并绑卡，2026-12-31 前领取，到期自动续费；中国大陆/香港/澳门不在范围内。",
-      "cats": [
-        "student",
-        "limited"
-      ],
-      "tags": [
-        "学生",
-        "对话"
-      ],
-      "value": 1730,
-      "hue": 204
     },
     {
       "title": "ChatGPT 免费版",
