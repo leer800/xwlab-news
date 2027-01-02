@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent 规则文件拼装器 · 熊窝实验室</title>
+<meta name="description" content="勾选技术栈与协作纪律，一键生成 AGENTS.md、CLAUDE.md、Cursor 与 Trae 的 AI 编程规则文件，实时 Token 估算，一键打包 zip。">
+<link rel="canonical" href="https://xwlab.win/tools/agent-rules-builder/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf8f4;color:#1c1917;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:1120px;margin:0 auto;padding:36px 20px 64px}
+a{color:#c2410c;text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:29px;line-height:1.35;margin:16px 0 8px;max-width:760px}
+.sub{color:#57534e;max-width:760px;margin:0 0 12px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px}
+.badges span{font-size:13px;font-weight:700;color:#9a3412;background:#ffedd5;border:1px solid #fed7aa;border-radius:999px;padding:3px 12px}
+.grid{display:grid;grid-template-columns:minmax(320px,5fr) minmax(0,7fr);gap:18px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #e7e2da;border-radius:14px;padding:18px 20px;margin:0 0 16px}
+.card h2{font-size:16px;margin:0 0 4px}
+.card .desc{color:#78716c;font-size:13px;margin:0 0 12px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid #e7e2da;border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer}
+.opt:hover{border-color:#fdba74}
+.opt input{margin-top:5px;width:16px;height:16px;accent-color:#ea580c;flex:none}
+.opt b{font-size:14px;display:block}
+.opt small{color:#78716c;font-size:13px;display:block;line-height:1.5}
+.opt.on{border-color:#ea580c;background:#fff7ed}
+label.f{display:block;font-weight:700;font-size:14px;margin:14px 0 5px}
+input[type=text]{width:100%;padding:10px 12px;border:1px solid #e7e2da;border-radius:10px;font-size:15px;background:#fff;color:inherit}
+.seg{display:inline-flex;border:1px solid #e7e2da;border-radius:10px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:8px 18px;font-size:14px;font-weight:700;cursor:pointer;color:#78716c}
+.seg button.on{background:#ea580c;color:#fff}
+.preview{position:sticky;top:16px}
+@media(max-width:860px){.preview{position:static}}
+.tokbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.tok{font-weight:800;font-size:15px}
+.warn{display:none;background:#fef9c3;border:1px solid #fde047;color:#854d0e;border-radius:10px;padding:9px 12px;font-size:13px;margin:0 0 10px}
+.warn.show{display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:0}
+.tabs button{border:1px solid #e7e2da;border-bottom:0;background:#f5f0e8;color:#57534e;border-radius:9px 9px 0 0;padding:7px 12px;font-size:13px;font-family:ui-monospace,Menlo,Consolas,monospace;cursor:pointer}
+.tabs button.on{background:#1c1917;color:#faf8f4;border-color:#1c1917;font-weight:700}
+pre{margin:0;background:#1c1917;color:#ece7e0;border-radius:0 12px 12px 12px;padding:16px;overflow:auto;max-height:560px;font-size:13px;line-height:1.65;font-family:ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{border:0;border-radius:10px;padding:11px 18px;font-size:15px;font-weight:800;cursor:pointer;background:#ea580c;color:#fff}
+.btn:hover{background:#c2410c}
+.btn.ghost{background:transparent;color:#c2410c;border:1px solid #fdba74}
+.btn.ghost:hover{background:#fff7ed}
+.cross{font-size:14px;margin-top:14px;color:#57534e}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+@media(max-width:860px){.three{grid-template-columns:1fr}}
+.three .card{margin:0}
+.three h3{font-size:15px;margin:0 0 6px}
+.three p{color:#57534e;font-size:14px;margin:0}
+.footbar{margin-top:26px;background:#1c1917;color:#ece7e0;border-radius:14px;padding:22px;text-align:center}
+.footbar p{margin:0 0 12px;font-weight:800;font-size:16px}
+.footbar a{display:inline-block;background:#ea580c;color:#fff;font-weight:800;border-radius:10px;padding:10px 20px}
+.footbar a:hover{background:#c2410c;text-decoration:none}
+.hint{color:#78716c;font-size:13px;margin-top:18px}
+@media(prefers-color-scheme:dark){
+ body{background:#16130f;color:#ece7e0}.sub,.three p,.cross{color:#a8a29e}
+ .card{background:#201c17;border-color:#37312a}.opt{border-color:#37312a}.opt.on{background:#2a1d12}
+ .opt small,.card .desc,.hint{color:#a8a29e}input[type=text]{background:#16130f;border-color:#37312a}
+ .tabs button{background:#2a251f;border-color:#37312a;color:#a8a29e}.tabs button.on{background:#000;border-color:#000}
+ pre{background:#000}.badges span{background:#2a1d12;border-color:#7c2d12;color:#fdba74}
+}
+</style></head><body><div class="wrap">
+<a href="/">← 熊窝实验室</a>
+<h1>勾选你的技术栈与协作纪律，一键生成 AI 编程规则文件</h1>
+<p class="sub">告别 AI 乱改无关文件、盲目贴补丁、不写测试。勾选积木，即时拼装适配 <code>AGENTS.md</code>、<code>CLAUDE.md</code>、Cursor 与 Trae 的工程规范与状态文件包。</p>
+<div class="badges"><span>确定性模板拼装</span><span>实时 Token 估算防膨胀</span><span>一键打包 .zip</span></div>
+
+<div class="grid">
+<div id="left">
+  <div class="card">
+    <h2>项目与语言</h2>
+    <label class="f" for="proj">项目名</label>
+    <input type="text" id="proj" value="my-project" maxlength="60">
+    <label class="f">规则语言</label>
+    <div class="seg" id="langSeg">
+      <button type="button" data-lang="zh" class="on">中文</button>
+      <button type="button" data-lang="en">English（省 Token）</button>
+    </div>
+  </div>
+  <div class="card"><h2>目标客户端（可多选）</h2><p class="desc">一次勾选，同时生成多端适配文件。</p><div id="targets"></div></div>
+  <div class="card"><h2>技术栈预设（可多选）</h2><p class="desc">只勾你真正用的栈，规则越短模型越听话。</p><div id="stacks"></div></div>
+  <div class="card"><h2>协作纪律</h2><p class="desc">核心卖点：把踩坑经验固化成硬约束，默认全选推荐项。</p><div id="workflows"></div></div>
+  <div class="card"><h2>多智能体 / 长任务状态机包</h2><p class="desc">适合跨多轮、多 Agent 接力的长任务。</p><div id="statepack"></div></div>
+  <div class="card">
+    <h2>自定义禁区与验收命令</h2>
+    <label class="f" for="forbidden">禁改路径（逗号或回车分隔）</label>
+    <input type="text" id="forbidden" value=".env, migrations/">
+    <label class="f" for="verify">验收命令</label>
+    <input type="text" id="verify" value="npm run typecheck && npm test">
+  </div>
+</div>
+
+<div class="preview">
+  <div class="card">
+    <div class="tokbar"><span class="tok" id="tokTotal">总计约 0 Tokens</span><span class="hint" id="fileCount" style="margin:0"></span></div>
+    <p class="warn" id="tokWarn">⚠️ 规则偏长可能稀释模型注意力，建议精简非必要模块（单个主规则文件已超过 2,500 Tokens）。</p>
+    <div class="tabs" id="tabs"></div>
+    <pre id="preview"></pre>
+    <div class="actions">
+      <button class="btn" id="copyBtn" type="button">复制当前文件</button>
+      <button class="btn" id="zipBtn" type="button">一键下载 .zip</button>
+      <button class="btn ghost" id="resetBtn" type="button">重置为推荐配置</button>
+    </div>
+    <p class="cross"><b>准备从网上抄别人的规则或 Skill？</b> → <a href="/tools/skill-scanner/">先用 Skill/MCP 安全体检器扫一眼 →</a></p>
+  </div>
+</div>
+</div>
+
+<div class="three">
+  <div class="card"><h3>把踩坑经验固化成硬约束</h3><p>内置“先读证反问”“钉死验收标准与红线”“最小改动实现”等高信噪比工程纪律，直接放进仓库根目录就能生效。</p></div>
+  <div class="card"><h3>一处勾选，多端适配</h3><p>同时生成通用 <code>AGENTS.md</code>、Claude Code 专用 <code>CLAUDE.md</code> 以及带合法 Frontmatter 的 Cursor <code>.mdc</code> 文件，团队协作零摩擦。</p></div>
+  <div class="card"><h3>自带 Token 体积预警</h3><p>规则文件不是越长越好，实时估算总 Token 数，超过阈值自动提醒精简，防止稀释模型注意力。</p></div>
+</div>
+
+<div class="footbar">
+  <p>想看更多 AI 编程实战工作流与每日精选工具？</p>
+  <a href="/">回到 xwlab.win 首页 →</a>
+</div>
+<p class="hint">全部在你的浏览器本地拼装，不上传任何内容，也不调用大模型。生成的规则文件不含任何推广文案。熊窝实验室 XW Lab · <a href="/news/">每日 AI 日报</a> · <a href="/ai-deals/">AI 优惠情报站</a> · <a href="/skills/">技能库</a></p>
+</div>
+
+<script>
+"use strict";
+/* 确定性模板数据：group / label / description / zh / en 片段 */
+var TARGETS=[
+ {id:"agents_md",path:"AGENTS.md",label:"AGENTS.md",desc:"通用 / Codex，多数 AI 编程工具都认"},
+ {id:"claude_md",path:"CLAUDE.md",label:"CLAUDE.md",desc:"Claude Code 专用"},
+ {id:"cursor_mdc",path:".cursor/rules/project.mdc",label:".cursor/rules/project.mdc",desc:"Cursor，自动注入 YAML Frontmatter"},
+ {id:"trae_md",path:".trae/rules/project_rules.md",label:".trae/rules/project_rules.md",desc:"Trae 项目规则"}
+];
+var MODULES=[
+ {id:"stack-nextjs-tailwind",group:"stack",label:"Next.js + Tailwind",desc:"App Router、Server Components 优先",
+  zh:"### Next.js + Tailwind\n- 默认使用 App Router 与 Server Components；只有需要浏览器 API 或交互状态时才加 `\"use client\"`，且把客户端组件压到叶子节点。\n- 数据获取放在服务端（Server Component / Route Handler / Server Action），不在客户端组件里裸调内部 API。\n- 样式只用 Tailwind 工具类与项目已有设计令牌，不新增全局 CSS、不写内联 style 堆砌；复用已有组件，不为单次使用造抽象。\n- 改路由、缓存或渲染模式（static/dynamic）前，先说明对构建产物与缓存失效的影响。",
+  en:"### Next.js + Tailwind\n- Use App Router and Server Components by default; add `\"use client\"` only for browser APIs or interactive state, pushed to leaf components.\n- Fetch data on the server (Server Component / Route Handler / Server Action), not via ad-hoc client calls to internal APIs.\n- Style with Tailwind utilities and existing design tokens only; no new global CSS, no inline-style piles. Reuse existing components; no abstraction for a single use.\n- Before changing routing, caching, or render mode (static/dynamic), state the impact on build output and cache invalidation."},
+ {id:"stack-cf-workers",group:"stack",label:"Cloudflare Pages + Workers + D1",desc:"边缘运行时约束、绑定与迁移纪律",
+  zh:"### Cloudflare Pages + Workers + D1\n- 代码运行在 Workers 运行时：不用 Node 专有 API（fs、net、child_process 等），需要时先确认 nodejs_compat 是否开启。\n- 所有外部资源走绑定（D1 / KV / R2 / 环境变量），不在代码里硬编码密钥、账号 ID 或连接串。\n- D1 表结构变更只走迁移文件，先写可回滚的迁移再改查询；禁止直接改线上库结构。\n- 注意 Workers 的 CPU 时间与子请求上限：循环里不逐条发请求，能批量就批量，能缓存就缓存。",
+  en:"### Cloudflare Pages + Workers + D1\n- Code runs on the Workers runtime: no Node-only APIs (fs, net, child_process) unless nodejs_compat is confirmed enabled.\n- Access external resources via bindings (D1 / KV / R2 / env vars); never hardcode secrets, account IDs, or connection strings.\n- D1 schema changes go through migration files only, written to be reversible before queries change; never alter the production schema directly.\n- Respect Workers CPU-time and subrequest limits: no per-item requests in loops; batch and cache where possible."},
+ {id:"stack-fastapi",group:"stack",label:"Python + FastAPI",desc:"类型标注、异步边界与依赖注入",
+  zh:"### Python + FastAPI\n- 所有函数写完整类型标注，请求/响应模型用 Pydantic 定义，不用裸 dict 在层与层之间传数据。\n- 路由层只做参数校验与调用服务层，业务逻辑不写在路由函数里。\n- 异步边界要干净：async 函数里不调用阻塞 IO，同步库调用放进线程池或换异步客户端。\n- 新增依赖前先说明理由并锁定版本；不为一个小功能引入重型框架。",
+  en:"### Python + FastAPI\n- Full type annotations everywhere; request/response shapes are Pydantic models, never bare dicts passed between layers.\n- Route handlers only validate input and call the service layer; no business logic in route functions.\n- Keep async boundaries clean: no blocking IO inside async functions; offload sync libraries to a thread pool or use async clients.\n- Justify and pin any new dependency; no heavy framework for a small feature."},
+ {id:"stack-static-astro",group:"stack",label:"纯静态前端 / Astro",desc:"零运行时、构建期生成、少 JS",
+  zh:"### 纯静态前端 / Astro\n- 默认零客户端 JS：能构建期生成的就构建期生成，交互才加岛屿组件，并写明为什么需要。\n- 不引入运行时后端依赖；数据在构建期拉取并落盘，构建失败要能定位到具体数据源。\n- 图片与字体做尺寸与格式优化，不把未压缩的大图直接进仓库。\n- 保持页面在无 JS 时可读：核心内容不依赖脚本渲染。",
+  en:"### Static frontend / Astro\n- Zero client JS by default: generate at build time where possible; add island components only for real interaction, with a stated reason.\n- No runtime backend dependencies; fetch data at build time and persist it, with build failures traceable to a specific source.\n- Optimize image/font size and format; never commit uncompressed large assets.\n- Pages must stay readable without JS: core content never depends on script rendering."},
+ {id:"wf-read-before-edit",group:"workflow",recommended:true,label:"先读证反问，再写代码",desc:"动工前通读相关代码，列前提、边界与坑",
+  zh:"### 先读证反问，再写代码\n- 动工前先通读与任务相关的现有代码、配置与测试，确认当前实现长什么样，再动手。\n- 先列出：隐含前提、边界条件、最容易踩的坑；前提不成立或信息不足时先反问，不猜着写。\n- 引用代码时给出文件与位置证据，不凭记忆描述不存在的函数、字段或接口。",
+  en:"### Read and challenge before editing\n- Before writing code, read the relevant existing code, config, and tests to confirm how things actually work today.\n- List first: implicit assumptions, boundary conditions, and the most likely pitfalls. If an assumption fails or information is missing, ask instead of guessing.\n- Cite file and location as evidence; never describe functions, fields, or APIs from memory that may not exist."},
+ {id:"wf-acceptance-redlines",group:"workflow",recommended:true,label:"钉死验收与红线",desc:"开工前明确 3 条“怎么算过”和 2 条“不能碰”",
+  zh:"### 钉死验收与红线\n- 开工前写明 3 条验收标准（怎么算过，必须可观察、可复现）和 2 条红线（绝对不能碰什么）。\n- 验收标准中途要改，先说明原因并确认，不悄悄降低标准让自己过关。\n- 交付时逐条对照验收标准汇报结果，过了就是过了，没过就明说没过。",
+  en:"### Pin acceptance criteria and red lines\n- Before starting, write down 3 acceptance criteria (what \"done\" means, observable and reproducible) and 2 red lines (what must not be touched).\n- If criteria need to change mid-task, explain why and get confirmation; never quietly lower the bar to pass.\n- On delivery, report against each criterion one by one. Passed is passed; not passed is stated plainly."},
+ {id:"wf-minimal-change",group:"workflow",recommended:true,label:"最小改动实现",desc:"小步拆解、禁止顺手重构、追根因不贴补丁",
+  zh:"### 最小改动实现\n- 按小步拆解修改，每步只解决一个问题，改完能独立验证。\n- 禁止顺手重构无关代码、改无关文件、调整无关格式；发现问题先记录，单独提议。\n- 遇错追根因：先复现、定位、再修复，不用 try/except 吞错、不加特判绕过、不贴表面补丁。",
+  en:"### Minimal-change implementation\n- Break work into small steps, each solving one problem and independently verifiable.\n- No drive-by refactors, unrelated file edits, or formatting churn. Note unrelated issues and propose them separately.\n- Chase root causes: reproduce, localize, then fix. No swallowing errors, no special-case bypasses, no surface patches."},
+ {id:"wf-verify-output",group:"workflow",recommended:true,label:"自检闭环输出",desc:"交付前跑校验命令并贴真实输出",
+  zh:"### 自检闭环输出\n- 交付前必须运行本文件「验收」一节的校验命令，并贴出真实输出（成功或失败都贴）。\n- 不凭空声称“已通过”“应该没问题”；没跑的检查就明说没跑，并说明原因。\n- 校验失败时先修到通过或明确汇报失败点，不把红的说成绿的。",
+  en:"### Verified delivery\n- Before delivering, run the verification command in the Verification section and paste the real output, pass or fail.\n- Never claim \"it passes\" or \"should be fine\" without evidence; if a check was not run, say so and why.\n- If verification fails, fix it or report the exact failure. Never present red as green."},
+ {id:"state-files-pack",group:"state_files",label:"长任务状态机包（PLAN / NEXT_STEP / RESULT）",desc:"额外生成三个状态文件，主规则追加接力协议",
+  zh:"### 长任务状态协议\n- 每轮开工先读 `NEXT_STEP.md`，确认本轮目标与上轮遗留问题，再动手。\n- 计划变更先更新 `PLAN.md` 再执行；完工后更新 `RESULT.md`（做了什么、验证结果、遗留问题）和 `NEXT_STEP.md`（下一步第一件事）。\n- 状态文件只记事实与决定，不记流水账；过时内容直接改掉，不堆积。",
+  en:"### Long-task state protocol\n- At the start of every round, read `NEXT_STEP.md` to confirm this round's goal and leftovers before touching code.\n- Update `PLAN.md` before executing a plan change; on completion update `RESULT.md` (what was done, verification results, open issues) and `NEXT_STEP.md` (the very next step).\n- State files record facts and decisions only, no activity logs; replace stale content instead of piling up.",
+  extra_files:[
+   {path:"PLAN.md",
+    content_zh:"# PLAN — 任务计划\n\n## 目标\n（一句话：这件事做完后，什么会变得不一样）\n\n## 验收标准（怎么算过）\n1. \n2. \n3. \n\n## 红线（绝对不能碰）\n1. \n2. \n\n## 步骤拆解\n- [ ] 第一步：\n- [ ] 第二步：\n- [ ] 第三步：\n\n## 风险与未知\n- \n",
+    content_en:"# PLAN — Task plan\n\n## Goal\n(One sentence: what will be different when this is done)\n\n## Acceptance criteria (what \"done\" means)\n1. \n2. \n3. \n\n## Red lines (must not touch)\n1. \n2. \n\n## Steps\n- [ ] Step 1:\n- [ ] Step 2:\n- [ ] Step 3:\n\n## Risks and unknowns\n- \n"},
+   {path:"NEXT_STEP.md",
+    content_zh:"# NEXT_STEP — 下一步\n\n## 本轮目标\n（这一轮只做这一件事）\n\n## 上轮遗留\n- \n\n## 开工前先确认\n- [ ] 已读 PLAN.md 与 RESULT.md\n- [ ] 本轮验收标准明确\n\n## 完工后更新\n- [ ] RESULT.md：做了什么、验证结果、遗留问题\n- [ ] NEXT_STEP.md：下一步第一件事\n",
+    content_en:"# NEXT_STEP — Next step\n\n## This round's goal\n(One thing only this round)\n\n## Leftovers from last round\n- \n\n## Before starting\n- [ ] Read PLAN.md and RESULT.md\n- [ ] This round's acceptance criteria are clear\n\n## After finishing\n- [ ] RESULT.md: what was done, verification results, open issues\n- [ ] NEXT_STEP.md: the very next step\n"},
+   {path:"RESULT.md",
+    content_zh:"# RESULT — 执行结果\n\n## 本轮做了什么\n- \n\n## 验证结果（贴真实输出）\n```\n（校验命令的真实输出）\n```\n\n## 对照验收标准\n1. \n2. \n3. \n\n## 遗留问题\n- \n",
+    content_en:"# RESULT — Outcome\n\n## What was done this round\n- \n\n## Verification (paste real output)\n```\n(real output of the verification command)\n```\n\n## Against acceptance criteria\n1. \n2. \n3. \n\n## Open issues\n- \n"}
+  ]}
+];
+var DEFAULTS={targets:["agents_md"],modules:["wf-read-before-edit","wf-acceptance-redlines","wf-minimal-change","wf-verify-output"],lang:"zh",proj:"my-project",forbidden:".env, migrations/",verify:"npm run typecheck && npm test"};
+var state=JSON.parse(JSON.stringify(DEFAULTS));
+var currentTab=0, generated=[];
+
+function el(id){return document.getElementById(id)}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function estTokens(text){
+  var cjk=(text.match(/[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/g)||[]).length;
+  return Math.ceil(cjk/1.5+(text.length-cjk)/4);
+}
+function buildOptions(containerId,items,kind){
+  var box=el(containerId);box.innerHTML="";
+  items.forEach(function(it){
+    var lab=document.createElement("label");lab.className="opt";
+    var cb=document.createElement("input");cb.type="checkbox";cb.value=it.id;
+    cb.checked=(kind==="target"?state.targets:state.modules).indexOf(it.id)>=0;
+    lab.classList.toggle("on",cb.checked);
+    cb.addEventListener("change",function(){
+      var arr=kind==="target"?state.targets:state.modules;
+      if(cb.checked){if(arr.indexOf(it.id)<0)arr.push(it.id)}
+      else{var i=arr.indexOf(it.id);if(i>=0)arr.splice(i,1)}
+      lab.classList.toggle("on",cb.checked);render();
+    });
+    var txt=document.createElement("span");
+    txt.innerHTML="<b>"+esc(it.label)+"</b><small>"+esc(it.desc)+"</small>";
+    lab.appendChild(cb);lab.appendChild(txt);box.appendChild(lab);
+  });
+}
+function mainContent(lang){
+  var proj=state.proj.trim()||"my-project";
+  var parts=[];
+  parts.push(lang==="zh"
+    ? "# "+proj+" — Agent 工程规则\n\n本文件是本仓库的工程规范。所有 AI 编程工具与协作者在改代码前先读完本文件，并按其中的纪律执行；与口头指令冲突时，先指出冲突再确认。"
+    : "# "+proj+" — Agent engineering rules\n\nThis file is the engineering rulebook for this repository. Every AI coding tool and collaborator reads it before changing code and follows its discipline; if an instruction conflicts with it, surface the conflict first.");
+  var stacks=MODULES.filter(function(m){return m.group==="stack"&&state.modules.indexOf(m.id)>=0});
+  if(stacks.length)parts.push((lang==="zh"?"## 技术栈\n\n":"## Tech stack\n\n")+stacks.map(function(m){return lang==="zh"?m.zh:m.en}).join("\n\n"));
+  var wfs=MODULES.filter(function(m){return m.group==="workflow"&&state.modules.indexOf(m.id)>=0});
+  if(wfs.length)parts.push((lang==="zh"?"## 协作纪律\n\n":"## Working discipline\n\n")+wfs.map(function(m){return lang==="zh"?m.zh:m.en}).join("\n\n"));
+  var forb=state.forbidden.split(/[,\n，]/).map(function(s){return s.trim()}).filter(Boolean);
+  if(forb.length)parts.push((lang==="zh"
+    ? "## 禁区（未经明确确认不得修改）\n\n":"## Forbidden paths (do not modify without explicit confirmation)\n\n")
+    +forb.map(function(p){return "- `"+p+"`"}).join("\n")
+    +(lang==="zh"?"\n\n确需修改时，先说明原因、影响范围与回滚方式，确认后再动。":"\n\nIf a change here is truly required, explain the reason, blast radius, and rollback plan first, then wait for confirmation."));
+  var verify=state.verify.trim();
+  if(verify)parts.push((lang==="zh"
+    ? "## 验收\n\n交付前运行并贴出真实输出：\n\n```bash\n"+verify+"\n```"
+    : "## Verification\n\nRun before delivering and paste the real output:\n\n```bash\n"+verify+"\n```"));
+  var pack=MODULES.filter(function(m){return m.id==="state-files-pack"&&state.modules.indexOf(m.id)>=0})[0];
+  if(pack)parts.push(lang==="zh"?pack.zh:pack.en);
+  return parts.join("\n\n")+"\n";
+}
+function generate(){
+  var files=[],body=mainContent(state.lang);
+  TARGETS.forEach(function(t){
+    if(state.targets.indexOf(t.id)<0)return;
+    var content=body;
+    if(t.id==="cursor_mdc")content="---\ndescription: Project engineering rules\nalwaysApply: true\n---\n\n"+body;
+    files.push({path:t.path,content:content,main:true,tokens:estTokens(content)});
+  });
+  var pack=MODULES.filter(function(m){return m.id==="state-files-pack"&&state.modules.indexOf(m.id)>=0})[0];
+  if(pack)pack.extra_files.forEach(function(f){
+    var c=state.lang==="zh"?f.content_zh:f.content_en;
+    files.push({path:f.path,content:c,main:false,tokens:estTokens(c)});
+  });
+  return files;
+}
+function render(){
+  generated=generate();
+  if(currentTab>=generated.length)currentTab=Math.max(0,generated.length-1);
+  var total=generated.reduce(function(s,f){return s+f.tokens},0);
+  el("tokTotal").textContent="总计约 "+total.toLocaleString()+" Tokens";
+  el("fileCount").textContent=generated.length?("共 "+generated.length+" 个文件"):"尚未选择目标客户端";
+  el("tokWarn").classList.toggle("show",generated.some(function(f){return f.main&&f.tokens>2500}));
+  var tabs=el("tabs");tabs.innerHTML="";
+  generated.forEach(function(f,i){
+    var b=document.createElement("button");b.type="button";
+    b.textContent=f.path+" · "+f.tokens.toLocaleString();
+    b.className=i===currentTab?"on":"";
+    b.addEventListener("click",function(){currentTab=i;render()});
+    tabs.appendChild(b);
+  });
+  el("preview").textContent=generated.length?generated[currentTab].content:"（勾选至少一个目标客户端后，这里实时预览生成内容）";
+}
+/* 纯前端 zip（stored 无压缩，UTF-8 文件名），零外部依赖 */
+var CRC_TABLE=null;
+function crc32(bytes){
+  if(!CRC_TABLE){CRC_TABLE=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;CRC_TABLE[n]=c>>>0}}
+  var crc=0xFFFFFFFF;
+  for(var i=0;i<bytes.length;i++)crc=CRC_TABLE[(crc^bytes[i])&0xFF]^(crc>>>8);
+  return (crc^0xFFFFFFFF)>>>0;
+}
+function makeZip(files){
+  var enc=new TextEncoder(),chunks=[],central=[],offset=0;
+  function u16(v){return [v&255,(v>>>8)&255]}
+  function u32(v){return [v&255,(v>>>8)&255,(v>>>16)&255,(v>>>24)&255]}
+  files.forEach(function(f){
+    var name=enc.encode(f.path),data=enc.encode(f.content),crc=crc32(data);
+    var local=[].concat(u32(0x04034b50),u16(20),u16(0x0800),u16(0),u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(name.length),u16(0));
+    chunks.push(new Uint8Array(local),name,data);
+    central.push([].concat(u32(0x02014b50),u16(20),u16(20),u16(0x0800),u16(0),u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(name.length),u16(0),u16(0),u16(0),u16(0),u32(0),u32(offset)),name);
+    offset+=local.length+name.length+data.length;
+  });
+  var centralSize=central.reduce(function(s,c){return s+c.length},0);
+  var end=[].concat(u32(0x06054b50),u16(0),u16(0),u16(files.length),u16(files.length),u32(centralSize),u32(offset),u16(0));
+  central.forEach(function(c){chunks.push(new Uint8Array(c))});
+  chunks.push(new Uint8Array(end));
+  return new Blob(chunks,{type:"application/zip"});
+}
+function refreshInputs(){
+  el("proj").value=state.proj;el("forbidden").value=state.forbidden;el("verify").value=state.verify;
+  Array.prototype.forEach.call(el("langSeg").children,function(b){b.classList.toggle("on",b.dataset.lang===state.lang)});
+  buildOptions("targets",TARGETS,"target");
+  buildOptions("stacks",MODULES.filter(function(m){return m.group==="stack"}),"module");
+  buildOptions("workflows",MODULES.filter(function(m){return m.group==="workflow"}),"module");
+  buildOptions("statepack",MODULES.filter(function(m){return m.group==="state_files"}),"module");
+}
+el("proj").addEventListener("input",function(e){state.proj=e.target.value;render()});
+el("forbidden").addEventListener("input",function(e){state.forbidden=e.target.value;render()});
+el("verify").addEventListener("input",function(e){state.verify=e.target.value;render()});
+Array.prototype.forEach.call(el("langSeg").children,function(b){
+  b.addEventListener("click",function(){state.lang=b.dataset.lang;refreshInputs();render()});
+});
+el("copyBtn").addEventListener("click",function(){
+  if(!generated.length)return;
+  var btn=el("copyBtn"),text=generated[currentTab].content;
+  function done(){btn.textContent="已复制 ✓";setTimeout(function(){btn.textContent="复制当前文件"},1600)}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,function(){fallback()});
+  else fallback();
+  function fallback(){
+    var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);
+    ta.select();try{document.execCommand("copy");done()}catch(e){}document.body.removeChild(ta);
+  }
+});
+el("zipBtn").addEventListener("click",function(){
+  if(!generated.length)return;
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(makeZip(generated));
+  a.download=(state.proj.trim()||"my-project")+"-agent-rules.zip";
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+});
+el("resetBtn").addEventListener("click",function(){
+  state=JSON.parse(JSON.stringify(DEFAULTS));currentTab=0;refreshInputs();render();
+});
+refreshInputs();render();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
