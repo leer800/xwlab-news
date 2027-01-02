@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "snapshot_date": "2027-01-02",
+ "generated_at": "2027-01-02 10:02",
+ "generated_at_kind": "real",
+ "executed_at": "2027-01-02 10:02",
+ "news_date": "2027-01-02",
+ "pool_date": "2027-01-02",
+ "status": "ok",
+ "freshness": {
+  "expected_news_date": "2027-01-02",
+  "expected_pool_date": "2027-01-01",
+  "news_state": "fresh",
+  "pool_state": "fresh",
+  "status": "ok"
+ },
+ "dropped_old_rows": 0,
+ "inputs": {
+  "news_sha256": "ea17b725e21cd14c03ab68ef8a05a1461dde32f7c7cffe1d00a531f02129f2bb",
+  "candidates_sha256": "588d0a3438d953ec02b63221f1dc03e5379d56588775960a6ca0b62fc36d650b"
+ },
+ "themes": [
+  {
+   "theme": "HBM memory and context storage",
+   "weight": 3109.0,
+   "evidence": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "MU",
+     "company": "Micron Technology"
+    },
+    {
+     "ticker": "SNDK",
+     "company": "Sandisk"
+    }
+   ]
+  },
+  {
+   "theme": "Physical AI and robotics",
+   "weight": 3036.0,
+   "evidence": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027? - Nasdaq",
+   "tickers": [
+    {
+     "ticker": "MU",
+     "company": "Micron Technology"
+    },
+    {
+     "ticker": "SNDK",
+     "company": "Sandisk"
+    },
+    {
+     "ticker": "STX",
+     "company": "Seagate Technology"
+    }
+   ]
+  },
+  {
+   "theme": "AI inference serving and networking",
+   "weight": 2598.0,
+   "evidence": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "tickers": [
+    {
+     "ticker": "AMZN",
+     "company": "Amazon"
+    },
+    {
+     "ticker": "MU",
+     "company": "Micron Technology"
+    },
+    {
+     "ticker": "NVDA",
+     "company": "NVIDIA"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "The Verge：2027 年的新科技法律登场",
+   "source": "The Verge AI",
+   "published": "2027-01-02T07:45:00+08:00",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+  },
+  {
+   "title": "The Verge：Anthropic 承认「无意中」把聊天与位置数据发给了第三方，持续两年多",
+   "source": "The Verge AI",
+   "published": "2027-01-02T08:20:00+08:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+   "title": "The Verge：Plaud 称黑客可能已访问你的私人录音与对话",
+   "source": "The Verge AI",
+   "published": "2027-01-02T08:15:00+08:00",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+  },
+  {
+   "title": "HN：localhost 自带自动子域名（849 分、195 条讨论）",
+   "source": "Hacker News",
+   "published": "2027-01-02T08:10:00+08:00",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+  },
+  {
+   "title": "HN：Ask HN——AI 取代开发者后，你打算转行做什么（382 分、805 条讨论）",
+   "source": "Hacker News",
+   "published": "2027-01-02T08:00:00+08:00",
+   "url": "https://news.ycombinator.com/item?id=51146328"
+  },
+  {
+   "title": "HN：如果瓶颈是软件需求而非供给呢（443 分、426 条讨论）",
+   "source": "Hacker News",
+   "published": "2027-01-02T07:55:00+08:00",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+  }
+ ],
+ "signals": [
+  {
+   "ticker": "AMZN",
+   "company": "Amazon",
+   "total_score": "80",
+   "change": "-0.67%",
+   "quote_time": "2026-12-31T21:00:01.000Z"
+  },
+  {
+   "ticker": "MU",
+   "company": "Micron Technology",
+   "total_score": "80",
+   "change": "-2.61%",
+   "quote_time": "2026-12-31T21:00:01.000Z"
+  },
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA",
+   "total_score": "80",
+   "change": "-1.33%",
+   "quote_time": "2026-12-31T21:00:01.000Z"
+  },
+  {
+   "ticker": "SNDK",
+   "company": "Sandisk",
+   "total_score": "80",
+   "change": "-2.08%",
+   "quote_time": "2026-12-31T21:00:01.000Z"
+  },
+  {
+   "ticker": "STX",
+   "company": "Seagate Technology",
+   "total_score": "80",
+   "change": "-1.10%",
+   "quote_time": "2026-12-31T21:00:01.000Z"
+  },
+  {
+   "ticker": "WDC",
+   "company": "Western Digital",
+   "total_score": "80",
+   "change": "-1.92%",
+   "quote_time": "2026-12-31T21:00:01.000Z"
+  }
+ ],
+ "content_hash": "695e545980aa7753461913fc8cf09f2dd0b114a3f0f2ebfd2afaa3d4df4e6d98",
+ "artifact_sha256": "029f4e9aa6a55d4b862d4f566f243eba00d3c64e1d19f9020608766072bbf873"
+}
