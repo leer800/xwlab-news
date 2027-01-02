@@ -343,10 +343,10 @@ a.card b span:not(.tag){display:inline}
   <p class="grow" data-i18n="portal.grow">一套会自己长大的系统：资讯站每天早上筛一遍全网，播客跟着日报出新一期，优惠情报逐条核对官网——每多一个技能，熊窝能自己干的活就多一件。</p>
 
   <div class="stats">
-    <div class="stat"><b><span id="stat-skills" data-count="58">0</span><i> 个</i></b><span data-i18n="portal.stat.skills">AI 技能</span></div>
-    <div class="stat"><b><span id="stat-episodes" data-count="27">0</span><i> 期</i></b><span data-i18n="portal.stat.episodes">熊窝说播客</span></div>
-    <div class="stat"><b><span id="stat-deals" data-count="65">0</span><i> 条</i></b><span data-i18n="portal.stat.deals">优惠情报在册</span></div>
-    <div class="stat"><b><span id="stat-news" data-count="339">0</span><i> 条</i></b><span data-i18n="portal.stat.news">近两周资讯</span></div>
+    <div class="stat"><b><span id="stat-skills" data-count="58">0</span><i data-i18n="portal.unit.skills"> 个</i></b><span data-i18n="portal.stat.skills">AI 技能</span></div>
+    <div class="stat"><b><span id="stat-episodes" data-count="27">0</span><i data-i18n="portal.unit.episodes"> 期</i></b><span data-i18n="portal.stat.episodes">熊窝说播客</span></div>
+    <div class="stat"><b><span id="stat-deals" data-count="65">0</span><i data-i18n="portal.unit.deals"> 条</i></b><span data-i18n="portal.stat.deals">优惠情报在册</span></div>
+    <div class="stat"><b><span id="stat-news" data-count="339">0</span><i data-i18n="portal.unit.news"> 条</i></b><span data-i18n="portal.stat.news">近两周资讯</span></div>
   </div>
 
   <p class="latest" id="latest">最近更新加载中…</p>
@@ -439,11 +439,20 @@ document.querySelectorAll('[data-count]').forEach(el=>{statEls[el.id.replace('st
   const [news,eps]=await Promise.all(jobs);
   Object.values(statEls).forEach(el=>countUp(el,+el.dataset.count));
   const el=document.getElementById('latest'),parts=[];
-  if(news&&news.daily&&news.daily.title)
-    parts.push('今日日报 <a href="/news/">《'+news.daily.title+'》</a>');
-  if(Array.isArray(eps)&&eps.length&&eps[0].title)
-    parts.push('最新播客 <a href="/podcast/">'+eps[0].title+'</a>');
-  el.innerHTML=parts.length?('最近更新：'+parts.join(' · ')):'资讯站与播客每日自动更新中';
+  const L=window.__XW_LANG__||'zh', pre=L==='zh'?'':'/'+L;
+  const T={zh:['今日日报','最新播客','最近更新：','资讯站与播客每日自动更新中'],
+    'zh-tw':['今日日報','最新 Podcast','最近更新：','資訊站與 Podcast 每日自動更新中'],
+    en:['Today\'s briefing','Latest episode','Latest: ','News and podcast update daily'],
+    ja:['本日の日報','最新エピソード','最新の更新：','ニュースとポッドキャストは毎日更新']}[L];
+  let dailyTitle=news&&news.daily&&news.daily.title, epTitle=Array.isArray(eps)&&eps.length&&eps[0].title;
+  if(L!=='zh'){
+    try{const ln=await (await fetch('/data.'+L+'.json')).json(); if(ln.daily&&ln.daily.title)dailyTitle=ln.daily.title;}catch(e){}
+    try{const meta=await (await fetch('/podcast/episodes.meta.'+L+'.json')).json();
+      if(eps&&eps[0]&&meta[eps[0].date])epTitle=meta[eps[0].date].title;}catch(e){}
+  }
+  if(dailyTitle)parts.push(T[0]+' <a href="'+pre+'/news/">'+dailyTitle+'</a>');
+  if(epTitle)parts.push(T[1]+' <a href="'+pre+'/podcast/">'+epTitle+'</a>');
+  el.innerHTML=parts.length?(T[2]+parts.join(' · ')):T[3];
 })();
 const cards=[...document.querySelectorAll('a.card')];
 if(reduced){cards.forEach(c=>c.classList.add('in'))}

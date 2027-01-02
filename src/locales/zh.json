@@ -79,5 +79,9 @@
  "news.more": "再看一批",
  "news.archive": "ARCHIVE 往期日报",
  "news.rss": "RSS 订阅",
- "news.copy": "复制 RSS 地址"
+ "news.copy": "复制 RSS 地址",
+ "portal.unit.skills": " 个",
+ "portal.unit.episodes": " 期",
+ "portal.unit.deals": " 条",
+ "portal.unit.news": " 条"
 }

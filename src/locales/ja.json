@@ -79,5 +79,9 @@
  "news.more": "もっと見る",
  "news.archive": "ARCHIVE 過去の日報",
  "news.rss": "RSS購読",
- "news.copy": "RSS URLをコピー"
+ "news.copy": "RSS URLをコピー",
+ "portal.unit.skills": " 個",
+ "portal.unit.episodes": " 回",
+ "portal.unit.deals": " 件",
+ "portal.unit.news": " 本"
 }

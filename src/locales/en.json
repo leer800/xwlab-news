@@ -79,5 +79,9 @@
  "news.more": "Show more",
  "news.archive": "ARCHIVE Past briefings",
  "news.rss": "RSS feed",
- "news.copy": "Copy RSS URL"
+ "news.copy": "Copy RSS URL",
+ "portal.unit.skills": "",
+ "portal.unit.episodes": "",
+ "portal.unit.deals": "",
+ "portal.unit.news": ""
 }
