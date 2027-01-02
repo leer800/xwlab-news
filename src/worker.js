@@ -592,7 +592,7 @@ async function poolApiInner(request, env, slug, action) {
        FROM codes WHERE pool_slug = ?`).bind(cfg.max_claims_per_code, slug).first();
     const out = { status: cfg.status, available: row?.available || 0,
       total_valid_claims: row?.total_claims || 0, total_submitted: row?.total_submitted || 0 };
-    await env.POOL_KV.put("stats:" + slug, JSON.stringify(out), { expirationTtl: 30 });
+    await env.POOL_KV.put("stats:" + slug, JSON.stringify(out), { expirationTtl: 60 });
     return poolJson(out);
   }
 
