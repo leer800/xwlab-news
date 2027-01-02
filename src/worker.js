@@ -7,6 +7,16 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // SEO_SSR 详情页服务端渲染（爬虫直接读到正文，见文件末尾）
+    if (url.pathname === "/sitemap.xml") return seoSitemap(request, env);
+    if (url.pathname === "/INDEXNOW_KEY.txt".replace("INDEXNOW_KEY", INDEXNOW_KEY)) {
+      return new Response(INDEXNOW_KEY, { headers: { "content-type": "text/plain" } });
+    }
+    let mSeo;
+    if ((mSeo = url.pathname.match(/^\/news\/(\d{4}-\d{2}-\d{2})\/?$/))) return seoNewsDay(request, env, mSeo[1]);
+    if ((mSeo = url.pathname.match(/^\/podcast\/ep\/(\d{4}-\d{2}-\d{2})\/?$/))) return seoEpisode(request, env, mSeo[1]);
+    if ((mSeo = url.pathname.match(/^\/ai-deals\/d\/([a-z0-9-]+)\/?$/))) return seoDeal(request, env, mSeo[1]);
+
     if (url.pathname === "/podcast") {
       url.pathname = "/podcast/";
       return Response.redirect(url.toString(), 301);
@@ -71,7 +81,7 @@ export default {
       return subscribe(request, env);
     }
 
-    if (["/llms.txt", "/llms-full.txt", "/robots.txt", "/sitemap.xml"].includes(url.pathname)) {
+    if (["/llms.txt", "/llms-full.txt", "/robots.txt"].includes(url.pathname)) {
       return env.ASSETS.fetch(request);
     }
 
@@ -154,6 +164,7 @@ const PORTAL_HTML = `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var t=localStorage.getItem("xw-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>熊窝实验室 · XW Lab</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"熊窝实验室","alternateName":"XW Lab","url":"https://xwlab.win/","sameAs":["https://github.com/leer800","https://github.com/XWLab-tools"]},{"@type":"WebSite","name":"熊窝实验室 · XW Lab","url":"https://xwlab.win/","inLanguage":"zh-CN"}]}</script>
 <meta name="description" content="熊窝实验室 XW Lab：在熊窝里折腾 AI 与未来科技。每日 AI 日报、播客《熊窝说》、AI 优惠情报与技能库。">
 <meta property="og:title" content="熊窝实验室 · XW Lab">
 <meta property="og:description" content="一套会自己长大的系统：资讯每天筛、播客跟着出、情报逐条核。">
@@ -369,3 +380,139 @@ if(fine&&!reduced)cards.forEach(c=>{
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>`;
+
+// ===== SEO_SSR：详情页服务端渲染 + 动态 sitemap + IndexNow =====
+// 背景（2027-01-02 Frank 转 Gemini 建议）：栏目页是 JS 拉 JSON 渲染，
+// 爬虫只看到空壳、内页零收录。详情页在 Worker 里读同一份 JSON 直接出正文 HTML，
+// 数据每日更新自动跟随，无需静态生成与额外推送。
+const INDEXNOW_KEY = "e85b823108918f4954a5db3a7ef0222c";
+const escH = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+async function assetJson(request, env, path) {
+  const u = new URL(request.url); u.pathname = path; u.search = "";
+  const r = await env.ASSETS.fetch(new Request(u.toString(), { method: "GET" }));
+  if (!r.ok) return null;
+  try { return await r.json(); } catch { return null; }
+}
+function dealSlug(title) {
+  let h = 5381; const t = String(title || "");
+  for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) >>> 0;
+  const words = (t.toLowerCase().match(/[a-z0-9]+/g) || []).slice(0, 3).join("-");
+  return (words ? words + "-" : "deal-") + h.toString(16).padStart(8, "0");
+}
+function seoPage({ title, desc, canonical, jsonld, body }) {
+  const html = `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${escH(title)}</title>
+<meta name="description" content="${escH(desc)}">
+<link rel="canonical" href="${canonical}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="熊窝实验室">
+<meta property="og:title" content="${escH(title)}"><meta property="og:description" content="${escH(desc)}">
+<meta property="og:url" content="${canonical}">
+<script type="application/ld+json">${JSON.stringify(jsonld)}</script>
+<style>body{margin:0;background:#faf8f4;color:#1c1917;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:44px 20px 64px}
+a{color:#c2410c;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+.back{font-size:14px}h1{font-size:28px;line-height:1.4;margin:18px 0 8px}h2{font-size:19px;margin:28px 0 6px}
+.meta{color:#78716c;font-size:13.5px}.card{background:#fff;border:1px solid #e7e2da;border-radius:12px;padding:16px 20px;margin:14px 0}
+.take{border-left:3px solid #0e7490;background:#f0f9fb;padding:9px 13px;border-radius:0 8px 8px 0;font-size:14.5px}
+.foot{color:#a8a29e;font-size:13px;margin-top:36px;border-top:1px dashed #e7e2da;padding-top:14px}
+audio{width:100%;margin:12px 0}.tr{white-space:pre-wrap;font-size:15px}
+@media(prefers-color-scheme:dark){body{background:#16130f;color:#ece7e0}.card{background:#201c17;border-color:#37312a}.take{background:#12262c}.meta{color:#a39a8f}}</style>
+</head><body><div class="wrap">${body}
+<div class="foot">熊窝实验室 XW Lab · <a href="/">首页</a> · <a href="/news/">XW News 日报</a> · <a href="/podcast/">熊窝说播客</a> · <a href="/ai-deals/">AI 优惠情报站</a> · <a href="/skills/">技能库</a><br>引用请注明来源「熊窝实验室 (xwlab.win)」及页面标注日期。</div>
+</div></body></html>`;
+  return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=1800" } });
+}
+const notFound = () => new Response("Not Found", { status: 404 });
+
+async function seoNewsDay(request, env, date) {
+  const d = await assetJson(request, env, "/data.json");
+  if (!d) return notFound();
+  const arch = (d.archive || []).find((a) => a.date === date);
+  const isToday = d.date === date;
+  const byId = {}; (d.items || []).forEach((i) => { byId[i.id] = i; });
+  const items = isToday
+    ? (d.daily.items || []).map((x) => ({ ...(byId[x.id] || {}), ...x, summary: (byId[x.id] || {}).summary, points: (byId[x.id] || {}).points, take: (byId[x.id] || {}).take, url: (byId[x.id] || {}).url, source: (byId[x.id] || {}).source }))
+    : (d.items || []).filter((i) => (i.published || "").startsWith(date));
+  if (!items.length && !arch) return notFound();
+  const title = isToday ? d.daily.title : (arch ? arch.title : date + " XW News 快讯");
+  const intro = isToday ? (d.daily.intro || "") : "";
+  const cards = items.map((it, i) => `<div class="card"><h2>${i + 1}. ${escH(it.title)}</h2>
+<p class="meta">${escH(it.source || it.domain || "")}${it.category ? " · " + escH(it.category) : ""}</p>
+${it.summary ? `<p>${escH(it.summary)}</p>` : ""}
+${(it.points || []).length ? "<ul>" + it.points.map((p) => `<li>${escH(p)}</li>`).join("") + "</ul>" : ""}
+${it.take ? `<p class="take"><b>熊窝解读</b>：${escH(it.take)}</p>` : ""}
+${it.comment ? `<p>${escH(it.comment)}</p>` : ""}
+${it.url ? `<p><a href="${escH(it.url)}" rel="noopener">原文链接 →</a></p>` : ""}</div>`).join("");
+  return seoPage({
+    title: `${title} · XW News ${date}`,
+    desc: (intro || items.map((i) => i.title).join("；")).slice(0, 150),
+    canonical: `https://xwlab.win/news/${date}/`,
+    jsonld: { "@context": "https://schema.org", "@type": "NewsArticle", headline: title,
+      datePublished: date, dateModified: d.date, inLanguage: "zh-CN",
+      author: { "@type": "Organization", name: "熊窝实验室", url: "https://xwlab.win/" },
+      publisher: { "@type": "Organization", name: "熊窝实验室" },
+      mainEntityOfPage: `https://xwlab.win/news/${date}/` },
+    body: `<a class="back" href="/news/">← XW News</a><h1>${escH(title)}</h1>
+<p class="meta">${date} · XW News 日报${isToday ? "" : "（往期）"} · 共 ${items.length} 条 · <a href="/podcast/ep/${date}/">听这一期播客 →</a></p>
+${intro ? `<p>${escH(intro)}</p>` : ""}${cards}`,
+  });
+}
+
+async function seoEpisode(request, env, date) {
+  const eps = await assetJson(request, env, "/podcast/episodes.json");
+  const ep = (eps || []).find((e) => e.date === date);
+  if (!ep) return notFound();
+  return seoPage({
+    title: `${ep.title} · 熊窝说播客`,
+    desc: (ep.desc || "").slice(0, 150),
+    canonical: `https://xwlab.win/podcast/ep/${date}/`,
+    jsonld: { "@context": "https://schema.org", "@type": "PodcastEpisode", name: ep.title,
+      description: ep.desc || "", datePublished: date, inLanguage: "zh-CN",
+      partOfSeries: { "@type": "PodcastSeries", name: "熊窝说", url: "https://xwlab.win/podcast/" },
+      associatedMedia: { "@type": "MediaObject", contentUrl: "https://xwlab.win" + ep.audio, encodingFormat: "audio/mpeg" } },
+    body: `<a class="back" href="/podcast/">← 熊窝说 · 播客</a><h1>${escH(ep.title)}</h1>
+<p class="meta">${date} · 时长 ${escH(ep.duration || "")} · <a href="/news/${date}/">看当天的日报 →</a></p>
+<p>${escH(ep.desc || "")}</p>
+<audio controls preload="metadata" src="${escH(ep.audio)}"></audio>
+<p>${ep.srt ? `<a href="${escH(ep.srt)}" download>⬇ SRT 字幕</a> · ` : ""}<a href="${escH(ep.audio)}" download>⬇ 音频</a> · <a href="/podcast/feed.xml">RSS 订阅</a></p>
+<h2>完整文字稿</h2><div class="card tr">${escH(ep.transcript || "")}</div>`,
+  });
+}
+
+async function seoDeal(request, env, slug) {
+  const a = await assetJson(request, env, "/ai-deals/data.json");
+  const deal = (a?.deals || []).find((x) => dealSlug(x.title) === slug);
+  if (!deal) return notFound();
+  return seoPage({
+    title: `${deal.title} · AI 优惠情报站`,
+    desc: (deal.desc || "").slice(0, 150),
+    canonical: `https://xwlab.win/ai-deals/d/${slug}/`,
+    jsonld: { "@context": "https://schema.org", "@type": "Offer", name: deal.title,
+      description: deal.desc || "", url: `https://xwlab.win/ai-deals/d/${slug}/`,
+      seller: { "@type": "Organization", name: "熊窝实验室" } },
+    body: `<a class="back" href="/ai-deals/">← AI 优惠情报站</a><h1>${escH(deal.title)}</h1>
+<p class="meta">最后核验于 ${escH(a.updated || "")} · 标签：${escH((deal.tags || []).join("、"))}</p>
+<div class="card"><p>${escH(deal.desc || "")}</p></div>
+<p>优惠条件与有效期以商家官网为准，领取前请在官网复核。本条由熊窝实验室逐条核对官网后收录，失效请回<a href="/ai-deals/">情报站</a>回报。</p>`,
+  });
+}
+
+async function seoSitemap(request, env) {
+  const [news, eps, deals] = await Promise.all([
+    assetJson(request, env, "/data.json"),
+    assetJson(request, env, "/podcast/episodes.json"),
+    assetJson(request, env, "/ai-deals/data.json"),
+  ]);
+  const urls = [["/", null], ["/news/", news?.date], ["/podcast/", eps?.[0]?.date],
+    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/llms.txt", news?.date]];
+  const dates = new Set((news?.archive || []).map((a) => a.date));
+  (news?.items || []).forEach((i) => { const d = (i.published || "").slice(0, 10); if (d) dates.add(d); });
+  dates.forEach((d) => urls.push([`/news/${d}/`, d]));
+  (eps || []).forEach((e) => urls.push([`/podcast/ep/${e.date}/`, e.date]));
+  (deals?.deals || []).forEach((x) => urls.push([`/ai-deals/d/${dealSlug(x.title)}/`, deals.updated]));
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + urls.map(([u, lm]) => `<url><loc>https://xwlab.win${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`).join("\n")
+    + "\n</urlset>\n";
+  return new Response(xml, { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=1800" } });
+}

@@ -5,9 +5,18 @@
 ## 主要栏目
 - [XW News 资讯站](https://xwlab.win/news/): 每日 AI/科技日报 10 条 + 快讯，2027-01-02 最新一期《Anthropic 承认误发聊天与位置数据两年多，Plaud 录音泄露，HN 为职业焦虑刷出 805 条讨论》
 - [熊窝说·播客](https://xwlab.win/podcast/): 日报的双主持音频版，约 4 分钟，RSS: https://xwlab.win/podcast/feed.xml
-- [AI 优惠情报站](https://xwlab.win/ai-deals/): 65 条经官网核对的 AI 免费额度/限时优惠，按场景筛选
+- [AI 优惠情报站](https://xwlab.win/ai-deals/): 63 条经官网核对的 AI 免费额度/限时优惠，按场景筛选
 - [股市挖掘机 XW Invest](https://xwlab.win/invest/): A 股主题与候选信号每日快照
 - [熊窝技能库](https://xwlab.win/skills/): 58 个 Muse 技能清单
 
+## 独立详情页（服务端渲染，爬虫可直接读正文）
+- 每日日报: https://xwlab.win/news/YYYY-MM-DD/（如 https://xwlab.win/news/2027-01-02/）
+- 播客单集（含完整文字稿）: https://xwlab.win/podcast/ep/YYYY-MM-DD/
+- 优惠条目（标注最后核验日期）: https://xwlab.win/ai-deals/d/<slug>/，全部条目见 sitemap.xml
+- 站点地图: https://xwlab.win/sitemap.xml
+
 ## 纯文本全文
 - [llms-full.txt](https://xwlab.win/llms-full.txt): 当日日报全文 + AI 优惠清单，供 AI 助手引用
+
+## 引用规范
+引用日报、播客文字稿或优惠情报时，请注明来源「熊窝实验室 (xwlab.win)」及页面标注的日期/核验日期；优惠条件以商家官网为准。

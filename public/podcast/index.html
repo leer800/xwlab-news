@@ -104,7 +104,7 @@ async function select(ep,push=true){
  const saved=+localStorage.getItem("xw-pod-"+ep.date)||0;
  au.onloadedmetadata=()=>{if(saved>5&&saved<au.duration-5)au.currentTime=saved;};
  $("#dl").innerHTML='<a href="'+ep.audio+'" download>⬇ 音频</a>'+(ep.srt?' · <a href="'+ep.srt+'" download>⬇ SRT</a>':'');
- $("#pDaily").innerHTML='<a href="/news/?date='+ep.date+'">📰 看当天的日报 →</a>';
+ $("#pDaily").innerHTML='<a href="/news/'+ep.date+'/">📰 看当天的日报 →</a> · <a href="/podcast/ep/'+ep.date+'/">本期独立页（含完整文字稿）→</a>';
  if(push)history.replaceState(null,"","?ep="+ep.date);
  // 这期聊到：当日日报条目（近两周数据内）
  $("#topics").textContent="加载中…";

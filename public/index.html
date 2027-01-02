@@ -289,7 +289,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   $("#stTotal").textContent = d.stats.total;
   $("#stSrc").textContent = d.stats.sources;
   $("#stUpd").textContent = relTime(d.generated_at);
-  $("#dTitle").textContent = d.daily.title;
+  $("#dTitle").innerHTML = '<a href="/news/' + d.date + '/" style="text-decoration:none;color:inherit">' + d.daily.title.replace(/&/g,"&amp;").replace(/</g,"&lt;") + '</a>';
   $("#dDate").textContent = d.daily.date_text;
   $("#dIntro").textContent = d.daily.intro;
   $("#dList").innerHTML = d.daily.items.map((x,i)=>

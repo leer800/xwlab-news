@@ -1,3 +1,23 @@
 User-agent: *
 Allow: /
+
+# 显式放行主流 AI 搜索与引用爬虫（GEO，2027-01-02）
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://xwlab.win/sitemap.xml
