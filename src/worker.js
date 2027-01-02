@@ -322,6 +322,16 @@ footer .proto{border:1px dashed var(--line);border-radius:10px;padding:10px 14px
       <b>股票池</b>
       <span>ai-stock-pool 自托管，自动发现与快照。</span>
     </a>
+    <a class="card span2" href="/tools/ai-cost-calculator/">
+      <span class="ico">🧮</span><span class="go">↗</span>
+      <b>订阅 vs. API 回本计算器<span class="tag">小工具</span></b>
+      <span>买 $20/$100 会员还是直连 API？按用量、上下文与缓存命中率，10 秒算出回本临界点。</span>
+    </a>
+    <a class="card span2" href="/tools/agent-rules-builder/">
+      <span class="ico">🧩</span><span class="go">↗</span>
+      <b>Agent 规则文件拼装器<span class="tag">小工具</span></b>
+      <span>勾选积木，本地生成 AGENTS.md / CLAUDE.md / Cursor 规则包，零 LLM、即下即用。</span>
+    </a>
   </div>
 </div>
 <script>
