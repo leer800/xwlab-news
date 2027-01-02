@@ -442,7 +442,7 @@ document.querySelectorAll('[data-count]').forEach(el=>{statEls[el.id.replace('st
   const L=window.__XW_LANG__||'zh', pre=L==='zh'?'':'/'+L;
   const T={zh:['今日日报','最新播客','最近更新：','资讯站与播客每日自动更新中'],
     'zh-tw':['今日日報','最新 Podcast','最近更新：','資訊站與 Podcast 每日自動更新中'],
-    en:['Today\'s briefing','Latest episode','Latest: ','News and podcast update daily'],
+    en:["Today's briefing",'Latest episode','Latest: ','News and podcast update daily'],
     ja:['本日の日報','最新エピソード','最新の更新：','ニュースとポッドキャストは毎日更新']}[L];
   let dailyTitle=news&&news.daily&&news.daily.title, epTitle=Array.isArray(eps)&&eps.length&&eps[0].title;
   if(L!=='zh'){
