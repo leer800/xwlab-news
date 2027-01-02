@@ -1,51 +1,226 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>订阅 vs. API 回本计算器 · 熊窝实验室</title>
-<meta name="description" content="免费额度用完后，按量付费 API 和包月订阅哪个划算？输入月用量与单价，一算便知。">
+<title>订阅 vs. API 回本计算器：月费套餐还是按量计费划算 · 熊窝实验室</title>
+<meta name="description" content="拖动你的真实用量，按上下文长度与 Prompt 缓存命中率，10 秒算出 Claude / ChatGPT / Google AI 订阅月费与 API 按量计费的月度账单对比和回本临界点。100% 本地计算，价格逐项标注核验日期。">
 <link rel="canonical" href="https://xwlab.win/tools/ai-cost-calculator/">
+<meta property="og:title" content="订阅 vs. API 回本计算器 · 熊窝实验室">
+<meta property="og:description" content="买 $20/$100 会员，还是直连 API + Prompt Caching？拖动用量，秒算回本临界点。">
+<meta property="og:url" content="https://xwlab.win/tools/ai-cost-calculator/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"订阅 vs. API 回本计算器","url":"https://xwlab.win/tools/ai-cost-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"zh-CN","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"熊窝实验室","url":"https://xwlab.win/"}}</script>
 <style>
-body{margin:0;background:#faf8f4;color:#1c1917;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
-.wrap{max-width:680px;margin:0 auto;padding:44px 20px 64px}
-a{color:#c2410c;text-decoration:none}a:hover{text-decoration:underline}
-h1{font-size:28px;margin:14px 0 6px}.sub{color:#78716c}
-.card{background:#fff;border:1px solid #e7e2da;border-radius:14px;padding:20px 22px;margin:16px 0}
-label{display:block;font-weight:700;font-size:14px;margin:14px 0 5px}
-input{width:100%;box-sizing:border-box;padding:11px 13px;border:1px solid #e7e2da;border-radius:10px;font-size:16px}
-.result{font-size:17px;font-weight:800;margin-top:18px;line-height:1.8}
-.hint{color:#78716c;font-size:13px}
-@media(prefers-color-scheme:dark){body{background:#16130f;color:#ece7e0}.card{background:#201c17;border-color:#37312a}input{background:#16130f;color:#ece7e0;border-color:#37312a}}
+:root{--bg:#faf8f4;--card:#fff;--ink:#1c1917;--mut:#78716c;--line:#e7e2da;--acc:#c2410c;--acc2:#ea580c;--good:#15803d;--bar:#d6d0c4}
+@media(prefers-color-scheme:dark){:root{--bg:#16130f;--card:#201c17;--ink:#ece7e0;--mut:#a39a8f;--line:#37312a;--acc:#fb923c;--acc2:#f97316;--good:#4ade80;--bar:#4a4238}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 64px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+h1{font-size:clamp(24px,4.5vw,36px);line-height:1.3;margin:22px 0 8px}
+.sub{color:var(--mut);font-size:16px;max-width:760px;margin:0}
+.badges{margin:14px 0 4px;display:flex;flex-wrap:wrap;gap:8px}
+.badges span{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--mut);background:var(--card)}
+.grid{display:grid;grid-template-columns:400px 1fr;gap:18px;margin-top:20px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card h2{font-size:16px;margin:0 0 12px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+button{font:inherit;cursor:pointer}
+.pill{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13.5px}
+.pill.on{background:var(--acc2);border-color:var(--acc2);color:#fff;font-weight:700}
+.ctl{margin:16px 0 2px}
+.ctl .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ctl label{font-weight:700;font-size:14px}
+.ctl .val{display:flex;align-items:center;gap:5px;color:var(--mut);font-size:13px;white-space:nowrap}
+.ctl input[type=number]{width:82px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px;text-align:right}
+.ctl input[type=range]{width:100%;accent-color:var(--acc2);margin:6px 0 0}
+.hint{color:var(--mut);font-size:12.5px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--mut);padding:5px 16px;font-size:13.5px}
+.seg button.on{background:var(--acc2);color:#fff;font-weight:700}
+select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:14.5px;margin:4px 0 12px}
+.concl{font-size:17.5px;line-height:1.85}
+.concl b{color:var(--acc)}
+.concl .save{color:var(--good);font-weight:800}
+.copy{margin-top:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 16px;font-size:14px}
+.bars{margin-top:6px}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:10px;align-items:center;padding:6px 0;font-size:13.5px}
+@media(max-width:560px){.bar-row{grid-template-columns:118px 1fr 80px}}
+.bar-row .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-row.sel .nm{font-weight:800;color:var(--acc)}
+.track{height:16px;background:var(--bg);border-radius:5px;overflow:hidden}
+.fill{height:100%;background:var(--bar);border-radius:5px;transition:width .18s}
+.fill.base{background:var(--acc2)}
+.fill.sel{background:var(--good)}
+.bar-row .amt{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+tr.sel td{background:color-mix(in srgb,var(--acc2) 8%,transparent)}
+td:last-child{white-space:nowrap}
+td .note{display:block;color:var(--mut);font-size:12px;font-weight:400}
+.pos{color:var(--acc)}.neg{color:var(--good);font-weight:700}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+.why .card h3{margin:0 0 6px;font-size:15px}
+.why p{margin:0;color:var(--mut);font-size:14px}
+.cta{margin-top:18px;text-align:center;padding:26px 22px}
+.cta h2{font-size:19px;margin:0 0 6px}
+.cta p{color:var(--mut);margin:0 auto 14px;max-width:620px}
+.cta a.btn{display:inline-block;background:var(--acc2);color:#fff;font-weight:700;border-radius:12px;padding:11px 22px}
+.cta a.btn:hover{text-decoration:none;opacity:.92}
+.foot{color:var(--mut);font-size:13px;margin-top:26px;line-height:1.9}
+.err{color:var(--acc);font-weight:700}
 </style></head><body><div class="wrap">
-<a href="/ai-deals/">← AI 优惠情报站</a>
-<h1>订阅 vs. API 回本计算器</h1>
-<p class="sub">免费额度用完后，按量付费和包月订阅哪个划算？填三个数：</p>
-<div class="card">
-<label>每月用量（百万 tokens）</label>
-<input id="tokens" type="number" min="0" step="0.1" value="10">
-<label>API 单价（元 / 百万 tokens，输入输出混合估算）</label>
-<input id="price" type="number" min="0" step="0.1" value="7">
-<label>订阅月费（元 / 月）</label>
-<input id="sub" type="number" min="0" step="1" value="140">
-<div class="result" id="out"></div>
-<p class="hint">口径：只比现金支出，不含订阅附带的额度上限、限速、模型差异与汇率。单价请以你实际用的模型官网价为准；先去 <a href="/ai-deals/">AI 优惠情报站</a> 看有没有免费额度能覆盖。</p>
+<div class="top"><a href="/ai-deals/">← AI 优惠情报站</a><a href="/">熊窝实验室首页</a></div>
+<h1>订阅月费 vs. API 按量计费：怎么用才不花冤枉钱？</h1>
+<p class="sub">纠结买 $20/$100 官方会员，还是直接走 API + Prompt Caching？拖动你的真实用量，10 秒算出月度账单对比与回本临界点。</p>
+<div class="badges"><span>100% 本地实时计算</span><span>含 Prompt 缓存折扣</span><span id="verified">数据核验日期：加载中…</span></div>
+
+<div class="grid">
+<section class="card" aria-label="用量参数">
+<h2>你的用量</h2>
+<div class="presets" id="presets"></div>
+<div id="sliders"></div>
+<div class="ctl"><div class="row"><label>显示货币</label>
+<span class="seg" id="curseg"><button data-cur="CNY">¥ 人民币</button><button data-cur="USD">$ 美元</button></span></div></div>
+<div class="ctl"><div class="row"><label for="fx">汇率（¥ / $，可微调）</label>
+<span class="val"><input type="number" id="fx" min="1" max="20" step="0.01"></span></div>
+<p class="hint">纯前端计算，不接外部汇率接口；按你实际换汇成本改。</p></div>
+<div class="ctl"><label for="subsel">基准订阅套餐</label><select id="subsel"></select></div>
+<div class="ctl"><label for="modelsel">对比的 API 模型</label><select id="modelsel"></select></div>
+</section>
+
+<section>
+<div class="card"><h2>结论</h2><div class="concl" id="concl">正在加载价格数据…</div>
+<button class="copy" id="copy">🔗 复制当前测算链接</button> <span class="hint" id="copied"></span></div>
+<div class="card" style="margin-top:18px"><h2>月度账单对比</h2><div class="bars" id="bars"></div>
+<p class="hint">橙色 = 基准订阅；绿色 = 你选的 API 模型；其余为同用量下各模型 API 月费。点下方表格行可切换对比模型。</p></div>
+</section>
 </div>
-<p class="hint">熊窝实验室 XW Lab · <a href="/">首页</a> · <a href="/news/">每日 AI 日报</a> · <a href="/podcast/">熊窝说播客</a></p>
+
+<section class="card" style="margin-top:18px"><h2>全部模型明细（同用量）</h2>
+<div style="overflow-x:auto"><table id="tbl"><thead><tr>
+<th>API 模型</th><th>输入 / 缓存 / 输出<br>($/1M tokens)</th><th>月费</th><th>vs 基准订阅</th><th>回本日均轮次</th><th></th>
+</tr></thead><tbody></tbody></table></div>
+<p class="hint" id="pricenote"></p></section>
+
+<div class="why">
+<div class="card"><h3>打破「订阅一定更划算」的错觉</h3><p>轻中度用户买 $20 月费套餐往往用不满额度；开启 Prompt Caching 后，日常写代码的 API 成本可能远低于预期。</p></div>
+<div class="card"><h3>把隐藏变量摊开算清</h3><p>真正拉开 API 账单差距的不是单价，而是「平均上下文长度」和「缓存命中率」——拖一下上面两个滑块就知道。</p></div>
+<div class="card"><h3>随模型降价持续更新</h3><p>所有价格独立维护在公开配置 <a href="pricing.json">pricing.json</a> 中，主流模型调价或推出新套餐时同步更新，随时回来复算。</p></div>
+</div>
+
+<section class="card cta"><h2>还没决定付费？先用免费额度跑一阵</h2>
+<p>我们在 xwlab.win/ai-deals/ 逐条实测了当前免绑卡、可导出标准 API 的免费额度与官方优惠，先领完再算账。</p>
+<a class="btn" href="/ai-deals/">去 AI 优惠情报站看看 →</a></section>
+
+<p class="foot"><b>口径说明：</b>只比现金支出。API 月费 = 月调用次数 ×（平均输入 ×[(1−缓存率)×输入价 + 缓存率×缓存价] + 平均输出 × 输出价）÷ 100 万；回本日均轮次 = 订阅月费 ÷（活跃天数 × 单次 API 均价），向上取整。未计：缓存写入费（部分厂商另收）、Batch/错峰折扣（DeepSeek 已按高峰价、错峰半价）、订阅的限速与额度上限、模型能力差异、税费与地区价差。价格以各厂商官网为准，逐项核验日期见表格。<br>
+熊窝实验室 XW Lab · <a href="/">首页</a> · <a href="/news/">每日 AI 日报</a> · <a href="/podcast/">熊窝说播客</a> · <a href="/ai-deals/">AI 优惠情报站</a> · <a href="/skills/">技能库</a></p>
 </div>
 <script>
-function calc(){
-  var t=+document.getElementById('tokens').value||0,
-      p=+document.getElementById('price').value||0,
-      s=+document.getElementById('sub').value||0,
-      api=t*p, out=document.getElementById('out');
-  if(p<=0){out.textContent='填上 API 单价再算。';return}
-  var breakeven=s/p;
-  out.innerHTML='按量付费每月约 <b>¥'+api.toFixed(0)+'</b>，订阅每月 <b>¥'+s.toFixed(0)+'</b>。<br>'+
-    (api<s?'你这个用量<b>按量付费更划算</b>，每月省约 ¥'+(s-api).toFixed(0)+'。'
-          :'你这个用量<b>订阅更划算</b>，每月省约 ¥'+(api-s).toFixed(0)+'。')+
-    '<br>回本点：月用量超过 <b>'+breakeven.toFixed(1)+' 百万 tokens</b> 后订阅开始占优。';
+"use strict";
+const PRESETS=[
+ {id:"light",name:"轻度问答 / 翻译",days:20,req:15,in:1500,out:600,cache:0.10},
+ {id:"daily_coder",name:"日常 AI 写代码",days:22,req:60,in:12000,out:1500,cache:0.65},
+ {id:"heavy_agent",name:"重度 Agent / 长上下文",days:26,req:150,in:35000,out:2000,cache:0.75}];
+const CTLS=[
+ {k:"days",label:"活跃天数（天/月）",min:1,max:31,step:1,unit:"天"},
+ {k:"req",label:"日均调用轮次",min:1,max:500,step:1,unit:"轮/天"},
+ {k:"in",label:"平均输入 Token（含上下文）",min:500,max:200000,step:500,unit:"tokens"},
+ {k:"out",label:"平均输出 Token",min:100,max:20000,step:100,unit:"tokens"},
+ {k:"cache",label:"Prompt 缓存命中率",min:0,max:90,step:1,unit:"%"}];
+let P=null;
+const S={preset:"daily_coder",days:22,req:60,in:12000,out:1500,cache:0.65,cur:"CNY",fx:7.25,sub:"",model:""};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function money(usd){const v=S.cur==="CNY"?usd*S.fx:usd,sym=S.cur==="CNY"?"¥":"$";
+ return sym+(v>=100?v.toFixed(0):v>=10?v.toFixed(1):v.toFixed(2));}
+function apiCost(m){const calls=S.days*S.req;
+ const input=calls*S.in/1e6*((1-S.cache)*m.input_per_1m_usd+S.cache*m.cached_input_per_1m_usd);
+ const output=calls*S.out/1e6*m.output_per_1m_usd;
+ return{total:input+output,input,output,calls};}
+function breakEven(subUsd,m){const c=apiCost(m);if(c.calls<=0||c.total<=0)return Infinity;
+ return Math.ceil(subUsd/(S.days*(c.total/c.calls)));}
+function syncURL(){const q=new URLSearchParams({days:S.days,req:S.req,in:S.in,out:S.out,
+ cache:S.cache.toFixed(2),cur:S.cur,fx:S.fx,sub:S.sub,model:S.model});
+ history.replaceState(null,"","?"+q.toString());}
+function render(){
+ if(!P)return;
+ const sub=P.subscriptions.find(x=>x.id===S.sub)||P.subscriptions[0];
+ const model=P.api_models.find(x=>x.id===S.model)||P.api_models[0];
+ S.sub=sub.id;S.model=model.id;
+ document.querySelectorAll("#presets .pill").forEach(b=>b.classList.toggle("on",b.dataset.id===S.preset));
+ document.querySelectorAll("#curseg button").forEach(b=>b.classList.toggle("on",b.dataset.cur===S.cur));
+ for(const c of CTLS){const v=c.k==="cache"?Math.round(S.cache*100):S[c.k];
+  $("rg-"+c.k).value=v;$("num-"+c.k).value=v;}
+ $("fx").value=S.fx;$("subsel").value=S.sub;$("modelsel").value=S.model;
+ const c=apiCost(model),be=breakEven(sub.monthly_price_usd,model);
+ const delta=sub.monthly_price_usd-c.total;
+ $("concl").innerHTML=
+  `按你的用量（${S.days} 天 × ${S.req} 轮/天，输入 ${S.in.toLocaleString()} / 输出 ${S.out.toLocaleString()} tokens，缓存命中 ${Math.round(S.cache*100)}%），走 <b>${esc(model.name)} API</b> 每月约 <b>${money(c.total)}</b>，`+
+  (delta>=0?`比买 ${esc(sub.name)}（${money(sub.monthly_price_usd)}/月）<span class="save">省 ${money(delta)}/月</span>；每天超过 <b>${be} 轮</b> 才建议转订阅。`
+           :`比买 ${esc(sub.name)}（${money(sub.monthly_price_usd)}/月）<b>贵 ${money(-delta)}/月</b>——你这个用量订阅更划算；API 要降到每天 <b>${be} 轮</b> 以内才回本。`)+
+  `<br><span class="hint">其中输入 ${money(c.input)}（含缓存折扣）+ 输出 ${money(c.output)}，月调用 ${c.calls.toLocaleString()} 次，单次均价 ${money(c.total/c.calls)}。</span>`;
+ const rows=[{name:sub.name+"（订阅）",usd:sub.monthly_price_usd,cls:"base",sel:false},
+  ...P.api_models.map(m=>({name:m.name,usd:apiCost(m).total,cls:m.id===S.model?"sel":"",sel:m.id===S.model}))
+   .sort((a,b)=>a.usd-b.usd)];
+ const max=Math.max(...rows.map(r=>r.usd),0.01);
+ $("bars").innerHTML=rows.map(r=>`<div class="bar-row${r.sel?" sel":""}"><span class="nm" title="${esc(r.name)}">${esc(r.name)}</span>
+  <span class="track"><span class="fill ${r.cls}" style="display:block;width:${Math.max(1.5,r.usd/max*100)}%"></span></span>
+  <span class="amt">${money(r.usd)}/月</span></div>`).join("");
+ const sorted=[...P.api_models].sort((a,b)=>apiCost(a).total-apiCost(b).total);
+ document.querySelector("#tbl tbody").innerHTML=sorted.map(m=>{const mc=apiCost(m);
+  const d=mc.total-sub.monthly_price_usd;
+  return `<tr data-id="${m.id}" class="${m.id===S.model?"sel":""}" style="cursor:pointer" title="点选为对比模型">
+  <td><b>${esc(m.name)}</b><span class="note">${esc(m.provider)} · 核验 ${esc(m.last_verified_at)}${m.free_tier_note?" · "+esc(m.free_tier_note):""}</span></td>
+  <td>$${m.input_per_1m_usd} / $${m.cached_input_per_1m_usd} / $${m.output_per_1m_usd}</td>
+  <td><b>${money(mc.total)}</b></td>
+  <td class="${d<0?"neg":"pos"}">${d<0?"省 "+money(-d):"贵 "+money(d)}</td>
+  <td>${breakEven(sub.monthly_price_usd,m)} 轮/天</td>
+  <td>${m.deal_slug?`<a href="/ai-deals/d/${esc(m.deal_slug)}/" onclick="event.stopPropagation()">查看免费额度 / 实测优惠 →</a>`:""}</td></tr>`;}).join("");
+ document.querySelectorAll("#tbl tbody tr").forEach(tr=>tr.addEventListener("click",()=>{S.model=tr.dataset.id;render();}));
+ syncURL();
 }
-['tokens','price','sub'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
-calc();
+function buildControls(){
+ $("presets").innerHTML=PRESETS.map(p=>`<button class="pill" data-id="${p.id}">${p.name}</button>`).join("");
+ document.querySelectorAll("#presets .pill").forEach(b=>b.addEventListener("click",()=>{
+  const p=PRESETS.find(x=>x.id===b.dataset.id);Object.assign(S,{preset:p.id,days:p.days,req:p.req,in:p.in,out:p.out,cache:p.cache});render();}));
+ $("sliders").innerHTML=CTLS.map(c=>`<div class="ctl"><div class="row"><label for="rg-${c.k}">${c.label}</label>
+  <span class="val"><input type="number" id="num-${c.k}" min="${c.min}" max="${c.max}" step="${c.step}"> ${c.unit}</span></div>
+  <input type="range" id="rg-${c.k}" min="${c.min}" max="${c.max}" step="${c.step}"></div>`).join("");
+ for(const c of CTLS){
+  const set=v=>{v=Math.min(c.max,Math.max(c.min,+v||c.min));
+   if(c.k==="cache")S.cache=v/100;else S[c.k]=v;S.preset="custom";render();};
+  $("rg-"+c.k).addEventListener("input",e=>set(e.target.value));
+  $("num-"+c.k).addEventListener("change",e=>set(e.target.value));}
+ document.querySelectorAll("#curseg button").forEach(b=>b.addEventListener("click",()=>{S.cur=b.dataset.cur;render();}));
+ $("fx").addEventListener("change",e=>{S.fx=Math.min(20,Math.max(1,+e.target.value||7.25));render();});
+ $("subsel").addEventListener("change",e=>{S.sub=e.target.value;render();});
+ $("modelsel").addEventListener("change",e=>{S.model=e.target.value;render();});
+ $("copy").addEventListener("click",async()=>{syncURL();
+  try{await navigator.clipboard.writeText(location.href);$("copied").textContent="已复制，打开即还原这组参数 ✓";}
+  catch(e){$("copied").textContent="复制失败，请手动复制地址栏链接";}});
+}
+function fromURL(){const q=new URLSearchParams(location.search);
+ const num=(k,lo,hi)=>{const v=parseFloat(q.get(k));return isFinite(v)?Math.min(hi,Math.max(lo,v)):null;};
+ let v;if((v=num("days",1,31))!==null)S.days=v;if((v=num("req",1,500))!==null)S.req=v;
+ if((v=num("in",500,200000))!==null)S.in=v;if((v=num("out",100,20000))!==null)S.out=v;
+ if((v=num("cache",0,0.9))!==null)S.cache=v;if((v=num("fx",1,20))!==null)S.fx=v;
+ if(["USD","CNY"].includes(q.get("cur")))S.cur=q.get("cur");
+ if(q.get("sub"))S.sub=q.get("sub");if(q.get("model"))S.model=q.get("model");
+ if([...q.keys()].length)S.preset="custom";}
+buildControls();fromURL();
+fetch("pricing.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>{
+ P=d;S.fx=new URLSearchParams(location.search).has("fx")?S.fx:(d.meta.default_fx_rate_cny||S.fx);
+ if(!P.subscriptions.some(x=>x.id===S.sub))S.sub=d.meta.default_subscription_id;
+ if(!P.api_models.some(x=>x.id===S.model))S.model=d.meta.default_model_id;
+ $("verified").textContent="数据核验日期："+d.meta.last_verified_at;
+ $("pricenote").textContent=d.meta.note||"";
+ $("subsel").innerHTML=P.subscriptions.map(s=>`<option value="${s.id}">${esc(s.name)} — $${s.monthly_price_usd}/月${s.yearly_monthly_usd?"（年付折合 $"+s.yearly_monthly_usd+"）":""} · ${esc(s.notes)}</option>`).join("");
+ $("modelsel").innerHTML=P.api_models.map(m=>`<option value="${m.id}">${esc(m.name)}（${esc(m.provider)}）</option>`).join("");
+ render();
+}).catch(()=>{$("concl").innerHTML='<span class="err">价格数据 pricing.json 加载失败，请刷新重试。</span>';});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
