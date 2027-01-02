@@ -56,5 +56,11 @@
   "lang_banner_text": "ブラウザの言語は {lang} のようです。切り替えますか？",
   "lang_banner_switch": "今すぐ切替",
   "lang_banner_dismiss": "この言語のまま"
- }
+ },
+ "shell.news.title": "XW News · AIとテックを毎日ふるい分け",
+ "shell.deals.title": "AIお得情報ステーション",
+ "shell.skills.title": "スキルライブラリ · XW Lab",
+ "shell.calc.title": "サブスク vs. API 損益分岐計算機 · XW Lab",
+ "shell.pool.h1": "招待コード互助プール",
+ "nav.lang_switch": "言語"
 }

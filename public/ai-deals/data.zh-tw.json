@@ -1,0 +1,2077 @@
+{
+ "updated": "2027-01-02",
+ "stats": {
+  "total": 63,
+  "active": 40,
+  "limited": 35,
+  "api": 23,
+  "student": 4,
+  "totalSave": 3304
+ },
+ "deals": [
+  {
+   "title": "超算互聯網 SCNet 新客送 1,000 萬 Token：GLM-5.3-Flash 量包，領後 30 天有效（活動至 2027 年 2 月 28 日）",
+   "desc": "超算互联网官方 MaaS 特惠专场页确认，活动期（至 2027 年 2 月 28 日 23:59）内新注册用户可免费领取 1,000 万 Token 量包，页面标注模型为 GLM-5.3-Flash、上下文 1024K，领取后实时到账、30 天内有效，每账号限领 1 次、总量有限先到先得；实际发放模型可能按供应调整，以到账显示为准。注意赠送额度优先消耗、用完后会自动扣减现金余额，不想产生扣费请在赠额用完前停用或设好用量上限。已核验 2027-01-02；官方入口：scnet.cn/home/subject/maas/index.html。",
+   "cats": [
+    "api",
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "超算互聯網",
+    "SCNet",
+    "免費 API",
+    "免費額度",
+    "國產模型",
+    "GLM"
+   ],
+   "value": 0,
+   "hue": 205,
+   "offer_type": "free_direct",
+   "benefit_headline": "新客免費領1,000萬Token量包",
+   "gotcha_warning": "贈額用完自動扣現金餘額；總量有限先到先得",
+   "provider": "超算互联网 SCNet",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2027-02-28T23:59:00+08:00",
+   "expiry_note": "官方写明2月28日23:59，未写时区",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://scnet.cn/home/subject/maas/index.html"
+  },
+  {
+   "title": "Perplexity 驗證 GitHub 送 Computer 點數：Pro/Max 得 $50、免費帳號得 $25（至 2027 年 1 月 31 日）",
+   "desc": "Perplexity 官方开发者账号 12 月 31 日在 X 宣布，验证 GitHub 账号可得 Perplexity Computer 积分：Pro 与 Max 订阅用户得 $50，免费账号得 $25 且限 Light 模式，活动至 2027 年 1 月 31 日（官方未公布具体时刻与时区，也未说明该日期是领取截止还是积分过期日）。GitHub 账号须至少满 90 天，验证只查公开资料、不要求仓库访问权限。已核验 2027-01-01；官方入口：perplexity.ai/auth/computer/github-trial。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Perplexity",
+    "GitHub",
+    "程式設計",
+    "免費額度",
+    "限時"
+   ],
+   "value": 0,
+   "hue": 190,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "驗證GitHub得$25–$50點數",
+   "gotcha_warning": "免費帳號限Light模式；GitHub須滿90天",
+   "provider": "Perplexity",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-31T23:59:00+08:00",
+   "expiry_note": "官方未公布时刻与时区，未说明是领取截止还是积分过期",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "GitHub帳號滿90天"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://perplexity.ai/auth/computer/github-trial"
+  },
+  {
+   "title": "騰訊 WorkBuddy 雙模型限免兩週：DeepSeek-V4.1-Flash 與 GLM-5.3-Flash 每日贈額度（至 2027 年 1 月 14 日）",
+   "desc": "腾讯 WorkBuddy 12 月 31 日宣布，DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 在客户端内同步开启两周限时免费，至 2027 年 1 月 14 日，活动期内每日赠送免费额度、订阅用户配额更高（官方未公布每日具体额度）；个人版与企业旗舰版已全量开放，企业专享版稍后上线，客户端模型列表中两款均标注「限时免费」。注意免费仅限 WorkBuddy 客户端内使用，不是可导出的 API Key，自备 Key 调用仍按各家 API 价计费；同期的 Hy4.1 flash 限免至 1 月 31 日。已核验 2027-01-01；来源：腾讯 WorkBuddy 官方宣布（IT之家 12 月 31 日报道），官方入口：workbuddy.cn。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "WorkBuddy",
+    "騰訊",
+    "DeepSeek",
+    "GLM",
+    "國產",
+    "免費額度",
+    "限時"
+   ],
+   "value": 0,
+   "hue": 210,
+   "offer_type": "free_direct",
+   "benefit_headline": "雙模型用戶端內限免兩週",
+   "gotcha_warning": "僅用戶端內使用，不是可匯出API Key",
+   "provider": "腾讯 WorkBuddy",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "daily",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-14T23:59:00+08:00",
+   "expiry_note": "官方未公布具体时刻与时区",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://workbuddy.cn"
+  },
+  {
+   "title": "Rime 語音 API 免費方案：每月 $50 用量額度，免綁卡（不結轉）",
+   "desc": "Rime 官方定价页确认，Free 档月费 $0、无需绑卡，每月含 $50 用量额度并按月刷新，覆盖 Prism 语音转语音、Mist v3 与 Coda v2 文本转语音及 Rime STT 语音转文字，适合做语音智能体与电话场景测试；额度不结转到下月，官方未公布该免费档截止日。超出后可转 Flex 按分钟付费（Mist v3 $0.030/分钟、Coda v2 $0.050/分钟、Prism $0.080/分钟）。已核验 2026-12-31；官方入口：rime.ai/pricing。",
+   "cats": [
+    "claim",
+    "api"
+   ],
+   "tags": [
+    "Rime",
+    "語音合成",
+    "語音識別",
+    "免費額度",
+    "API"
+   ],
+   "value": 0,
+   "hue": 340,
+   "offer_type": "free_direct",
+   "benefit_headline": "每月$50語音API額度免綁卡",
+   "gotcha_warning": "額度不結轉到下月",
+   "provider": "Rime",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": true,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://rime.ai/pricing"
+  },
+  {
+   "title": "Databricks 試用：最高 $400 額度用 4 週，免綁卡（工作電子信箱權益更全）",
+   "desc": "Databricks 官方试用页确认，Databricks Trial 提供完整平台 4 周商业评估、最高 $400 免费额度，开始试用无需绑卡；官方建议用工作邮箱以获得完整试用权益，个人邮箱额度与限制以注册页显示为准。注意与永久免费的 Free Edition 区分：Free Edition 是每日限额的学习版、不含这 $400，且官方保留用其数据训练的权利。官方未公布该试用活动的领取截止日。已核验 2026-12-31；官方入口：databricks.com/try-databricks。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "Databricks",
+    "雲端服務",
+    "資料平台",
+    "免費額度",
+    "試用"
+   ],
+   "value": 0,
+   "hue": 15,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "試用最高$400額度用4周",
+   "gotcha_warning": "勿與Free Edition混淆，其資料可被用於訓練",
+   "provider": "Databricks",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": true,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "工作電子信箱（完整權益）"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://databricks.com/try-databricks"
+  },
+  {
+   "title": "七牛雲 Conatus Free 延期：實名後每日 1 億 Token 免費（至 2027 年 1 月 31 日）",
+   "desc": "七牛云官方活动页确认，限时免费融合模型 Conatus Free（模型 ID qiniu/conatus-free，1M 上下文、128K 最大输出）活动期已延至 2027 年 1 月 31 日 23:59（原定 2026 年 12 月 31 日截止）：登录并完成实名认证后每日可免费调用 1 亿 Token，任意一笔大于 100 元且已到账的充值后每日上限提升至 10 亿（多笔不累计，充值非必需）；同账号所有 API Key 共享额度，每日 00:00 重置不结转，额度用尽直接拒绝请求、不扣余额，活动结束后停止调用。已核验 2026-12-31；官方入口：qiniu.com/ai/free-models/conatus-2026。",
+   "cats": [
+    "api",
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "七牛雲",
+    "Conatus",
+    "免費 API",
+    "國產"
+   ],
+   "value": 0,
+   "hue": 200,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "實名後每日1億Token免費",
+   "gotcha_warning": "每日重置不結轉；活動結束停止呼叫",
+   "provider": "七牛云",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "daily",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-31T23:59:00+08:00",
+   "expiry_note": "官方写明1月31日23:59，未写时区",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "需實名"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://qiniu.com/ai/free-models/conatus-2026"
+  },
+  {
+   "title": "ElevenLabs 首月價：Starter $1、Creator $11（月付，橫幅標註至 1 月 12 日）",
+   "desc": "ElevenLabs 官方定价页确认，月付视图下 Starter 首月 $1、之后 $6/月，每月 30,000 积分；Creator 首月 $11、之后 $22/月，每月 121,000 积分；页面横幅标注首月活动至 1 月 12 日（官方未写年份、时区与具体时刻），定价页未显示需输入优惠码。年付视图不显示首月价，Starter 年付 $60、Creator 年付 $220；价格不含税费，只想试一个月记得在第二次扣费前取消。已核验 2026-12-30；官方入口：elevenlabs.io/pricing。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "ElevenLabs",
+    "語音合成",
+    "配音",
+    "限時",
+    "首月優惠"
+   ],
+   "value": 0,
+   "hue": 30,
+   "offer_type": "first_month_deal",
+   "benefit_headline": "Starter首月$1、Creator首月$11",
+   "gotcha_warning": "只想試一個月須在第二次扣款前取消",
+   "provider": "ElevenLabs",
+   "usage_scope": "web_only",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-12T23:59:00+08:00",
+   "expiry_note": "官方未写年份、时区与具体时刻，按2027年1月12日",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://elevenlabs.io/pricing"
+  },
+  {
+   "title": "AtomCode CodingPlan 每日限量免費名額：Lite 30 天每日 1,000 份，Pro 體驗版 7 天每日 10:00 放 100 份",
+   "desc": "AtomCode 官方文档确认，在客户端执行 /login 完成 AtomGit 授权后，系统自动发放当前可得的最高档 CodingPlan 免费额度：Lite 30 天、每日限量 1,000 份，含 deepseek-v4-flash 与 Qwen3-VL-8B-Instruct；Pro 体验版 7 天、每日 10:00 限量 100 份，另加 GLM-5.2；Pro 30 天需在活动仓库合入 PR。额度按 5 小时滚动窗口计量，官方未公布活动整体截止日，名额领完当天即止。已核验 2026-12-29；官方入口：atomcode.atomgit.com/docs/en/login.html。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "AtomCode",
+    "AtomGit",
+    "程式設計",
+    "國產",
+    "免費額度",
+    "每日限量"
+   ],
+   "value": 0,
+   "hue": 210,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "CodingPlan免費名額每日限量放",
+   "gotcha_warning": "名額領完當天即止",
+   "provider": "AtomCode",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "AtomGit授權",
+    "每日限量搶名額"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://atomcode.atomgit.com/docs/en/login.html"
+  },
+  {
+   "title": "OpenCode 限時免費模型 11 款：含 DeepSeek V4.1 Flash 1214 與 Hy4.1 flash（僅用戶端內，截止未公布）",
+   "desc": "OpenCode 官方 Console 模型文档确认，当前有 11 款限时免费模型，包括 DeepSeek V4.1 Flash 1214 Free、Hy4.1 flash Free、MiMo-V2.6-Flash Free、Big Pickle 等，官方未公布免费截止日，名单可能随时调整；免费档模型只能在 OpenCode 内使用，不能当通用 API 给其他客户端调用。隐私口径各模型不同：只有 DeepSeek V4.1 Flash 1214 与 Hy4.1 flash 明示零留存、不用于训练，其余免费模型可能收集数据用于改进，NVIDIA 试用端点明示不要提交个人或机密数据，敏感代码只选前两款。已核验 2026-12-29；官方入口：opencode.ai/v2/docs/console/models。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "OpenCode",
+    "程式設計",
+    "免費額度",
+    "限時",
+    "DeepSeek"
+   ],
+   "value": 0,
+   "hue": 160,
+   "offer_type": "free_direct",
+   "benefit_headline": "11款模型限時免費",
+   "gotcha_warning": "僅OpenCode內用；除兩款零留存外其餘可能收集資料",
+   "provider": "OpenCode",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "may_train",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://opencode.ai/v2/docs/console/models"
+  },
+  {
+   "title": "E2B 新使用者送 $100 雲沙箱額度：Hobby 免費方案一次性發放（非每月）",
+   "desc": "E2B 官方计费文档确认，新用户可得 $100 免费额度，Hobby 档月费 $0、额度为一次性发放而非每月刷新，适合跑 AI 编程智能体的云端沙箱；Hobby 限制为至多 10 个并发沙箱、单次连续运行至多 1 小时。官方未公布活动截止日与额度有效期；额度用完且未绑支付方式时工作区会被冻结，继续使用需添加支付方式。已核验 2026-12-29；官方入口：docs.e2b.dev/billing。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "E2B",
+    "雲沙箱",
+    "程式設計",
+    "免費額度"
+   ],
+   "value": 0,
+   "hue": 120,
+   "offer_type": "free_direct",
+   "benefit_headline": "新使用者送$100雲沙箱額度",
+   "gotcha_warning": "一次性非每月；用完未綁付款方式工作區凍結",
+   "provider": "E2B",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://docs.e2b.dev/billing"
+  },
+  {
+   "title": "Modal Starter 免費方案：每月 $30 GPU/CPU 算力額度（用 GPU 須綁付款方式，模型 API 不抵扣）",
+   "desc": "Modal 官方页面确认，Starter 档无月费，每月含 $30 算力额度，可抵扣 Functions 与 Sandboxes 的 GPU、CPU、内存按秒计费，适合自部署开源模型推理与批处理；官方未公布该免费档截止日。两个注意点：使用 GPU 须先添加有效支付方式，超出额度自动按量扣费，建议先设工作区预算；Modal 的托管 Model API 按 Token 从第一次请求起单独收费，不抵扣这 $30。已核验 2026-12-29；官方入口：modal.com（Starter 计划页）。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "Modal",
+    "GPU",
+    "雲端服務",
+    "免費額度",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 140,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "每月$30 GPU/CPU算力額度",
+   "gotcha_warning": "用GPU須綁付款方式，超額自動扣款",
+   "provider": "Modal",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需綁卡"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://modal.com"
+  },
+  {
+   "title": "Perplexity 付費使用者：DeepSeek V4.1 Flash 與 Amazon Ergo 1.0 程式設計免費至 2027 年 1 月 31 日",
+   "desc": "Perplexity 官方 X 账号 12 月 27 日宣布，付费 Pro、Max 与 Enterprise 订阅用户在 Mac 应用、Windows 应用与 Perplexity CLI 里选 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为编程模型时，至 2027 年 1 月 31 日免费使用（官方未注明截止时区）；在应用模型选择器或 CLI 里用 /model 切换即可，无需领取。注意只覆盖这两个模型在上述客户端内的使用，不是 API 额度，免费版不在范围内。已核验 2026-12-28；来源：Perplexity 官方 X 宣布。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "Perplexity",
+    "DeepSeek",
+    "程式設計",
+    "免費額度",
+    "限時"
+   ],
+   "value": 0,
+   "hue": 175,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "付費使用者兩款程式設計模型免費",
+   "gotcha_warning": "僅用戶端內使用，不是API額度",
+   "provider": "Perplexity",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-31T23:59:00+08:00",
+   "expiry_note": "官方未注明截止时区与时刻",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需Pro/Max/Enterprise訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Google Antigravity Apps：AI Pro/Ultra 個人帳號免綁卡部署至多 10 個免費應用",
+   "desc": "Google Antigravity 官方文档确认，Antigravity Apps 可从 Remote Agents 对话把网页应用、站点或 API 直接部署上线，带 HTTPS、.cloud.run 地址、Cloud Firestore 数据库与 Google 登录；符合资格的个人 Google AI Pro/Ultra 账号可得 Google 管理的 Starter Tier 项目，至多 10 个免费在线应用、免绑卡、无固定到期日，名额与 AI Studio 等支持的 Google 工具共享。限制：单区域、每服务至多 1 个实例，资格还受地区与账号条件影响（如无现存或既往付费 Cloud Billing 账号）；免费版、AI Plus 与工作/学校账号不在范围内。已核验 2026-12-28；官方入口：antigravity.google/docs/apps。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "Google",
+    "Antigravity",
+    "程式設計",
+    "免費部署",
+    "免費額度"
+   ],
+   "value": 0,
+   "hue": 215,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "免綁卡部署至多10個免費應用",
+   "gotcha_warning": "資格受地區與既往付費Billing帳號影響",
+   "provider": "Google Antigravity",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": true,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需Google AI Pro/Ultra訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://antigravity.google/docs/apps"
+  },
+  {
+   "title": "OpenHands 申請送 $100 程式設計額度：審核通過發放，交換條件是互動資料供 micro1 訓練",
+   "desc": "OpenHands 官方活动页确认，填写申请说明自己与计划用途、审批通过后可得 $100 OpenHands 额度，用于 AI 编程智能体开发任务；交换条件写明在页面上：使用期间的智能体交互数据会分享给 micro1 用于 AI 模型训练，介意者不要申请，也不要拿它跑私有或客户代码。官方未公布申请截止日、额度有效期、可用模型与审批标准。已核验 2026-12-28；官方入口：openhands.dev/freetokens。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "OpenHands",
+    "程式設計",
+    "免費額度",
+    "申請制"
+   ],
+   "value": 0,
+   "hue": 145,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "申請通過送$100程式設計額度",
+   "gotcha_warning": "互動資料分享給micro1訓練，勿跑私有程式碼",
+   "provider": "OpenHands",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "may_train",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "申請審核"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://openhands.dev/freetokens"
+  },
+  {
+   "title": "Perplexity 付費使用者節日點數：Mac/Windows/CLI 程式設計額度 10 萬點數（至 2027 年 1 月 2 日 PT）",
+   "desc": "Perplexity CEO 12 月 24 日在 X 宣布，给付费的 Mac 应用与 CLI 用户发放 10 万 Computer 编程积分，随后补充 Windows 应用用户同样包含在内；按官方 100 积分 = 1 美元口径约值 1,000 美元，须在 2027 年 1 月 2 日 23:59（太平洋时间，约北京时间 1 月 3 日 15:59）前用完，过期不结转。积分只用于 Perplexity Computer/编程任务，不是 API 额度；官方未公布新订阅是否触发发放，付费前先在账号 Usage 页确认余额。已核验 2026-12-27；来源：CEO 官方 X 宣布（IT之家 12 月 25 日报道），积分口径见 Perplexity 帮助中心。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Perplexity",
+    "程式設計",
+    "免費額度",
+    "限時"
+   ],
+   "value": 0,
+   "hue": 185,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "付費使用者10萬程式設計點數",
+   "gotcha_warning": "過期不結轉；新訂閱是否發放未公布",
+   "provider": "Perplexity",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-03T15:59:00+08:00",
+   "expiry_note": "官方为太平洋时间1月2日23:59，已换算北京时间",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "OpenRouter：智譜 GLM-5.4 免費端點（z-ai/glm-5.4:free，1M 上下文）",
+   "desc": "OpenRouter 模型页显示 GLM-5.4 免费版（z-ai/glm-5.4:free）价格为 0，输入与输出 Token 均不收费，上下文约 1,048,576 Token，支持文本、图片、视频输入；免费端点有速率限制且官方未公布具体上限与免费截止日，可能随时调整，别把长期生产流程押在上面。另注意该模型暂不支持欧盟区域内路由。已核验 2026-12-27；官方入口：openrouter.ai/z-ai/glm-5.4:free。",
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "tags": [
+    "OpenRouter",
+    "GLM-5.4",
+    "智譜",
+    "國產",
+    "免費 API",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 250,
+   "offer_type": "free_direct",
+   "benefit_headline": "GLM-5.4免費API端點",
+   "gotcha_warning": "有速率限制可能隨時調整；不支援歐盟區域路由",
+   "provider": "OpenRouter",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://openrouter.ai/z-ai/glm-5.4:free"
+  },
+  {
+   "title": "小紅書 Dots：dots3-note-prev API 當前免費體驗（恢復收費前提前告知）",
+   "desc": "小红书 Dots API 开放平台文档确认，dots3-note-prev 当前免费体验、暂不收费，标价为输入 $0.14、输出 $0.28 每百万 Token，恢复收费前会通过官网与 API 页面提前告知，未公布截止日。模型上下文 512K，支持文本、图片、视频、音频输入与工具调用，兼容 OpenAI 与 Anthropic 两种接口格式；注意认证走 api-key 请求头而非 Bearer，接网关前确认支持自定义请求头，单 Key 默认限流 60 RPM / 150 万 TPM。已核验 2026-12-27；官方入口：dots.ai/platform/docs。",
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "tags": [
+    "Dots",
+    "小紅書",
+    "國產",
+    "免費 API",
+    "多模態",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 350,
+   "offer_type": "free_direct",
+   "benefit_headline": "dots3-note-prev API免費體驗",
+   "gotcha_warning": "驗證走api-key請求標頭而非Bearer",
+   "provider": "小红书 Dots",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": true,
+   "verified_at": "2027-01-02",
+   "official_url": "https://dots.ai/platform/docs"
+  },
+  {
+   "title": "騰訊 WorkBuddy 限時免費 Hy4.1 flash（至 2027 年 1 月 31 日）",
+   "desc": "腾讯混元 12 月 24 日发布 Hy4.1 flash，WorkBuddy 首发接入并限时免费提供至 2027 年 1 月 31 日（官方未公布免费额度上限与时区）；在 WorkBuddy 桌面端模型选择中切换到 Hy4.1 flash 即可使用，自动电脑操作同步上线。注意免费仅限 WorkBuddy 产品内，API 调用仍按每百万 Token 输入 0.5 元、输出 2 元、缓存命中 0.02 元计费。已核验 2026-12-25；来源：腾讯 WorkBuddy 公众号公告（IT之家 12 月 24 日报道）。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "WorkBuddy",
+    "騰訊混元",
+    "Hy4.1 flash",
+    "國產",
+    "免費額度",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 205,
+   "offer_type": "free_direct",
+   "benefit_headline": "Hy4.1 flash用戶端限時免費",
+   "gotcha_warning": "僅WorkBuddy內免費，API呼叫另收費",
+   "provider": "腾讯 WorkBuddy",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-31T23:59:00+08:00",
+   "expiry_note": "官方未公布额度上限与时区",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Render 節日額度：新/免費方案工作區輸入代碼得 $15 雲額度（至 2027 年 1 月 2 日 PT）",
+   "desc": "Render 官方博客确认，新建工作区或切换到免费档工作区后，在 Dashboard 的 Billing → Credit Balance 输入 GITPUSH2027 可得 $15 额度，抵扣整个工作区账单（含计算、带宽、Agent Sandboxes 与 Workflows）；须先添加支付方式，每人限兑一次、总量有限，2027 年 1 月 2 日 23:59（太平洋时间）前兑换，额度自兑换起 2 个月有效。已核验 2026-12-25；官方入口：render.com/blog/git-push-into-2027。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Render",
+    "雲端服務",
+    "免費額度",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 150,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "輸入代碼得$15雲額度",
+   "gotcha_warning": "須先新增付款方式；額度兌換後2個月有效",
+   "provider": "Render",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-03T15:59:00+08:00",
+   "expiry_note": "官方为太平洋时间1月2日23:59，已换算北京时间",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需綁卡"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://render.com/blog/git-push-into-2027"
+  },
+  {
+   "title": "Perplexity 新訂贈 Computer 點數：Pro 4,000、Max 35,000（約 30 天過期）",
+   "desc": "Perplexity 官方帮助中心与定价页确认，限时新订赠积分：付费 Pro 一次性得 4,000 Computer 积分，Max 一次性得 35,000 积分（Max 另含每月 10,000 积分），赠积分约 30 天过期、每账号一次，取消后重订不重复发放；教育价等折扣 Pro 也可得赠积分，促销免费 Pro 通常不含。官方未公布活动截止日，以定价页当期显示为准。已核验 2026-12-25；官方入口：perplexity.ai/hub/pricing。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Perplexity",
+    "Computer",
+    "免費額度"
+   ],
+   "value": 0,
+   "hue": 185,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "新訂Pro贈4,000點數、Max贈35,000",
+   "gotcha_warning": "贈點數約30天過期；促銷免費Pro通常不含",
+   "provider": "Perplexity",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://perplexity.ai/hub/pricing"
+  },
+  {
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "desc": "Voyage AI 官方定价文档确认，每账号在 voyage-4-large、voyage-4、voyage-4-lite、voyage-context-4、voyage-code-4 及 rerank-3、rerank-3-lite 上各有前 2 亿 Token 免费，超出后按 $0.02–$0.12/百万 Token 计费；免费额度不适用于 Batch API。适合 RAG 向量检索与文档重排长期使用，非限时活动。已核验 2026-12-24；官方入口：docs.voyageai.com/docs/pricing。",
+   "hue": 160,
+   "tags": [
+    "Voyage AI",
+    "向量",
+    "Rerank",
+    "免費 API",
+    "免費額度"
+   ],
+   "title": "Voyage AI：每模型前 2 億 Token 免費（向量 + 重排）",
+   "value": 0,
+   "offer_type": "free_direct",
+   "benefit_headline": "每模型前2億Token免費",
+   "gotcha_warning": "免費額度不適用於Batch API",
+   "provider": "Voyage AI",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://docs.voyageai.com/docs/pricing"
+  },
+  {
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "desc": "Jina AI 新 API Key 自带 1,000 万免费 Token，一份额度共用 Reader 网页转 Markdown、Search 搜索、向量与重排等 API；免费额度仅限非商用，Search 每次至少扣 1 万 Token。Reader 无 Key 也可 20 次/分钟免费调用。已核验 2026-12-24；官方入口：jina.ai。",
+   "hue": 280,
+   "tags": [
+    "Jina",
+    "Reader",
+    "搜尋",
+    "免費 API",
+    "免費額度"
+   ],
+   "title": "Jina AI：新 API Key 送 1,000 萬 Token（Reader/搜尋/向量共用）",
+   "value": 0,
+   "offer_type": "free_direct",
+   "benefit_headline": "新Key送1,000萬Token",
+   "gotcha_warning": "僅限非商用；Search每次至少扣1萬Token",
+   "provider": "Jina AI",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://jina.ai"
+  },
+  {
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "desc": "小米 MiMo 官方确认，mimo-v2.5-tts、mimo-v2.5-tts-voicedesign（音色设计）、mimo-v2.5-tts-voiceclone（音色克隆）三款语音合成模型在 Xiaomi MiMo API 开放平台限时免费，官方未公布截止日；每款每分钟限 100 次请求。适合中文配音与播客音色试用，别把长期流程押在限时免费上。已核验 2026-12-24；官方入口：mimo.mi.com。",
+   "hue": 25,
+   "tags": [
+    "小米",
+    "MiMo",
+    "TTS",
+    "語音",
+    "國產",
+    "免費 API"
+   ],
+   "title": "小米 MiMo TTS 三款語音合成模型限時免費（含音色克隆）",
+   "value": 0,
+   "offer_type": "free_direct",
+   "benefit_headline": "三款語音合成模型限時免費",
+   "gotcha_warning": "未公布截止日；每款限100次請求/分鐘",
+   "provider": "小米 MiMo",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://mimo.mi.com"
+  },
+  {
+   "title": "OpenRouter：Inworld 三款即時語音模型免費端點（STT-1.5 / TTS-2 / TTS-2 Flash）",
+   "desc": "OpenRouter 官方 Inworld 模型页确认，Realtime STT-1.5 (free)、Realtime TTS-2 Flash (free) 与 Realtime TTS-2 (free) 三个端点输入输出均标 $0，付费版对应价分别为 $0.10/小时、$15/百万字符、$20/百万字符；官方模型页未公布免费截止日，免费端点有速率限制，须选用带 (free) 的模型 ID、走 Realtime WebSocket 接口。已核验 2026-12-24；官方入口：openrouter.ai/inworld。",
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "tags": [
+    "OpenRouter",
+    "Inworld",
+    "語音",
+    "免費 API"
+   ],
+   "value": 0,
+   "hue": 175,
+   "offer_type": "free_direct",
+   "benefit_headline": "三款即時語音模型免費端點",
+   "gotcha_warning": "須選帶(free)的模型ID走Realtime介面",
+   "provider": "OpenRouter / Inworld",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://openrouter.ai/inworld"
+  },
+  {
+   "title": "Devin Holiday Bots：創業團隊得 $1,000 工作額度 + $1,000 個人額度，另送 1 個月個人 Max（至 1 月 3 日）",
+   "desc": "Cognition 官方 Devin for Startups 页面确认，Holiday Bots 节日活动至 2027 年 1 月 3 日（官方页面只写 Through Jan 3，未注明时区）：符合资格的创业团队可得 $1,000 的工作场景 Bot 额度，另有 1 个月免费个人版 Devin Max 与 $1,000 个人 Bot 额度。注意这是申请制计划，面向早期 VC 背景创业公司或已有显著市场牵引的自力更生团队，滚动评审、邮件回复；计划本身另有获批后 $15,000 额度与最高 $50,000 的 1:1 充值匹配。已核验 2026-12-23；官方入口：devin.ai/startups。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Devin",
+    "Cognition",
+    "程式設計",
+    "創業團隊",
+    "免費額度"
+   ],
+   "value": 0,
+   "hue": 150,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "創業團隊得$2,000額度加1個月Max",
+   "gotcha_warning": "申請制，面向符合資格的創業團隊",
+   "provider": "Devin / Cognition",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-03T23:59:00+08:00",
+   "expiry_note": "官方只写Through Jan 3，未注明时区",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "申請審核",
+    "創業團隊資格"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://devin.ai/startups"
+  },
+  {
+   "title": "阿里雲百鍊 Token Plan 低至五折，150+ 模型通享抵扣包月包五折、季包四五折",
+   "desc": "阿里云官方活动页确认，Token Plan 首发上线 Qwen4-Max 与 HappyWan，订阅低至五折，个人版额度提升 78%、覆盖 20+ 旗舰模型，Harness 权益每月免费送；个人版月 Credits 分 20,000、45,000、80,000 三档。另有大模型通享抵扣包，可抵扣 Qwen、HappyWan、GLM、DeepSeek 等 150+ 款百炼直供模型，月包五折、季包四五折，购买后自动抵扣、无需手动激活。官方活动页未公布上述折扣的截止日，价格与资格以活动页和结算页当期显示为准。已核验 2026-12-23；官方入口：aliyun.com/benefit/scene/ai-discount 与 aliyun.com/benefit/scene/tokenplan。",
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "tags": [
+    "阿里雲",
+    "百鍊",
+    "Token Plan",
+    "Qwen4-Max",
+    "國產",
+    "API 折扣"
+   ],
+   "value": 0,
+   "hue": 28,
+   "offer_type": "discount",
+   "benefit_headline": "Token Plan低至五折、抵扣包月包五折",
+   "gotcha_warning": "未公布折扣截止日，以結帳頁為準",
+   "provider": "阿里云百炼",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "需付費購買"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://aliyun.com/benefit/scene/ai-discount"
+  },
+  {
+   "title": "黃龍島「Token 自由島」：預約登島住宿可申領千問辦公一年會員，長期旅居創業者全年約 10 億 Token",
+   "desc": "12 月 22 日浙江嵊泗县联合阿里公益、千问办公宣布在黄龙岛打造「Token 自由岛」：数字游民与旅居游客按规则预约登岛、住宿后可免费申领千问办公一年会员，离岛后仍可使用；长期旅居的创业者可另行申请专项 AI 权益，个人全年可申领约 10 亿千问办公 Token，参与岛上 AI 改造公益任务还有额外 Token 支持。注意需实际登岛并按规则核验，不是线上领取，名额、预约与核验细则以活动方公告为准，公开报道未公布活动截止日。已核验 2026-12-23；来源：浙江新闻 zjnews.zjol.com.cn 12 月 22 日报道。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "千問辦公",
+    "阿里",
+    "國產",
+    "數字遊民",
+    "免費會員"
+   ],
+   "value": 0,
+   "hue": 190,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "登島住宿申領千問辦公一年會員",
+   "gotcha_warning": "需實際登島住宿核驗，不是線上領取",
+   "provider": "千问办公 / 阿里",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "需登島住宿消費"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Claude 節日活動：付費計畫用量按半價計至 2027 年 1 月 3 日，老使用者另有一次額度重置（12 月 24 日前用）",
+   "desc": "Claude 官方帮助中心确认，2026 年 12 月 21 日 11:00 至 2027 年 1 月 3 日 16:00（太平洋时间），Pro、Max、Ultra、Team 与按席位计费的 Enterprise 计划用量只按一半计入 5 小时与每周限额，自动生效、无需领取，覆盖网页、桌面、移动端与 Claude Code；个人账号或组织须在 12 月 21 日 10:00（太平洋时间）前已创建。12 月 21 日 10:00 前已开始的计划或已添加的席位另得一次额度重置，可在 Settings > Usage 中使用，须在 12 月 24 日 23:59（太平洋时间）前用掉，过期作废。注意免费版、API 与用量积分不在活动范围内，官方可能提前结束或调整。已核验 2026-12-22；官方入口：support.claude.com 的 Holiday 2026 usage promotion。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "Claude",
+    "Anthropic",
+    "Claude Code",
+    "程式設計",
+    "節日活動"
+   ],
+   "value": 0,
+   "hue": 25,
+   "offer_type": "discount",
+   "benefit_headline": "付費計畫用量按半價計",
+   "gotcha_warning": "免費版、API與用量點數不在範圍內",
+   "provider": "Claude / Anthropic",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-04T08:00:00+08:00",
+   "expiry_note": "官方至太平洋时间1月3日16:00，已换算北京时间",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費計畫"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://support.claude.com"
+  },
+  {
+   "title": "OpenRouter：INTELLECT-4 免費端點上線（1M 上下文，輸入輸出均免費）",
+   "desc": "OpenRouter 官方模型页确认，Prime Intellect 的 INTELLECT-4（284B MoE、每 Token 激活 13B，基于 DeepSeek-V4-Flash-Base 后训练，12 月 19 日发布）已上线免费端点 prime-intellect/intellect-4:free，输入与输出均不收费，上下文 1,048,576 tokens、最大输出 131,072 tokens，支持工具调用与结构化输出，接口兼容 OpenAI 格式；免费端点有速率限制，官方未公布免费期截止日，以模型页当期标价为准。已核验 2026-12-21；官方入口：openrouter.ai/prime-intellect/intellect-4:free。",
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "tags": [
+    "OpenRouter",
+    "INTELLECT-4",
+    "免費 API",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 240,
+   "offer_type": "free_direct",
+   "benefit_headline": "INTELLECT-4免費API端點",
+   "gotcha_warning": "免費端點有速率限制",
+   "provider": "OpenRouter / Prime Intellect",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": true,
+   "verified_at": "2027-01-02",
+   "official_url": "https://openrouter.ai/prime-intellect/intellect-4:free"
+  },
+  {
+   "title": "Black Forest Labs FLUX 3.1 Video API 首發折扣：12 月 23 日前五折，之後七五折至 1 月 6 日",
+   "desc": "Black Forest Labs 官方定价文档确认，FLUX 3.1 Video 按输出视频秒数计费，首发折扣自动生效、无需优惠码：12 月 9 日至 23 日五折，12 月 23 日至 2027 年 1 月 6 日七五折（即 25% off），折扣作用于官方标价（如 fast 文生/图生视频 HD 档标价 $0.10/秒，五折期 $0.05/秒）。注意需付费 API 积分，失败或被审核拦截的请求不收费。已核验 2026-12-21；官方入口：docs.bfl.ai/quick_start/pricing。",
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "tags": [
+    "Black Forest Labs",
+    "FLUX 3.1 Video",
+    "影片生成",
+    "API 折扣"
+   ],
+   "value": 0,
+   "hue": 20,
+   "offer_type": "discount",
+   "benefit_headline": "FLUX 3.1 Video API七五折",
+   "gotcha_warning": "需付費API點數",
+   "provider": "Black Forest Labs",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-06T23:59:00+08:00",
+   "expiry_note": "官方未公布具体时刻与时区",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費購買"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://docs.bfl.ai/quick_start/pricing"
+  },
+  {
+   "title": "Higgsfield 年付價：Plus $30/月、Ultra $45/月（Anime Studio 不限量權益已結束）",
+   "desc": "Higgsfield 官方价目表（2026-12-23 更新，美国价、税费另计）确认：Plus 年付 $30/月（年付 $360，标价 $59/月，1,200 积分/月）、Ultra 3,000 积分档年付 $45/月（年付 $540，标价 $129/月），月付首月分别为 $47、$79；此前 Anime Studio 限时不限量权益的购买截止为 12 月 22 日，现行价目表已不再列该权益。年付价官方未公布截止日，以定价页当期显示为准。已核验 2026-12-23；官方入口：higgsfield.ai/pricing.md。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "Higgsfield",
+    "影片生成",
+    "年付折扣"
+   ],
+   "value": 0,
+   "hue": 300,
+   "offer_type": "discount",
+   "benefit_headline": "Plus年付$30/月、Ultra年付$45/月",
+   "gotcha_warning": "年付一次性付清，稅費另計",
+   "provider": "Higgsfield",
+   "usage_scope": "web_only",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費年付"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://higgsfield.ai/pricing.md"
+  },
+  {
+   "title": "Dreamina Seedance 2.6 首發優惠：指定年付方案至多 30 天 720p 不限量生成",
+   "desc": "Dreamina 官方 Seedance 2.6 页面确认，符合条件的 Advanced、Ultra 与 Team 年付套餐可享至多 30 天 Seedance 2.6 与 2.6 Flash 的 720p 不限量视频生成；首发期积分价 720p 为 2.6 每秒 29 积分（常规 37）、Flash 每秒 10 积分（常规 14）。注意需付费年付套餐，官方页面未公布首发优惠领取截止日，地区与账号资格以定价页当期显示为准。已核验 2026-12-20；官方入口：dreamina.capcut.com/seedance/seedance-2-6。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "Dreamina",
+    "Seedance 2.6",
+    "影片生成",
+    "不限量"
+   ],
+   "value": 0,
+   "hue": 265,
+   "offer_type": "discount",
+   "benefit_headline": "年付方案至多30天720p不限量生成",
+   "gotcha_warning": "需付費年付方案",
+   "provider": "Dreamina",
+   "usage_scope": "web_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費年付方案"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://dreamina.capcut.com/seedance/seedance-2-6"
+  },
+  {
+   "title": "ChatGPT 桌面端 Skydive 節日活動：Plus/Business 每週免費 1 小時（至 2027 年 1 月 2 日）",
+   "desc": "OpenAI 帮助中心确认，ChatGPT 桌面端（Mac/Windows）的 Skydive 节日推广活动至太平洋时间 2027 年 1 月 2 日 10:00，Plus 与 Business Standard 订阅用户每周可免费使用 Skydive 1 小时，该时长独立计算、不占用常规 Codex 额度。注意需已有 Plus 或 Business Standard 订阅，不是免费订阅。已核验 2026-12-19；官方入口：help.openai.com/en/articles/20001753-skydive-holiday-promo。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Skydive",
+    "限時免費"
+   ],
+   "value": 0,
+   "hue": 162,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "Plus/Business每週免費1小時Skydive",
+   "gotcha_warning": "需已有Plus或Business訂閱",
+   "provider": "OpenAI ChatGPT",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-03T02:00:00+08:00",
+   "expiry_note": "官方至太平洋时间1月2日10:00，已换算北京时间",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需Plus/Business訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+  },
+  {
+   "title": "Vercel Holiday Bundle：符合資格團隊首月 $10 打包 Pro 與 Token Pass（至 2027 年 1 月 3 日 PST）",
+   "desc": "Vercel 官方更新日志 12 月 18 日确认，Holiday Bundle 活动期为 2026 年 12 月 18 日 13:30 至 2027 年 1 月 3 日 23:59（均为 PST）：符合资格的团队首月 $10，可得最高 $100 的 AI Gateway/Token Pass 模型额度、$20 Pro 基础设施额度与首年免费域名（仅限符合条件的域名后缀），之后续费 $25/月。资格包括无现行 Token Pass 的 Hobby 团队、新 Pro 团队、Pro 试用提前升级等情形，已有付费 Pro 团队本身不符合（可另建符合资格的团队），每位用户限一次。已核验 2026-12-19；官方入口：vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass。",
+   "cats": [
+    "claim",
+    "limited",
+    "api"
+   ],
+   "tags": [
+    "Vercel",
+    "Holiday Bundle",
+    "AI Gateway",
+    "訂閱優惠"
+   ],
+   "value": 0,
+   "hue": 220,
+   "offer_type": "first_month_deal",
+   "benefit_headline": "團隊首月$10打包Pro與Token Pass",
+   "gotcha_warning": "僅符合資格團隊；之後續費$25/月",
+   "provider": "Vercel",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-04T15:59:00+08:00",
+   "expiry_note": "官方至PST 1月3日23:59，已换算北京时间",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "團隊資格限制"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass"
+  },
+  {
+   "title": "Vercel Token Pass 新增 $5 方案：每月最高 $100 模型額度（隨模型變化）",
+   "desc": "Vercel 官方更新日志 12 月 18 日确认，AI Gateway 的 Token Pass 新增低价档位，Hobby 与 Pro 团队可选 $5/月或 $20/月（Plus）两档：$5 档为最高 $100 等值模型额度、$20 Plus 档最高约 $200，实际额度随所选模型倍率变化（如 GLM 约给满、DeepSeek 与 Kimi 较少），并非固定额度；每 5 小时最多消耗月额度 20% 的窗口限制只适用于 $5 档，Plus 档无此限制。属长期档位，官方未公布截止日期。已核验 2026-12-19；官方入口：vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens。",
+   "cats": [
+    "api"
+   ],
+   "tags": [
+    "Vercel",
+    "Token Pass",
+    "AI Gateway",
+    "模型額度"
+   ],
+   "value": 0,
+   "hue": 210,
+   "offer_type": "discount",
+   "benefit_headline": "$5/月檔最高$100模型額度",
+   "gotcha_warning": "實際額度隨模型倍率變化，非固定額度",
+   "provider": "Vercel",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+  },
+  {
+   "title": "OpenArt：個人工作區完成 MCP 授權後 7 天內生成少扣 10% 點數",
+   "desc": "OpenArt 官方定价页确认，Plus、Pro 与 Wonder 会员在个人工作区完成 MCP 授权后，通过 MCP 生成内容可少扣 10% 积分，优惠自授权起连续生效 7 天；仅限个人工作区的 MCP 调用，不含网页端、CLI 与团队工作区。官方未公布该优惠的发布日期或统一领取截止日。已核验 2026-12-19；官方入口：openart.ai/suite/pricing。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "OpenArt",
+    "MCP",
+    "AI 創作",
+    "點數折扣"
+   ],
+   "value": 0,
+   "hue": 320,
+   "offer_type": "discount",
+   "benefit_headline": "MCP生成少扣10%點數",
+   "gotcha_warning": "僅個人工作區MCP呼叫，授權後7天內",
+   "provider": "OpenArt",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費會員",
+    "MCP授權"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://openart.ai/suite/pricing"
+  },
+  {
+   "title": "Google Vids 季節活動：免費生成至多 25 支 AI 影片（至 2027 年 1 月 31 日）",
+   "desc": "Google 官方博客 12 月 16 日确认，2027 年 1 月 31 日前，个人 Google 账号与 Google Workspace 账号均可在 Google Vids 免费生成至多 25 支 AI 视频，高于平常每月 4 支的额度，使用 Omni 2.1 Flash 与 Lyria 3.5 模型；从 vids.new 进入开始创作即可，无需领取码。已核验 2026-12-18；官方入口：blog.google 的 Vids 25 支免费视频活动页。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Google",
+    "Google Vids",
+    "影片生成",
+    "免費額度"
+   ],
+   "value": 0,
+   "hue": 210,
+   "offer_type": "free_direct",
+   "benefit_headline": "免費生成至多25支AI影片",
+   "gotcha_warning": "",
+   "provider": "Google Vids",
+   "usage_scope": "web_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-31T23:59:00+08:00",
+   "expiry_note": "官方未公布具体时刻与时区",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://blog.google"
+  },
+  {
+   "title": "Sakana Code 首發額度：前 5,000 個帳號各得 $10（至 2027 年 1 月 31 日）",
+   "desc": "Sakana AI 12 月 15 日发布开源编程智能体 Sakana Code（桌面版仅 macOS，CLI 支持 macOS/Linux，暂不支持 Windows），官方页确认首发额度：2027 年 1 月 31 日 23:59（日本时间）前从 Sakana Code 登录 Sakana API Platform 且符合官方条件的账号，每账号一次性得 $10 额度，新老账号均可，先到先得、满 5,000 个即提前结束；额度到账后 1 个月过期，资格由 Sakana AI 判定且不公布标准。应用与 CLI 本身免费，模型用量按量计费。已核验 2026-12-16；官方入口：sakana.ai/code。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Sakana",
+    "Sakana Code",
+    "程式設計",
+    "免費額度"
+   ],
+   "value": 67,
+   "hue": 200,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "前5,000帳號各得$10額度",
+   "gotcha_warning": "滿5,000提前結束；入帳後1個月過期",
+   "provider": "Sakana AI",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-31T22:59:00+08:00",
+   "expiry_note": "官方为日本时间1月31日23:59，已换算北京时间",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "名額限制",
+    "資格判定"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://sakana.ai/code"
+  },
+  {
+   "title": "Nebius Builder Program：免費加入得合計 $125 額度（GPU/推理/搜尋/評測）",
+   "desc": "Nebius 官方计划页确认，Builder Program 免费加入、验证邮箱后可领四份额度：AI Cloud GPU $25（官方称约够 Spot 价跑 B300 一下午或 H100 至多一天，无需绑卡）、Token Factory 推理 $25、Tavily 搜索 $25、Toloka 评测 $50，另有 $1 的 NVIDIA x Nebius 认证；每验证邮箱限一账号，合作方额度受各自条款与资格限制，官方条款写明推广额度自发放起 90 天过期、定位学习与原型验证。已核验 2026-12-16；官方入口：dev.nebius.com/builders。",
+   "cats": [
+    "claim",
+    "api"
+   ],
+   "tags": [
+    "Nebius",
+    "GPU",
+    "免費額度",
+    "開發者計畫"
+   ],
+   "value": 835,
+   "hue": 230,
+   "offer_type": "free_direct",
+   "benefit_headline": "免費加入得合計$125額度",
+   "gotcha_warning": "推廣額度發放起90天過期",
+   "provider": "Nebius",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": true,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://dev.nebius.com/builders"
+  },
+  {
+   "title": "ChatGPT Business 外掛推廣額度：裝指定外掛並完成任務得工作區額度",
+   "desc": "OpenAI 帮助中心确认，符合条件的 ChatGPT Business 成员在插件目录看到推广横幅后，先接受优惠、再安装插件并在 7 天内完成一次真实任务，工作区即可获得对应额度：如 Oracle QuickStart 每人 $50、每工作区最高 $250，PayPal 每人 $50（仅美国）、每工作区最高 $150，12 月的 Notion、Adobe、Docusign 等另有各自上限；已装过该插件则不符合资格，额度到账后 30 天过期、只能用于工作区智能体用量、不是 API 额度。注意需已有付费 Business 席位，且只有看到横幅才算有资格。已核验 2026-12-15；官方入口：OpenAI 帮助中心 help.openai.com 的 ChatGPT Business plugin credit promotions 页。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "ChatGPT",
+    "OpenAI",
+    "Business",
+    "外掛",
+    "推廣額度"
+   ],
+   "value": 0,
+   "hue": 162,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "裝指定外掛完成任務得工作區額度",
+   "gotcha_warning": "需付費Business席位且看到推廣橫幅；30天過期",
+   "provider": "OpenAI ChatGPT Business",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需Business付費席位"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Hyperset 12 月 Build Pass：免費至 2027 年 1 月 3 日，另送 100 點數",
+   "desc": "Hyperset 官方活动页确认，2027 年 1 月 3 日 23:59（UTC）前新老账号均可免费使用，无需绑卡、不会自动转付费；首次使用自己拥有的工作区时自动到账 100 托管推理积分（每账号一次，活动结束未用完清零），也可自带模型 API Key。当前仅 macOS 版可用，Windows 与 Linux 版官方称 12 月 19 日推出、同一截止日。已核验 2026-12-13；官方入口：hypersetai.com/december。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Hyperset",
+    "免費點數",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 258,
+   "offer_type": "free_direct",
+   "benefit_headline": "Build Pass免費加送100點數",
+   "gotcha_warning": "僅macOS版；點數活動結束歸零",
+   "provider": "Hyperset",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-04T07:59:00+08:00",
+   "expiry_note": "官方至UTC 1月3日23:59，已换算北京时间",
+   "no_credit_card": true,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://hypersetai.com/december"
+  },
+  {
+   "title": "Vercel AI Gateway：騰訊 Hy4 五折（輸入 $0.42/百萬 tokens）",
+   "desc": "Vercel AI Gateway 官方模型页现标腾讯云线路的 Hy4（模型 ID tencent/hy4）五折：输入 $0.42、输出 $1.25、缓存读取 $0.02（每百万 tokens），100 万 Token 上下文；注意 Hy4 不在免费档内，需先购买 AI Gateway 积分，自带腾讯云 Key 则按自己账号费率计。官方模型页未公布五折截止日，以页面当期标价为准。已核验 2026-12-13；官方入口：vercel.com/ai-gateway/models/tencent/hy4。",
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "tags": [
+    "Vercel",
+    "騰訊 Hy4",
+    "AI Gateway",
+    "五折"
+   ],
+   "value": 0,
+   "hue": 210,
+   "offer_type": "discount",
+   "benefit_headline": "騰訊Hy4 API五折",
+   "gotcha_warning": "不在免費方案，需先購買AI Gateway點數",
+   "provider": "Vercel AI Gateway",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費購買點數"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://vercel.com/ai-gateway/models/tencent/hy4"
+  },
+  {
+   "title": "Fireworks：Inkling 2 Small 與 GLM-5.3-Flash 免費訓練至 2027 年 1 月 7 日",
+   "desc": "Fireworks 官方博客确认，2027 年 1 月 7 日前可免费训练 Inkling 2 Small 或 GLM-5.3-Flash（LoRA 微调），需使用最新版 Training SDK 1.2.44，可配合官方 cookbook 与编码智能体上手。注意免费的是训练环节，训好的适配器上线推理仍按基础模型的按量价格收费。已核验 2026-12-12；官方入口：fireworks.ai 博客的免费训练公告页。",
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "tags": [
+    "Fireworks",
+    "GLM-5.3-Flash",
+    "Inkling",
+    "免費訓練"
+   ],
+   "value": 0,
+   "hue": 18,
+   "offer_type": "free_direct",
+   "benefit_headline": "兩款模型免費訓練",
+   "gotcha_warning": "免費的是訓練，推理仍按量收費",
+   "provider": "Fireworks",
+   "usage_scope": "cloud_compute",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-07T23:59:00+08:00",
+   "expiry_note": "官方未公布具体时刻与时区",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://fireworks.ai"
+  },
+  {
+   "title": "Synthesia Syren 首發免費點數：每位使用者 1,000–2,000 點數",
+   "desc": "Synthesia 的 AI 视频智能体 Syren 上线首发福利：每位用户按套餐档位获得 1,000–2,000 免费积分（仅限 Syren 使用），有效期 1 个月，够做第一支 Syren 视频；免费版成片带水印且单支最长 3 分钟。官方未公布首发积分的领取截止日，以定价页当期显示为准。已核验 2026-12-12；官方入口：synthesia.io/pricing 与 synthesia.io/syren。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "Synthesia",
+    "Syren",
+    "影片生成",
+    "免費點數"
+   ],
+   "value": 0,
+   "hue": 265,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "Syren首發1,000–2,000免費點數",
+   "gotcha_warning": "有效期1個月；免費版帶水印限3分鐘",
+   "provider": "Synthesia",
+   "usage_scope": "web_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "點數按方案方案等級"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": "https://synthesia.io/pricing"
+  },
+  {
+   "title": "Claude Duet：付費使用者每週 $500 推廣額度（至 2027 年 1 月 8 日）",
+   "desc": "Anthropic 12 月 10 日起至 2027 年 1 月 8 日 23:59（太平洋时间），支持国家内符合条件的 Claude Duet 用户每周自动获得 $500 推广额度，打开 Duet 即生效、在 Duet 内优先于套餐限额抵扣（语音通话与 Duet 内编程任务等）；面向 Pro、Max、Ultra 个人付费计划与付费 Team 成员，每人限一份，账户可能有每 24 小时 $75 的使用上限，靠免费赠送码开通的免费月份期间不参与。注意：需已有付费计划，不是免费订阅；额度以网页端 Settings > Usage 显示为准。已核验 2026-12-11；官方入口：Claude 帮助中心 support.claude.com 的 Duet 推广额度（December offer）页。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "Claude",
+    "Anthropic",
+    "Duet",
+    "推廣額度"
+   ],
+   "value": 0,
+   "hue": 28,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "付費使用者每週$500推廣額度",
+   "gotcha_warning": "需已有付費計畫；可能有每24小時$75上限",
+   "provider": "Claude / Anthropic",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-09T15:59:00+08:00",
+   "expiry_note": "官方至太平洋时间1月8日23:59，已换算北京时间",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需付費計畫"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Google AI Ultra：第三方程式設計工具內用 Gemini 4（試點至 2027 年 1 月 9 日）",
+   "desc": "Google 12 月 9 日启动 30 天试点：Google AI Ultra 个人订阅用户可在 Amp、Vercel fx、Hermes Agent、omp、OpenClaw、OpenCode、Pi 等 7 款第三方编程工具里直接调用 Gemini 4 Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，用一份独立的月度额度，不占用 Antigravity、Gemini 应用与 AI Studio 的原有额度；试点至 2027 年 1 月 9 日。注意：仅限个人 Gmail 账号的 Ultra 订阅用户（Ultra 5x 约 $99.99/月、Ultra 20x 约 $199.99/月），家庭共享成员、Pro/Plus 与 Workspace/教育账号不参与；官方未公布月度额度的具体数值。已核验 2026-12-10；官方入口：Google 官方博客 blog.google。",
+   "cats": [
+    "limited"
+   ],
+   "tags": [
+    "Google",
+    "Gemini 4",
+    "AI Ultra",
+    "程式設計"
+   ],
+   "value": 0,
+   "hue": 230,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "Ultra使用者第三方工具內用Gemini 4",
+   "gotcha_warning": "僅個人Gmail的Ultra訂閱，家庭共享不參與",
+   "provider": "Google",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": "2027-01-09T23:59:00+08:00",
+   "expiry_note": "官方未公布具体时刻与时区",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需Google AI Ultra訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "xAI「Grok for Builders」計畫：入選者免費得 Ultra 會員",
+   "desc": "xAI 12 月 4 日上线开发者与开源维护者计划，提交自己的开源仓库或产品链接即可申请，入选后免费获得标价 $200/月的 Grok Ultra 会员（含 Grok Build、Grok API、Grok 与 Grok Bot，共用一份用量），另有新功能抢先体验与直连 Grok 团队的通道。注意：申请制、滚动评审，官方未公布入选标准、名额与会员持续时长。已核验 2026-12-06；官方入口：xAI 官方页面 grok.com/builders（写明入选者均得 Ultra）。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "Grok",
+    "xAI",
+    "開發者計畫"
+   ],
+   "value": 0,
+   "hue": 244,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "入選者免費得Grok Ultra會員",
+   "gotcha_warning": "申請制隨到隨審，標準與名額未公布",
+   "provider": "xAI",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "申請審核"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Fish Audio Transcribe 2 Pro 語音轉文字免費 API",
+   "desc": "Fish Audio 新一代语音转文字模型 Transcribe 2 Pro 已在 Vercel AI Gateway 与 OpenRouter 上架免费接口，支持 39 种语言与多说话人区分，适合整理录音、会议与通话文字稿。Vercel 渠道免费至 12 月 31 日。",
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "tags": [
+    "Fish Audio",
+    "語音轉文字",
+    "Transcribe"
+   ],
+   "value": 0,
+   "hue": 188,
+   "offer_type": "free_direct",
+   "benefit_headline": "Transcribe 2 Pro語音轉文字免費API",
+   "gotcha_warning": "Vercel管道免費至12月31日",
+   "provider": "Fish Audio",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "Vercel渠道至12月31日，年份与时区未写",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Fish Audio S3 Pro 免費 API（s3-pro-free）",
+   "desc": "12月2日发布的新旗舰语音合成模型，API 调用时把模型名设为 s3-pro-free 即可 0 元使用，与每百万 UTF-8 字节 15 美元的付费版是同一模型，支持 68 种语言与上下文感知读音；免费版无延迟与数据保留保障，适合试用与开发、非实时场景；另在 Vercel AI Gateway 与 Pika 站内免费至 12 月 31 日。已核验 2026-12-03；官方入口：Fish Audio 博客 fish.audio/blog/fish-audio-s3-pro/。",
+   "cats": [
+    "api"
+   ],
+   "tags": [
+    "Fish Audio",
+    "S3 Pro",
+    "語音合成",
+    "免費 API"
+   ],
+   "value": 0,
+   "hue": 205,
+   "offer_type": "free_direct",
+   "benefit_headline": "S3 Pro語音合成API免費",
+   "gotcha_warning": "免費版無延遲與資料保留保障",
+   "provider": "Fish Audio",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "Vercel/Pika渠道至12月31日，年份与时区未写",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "百度搭子企業版 5 席位 7 天免費體驗",
+   "desc": "百度搭子企业版开放 5 坐席 7 天免费体验：官网领试用兑换码，手机号验证并补充企业信息后当场发码；到账 25,000 资源点（约等于标准版一席位月额度），可调用 DeepSeek Flash 等模型，电脑、网页、手机三端通用；7 天有效。已核验 2026-12-02；官方入口：百度智能云 DuMate 企业版。",
+   "cats": [
+    "claim",
+    "limited"
+   ],
+   "tags": [
+    "百度搭子",
+    "DuMate",
+    "企業版",
+    "試用"
+   ],
+   "value": 0,
+   "hue": 36,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "企業版5席位7天免費體驗",
+   "gotcha_warning": "需手機號碼碼驗證並補充企業資訊；7天有效",
+   "provider": "百度搭子 DuMate",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "手機號碼碼驗證",
+    "企業資訊"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "聯想電腦預裝 ChatGPT 送 Business 工作區額度",
+   "desc": "联想出厂预装 ChatGPT 的部分 Windows 商用电脑上，用预装的 ChatGPT 桌面应用登录已有 ChatGPT Business 工作区，可一次性获得 100 美元工作区额度；新建工作区则在创建后 90 天内，每购买一个席位得 100 美元。额度到账后 60 天内有效，只能用于工作区用量，不能抵扣订阅费、不能作 API 额度；两类奖励不可兼得。仅限出厂预装的设备，自行安装不符合资格；桌面应用需 26.1117.31558 或更高版本；具体机型与地区官方未公布。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "ChatGPT",
+    "OpenAI",
+    "聯想",
+    "企業"
+   ],
+   "value": 668,
+   "hue": 218,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "預裝電腦登入送$100工作區額度",
+   "gotcha_warning": "僅出廠預裝裝置；60天有效不能抵訂閱費",
+   "provider": "联想 / OpenAI",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "需購預裝電腦",
+    "需Business工作區"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "GitHub Copilot 學生免費（Student 版）",
+   "desc": "GitHub Education 认证后免费得 Copilot Student（非 Pro）：无限补全、每月少量 AI 额度、自动选模型；想要完整 Pro 需 $10/月。",
+   "cats": [
+    "student"
+   ],
+   "tags": [
+    "程式設計",
+    "學生"
+   ],
+   "value": 0,
+   "hue": 222,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "學生免費Copilot Student",
+   "gotcha_warning": "非完整Pro，完整Pro需$10/月",
+   "provider": "GitHub Copilot",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "學生驗證"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Cursor 學生 Pro 已停招",
+   "desc": "学生免费一年 Pro 已于 2026-06-25 停止新注册，现仅有免费版可用，学生优惠只剩不定期活动，留意官网公告。",
+   "cats": [
+    "student"
+   ],
+   "tags": [
+    "程式設計",
+    "學生"
+   ],
+   "value": 0,
+   "hue": 262,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "學生免費一年Pro（已停招）",
+   "gotcha_warning": "已停止新註冊，現僅免費版可用",
+   "provider": "Cursor",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2026-06-25T23:59:00+08:00",
+   "expiry_note": "已停招，2026-06-25停止新注册",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "學生驗證"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "ChatGPT 免費版",
+   "desc": "注册账号即可免费使用 GPT 系列模型，日常问答、写作和翻译足够应付。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "對話",
+    "免費"
+   ],
+   "value": 0,
+   "hue": 160,
+   "offer_type": "free_direct",
+   "benefit_headline": "註冊即免費使用ChatGPT",
+   "gotcha_warning": "",
+   "provider": "OpenAI ChatGPT",
+   "usage_scope": "web_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Claude 免費版",
+   "desc": "注册即可使用，每天有免费额度，长文理解和写作表现都不错。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "對話",
+    "免費"
+   ],
+   "value": 0,
+   "hue": 24,
+   "offer_type": "free_direct",
+   "benefit_headline": "註冊即用，每天有免費額度",
+   "gotcha_warning": "",
+   "provider": "Claude / Anthropic",
+   "usage_scope": "web_only",
+   "quota_cadence": "daily",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "DeepSeek 網頁版免費",
+   "desc": "网页版免费使用，推理能力强；API 定价也很低，适合自己接入小工具。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "國產",
+    "對話"
+   ],
+   "value": 0,
+   "hue": 214,
+   "offer_type": "free_direct",
+   "benefit_headline": "DeepSeek網頁版免費使用",
+   "gotcha_warning": "",
+   "provider": "DeepSeek",
+   "usage_scope": "web_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "矽基流動新使用者額度",
+   "desc": "注册送 ¥14 体验金（约 2,000 万 tokens），实名认证后再送 ¥16 代金券，活动到 2026-12-31；接口兼容 OpenAI 格式，换个地址就能跑通现有代码。",
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "tags": [
+    "API",
+    "國產"
+   ],
+   "value": 14,
+   "hue": 276,
+   "offer_type": "free_direct",
+   "benefit_headline": "註冊送¥14體驗金",
+   "gotcha_warning": "實名再送¥16抵用券",
+   "provider": "硅基流动",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": "2026-12-31T23:59:00+08:00",
+   "expiry_note": "活动到2026-12-31，已到期",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": true,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "智譜開放平台新使用者額度",
+   "desc": "新用户可领 2,000 万 tokens 长期免费额度，GLM-4.7-Flash 等模型可免费调用，国产模型里调试工具链比较齐全。",
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "tags": [
+    "API",
+    "國產"
+   ],
+   "value": 0,
+   "hue": 190,
+   "offer_type": "free_direct",
+   "benefit_headline": "新使用者領2,000萬Token免費額度",
+   "gotcha_warning": "",
+   "provider": "智谱开放平台",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Kimi 免費使用",
+   "desc": "长文本处理免费使用，丢进去几十页文档做摘要和问答很省事。",
+   "cats": [
+    "claim"
+   ],
+   "tags": [
+    "國產",
+    "長文本"
+   ],
+   "value": 0,
+   "hue": 330,
+   "offer_type": "free_direct",
+   "benefit_headline": "Kimi長文本免費使用",
+   "gotcha_warning": "",
+   "provider": "Kimi / 月之暗面",
+   "usage_scope": "web_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Perplexity 學生半價",
+   "desc": "Education Pro 学生半价 $10/月（原价 $20/月），需通过 SheerID 学生验证、在官网结账；之前的免费 Pro 活动已结束。带来源引用的 AI 搜索查资料更靠谱。",
+   "cats": [
+    "student"
+   ],
+   "tags": [
+    "搜尋",
+    "學生"
+   ],
+   "value": 860,
+   "hue": 174,
+   "offer_type": "discount",
+   "benefit_headline": "學生半價$10/月",
+   "gotcha_warning": "需SheerID學生驗證；免費Pro活動已結束",
+   "provider": "Perplexity",
+   "usage_scope": "web_only",
+   "quota_cadence": "monthly",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": false,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "學生驗證",
+    "需付費訂閱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "Notion 教育版",
+   "desc": "用学校邮箱免费领教育版（Plus，一人）：无限页面、30 天历史记录；Notion AI 仅含有限试用次数，完整 AI 需 Business/Enterprise，不包含在内。",
+   "cats": [
+    "student"
+   ],
+   "tags": [
+    "筆記",
+    "學生"
+   ],
+   "value": 860,
+   "hue": 0,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "學校電子信箱免費領教育版Plus",
+   "gotcha_warning": "完整AI需Business/Enterprise，不包含在內",
+   "provider": "Notion",
+   "usage_scope": "web_only",
+   "quota_cadence": "time_limited_unlimited",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": null,
+   "prereq_tags": [
+    "學校電子信箱"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "通義千問免費額度",
+   "desc": "阿里云百炼新用户可领 7,000 万+ tokens 免费额度，有效期 90 天，仅限华北 2（北京）地域、需实名认证，调用通义千问系列模型先跑通再说。",
+   "cats": [
+    "api",
+    "claim"
+   ],
+   "tags": [
+    "API",
+    "國產"
+   ],
+   "value": 0,
+   "hue": 252,
+   "offer_type": "free_with_prereq",
+   "benefit_headline": "新使用者領7,000萬+Token免費額度",
+   "gotcha_warning": "有效期90天；僅限華北2（北京）區域",
+   "provider": "通义千问 / 阿里云百炼",
+   "usage_scope": "exportable_api",
+   "quota_cadence": "one_time",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "需實名"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  },
+  {
+   "title": "智譜 ZCode 每日免費額度",
+   "desc": "每天 19:00 起在 ZCode 客户端内领取当日 3 亿 GLM-5.3-Flash tokens，当晚 23:00 至次日 09:00 可用，过期清零不结转；仅 Flash 模型、仅 ZCode 内用、不能导出为 API key；周末偶有加场额度，以客户端当期公告为准。",
+   "cats": [
+    "api",
+    "limited"
+   ],
+   "tags": [
+    "API",
+    "國產"
+   ],
+   "value": 0,
+   "hue": 196,
+   "offer_type": "free_direct",
+   "benefit_headline": "每日領3億Flash Token",
+   "gotcha_warning": "僅ZCode內用不能匯出API Key，過期歸零",
+   "provider": "智谱 ZCode",
+   "usage_scope": "in_app_only",
+   "quota_cadence": "daily",
+   "privacy_training": "unknown",
+   "expires_at": null,
+   "expiry_note": "",
+   "no_credit_card": null,
+   "china_direct_usable": true,
+   "prereq_tags": [
+    "無門檻"
+   ],
+   "openai_compatible": null,
+   "verified_at": "2027-01-02",
+   "official_url": ""
+  }
+ ]
+}

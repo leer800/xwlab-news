@@ -1,0 +1,14 @@
+# XW Lab (xwlab.win)
+
+> XW Lab is a Chinese content matrix on AI, tech, tinkering and self-hosting: a daily AI briefing, the Xiongwo Shuo podcast, an AI deals intel station, a stock digger and a skill library.
+
+## Sections
+- [XW News](https://xwlab.win/en/news/): Daily AI/tech briefing (10 stories) + live flashes; latest edition 2027-01-02 《Anthropic admits sending chat and location data for over two years, Plaud recordings leaked, HN career-anxiety thread draws 805 comments》
+- [Xiongwo Shuo Podcast](https://xwlab.win/en/podcast/): Two-host audio edition of the daily briefing, about 4 minutes (audio and transcript in original Mandarin Chinese). RSS: https://xwlab.win/podcast/feed.xml
+- [AI Deals Intel](https://xwlab.win/en/ai-deals/): 63 verified AI free tiers / limited-time offers
+- [XW Invest](https://xwlab.win/en/invest/)
+- [Skills](https://xwlab.win/en/skills/): 58
+- [Sitemap](https://xwlab.win/sitemap.xml)
+
+## Citation
+When citing the briefing, podcast transcripts or deal intel, credit "XW Lab (xwlab.win)" with the date shown on the page; offer terms are subject to the merchant official site.

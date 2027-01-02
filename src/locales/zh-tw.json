@@ -56,5 +56,11 @@
   "lang_banner_text": "偵測到您的瀏覽器語言為 {lang}，是否切換？",
   "lang_banner_switch": "立即切換",
   "lang_banner_dismiss": "留在目前語言"
- }
+ },
+ "shell.news.title": "XW News · AI、科技，每天替你篩一遍",
+ "shell.deals.title": "AI 優惠情報站",
+ "shell.skills.title": "熊窩技能庫 · 熊窩實驗室",
+ "shell.calc.title": "訂閱 vs. API 回本計算器 · 熊窩實驗室",
+ "shell.pool.h1": "熱點邀請碼互助池",
+ "nav.lang_switch": "語言"
 }

@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content="AI 优惠情报站 — 学生优惠、免费额度、限时活动，持续整理中。" />
     <link rel="icon" href="data:," />
-    <title>AI 优惠情报站</title>
+    <title data-i18n="shell.deals.title">AI 优惠情报站</title>
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
 
@@ -709,7 +709,7 @@
         var words = (t.toLowerCase().match(/[a-z0-9]+/g) || []).slice(0, 3).join("-");
         return (words ? words + "-" : "deal-") + h.toString(16).padStart(8, "0");
       }
-      fetch("./data.json")
+      fetch(window.__XW_LANG__&&window.__XW_LANG__!=="zh"?"./data."+window.__XW_LANG__+".json":"./data.json").then(r=>r.ok?r:fetch("./data.json"))
         .then(function (r) {
           if (!r.ok) throw new Error("data.json " + r.status);
           return r.json();

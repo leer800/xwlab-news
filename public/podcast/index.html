@@ -88,7 +88,7 @@ body.playing .eq i{animation-play-state:running}
 <div id="xw-sub-msg" style="font-size:14px;margin-top:10px;min-height:20px"></div>
 </div>
 <script>
-document.getElementById('xw-sub').addEventListener('submit',async function(e){e.preventDefault();var m=document.getElementById('xw-sub-msg');var em=this.querySelector('input').value;m.textContent='提交中…';try{var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em})});var d=await r.json();m.textContent=d.ok?(d.duplicate?'这个邮箱已经订阅过了 ✓':'订阅成功，欢迎加入熊窝 ✓'):'提交失败，请稍后再试';if(d.ok)this.reset();}catch(_){m.textContent='网络异常，请稍后再试';}});
+document.getElementById('xw-sub').addEventListener('submit',async function(e){e.preventDefault();var m=document.getElementById('xw-sub-msg');var em=this.querySelector('input').value;m.textContent='提交中…';try{var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,locale:window.__XW_LANG__||'zh'})});var d=await r.json();m.textContent=d.ok?(d.duplicate?'这个邮箱已经订阅过了 ✓':'订阅成功，欢迎加入熊窝 ✓'):'提交失败，请稍后再试';if(d.ok)this.reset();}catch(_){m.textContent='网络异常，请稍后再试';}});
 </script>
 
 <script>
@@ -135,7 +135,12 @@ $("#back15").onclick=()=>au.currentTime=Math.max(0,au.currentTime-15);
 $("#fwd30").onclick=()=>au.currentTime+=30;
 const speeds=[1,1.25,1.5,2,0.75];let si=0;
 $("#speed").onclick=e=>{si=(si+1)%speeds.length;au.playbackRate=speeds[si];e.target.textContent="倍速 "+speeds[si]+"×";};
-fetch("episodes.json").then(r=>r.json()).then(eps=>{EPS=eps;
+Promise.all([fetch("episodes.json").then(r=>r.json()),
+ (window.__XW_LANG__&&window.__XW_LANG__!=="zh")
+  ? fetch("episodes.meta."+window.__XW_LANG__+".json").then(r=>r.ok?r.json():{}).catch(()=>({}))
+  : Promise.resolve({})]).then(([eps,meta])=>{
+ eps.forEach(e=>{if(meta[e.date]){e.title=meta[e.date].title||e.title;e.desc=meta[e.date].desc||e.desc;}});
+ EPS=eps;
  $("#list").innerHTML=eps.map(e=>'<button class="ep" data-date="'+e.date+'"><b>'+esc(e.title)+'</b><span>'+e.date+' · '+e.duration+'</span></button>').join("");
  document.querySelectorAll(".ep").forEach(el=>el.onclick=()=>{select(EPS.find(e=>e.date===el.dataset.date));
   $("#player").scrollIntoView({behavior:"smooth"});});

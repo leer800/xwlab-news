@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>XW News · AI、科技，每天替你筛一遍</title>
+<title data-i18n="shell.news.title">XW News · AI、科技，每天替你筛一遍</title>
 <meta name="description" content="每天从 Hacker News、Product Hunt、Hugging Face 论文、AI 实验室博客和科技媒体里捞一遍，筛掉噪音，写成中文要点和「熊窝解读」。每天早上，一期 XW 日报。">
 <link rel="canonical" href="https://xwlab.win/news/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="熊窝实验室">
@@ -283,7 +283,7 @@ $("#copyRss").onclick = async e=>{
   setTimeout(()=>e.target.textContent="复制 RSS 地址", 2000);
 };
 
-fetch("data.json").then(r=>r.json()).then(d=>{
+fetch(window.__XW_LANG__&&window.__XW_LANG__!=="zh"?"data."+window.__XW_LANG__+".json":"data.json").then(r=>r.ok?r:fetch("data.json")).then(r=>r.json()).then(d=>{
   DATA = d;
   $("#stToday").textContent = d.stats.today;
   $("#stTotal").textContent = d.stats.total;
@@ -334,7 +334,7 @@ if(qd&&DATA&&qd!==DATA.date){const a=(DATA.archive||[]).find(x=>x.date===qd);
 <div id="xw-sub-msg" style="font-size:14px;margin-top:10px;min-height:20px"></div>
 </div>
 <script>
-document.getElementById('xw-sub').addEventListener('submit',async function(e){e.preventDefault();var m=document.getElementById('xw-sub-msg');var em=this.querySelector('input').value;m.textContent='提交中…';try{var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em})});var d=await r.json();m.textContent=d.ok?(d.duplicate?'这个邮箱已经订阅过了 ✓':'订阅成功，欢迎加入熊窝 ✓'):'提交失败，请稍后再试';if(d.ok)this.reset();}catch(_){m.textContent='网络异常，请稍后再试';}});
+document.getElementById('xw-sub').addEventListener('submit',async function(e){e.preventDefault();var m=document.getElementById('xw-sub-msg');var em=this.querySelector('input').value;m.textContent='提交中…';try{var r=await fetch('/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,locale:window.__XW_LANG__||'zh'})});var d=await r.json();m.textContent=d.ok?(d.duplicate?'这个邮箱已经订阅过了 ✓':'订阅成功，欢迎加入熊窝 ✓'):'提交失败，请稍后再试';if(d.ok)this.reset();}catch(_){m.textContent='网络异常，请稍后再试';}});
 </script>
 <script>/* XW-FX 日报标题入场触发 */
 (function(){var t=document.getElementById('dTitle');if(!t)return;

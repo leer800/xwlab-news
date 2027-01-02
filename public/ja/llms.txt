@@ -1,0 +1,14 @@
+# XW Lab (xwlab.win)
+
+> XW Lab は AI・テック・工作・セルフホストを扱う中国語コンテンツマトリクス：毎日のAI日報、ポッドキャスト「熊窩說」、AIお得情報ステーション、株式ディガー、スキルライブラリ。
+
+## 主要セクション
+- [XW News ニュース](https://xwlab.win/ja/news/): 毎日のAI/テック日報10本＋速報、最新号 2027-01-02 《Anthropic、チャットと位置データを2年以上誤送信していたと認める。Plaudの録音も漏洩、HNではキャリア不安のスレッドに805件のコメント》
+- [熊窩說ポッドキャスト](https://xwlab.win/ja/podcast/): 日報の二人司会オーディオ版、約4分（音声と文字起こしはオリジナルの簡体字中国語）. RSS: https://xwlab.win/podcast/feed.xml
+- [AIお得情報ステーション](https://xwlab.win/ja/ai-deals/): 63 件の公式サイト確認済みAI無料枠/期間限定オファー
+- [XW Invest](https://xwlab.win/ja/invest/)
+- [Skills](https://xwlab.win/ja/skills/): 58
+- [Sitemap](https://xwlab.win/sitemap.xml)
+
+## 引用ルール
+日報、ポッドキャスト文字起こし、お得情報を引用する際は出典「XW Lab (xwlab.win)」とページ記載日を明記してください。オファー条件は商家公式サイトが優先します。

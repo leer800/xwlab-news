@@ -16,7 +16,9 @@ export default {
     }
     const innerUrl = new URL(request.url);
     innerUrl.pathname = innerPath;
-    const innerReq = new Request(innerUrl.toString(), request);
+    const innerHeaders = new Headers(request.headers);
+    innerHeaders.set("x-xw-lang", lang);
+    const innerReq = new Request(innerUrl.toString(), { method: request.method, headers: innerHeaders, body: request.body });
     const resp = await handle(innerReq, env);
     // 3xx 保留语言前缀（无尾斜杠跳转不得回跳中文页）
     if (lang !== DEFAULT_LANG && resp.status >= 300 && resp.status < 400) {
@@ -147,13 +149,17 @@ async function handle(request, env) {
 async function subscribe(request, env) {
   const json = (obj, status) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json" } });
   if (!env.RESEND_API_KEY) return json({ ok: false, error: "not_configured" }, 503);
-  let email = "";
-  try { email = String((await request.json()).email || "").trim().toLowerCase(); } catch { return json({ ok: false, error: "bad_request" }, 400); }
+  let email = "", locale = "zh";
+  try {
+    const body = await request.json();
+    email = String(body.email || "").trim().toLowerCase();
+    if (["zh", "zh-tw", "en", "ja"].includes(body.locale)) locale = body.locale;
+  } catch { return json({ ok: false, error: "bad_request" }, 400); }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) return json({ ok: false, error: "invalid_email" }, 400);
   const res = await fetch("https://api.resend.com/contacts", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
-    body: JSON.stringify({ email, unsubscribed: false }),
+    body: JSON.stringify({ email, unsubscribed: false, properties: { locale } }),
   });
   if (res.ok) return json({ ok: true }, 200);
   const text = await res.text();
@@ -232,7 +238,7 @@ const PORTAL_HTML = `<!DOCTYPE html>
  --grid:rgba(255,255,255,.035);--shadow:0 16px 40px -18px rgba(0,0,0,.75)}}
 html[data-theme="light"]{--bg:#faf8f4;--ink:#1c1917;--muted:#78716c;--faint:#a8a29e;--card:rgba(255,255,255,.72);--card-solid:#fffdf9;--line:#e7e2da;--acc:#ea580c;--acc2:#f59e0b;--green:#16a34a;--glow:rgba(234,88,12,.14);--grid:rgba(28,25,23,.05);--shadow:0 1px 2px rgba(28,25,23,.04),0 14px 34px -18px rgba(28,25,23,.22)}
 html[data-theme="dark"]{--bg:#0a0f0d;--ink:#f2efe9;--muted:#a3a89f;--faint:#6b7168;--card:rgba(255,255,255,.045);--card-solid:#141a16;--line:rgba(255,255,255,.09);--acc:#fb923c;--acc2:#facc15;--green:#4ade80;--glow:rgba(251,146,60,.16);--grid:rgba(255,255,255,.035);--shadow:0 16px 40px -18px rgba(0,0,0,.75)}
-#themeBtn{position:fixed;top:16px;right:16px;z-index:10;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 15px;font-size:13.5px;cursor:pointer;backdrop-filter:blur(10px);box-shadow:var(--shadow)}
+#themeBtn{position:fixed;top:14px;right:62px;z-index:10;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 15px;font-size:13.5px;cursor:pointer;backdrop-filter:blur(10px);box-shadow:var(--shadow)}
 #themeBtn:hover{border-color:var(--acc);color:var(--acc)}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
@@ -467,6 +473,8 @@ if(fine&&!reduced)cards.forEach(c=>{
 // 数据每日更新自动跟随，无需静态生成与额外推送。
 const INDEXNOW_KEY = "e85b823108918f4954a5db3a7ef0222c";
 const escH = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const reqLang = (request) => request.headers.get("x-xw-lang") || "zh";
+const LANG_TAG = { zh: "zh-CN", "zh-tw": "zh-Hant", en: "en", ja: "ja" };
 async function assetJson(request, env, path) {
   const u = new URL(request.url); u.pathname = path; u.search = "";
   const r = await env.ASSETS.fetch(new Request(u.toString(), { method: "GET" }));
@@ -506,7 +514,9 @@ audio{width:100%;margin:12px 0}.tr{white-space:pre-wrap;font-size:15px}
 const notFound = () => new Response("Not Found", { status: 404 });
 
 async function seoNewsDay(request, env, date) {
-  const d = await assetJson(request, env, "/data.json");
+  const lang = reqLang(request);
+  const d = (lang !== "zh" && await assetJson(request, env, `/data.${lang}.json`))
+    || await assetJson(request, env, "/data.json");
   if (!d) return notFound();
   const arch = (d.archive || []).find((a) => a.date === date);
   const isToday = d.date === date;
@@ -529,7 +539,7 @@ ${it.url ? `<p><a href="${escH(it.url)}" rel="noopener">原文链接 →</a></p>
     desc: (intro || items.map((i) => i.title).join("；")).slice(0, 150),
     canonical: `https://xwlab.win/news/${date}/`,
     jsonld: { "@context": "https://schema.org", "@type": "NewsArticle", headline: title,
-      datePublished: date, dateModified: d.date, inLanguage: "zh-CN",
+      datePublished: date, dateModified: d.date, inLanguage: LANG_TAG[lang] || "zh-CN",
       author: { "@type": "Organization", name: "熊窝实验室", url: "https://xwlab.win/" },
       publisher: { "@type": "Organization", name: "熊窝实验室" },
       mainEntityOfPage: `https://xwlab.win/news/${date}/` },
@@ -540,36 +550,49 @@ ${intro ? `<p>${escH(intro)}</p>` : ""}${cards}`,
 }
 
 async function seoEpisode(request, env, date) {
+  const lang = reqLang(request);
   const eps = await assetJson(request, env, "/podcast/episodes.json");
-  const ep = (eps || []).find((e) => e.date === date);
-  if (!ep) return notFound();
+  const found = (eps || []).find((e) => e.date === date);
+  if (!found) return notFound();
+  const ep = { ...found };
+  if (lang !== "zh") {
+    const meta = await assetJson(request, env, `/podcast/episodes.meta.${lang}.json`);
+    if (meta && meta[date]) { ep.title = meta[date].title || ep.title; ep.desc = meta[date].desc || ep.desc; }
+  }
   return seoPage({
     title: `${ep.title} · 熊窝说播客`,
     desc: (ep.desc || "").slice(0, 150),
     canonical: `https://xwlab.win/podcast/ep/${date}/`,
     jsonld: { "@context": "https://schema.org", "@type": "PodcastEpisode", name: ep.title,
-      description: ep.desc || "", datePublished: date, inLanguage: "zh-CN",
+      description: ep.desc || "", datePublished: date, inLanguage: LANG_TAG[lang] || "zh-CN",
       partOfSeries: { "@type": "PodcastSeries", name: "熊窝说", url: "https://xwlab.win/podcast/" },
-      associatedMedia: { "@type": "MediaObject", contentUrl: "https://xwlab.win" + ep.audio, encodingFormat: "audio/mpeg" } },
+      associatedMedia: { "@type": "AudioObject", contentUrl: "https://xwlab.win" + ep.audio, encodingFormat: "audio/mpeg", inLanguage: "zh-CN" } },
     body: `<a class="back" href="/podcast/">← 熊窝说 · 播客</a><h1>${escH(ep.title)}</h1>
 <p class="meta">${date} · 时长 ${escH(ep.duration || "")} · <a href="/news/${date}/">看当天的日报 →</a></p>
 <p>${escH(ep.desc || "")}</p>
 <audio controls preload="metadata" src="${escH(ep.audio)}"></audio>
 <p>${ep.srt ? `<a href="${escH(ep.srt)}" download>⬇ SRT 字幕</a> · ` : ""}<a href="${escH(ep.audio)}" download>⬇ 音频</a> · <a href="/podcast/feed.xml">RSS 订阅</a></p>
-<h2>完整文字稿</h2><div class="card tr">${escH(ep.transcript || "")}</div>`,
+<h2>完整文字稿</h2><div class="card tr" lang="zh-CN">${escH(ep.transcript || "")}</div>`,
   });
 }
 
 async function seoDeal(request, env, slug) {
+  const lang = reqLang(request);
   const a = await assetJson(request, env, "/ai-deals/data.json");
-  const deal = (a?.deals || []).find((x) => dealSlug(x.title) === slug);
-  if (!deal) return notFound();
+  const idx = (a?.deals || []).findIndex((x) => dealSlug(x.title) === slug);
+  if (idx < 0) return notFound();
+  let deal = a.deals[idx];
+  if (lang !== "zh") {
+    const la = await assetJson(request, env, `/ai-deals/data.${lang}.json`);
+    if (la?.deals?.[idx]) deal = { ...deal, ...la.deals[idx], desc: deal.desc };
+  }
   return seoPage({
     title: `${deal.title} · AI 优惠情报站`,
     desc: (deal.desc || "").slice(0, 150),
     canonical: `https://xwlab.win/ai-deals/d/${slug}/`,
     jsonld: { "@context": "https://schema.org", "@type": "Offer", name: deal.title,
       description: deal.desc || "", url: `https://xwlab.win/ai-deals/d/${slug}/`,
+      inLanguage: LANG_TAG[lang] || "zh-CN",
       seller: { "@type": "Organization", name: "熊窝实验室" } },
     body: `<a class="back" href="/ai-deals/">← AI 优惠情报站</a><h1>${escH(deal.title)}</h1>
 <p class="meta">最后核验于 ${escH(deal.verified_at || a.updated || "")} · 标签：${escH((deal.tags || []).join("、"))}</p>
@@ -594,9 +617,18 @@ async function seoSitemap(request, env) {
   dates.forEach((d) => urls.push([`/news/${d}/`, d]));
   (eps || []).forEach((e) => urls.push([`/podcast/ep/${e.date}/`, e.date]));
   (deals?.deals || []).forEach((x) => urls.push([`/ai-deals/d/${dealSlug(x.title)}/`, deals.updated]));
-  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + urls.map(([u, lm]) => `<url><loc>https://xwlab.win${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`).join("\n")
-    + "\n</urlset>\n";
+  const LANGS = [["zh-Hans", ""], ["zh-Hant", "/zh-tw"], ["en", "/en"], ["ja", "/ja"]];
+  const alt = (u) => LANGS.map(([h, pre]) =>
+    `<xhtml:link rel="alternate" hreflang="${h}" href="https://xwlab.win${pre}${u}"/>`).join("")
+    + `<xhtml:link rel="alternate" hreflang="x-default" href="https://xwlab.win/en${u}"/>`;
+  const nodes = [];
+  for (const [u, lm] of urls) {
+    if (u.endsWith(".txt")) { nodes.push(`<url><loc>https://xwlab.win${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`); continue; }
+    for (const [, pre] of LANGS)
+      nodes.push(`<url><loc>https://xwlab.win${pre}${u}</loc>${alt(u)}${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`);
+  }
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+    + nodes.join("\n") + "\n</urlset>\n";
   return new Response(xml, { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=1800" } });
 }
 
@@ -796,7 +828,7 @@ function poolIndex() {
     desc: "免登录邀请码互助池：即领即用，拿到新码丢回来接力。",
     canonical: "https://xwlab.win/pool/",
     jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: "热点邀请码互助池", url: "https://xwlab.win/pool/" },
-    body: `<a class="back" href="/">← 熊窝实验室</a><h1>热点邀请码互助池</h1>${items}` });
+    body: `<a class="back" href="/">← 熊窝实验室</a><h1 data-i18n="shell.pool.h1">热点邀请码互助池</h1>${items}` });
 }
 
 function poolPage(request, env, slug) {

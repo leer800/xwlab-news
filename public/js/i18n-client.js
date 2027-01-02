@@ -27,9 +27,21 @@
   };
 
   document.addEventListener("click", function (e) {
+    var menu = document.querySelector("details[data-lang-menu]");
+    if (menu && menu.open && !menu.contains(e.target)) menu.removeAttribute("open");
     var a = e.target.closest && e.target.closest("a[data-lang-switch]");
     if (a) {
       try { localStorage.setItem("xw_lang_pref", a.dataset.langSwitch); } catch (_) {}
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var menu = document.querySelector("details[data-lang-menu]");
+    if (menu && menu.open) {
+      menu.removeAttribute("open");
+      var sum = menu.querySelector("summary");
+      if (sum) sum.focus();
     }
   });
 

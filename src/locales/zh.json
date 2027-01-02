@@ -56,5 +56,11 @@
   "lang_banner_text": "检测到您的浏览器语言为 {lang}，是否切换？",
   "lang_banner_switch": "立即切换",
   "lang_banner_dismiss": "留在当前语言"
- }
+ },
+ "shell.news.title": "XW News · AI、科技，每天替你筛一遍",
+ "shell.deals.title": "AI 优惠情报站",
+ "shell.skills.title": "熊窝技能库 · 熊窝实验室",
+ "shell.calc.title": "订阅 vs. API 回本计算器 · 熊窝实验室",
+ "shell.pool.h1": "热点邀请码互助池",
+ "nav.lang_switch": "语言"
 }

@@ -57,24 +57,39 @@ const I18N_CSS = `<style>
 :lang(zh-Hant){font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
 :lang(ja){font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
 [lang="zh-CN"]{font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
-.xw-lang-switch{position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;
- background:rgba(28,25,23,.88);border-radius:999px;padding:4px;backdrop-filter:blur(6px);
+.xw-lang-menu{position:fixed;top:14px;right:14px;z-index:1000;
  font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
-.xw-lang-switch a{color:#e7e5e4;text-decoration:none;font-size:12.5px;font-weight:600;
- padding:5px 10px;border-radius:999px;white-space:nowrap}
-.xw-lang-switch a[aria-current="true"]{background:#ea580c;color:#fff}
-.xw-lang-switch a:hover{color:#fff}
-@media(max-width:480px){.xw-lang-switch a{padding:5px 7px;font-size:12px}}
+.xw-lang-trigger{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+ cursor:pointer;list-style:none;color:#44403c;background:rgba(255,255,255,.72);
+ border:1px solid rgba(0,0,0,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+ box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.xw-lang-trigger::-webkit-details-marker{display:none}
+@media(prefers-color-scheme:dark){.xw-lang-trigger{color:#e7e5e4;background:rgba(32,28,23,.72);border-color:rgba(255,255,255,.12)}}
+.xw-lang-popover{position:absolute;top:calc(100% + 8px);right:0;min-width:176px;
+ border-radius:20px;padding:8px 0;background:rgba(255,255,255,.82);
+ backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);
+ border:1px solid rgba(255,255,255,.6);box-shadow:0 18px 44px rgba(0,0,0,.16)}
+@media(prefers-color-scheme:dark){.xw-lang-popover{background:rgba(32,28,23,.85);border-color:rgba(255,255,255,.14)}}
+.xw-lang-item{display:flex;align-items:center;min-height:44px;padding:0 16px 0 12px;
+ color:inherit;text-decoration:none;font-size:15px}
+.xw-lang-item:hover{background:rgba(234,88,12,.08)}
+.xw-lang-check{display:inline-block;width:24px;flex:none;opacity:0;color:#ea580c;font-weight:800}
+.xw-lang-item[aria-current="true"] .xw-lang-check{opacity:1}
+.xw-lang-item[aria-current="true"]{font-weight:700}
 </style>`;
 
 function langSwitchHtml(lang, innerPath, search) {
-  const links = Object.entries(LANG_META)
+  const items = Object.entries(LANG_META)
     .map(([l, meta]) =>
-      `<a href="${buildLocalizedUrl("", l, innerPath, search)}" data-lang-switch="${l}"${
+      `<a class="xw-lang-item" role="menuitem" href="${buildLocalizedUrl("", l, innerPath, search)}" data-lang-switch="${l}"${
         l === lang ? ' aria-current="true"' : ""
-      }>${meta.label}</a>`)
+      }><span class="xw-lang-check" aria-hidden="true">✓</span><span>${meta.label}</span></a>`)
     .join("");
-  return `<nav class="xw-lang-switch" aria-label="Language">${links}</nav>` +
+  return `<details class="xw-lang-menu" data-lang-menu>` +
+    `<summary class="xw-lang-trigger" aria-label="Language">` +
+    `<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">` +
+    `<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19"/></svg></summary>` +
+    `<div class="xw-lang-popover" role="menu">${items}</div></details>` +
     `<script src="/js/i18n-client.js" defer></script>`;
 }
 
@@ -155,7 +170,7 @@ export function rewriteHtmlResponse(response, { lang, origin, innerPath, search 
     })
     .on("body", {
       element(el) {
-        el.append(langSwitchHtml(lang, innerPath, search), { html: true });
+        el.prepend(langSwitchHtml(lang, innerPath, search), { html: true });
       },
     })
     .transform(response);

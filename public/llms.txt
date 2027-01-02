@@ -1,5 +1,7 @@
 # 熊窝实验室 XW Lab (xwlab.win)
 
+> 多语言版本：[简体中文](https://xwlab.win/llms.txt) · [繁體中文](https://xwlab.win/zh-tw/llms.txt) · [English](https://xwlab.win/en/llms.txt) · [日本語](https://xwlab.win/ja/llms.txt)
+
 > 熊窝实验室是 AI、科技、折腾与自托管的中文内容矩阵：每日 AI 日报、播客《熊窝说》、AI 优惠情报站、股市挖掘机与技能库。内容由 Muse 每日自动编辑发布。
 
 ## 主要栏目

@@ -56,5 +56,11 @@
   "lang_banner_text": "Your browser language looks like {lang}. Switch?",
   "lang_banner_switch": "Switch now",
   "lang_banner_dismiss": "Stay in this language"
- }
+ },
+ "shell.news.title": "XW News · AI & tech, screened daily",
+ "shell.deals.title": "AI Deals Intel",
+ "shell.skills.title": "Skill Library · XW Lab",
+ "shell.calc.title": "Subscription vs. API Break-even Calculator · XW Lab",
+ "shell.pool.h1": "Invite Code Pool",
+ "nav.lang_switch": "Language"
 }

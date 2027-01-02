@@ -10,6 +10,8 @@ skills_n = (PUB / 'skills/index.html').read_text().count('class="skill"')
 
 llms = f"""# 熊窝实验室 XW Lab (xwlab.win)
 
+> 多语言版本：[简体中文](https://xwlab.win/llms.txt) · [繁體中文](https://xwlab.win/zh-tw/llms.txt) · [English](https://xwlab.win/en/llms.txt) · [日本語](https://xwlab.win/ja/llms.txt)
+
 > 熊窝实验室是 AI、科技、折腾与自托管的中文内容矩阵：每日 AI 日报、播客《熊窝说》、AI 优惠情报站、股市挖掘机与技能库。内容由 Muse 每日自动编辑发布。
 
 ## 主要栏目
@@ -94,10 +96,23 @@ dates |= {(i.get('published') or '')[:10] for i in news.get('items', []) if i.ge
 urls += [f'/news/{d}/' for d in sorted(dates, reverse=True)]
 urls += [f"/podcast/ep/{e['date']}/" for e in eps]
 urls += [f"/ai-deals/d/{deal_slug(d['title'])}/" for d in deals['deals']]
+_LANGS = [('zh-Hans', ''), ('zh-Hant', '/zh-tw'), ('en', '/en'), ('ja', '/ja')]
+def _alt(u):
+    return ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="https://xwlab.win{pre}{u}"/>'
+                   for h, pre in _LANGS) + \
+        f'<xhtml:link rel="alternate" hreflang="x-default" href="https://xwlab.win/en{u}"/>'
+_nodes = []
+for _u in urls:
+    if _u.endswith('.txt'):
+        _nodes.append(f'<url><loc>https://xwlab.win{_u}</loc></url>')
+    else:
+        for _h, _pre in _LANGS:
+            _nodes.append(f'<url><loc>https://xwlab.win{_pre}{_u}</loc>{_alt(_u)}</url>')
 (PUB / 'sitemap.xml').write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + ''.join(f'<url><loc>https://xwlab.win{u}</loc></url>\n' for u in urls)
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+    'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+    + ''.join(n + '\n' for n in _nodes)
     + '</urlset>\n')
 
 # IndexNow 主动推送（Bing 等，2027-01-02 接入）：日报生成后通知抓取当日新页。
@@ -122,3 +137,49 @@ except Exception as e:
     print('IndexNow ping failed (non-blocking):', e)
 
 print('GEO files built:', news['date'], len(deals['deals']), 'deals,', len(urls), 'sitemap urls')
+
+
+# 多语言 GEO（阶段二）：基于翻译数据生成 public/{zh-tw,en,ja}/llms.txt
+_LLMS_I18N = {
+    'zh-tw': ('熊窩實驗室 XW Lab (xwlab.win)', '熊窩實驗室是 AI、科技、折騰與自架的內容矩陣：每日 AI 日報、Podcast《熊窩說》、AI 優惠情報站、股市挖掘機與技能庫。',
+              '主要欄目', 'XW News 資訊站', '每日 AI/科技日報 10 條 + 快訊，最新一期', '熊窩說·Podcast',
+              '日報的雙主持音訊版，約 4 分鐘（音訊與文字稿為原版簡體中文）', 'AI 優惠情報站',
+              '條經官網核對的 AI 免費額度/限時優惠', '引用規範',
+              '引用日報、Podcast 文字稿或優惠情報時，請註明來源「熊窩實驗室 (xwlab.win)」及頁面標註日期；優惠條件以商家官網為準。'),
+    'en': ('XW Lab (xwlab.win)', 'XW Lab is a Chinese content matrix on AI, tech, tinkering and self-hosting: a daily AI briefing, the Xiongwo Shuo podcast, an AI deals intel station, a stock digger and a skill library.',
+           'Sections', 'XW News', 'Daily AI/tech briefing (10 stories) + live flashes; latest edition', 'Xiongwo Shuo Podcast',
+           'Two-host audio edition of the daily briefing, about 4 minutes (audio and transcript in original Mandarin Chinese)', 'AI Deals Intel',
+           'verified AI free tiers / limited-time offers', 'Citation',
+           'When citing the briefing, podcast transcripts or deal intel, credit "XW Lab (xwlab.win)" with the date shown on the page; offer terms are subject to the merchant official site.'),
+    'ja': ('XW Lab (xwlab.win)', 'XW Lab は AI・テック・工作・セルフホストを扱う中国語コンテンツマトリクス：毎日のAI日報、ポッドキャスト「熊窩說」、AIお得情報ステーション、株式ディガー、スキルライブラリ。',
+           '主要セクション', 'XW News ニュース', '毎日のAI/テック日報10本＋速報、最新号', '熊窩說ポッドキャスト',
+           '日報の二人司会オーディオ版、約4分（音声と文字起こしはオリジナルの簡体字中国語）', 'AIお得情報ステーション',
+           '件の公式サイト確認済みAI無料枠/期間限定オファー', '引用ルール',
+           '日報、ポッドキャスト文字起こし、お得情報を引用する際は出典「XW Lab (xwlab.win)」とページ記載日を明記してください。オファー条件は商家公式サイトが優先します。'),
+}
+for _lang, _t in _LLMS_I18N.items():
+    try:
+        _n = json.loads((PUB / f'data.{_lang}.json').read_text())
+        _title = _n['daily']['title']
+    except Exception:
+        _title = news['daily']['title']
+    _pre = f'/{_lang}'
+    _txt = f"""# {_t[0]}
+
+> {_t[1]}
+
+## {_t[2]}
+- [{_t[3]}](https://xwlab.win{_pre}/news/): {_t[4]} {news['date']} 《{_title}》
+- [{_t[5]}](https://xwlab.win{_pre}/podcast/): {_t[6]}. RSS: https://xwlab.win/podcast/feed.xml
+- [{_t[7]}](https://xwlab.win{_pre}/ai-deals/): {len(deals['deals'])} {_t[8]}
+- [XW Invest](https://xwlab.win{_pre}/invest/)
+- [Skills](https://xwlab.win{_pre}/skills/): {skills_n}
+- [Sitemap](https://xwlab.win/sitemap.xml)
+
+## {_t[9]}
+{_t[10]}
+"""
+    _dir = PUB / _lang
+    _dir.mkdir(exist_ok=True)
+    (_dir / 'llms.txt').write_text(_txt)
+print('multilingual llms built')
