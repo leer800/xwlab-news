@@ -25,3 +25,7 @@ database_id = "d1307d64-cb18-41f2-858c-3129916b697f"
 [[kv_namespaces]]
 binding = "POOL_KV"
 id = "d685d16662f04ee485345ec7a1719749"
+
+[vars]
+# 码池 SEO 隔离总闸（阶段三）：上线日改 "true"；demo-* 池永久 noindex 不受此开关影响
+POOL_INDEXABLE = "false"

@@ -28,8 +28,13 @@ export function t(lang, key) {
   return DICTS[lang]?.[key] ?? DICTS.zh[key] ?? key;
 }
 
-export function getClientDict(lang) {
-  return { ...(DICTS.zh.client || {}), ...(DICTS[lang]?.client || {}) };
+export function getClientDict(lang, innerPath = "") {
+  const dict = { ...(LOCALES[lang]?.client || {}) };
+  // 阶段三：码池运行时文案仅在 /pool/* 页面注入，其余页面零膨胀
+  if (innerPath === "/pool" || innerPath.startsWith("/pool/")) {
+    Object.assign(dict, LOCALES[lang]?.pool_client || {});
+  }
+  return dict;
 }
 
 export function buildLocalizedUrl(origin, lang, innerPath, search = "") {
@@ -99,7 +104,7 @@ export function rewriteHtmlResponse(response, { lang, origin, innerPath, search 
   const canonicalUrl = buildLocalizedUrl(origin, lang, innerPath);
   const bootstrap =
     `<script>window.__XW_LANG__=${safeInlineJson(lang)};` +
-    `window.__XW_I18N__=${safeInlineJson(getClientDict(lang))};</script>`;
+    `window.__XW_I18N__=${safeInlineJson(getClientDict(lang, innerPath))};</script>`;
 
   return new HTMLRewriter()
     .on("html", {

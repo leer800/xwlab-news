@@ -64,7 +64,7 @@ async function handle(request, env) {
       return poolApi(request, env, mPool[1], mPool[2]);
     if ((mPool = url.pathname.match(/^\/pool\/([a-z0-9-]+)\/?$/)))
       return poolPage(request, env, mPool[1]);
-    if (url.pathname === "/pool" || url.pathname === "/pool/") return poolIndex();
+    if (url.pathname === "/pool" || url.pathname === "/pool/") return poolIndex(request, env);
 
     if (url.pathname.startsWith("/tools/")) return env.ASSETS.fetch(request);
 
@@ -496,11 +496,11 @@ function dealSlug(title) {
   const words = (t.toLowerCase().match(/[a-z0-9]+/g) || []).slice(0, 3).join("-");
   return (words ? words + "-" : "deal-") + h.toString(16).padStart(8, "0");
 }
-function seoPage({ title, desc, canonical, jsonld, body }) {
+function seoPage({ title, desc, canonical, jsonld, body, noindex }) {
   const html = `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escH(title)}</title>
-<meta name="description" content="${escH(desc)}">
+<meta name="description" content="${escH(desc)}">${noindex ? '<meta name="robots" content="noindex, nofollow">' : ""}
 <link rel="canonical" href="${canonical}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="熊窝实验室">
 <meta property="og:title" content="${escH(title)}"><meta property="og:description" content="${escH(desc)}">
@@ -620,7 +620,7 @@ async function seoSitemap(request, env) {
     assetJson(request, env, "/ai-deals/data.json"),
   ]);
   const urls = [["/", null], ["/news/", news?.date], ["/podcast/", eps?.[0]?.date],
-    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/pool/", null], ["/tools/ai-cost-calculator/", null], ["/tools/agent-rules-builder/", null], ["/tools/skill-scanner/", null], ["/llms.txt", news?.date]];
+    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/tools/ai-cost-calculator/", null], ["/tools/agent-rules-builder/", null], ["/tools/skill-scanner/", null], ["/llms.txt", news?.date]];
   const dates = new Set((news?.archive || []).map((a) => a.date));
   (news?.items || []).forEach((i) => { const d = (i.published || "").slice(0, 10); if (d) dates.add(d); });
   dates.forEach((d) => urls.push([`/news/${d}/`, d]));
@@ -652,6 +652,11 @@ const POOLS = {
     name: "Demo AI 内测邀请码互助池",
     status: "paused",
     tagline: "免登录即领即用，注册拿到新码记得丢回来接力",
+    i18n: {
+      "zh-tw": { name: "AI 2027 演示邀請碼池", tagline: "免登入即領即用，註冊拿到新碼記得丟回來接力" },
+      en: { name: "AI 2027 Demo Invite Pool", tagline: "No login, claim and go — drop a fresh code back after you sign up" },
+      ja: { name: "AI 2027 デモ招待コードプール", tagline: "ログイン不要で取得、登録後は新しいコードを戻して次の人へ" },
+    },
     code_regex: "^[A-Z0-9]{6,12}$",
     extract_regex: "\\b[A-Z0-9]{6,12}\\b",
     normalize: "uppercase",
@@ -674,6 +679,15 @@ const POOLS = {
 };
 const poolJson = (obj, status = 200) =>
   new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8" } });
+// 阶段三：池元数据多语言回落（配置 i18n 或未来 D1 i18n_json 同契约）
+function resolvePoolI18n(cfg, lang) {
+  let loc = {};
+  try { loc = (cfg.i18n && cfg.i18n[lang]) || (cfg.i18n_json ? (JSON.parse(cfg.i18n_json)[lang] || {}) : {}); } catch { loc = {}; }
+  return { name: loc.name || cfg.name, tagline: loc.tagline || loc.subtitle || cfg.tagline };
+}
+function poolNoindex(env, slug) {
+  return env.POOL_INDEXABLE !== "true" || (slug && slug.startsWith("demo-"));
+}
 async function poolFp(request, env) {
   const ip = request.headers.get("CF-Connecting-IP") || "127.0.0.1";
   const data = new TextEncoder().encode(ip + ":" + (env.IP_HASH_SALT || ""));
@@ -690,12 +704,12 @@ const normCode = (cfg, raw) => {
 
 async function poolApi(request, env, slug, action) {
   try { return await poolApiInner(request, env, slug, action); }
-  catch (e) { return poolJson({ ok: false, error: "pool_exception", message: String(e && e.message || e).slice(0, 200) }, 500); }
+  catch (e) { return poolJson({ ok: false, error: "pool_exception", code: "SERVER_ERROR", message: String(e && e.message || e).slice(0, 200) }, 500); }
 }
 async function poolApiInner(request, env, slug, action) {
   const cfg = POOLS[slug];
-  if (!cfg) return poolJson({ ok: false, error: "pool_not_found" }, 404);
-  if (!poolReady(env)) return poolJson({ ok: false, error: "pool_not_configured", message: "互助池配置中，稍后再来" }, 503);
+  if (!cfg) return poolJson({ ok: false, error: "pool_not_found", code: "POOL_NOT_FOUND", message: "池子不存在或已下线" }, 404);
+  if (!poolReady(env)) return poolJson({ ok: false, error: "pool_not_configured", code: "POOL_NOT_CONFIGURED", message: "互助池配置中，稍后再来" }, 503);
   const fp = await poolFp(request, env);
   const now = new Date().toISOString().replace(/\.\d+Z$/, "Z");
 
@@ -706,14 +720,16 @@ async function poolApiInner(request, env, slug, action) {
       `SELECT SUM(CASE WHEN status='active' AND claim_count < ? THEN 1 ELSE 0 END) AS available,
               COALESCE(SUM(claim_count),0) AS total_claims, COUNT(*) AS total_submitted
        FROM codes WHERE pool_slug = ?`).bind(cfg.max_claims_per_code, slug).first();
-    const out = { status: cfg.status, available: row?.available || 0,
+    const langQ = new URL(request.url).searchParams.get("lang") || "zh";
+    const loc = resolvePoolI18n(cfg, langQ);
+    const out = { status: cfg.status, name: loc.name, tagline: loc.tagline, available: row?.available || 0,
       total_valid_claims: row?.total_claims || 0, total_submitted: row?.total_submitted || 0 };
     await env.POOL_KV.put("stats:" + slug, JSON.stringify(out), { expirationTtl: 60 });
     return poolJson(out);
   }
 
-  if (request.method !== "POST") return poolJson({ ok: false, error: "method_not_allowed" }, 405);
-  if (cfg.status !== "active") return poolJson({ ok: false, error: "pool_" + cfg.status, message: "这个池子暂时关闭" }, 403);
+  if (request.method !== "POST") return poolJson({ ok: false, error: "method_not_allowed", code: "BAD_REQUEST", message: "参数不对" }, 405);
+  if (cfg.status !== "active") return poolJson({ ok: false, error: "pool_" + cfg.status, code: "POOL_PAUSED", message: "这个池子暂时关闭" }, 403);
   let body = {};
   try { body = await request.json(); } catch { /* 空 body 允许（claim） */ }
 
@@ -744,7 +760,7 @@ async function poolApiInner(request, env, slug, action) {
     const rlKey = `rl:claim:${slug}:${fp}`;
     const rl = parseInt((await env.POOL_KV.get(rlKey)) || "0", 10);
     if (rl >= cfg.rate_limit.claim_per_hour)
-      return poolJson({ ok: false, error: "rate_limited", message: "领得太频繁啦，一小时后再来试试" }, 429);
+      return poolJson({ ok: false, error: "rate_limited", code: "RATE_LIMITED", params: { seconds: 3600 }, message: "领得太频繁啦，一小时后再来试试" }, 429);
     // 三桶加权轮询 60/25/15，空桶按 Fresh→Reliable→Backlog 降级
     const buckets = {
       fresh: ["SELECT id, code FROM codes WHERE pool_slug=? AND status='active' AND created_at >= datetime('now','-' || ? || ' hours') AND claim_count < ? ORDER BY claim_count ASC, created_at DESC LIMIT 1",
@@ -763,7 +779,7 @@ async function poolApiInner(request, env, slug, action) {
       picked = await env.DB.prepare(sql).bind(...binds).first();
       if (picked) { bucket = b; break; }
     }
-    if (!picked) return poolJson({ status: "POOL_EMPTY", message: "池子暂时被领空了，有新码记得投回来接力" });
+    if (!picked) return poolJson({ status: "POOL_EMPTY", code: "POOL_EMPTY", message: "池子暂时被领空了，有新码记得投回来接力" });
     const exhaust = cfg.auto_exhaust_on_claim;
     await env.DB.prepare(
       `UPDATE codes SET claim_count = claim_count + 1, last_claimed_at = ?,
@@ -786,10 +802,10 @@ async function poolApiInner(request, env, slug, action) {
     const rlKey = `rl:submit:${slug}:${fp}`;
     const rl = parseInt((await env.POOL_KV.get(rlKey)) || "0", 10);
     if (rl >= cfg.rate_limit.submit_per_hour)
-      return poolJson({ ok: false, error: "rate_limited", message: "投递太频繁啦，一小时后再来" }, 429);
+      return poolJson({ ok: false, error: "rate_limited", code: "RATE_LIMITED", params: { seconds: 3600 }, message: "投递太频繁啦，一小时后再来" }, 429);
     const code = normCode(cfg, body.code);
     if (!new RegExp(cfg.code_regex).test(code))
-      return poolJson({ ok: false, error: "bad_format", message: "这个码的格式对不上，检查一下再投" }, 400);
+      return poolJson({ ok: false, error: "bad_format", code: "INVALID_CODE_FORMAT", message: "这个码的格式对不上，检查一下再投" }, 400);
     const res = await env.DB.prepare(
       "INSERT OR IGNORE INTO codes (pool_slug, code, code_normalized, submitter_hash) VALUES (?,?,?,?)")
       .bind(slug, code, code, fp).run();
@@ -798,7 +814,7 @@ async function poolApiInner(request, env, slug, action) {
       await env.POOL_KV.put(rlKey, String(rl + 1), { expirationTtl: 3600 });
       await env.POOL_KV.delete("stats:" + slug);
     }
-    return poolJson({ ok: true, duplicated,
+    return poolJson({ ok: true, duplicated, code: duplicated ? "DUPLICATE_CODE" : undefined,
       message: duplicated ? "这个码已经在池子里了，感谢分享！" : "投递成功，谢谢接力！" });
   }
 
@@ -806,9 +822,9 @@ async function poolApiInner(request, env, slug, action) {
     const codeId = parseInt(body.code_id, 10);
     const type = body.type;
     if (!Number.isInteger(codeId) || codeId <= 0 || !["valid", "invalid"].includes(type))
-      return poolJson({ ok: false, error: "bad_request" }, 400);
+      return poolJson({ ok: false, error: "bad_request", code: "BAD_REQUEST", message: "参数不对" }, 400);
     const voteKey = `vote:${slug}:${codeId}:${fp}`;
-    if (await env.POOL_KV.get(voteKey)) return poolJson({ ok: true, ignored: true });
+    if (await env.POOL_KV.get(voteKey)) return poolJson({ ok: true, ignored: true, code: "FEEDBACK_RECORDED" });
     if (type === "valid") {
       await env.DB.prepare(
         "UPDATE codes SET valid_votes = valid_votes + 1, consecutive_invalid = 0 WHERE id = ? AND pool_slug = ?")
@@ -827,71 +843,84 @@ async function poolApiInner(request, env, slug, action) {
     await env.POOL_KV.delete("stats:" + slug);
     return poolJson({ ok: true, ignored: false });
   }
-  return poolJson({ ok: false, error: "not_found" }, 404);
+  return poolJson({ ok: false, error: "not_found", code: "BAD_REQUEST", message: "参数不对" }, 404);
 }
 
-function poolIndex() {
-  const items = Object.entries(POOLS).map(([slug, c]) =>
-    `<div class="card"><h2><a href="/pool/${slug}/">${escH(c.name)}</a></h2><p>${escH(c.tagline)}</p><p class="meta">${c.status === "active" ? "🟢 进行中" : "⏸ 暂未开放"}</p></div>`).join("");
-  return seoPage({ title: "热点邀请码互助池 · 熊窝实验室",
+function poolIndex(request, env) {
+  const lang = request.headers.get("x-xw-lang") || "zh";
+  const items = Object.entries(POOLS).map(([slug, c]) => {
+    const loc = resolvePoolI18n(c, lang);
+    return `<div class="card"><h2><a href="/pool/${slug}/">${escH(loc.name)}</a></h2><p>${escH(loc.tagline)}</p><p class="meta" data-i18n="${c.status === "active" ? "pool.active" : "pool.closed"}">${c.status === "active" ? "🟢 进行中" : "⏸ 暂未开放"}</p></div>`;
+  }).join("");
+  const res = seoPage({ title: "热点邀请码互助池 · 熊窝实验室",
     desc: "免登录邀请码互助池：即领即用，拿到新码丢回来接力。",
     canonical: "https://xwlab.win/pool/",
-    jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: "热点邀请码互助池", url: "https://xwlab.win/pool/" },
-    body: `<a class="back" href="/">← 熊窝实验室</a><h1 data-i18n="shell.pool.h1">热点邀请码互助池</h1>${items}` });
+    jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: "热点邀请码互助池", url: "https://xwlab.win/pool/", inLanguage: lang },
+    noindex: poolNoindex(env),
+    body: `<a class="back" href="/" data-i18n="pool.back">← 熊窝实验室</a><h1 data-i18n="shell.pool.h1">热点邀请码互助池</h1>${items}` });
+  return poolNoindex(env) ? withNoindex(res) : res;
+}
+function withNoindex(res) {
+  const h = new Headers(res.headers);
+  h.set("x-robots-tag", "noindex, nofollow");
+  return new Response(res.body, { status: res.status, headers: h });
 }
 
 function poolPage(request, env, slug) {
   const cfg = POOLS[slug];
   if (!cfg) return notFound();
+  const lang = request.headers.get("x-xw-lang") || "zh";
+  const loc = resolvePoolI18n(cfg, lang);
   const ready = poolReady(env) && cfg.status === "active";
   const recs = (cfg.retention.recommendations || []).map((r) =>
     `<div class="card"><b><a href="${escH(r.url)}">${escH(r.title)}</a></b><p>${escH(r.desc)}</p></div>`).join("");
-  const body = `<a class="back" href="/">← 熊窝实验室</a>
-<h1>${escH(cfg.name)}</h1><p>${escH(cfg.tagline)}</p>
-<p class="meta" id="stats">${ready ? "加载中…" : "⏸ 这个池子暂未开放，先收藏本页，开放后免登录即领。"}</p>
-<p><a href="${escH(cfg.links.guide_url)}">兑换前先看指南</a> · <a href="${escH(cfg.links.official_url)}" rel="noopener">前往官网兑换 →</a></p>
-<div class="card"><h2>领一个码</h2>
-<div id="claimBox"><button id="claimBtn" ${ready ? "" : "disabled"} style="font-size:17px;padding:13px 26px;border:0;border-radius:12px;background:#ea580c;color:#fff;font-weight:700;cursor:pointer">免费领一个码（免登录）</button></div>
-<div id="fb" style="display:none;margin-top:12px"><button data-fb="valid">✅ 兑换成功</button> <button data-fb="invalid">❌ 码已失效</button> <span id="fbMsg" class="meta"></span></div>
+  const body = `<a class="back" href="/" data-i18n="pool.back">← 熊窝实验室</a>
+<h1>${escH(loc.name)}</h1><p>${escH(loc.tagline)}</p>
+<p class="meta" id="stats" data-i18n="${ready ? "pool.loading" : "pool.paused"}">${ready ? "加载中…" : "⏸ 这个池子暂未开放，先收藏本页，开放后免登录即领。"}</p>
+<p><a href="${escH(cfg.links.guide_url)}" data-i18n="pool.guide">兑换前先看指南</a> · <a href="${escH(cfg.links.official_url)}" rel="noopener" data-i18n="pool.official">前往官网兑换 →</a></p>
+<div class="card"><h2 data-i18n="pool.claim.h">领一个码</h2>
+<div id="claimBox"><button id="claimBtn" ${ready ? "" : "disabled"} style="font-size:17px;padding:13px 26px;border:0;border-radius:12px;background:#ea580c;color:#fff;font-weight:700;cursor:pointer" data-i18n="pool.claim.btn">免费领一个码（免登录）</button></div>
+<div id="fb" style="display:none;margin-top:12px"><button data-fb="valid" data-i18n="pool.fb.valid">✅ 兑换成功</button> <button data-fb="invalid" data-i18n="pool.fb.invalid">❌ 码已失效</button> <span id="fbMsg" class="meta"></span></div>
 <p class="meta" id="toast"></p></div>
-<div class="card"><h2>接力投递</h2><p class="meta">注册后拿到新码？丢回来帮下一个人。粘贴整段邀请文案也行，会自动提取。</p>
-<input id="submitInput" placeholder="粘贴邀请码或整段邀请文案" style="width:100%;padding:11px 13px;border:1px solid #e7e2da;border-radius:10px;font-size:15px;box-sizing:border-box">
-<button id="submitBtn" ${ready ? "" : "disabled"} style="margin-top:10px;padding:11px 22px;border:0;border-radius:10px;background:#1c1917;color:#fff;font-weight:700;cursor:pointer">放入码池帮下一个人</button>
+<div class="card"><h2 data-i18n="pool.submit.h">接力投递</h2><p class="meta" data-i18n="pool.submit.desc">注册后拿到新码？丢回来帮下一个人。粘贴整段邀请文案也行，会自动提取。</p>
+<input id="submitInput" data-i18n-placeholder="pool.submit.ph" placeholder="粘贴邀请码或整段邀请文案" style="width:100%;padding:11px 13px;border:1px solid #e7e2da;border-radius:10px;font-size:15px;box-sizing:border-box">
+<button id="submitBtn" ${ready ? "" : "disabled"} style="margin-top:10px;padding:11px 22px;border:0;border-radius:10px;background:#1c1917;color:#fff;font-weight:700;cursor:pointer" data-i18n="pool.submit.btn">放入码池帮下一个人</button>
 <p class="meta" id="submitMsg"></p></div>
 ${recs}
 <script>
 var SLUG=${JSON.stringify(slug)},EXTRACT=new RegExp(${JSON.stringify(cfg.extract_regex)}),codeId=null;
 function api(a,b){return fetch('/api/pools/'+SLUG+'/'+a,{method:b?'POST':'GET',headers:{'content-type':'application/json'},body:b?JSON.stringify(b):undefined}).then(function(r){return r.json()})}
-function loadStats(){api('stats').then(function(d){if(d.available!==undefined)document.getElementById('stats').textContent='🟢 当前 '+d.available+' 个活码可领 · 已被领取 '+d.total_valid_claims+' 次 · 累计投递 '+d.total_submitted+' 个'}).catch(function(){})}
+function loadStats(){api('stats').then(function(d){if(d.available!==undefined)document.getElementById('stats').textContent=xwT('pool.stats',{available:d.available,claims:d.total_valid_claims,submitted:d.total_submitted})}).catch(function(){})}
 ${ready ? "loadStats();" : ""}
 document.getElementById('claimBtn').onclick=function(){
  api('claim',{}).then(function(d){
   var box=document.getElementById('claimBox');
-  if(d.status==='POOL_EMPTY'){box.innerHTML='<p>池子暂时被领空了 😅 有新码记得投回来，或者先去 <a href="/ai-deals/">AI 优惠情报站</a> 看看别的免费额度，稍后再来刷新。</p>';return}
-  if(d.status!=='OK'){box.innerHTML='<p>'+(d.message||'暂时领不了，稍后再试')+'</p>';return}
+  if(d.status==='POOL_EMPTY'||d.code==='POOL_EMPTY'){box.innerHTML='<p>'+xwT('pool.err.POOL_EMPTY')+'</p>';return}
+  if(d.status!=='OK'){box.innerHTML='<p>'+(d.code?xwT('pool.err.'+d.code,d.params):(d.message||xwT('pool.err.SERVER_ERROR')))+'</p>';return}
   codeId=d.code_id;
-  box.innerHTML='<div style="font-family:ui-monospace,monospace;font-size:30px;font-weight:800;letter-spacing:.06em">'+d.code+'</div><button id="copyBtn" style="margin-top:10px;padding:10px 22px;border:0;border-radius:10px;background:#ea580c;color:#fff;font-weight:700;cursor:pointer">一键复制</button>';
+  box.innerHTML='<code class="pool-code notranslate" translate="no" dir="ltr" data-raw-code="'+d.code+'" style="display:block;font-family:ui-monospace,monospace;font-size:30px;font-weight:800;letter-spacing:.06em">'+d.code+'</code><button id="copyBtn" style="margin-top:10px;padding:10px 22px;border:0;border-radius:10px;background:#ea580c;color:#fff;font-weight:700;cursor:pointer">'+xwT('pool.copy')+'</button>';
   document.getElementById('fb').style.display='block';
   document.getElementById('copyBtn').onclick=function(){
-   (navigator.clipboard?navigator.clipboard.writeText(d.code):Promise.reject()).then(function(){
-    document.getElementById('toast').innerHTML=${JSON.stringify(cfg.retention.copy_toast_text)}+' <a href="'+${JSON.stringify(cfg.retention.copy_toast_url)}+'">去看看 →</a>';
-   }).catch(function(){document.getElementById('toast').textContent='长按上面的码手动复制'});};
+   (navigator.clipboard?navigator.clipboard.writeText(document.querySelector('.pool-code').dataset.rawCode):Promise.reject()).then(function(){
+    document.getElementById('toast').innerHTML=xwT('pool.copied')+' <a href="'+${JSON.stringify(cfg.retention.copy_toast_url)}+'">'+xwT('pool.copy.go')+'</a>';
+   }).catch(function(){document.getElementById('toast').textContent=xwT('pool.copy.manual')});};
   loadStats();
- }).catch(function(){document.getElementById('toast').textContent='网络异常，稍后再试'});};
+ }).catch(function(){document.getElementById('toast').textContent=xwT('pool.neterr')});};
 document.querySelectorAll('[data-fb]').forEach(function(b){b.onclick=function(){
  if(!codeId)return;b.disabled=true;
  api('feedback',{code_id:codeId,type:b.dataset.fb}).then(function(){
-  document.getElementById('fbMsg').textContent='感谢反馈，池子靠大家自净化 🙏';loadStats();});};});
+  document.getElementById('fbMsg').textContent=xwT('pool.fb.thanks');loadStats();});};});
 var inp=document.getElementById('submitInput');
-inp.addEventListener('paste',function(){setTimeout(function(){var m=inp.value.match(EXTRACT);if(m&&m[0]!==inp.value.trim()){inp.value=m[0];document.getElementById('submitMsg').textContent='已从文案里提取出邀请码：'+m[0]}},0)});
+inp.addEventListener('paste',function(){setTimeout(function(){var m=inp.value.match(EXTRACT);if(m&&m[0]!==inp.value.trim()){inp.value=m[0];document.getElementById('submitMsg').textContent=xwT('pool.extracted',{code:m[0]})}},0)});
 document.getElementById('submitBtn').onclick=function(){
  var v=inp.value.trim(),m=v.match(EXTRACT);if(m)v=m[0];
  api('submit',{code:v}).then(function(d){
-  document.getElementById('submitMsg').textContent=d.message||(d.ok?'投递成功':'投递失败');
-  if(d.ok){inp.value='';loadStats()}}).catch(function(){document.getElementById('submitMsg').textContent='网络异常，稍后再试'});};
+  document.getElementById('submitMsg').textContent=d.code?xwT('pool.err.'+d.code,d.params):(d.ok?xwT('pool.submit.ok'):(d.message||xwT('pool.submit.fail')));
+  if(d.ok){inp.value='';loadStats()}}).catch(function(){document.getElementById('submitMsg').textContent=xwT('pool.neterr')});};
 </script>`;
-  return seoPage({ title: cfg.name + " · 熊窝实验室", desc: cfg.tagline,
-    canonical: `https://xwlab.win/pool/${slug}/`,
-    jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: cfg.name, url: `https://xwlab.win/pool/${slug}/` },
+  const res = seoPage({ title: loc.name + (lang === "zh" || lang === "zh-tw" ? " · 熊窝实验室" : " · XW Lab"), desc: loc.tagline,
+    canonical: `https://xwlab.win/pool/${slug}/`, noindex: poolNoindex(env, slug),
+    jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: loc.name, url: `https://xwlab.win/pool/${slug}/`, inLanguage: lang },
     body });
+  return poolNoindex(env, slug) ? withNoindex(res) : res;
 }
