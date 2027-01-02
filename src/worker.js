@@ -518,7 +518,7 @@ async function seoSitemap(request, env) {
     assetJson(request, env, "/ai-deals/data.json"),
   ]);
   const urls = [["/", null], ["/news/", news?.date], ["/podcast/", eps?.[0]?.date],
-    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/pool/", null], ["/tools/ai-cost-calculator/", null], ["/llms.txt", news?.date]];
+    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/pool/", null], ["/tools/ai-cost-calculator/", null], ["/tools/agent-rules-builder/", null], ["/llms.txt", news?.date]];
   const dates = new Set((news?.archive || []).map((a) => a.date));
   (news?.items || []).forEach((i) => { const d = (i.published || "").slice(0, 10); if (d) dates.add(d); });
   dates.forEach((d) => urls.push([`/news/${d}/`, d]));
