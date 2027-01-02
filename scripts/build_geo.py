@@ -19,6 +19,7 @@ llms = f"""# 熊窝实验室 XW Lab (xwlab.win)
 - [股市挖掘机 XW Invest](https://xwlab.win/invest/): A 股主题与候选信号每日快照
 - [熊窝技能库](https://xwlab.win/skills/): {skills_n} 个 Muse 技能清单
 - [订阅 vs. API 回本计算器](https://xwlab.win/tools/ai-cost-calculator/): 按用量/上下文/缓存命中率算订阅月费与 API 按量计费谁划算，价格逐项标注核验日期
+- [Agent 规则文件拼装器](https://xwlab.win/tools/agent-rules-builder/): 勾选技术栈与协作纪律，本地生成 AGENTS.md/CLAUDE.md/Cursor/Trae 规则文件与长任务状态包，零 LLM 调用、实时 Token 估算、一键打包 zip
 
 ## 独立详情页（服务端渲染，爬虫可直接读正文）
 - 每日日报: https://xwlab.win/news/YYYY-MM-DD/（如 https://xwlab.win/news/{news['date']}/）
@@ -86,7 +87,7 @@ try:
     eps = json.loads((PUB / 'podcast/episodes.json').read_text())
 except Exception:
     eps = []
-urls = ['/', '/news/', '/podcast/', '/ai-deals/', '/invest/', '/skills/', '/tools/ai-cost-calculator/', '/llms.txt']
+urls = ['/', '/news/', '/podcast/', '/ai-deals/', '/invest/', '/skills/', '/tools/ai-cost-calculator/', '/tools/agent-rules-builder/', '/llms.txt']
 dates = {a['date'] for a in news.get('archive', [])}
 dates |= {(i.get('published') or '')[:10] for i in news.get('items', []) if i.get('published')}
 urls += [f'/news/{d}/' for d in sorted(dates, reverse=True)]
