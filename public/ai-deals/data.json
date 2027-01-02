@@ -1,14 +1,33 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "stats": {
-    "total": 65,
+    "total": 63,
     "active": 40,
-    "limited": 37,
+    "limited": 35,
     "api": 23,
     "student": 4,
     "totalSave": 3304
   },
   "deals": [
+    {
+      "title": "超算互联网 SCNet 新客送 1,000 万 Token：GLM-5.3-Flash 量包，领后 30 天有效（活动至 2027 年 2 月 28 日）",
+      "desc": "超算互联网官方 MaaS 特惠专场页确认，活动期（至 2027 年 2 月 28 日 23:59）内新注册用户可免费领取 1,000 万 Token 量包，页面标注模型为 GLM-5.3-Flash、上下文 1024K，领取后实时到账、30 天内有效，每账号限领 1 次、总量有限先到先得；实际发放模型可能按供应调整，以到账显示为准。注意赠送额度优先消耗、用完后会自动扣减现金余额，不想产生扣费请在赠额用完前停用或设好用量上限。已核验 2027-01-02；官方入口：scnet.cn/home/subject/maas/index.html。",
+      "cats": [
+        "api",
+        "claim",
+        "limited"
+      ],
+      "tags": [
+        "超算互联网",
+        "SCNet",
+        "免费 API",
+        "免费额度",
+        "国产模型",
+        "GLM"
+      ],
+      "value": 0,
+      "hue": 205
+    },
     {
       "title": "Perplexity 验证 GitHub 送 Computer 积分：Pro/Max 得 $50、免费账号得 $25（至 2027 年 1 月 31 日）",
       "desc": "Perplexity 官方开发者账号 12 月 31 日在 X 宣布，验证 GitHub 账号可得 Perplexity Computer 积分：Pro 与 Max 订阅用户得 $50，免费账号得 $25 且限 Light 模式，活动至 2027 年 1 月 31 日（官方未公布具体时刻与时区，也未说明该日期是领取截止还是积分过期日）。GitHub 账号须至少满 90 天，验证只查公开资料、不要求仓库访问权限。已核验 2027-01-01；官方入口：perplexity.ai/auth/computer/github-trial。",
@@ -94,23 +113,6 @@
       ],
       "value": 0,
       "hue": 200
-    },
-    {
-      "title": "Higgsfield GPU 云电脑租赁五折：Starter/Plus/Ultra 均含，至 1 月 1 日（页面未写年份与时区）",
-      "desc": "Higgsfield 官方定价页确认，个人计划 Starter、Plus、Ultra 的计划权益中均列有 GPU 租赁五折，标注至 1 月 1 日（官方未写年份、时区与具体时刻，Free 计划未列此项）；月付与年付视图下三档均显示该权益。官网 GPU 页显示按小时扣积分，例如 L40S 五折后 35.5 积分/小时（原价 71）、H100 五折后 60 积分/小时（原价 120）、B300 五折后 98.5 积分/小时（原价 197），可租云电脑跑开源模型、LoRA 训练或 3D 渲染；不用时记得停机，避免积分继续消耗。已核验 2026-12-30；官方入口：higgsfield.ai/pricing 与 higgsfield.ai/gpu。",
-      "cats": [
-        "limited"
-      ],
-      "tags": [
-        "Higgsfield",
-        "GPU",
-        "云电脑",
-        "视频生成",
-        "限时",
-        "五折"
-      ],
-      "value": 0,
-      "hue": 280
     },
     {
       "title": "ElevenLabs 首月价：Starter $1、Creator $11（月付，横幅标注至 1 月 12 日）",
@@ -292,23 +294,6 @@
       ],
       "value": 0,
       "hue": 350
-    },
-    {
-      "title": "Sybil 全部开放模型限时免费：网页对话与 API 均不收费（至 2027 年 1 月 1 日 PT）",
-      "desc": "Sybil 官方定价页确认，其全部开放模型用量免费至 2027 年 1 月 1 日 9:00（太平洋时间，约北京时间 1 月 2 日 1:00），同一账号可在网页对话中使用，也可通过 OpenAI 兼容 API（api.hub.sybil.com/v1）调用；免费期结束后须购买套餐或额度，官方明示届时没有免费档。官方定价页未公布免费期速率与并发上限，以账号内实际限制为准，别把长期流程押在这段免费期上。已核验 2026-12-26；官方入口：sybil.com/pricing。",
-      "cats": [
-        "api",
-        "limited"
-      ],
-      "tags": [
-        "Sybil",
-        "免费 API",
-        "免费额度",
-        "开源模型",
-        "编程"
-      ],
-      "value": 0,
-      "hue": 190
     },
     {
       "title": "腾讯 WorkBuddy 限时免费 Hy4.1 flash（至 2027 年 1 月 31 日）",
@@ -525,22 +510,6 @@
       ],
       "value": 0,
       "hue": 20
-    },
-    {
-      "title": "Replit Pro 免费 2 个月：新用户用符合资格的企业邮箱注册（至 12 月 31 日 PST）",
-      "desc": "Replit 官方活动页确认，12 月 10 日至 31 日 23:59（太平洋时间）期间，用符合资格的企业域名邮箱新注册并完成邮箱验证，可免费使用 Replit Pro 2 个月（自验证起算），无需绑卡，每人限一次；Pro 含至多 15 名协作者、至多 10 个并行 Agent 任务与可结转的工作区共享积分。注意个人邮箱、已关联付费订阅的邮箱不符合资格，企业域名是否符合由 Replit 判定。已核验 2026-12-21；官方入口：replit.com 的 Two free months of Replit Pro 活动页。",
-      "cats": [
-        "claim",
-        "limited"
-      ],
-      "tags": [
-        "Replit",
-        "Pro",
-        "编程",
-        "免费试用"
-      ],
-      "value": 0,
-      "hue": 150
     },
     {
       "title": "Higgsfield 年付价：Plus $30/月、Ultra $45/月（Anime Studio 不限量权益已结束）",
