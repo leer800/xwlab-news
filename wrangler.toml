@@ -13,14 +13,13 @@ binding = "ASSETS"
 # Worker 先行：否则静态资源会抢先返回，根路径 / 的门户页代码永远轮不到执行（2026-12-06 首部署实测）
 run_worker_first = true
 
-# 热点互助池绑定（2027-01-02 规格）：在 Cloudflare 后台建好 D1 与 KV 后，
-# 把下面三段的注释去掉并填真实 ID，再推送；IP_HASH_SALT 在后台
-# Workers -> xwlab-news -> Settings -> Variables and Secrets 里加 Secret。
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "xwlab-pool"
-# database_id = "<D1_DATABASE_ID>"
-#
-# [[kv_namespaces]]
-# binding = "POOL_KV"
-# id = "<KV_NAMESPACE_ID>"
+# 热点互助池绑定（2027-01-02 已启用）：D1 xwlab-pool + KV xwlab-pool-kv。
+# IP_HASH_SALT 为后台 Secret（Workers -> xwlab-news -> Settings -> Variables and Secrets）。
+[[d1_databases]]
+binding = "DB"
+database_name = "xwlab-pool"
+database_id = "d1307d64-cb18-41f2-858c-3129916b697f"
+
+[[kv_namespaces]]
+binding = "POOL_KV"
+id = "d685d16662f04ee485345ec7a1719749"
