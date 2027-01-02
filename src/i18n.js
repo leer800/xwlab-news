@@ -29,10 +29,10 @@ export function t(lang, key) {
 }
 
 export function getClientDict(lang, innerPath = "") {
-  const dict = { ...(LOCALES[lang]?.client || {}) };
+  const dict = { ...(DICTS[lang]?.client || {}) };
   // 阶段三：码池运行时文案仅在 /pool/* 页面注入，其余页面零膨胀
   if (innerPath === "/pool" || innerPath.startsWith("/pool/")) {
-    Object.assign(dict, LOCALES[lang]?.pool_client || {});
+    Object.assign(dict, DICTS[lang]?.pool_client || {});
   }
   return dict;
 }
