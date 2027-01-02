@@ -248,7 +248,9 @@ a.card span{display:block;color:var(--muted);font-size:14px;line-height:1.7}
 a.card .go{position:absolute;top:20px;right:20px;color:var(--faint);transition:transform .25s,color .25s}
 a.card:hover .go{transform:translate(3px,-3px);color:var(--acc)}
 .span2{grid-column:span 2}
-@media(max-width:520px){.span2{grid-column:span 1}}
+.span4{grid-column:span 4}
+@media(max-width:760px){.span4{grid-column:span 2}}
+@media(max-width:520px){.span2,.span4{grid-column:span 1}}
 @property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
 a.card.beam{border-color:transparent;background:
  linear-gradient(var(--card-solid),var(--card-solid)) padding-box,
@@ -331,6 +333,11 @@ footer .proto{border:1px dashed var(--line);border-radius:10px;padding:10px 14px
       <span class="ico">🧩</span><span class="go">↗</span>
       <b>Agent 规则文件拼装器<span class="tag">小工具</span></b>
       <span>勾选积木，本地生成 AGENTS.md / CLAUDE.md / Cursor 规则包，零 LLM、即下即用。</span>
+    </a>
+    <a class="card span4" href="/tools/skill-scanner/">
+      <span class="ico">🛡️</span><span class="go">↗</span>
+      <b>Skill / MCP 静态安全体检器<span class="tag">小工具</span></b>
+      <span>装陌生 Skill / MCP 前先扫一遍：24 条规则本地排查凭证窃取、隐藏注入与越权配置，内容绝不上传。</span>
     </a>
   </div>
 </div>
@@ -528,7 +535,7 @@ async function seoSitemap(request, env) {
     assetJson(request, env, "/ai-deals/data.json"),
   ]);
   const urls = [["/", null], ["/news/", news?.date], ["/podcast/", eps?.[0]?.date],
-    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/pool/", null], ["/tools/ai-cost-calculator/", null], ["/tools/agent-rules-builder/", null], ["/llms.txt", news?.date]];
+    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/pool/", null], ["/tools/ai-cost-calculator/", null], ["/tools/agent-rules-builder/", null], ["/tools/skill-scanner/", null], ["/llms.txt", news?.date]];
   const dates = new Set((news?.archive || []).map((a) => a.date));
   (news?.items || []).forEach((i) => { const d = (i.published || "").slice(0, 10); if (d) dates.add(d); });
   dates.forEach((d) => urls.push([`/news/${d}/`, d]));
