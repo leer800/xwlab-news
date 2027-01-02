@@ -10,15 +10,10 @@ routes = [
 [assets]
 directory = "./public"
 binding = "ASSETS"
-# Worker 先行（2027-01-02 多语言阶段一改为数组）：HTML 进 Worker 做语言改写，
-# 静态资源排除规则直出边缘不耗 Worker 配额；否则静态资源抢先返回门户页轮不到执行
-run_worker_first = [
-  "/*",
-  "!/*.css", "!/*.js", "!/*.mjs", "!/*.json", "!/*.xml", "!/*.txt",
-  "!/*.png", "!/*.jpg", "!/*.jpeg", "!/*.webp", "!/*.avif", "!/*.gif",
-  "!/*.svg", "!/*.ico", "!/*.woff", "!/*.woff2", "!/*.mp3", "!/*.m4a",
-  "!/*.pdf", "!/*.map", "!/*.srt"
-]
+# Worker 先行：全部请求进 Worker（多语言前缀剥离+HTML 改写靠它）。
+# 2027-01-02 实测：run_worker_first 数组排除 /*.json 等通配会跨目录匹配，
+# /news/data.json、/en/podcast/*.webp 被静态层直出 404，日报/播客全挂，禁用排除写法
+run_worker_first = true
 
 # 热点互助池绑定（2027-01-02 已启用）：D1 xwlab-pool + KV xwlab-pool-kv。
 # IP_HASH_SALT 为后台 Secret（Workers -> xwlab-news -> Settings -> Variables and Secrets）。
