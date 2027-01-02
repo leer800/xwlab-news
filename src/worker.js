@@ -602,7 +602,21 @@ async function poolApiInner(request, env, slug, action) {
   try { body = await request.json(); } catch { /* 空 body 允许（claim） */ }
 
   if (action === "claim") {
-    // 10 分钟幂等：同 IP 返回同一个码，不消耗额度
+    // 10 分钟幂等：同 IP 返回同一个码，不消耗额度。
+    // KV 是最终一致（跨边缘节点传播可达 60s），真机验收实测连领两次未命中，
+    // 故 D1 做权威幂等记录、KV 只作缓存层。
+    await env.DB.prepare(`CREATE TABLE IF NOT EXISTS pool_idemp (
+      pool_slug TEXT NOT NULL, fp TEXT NOT NULL, code_id INTEGER NOT NULL,
+      code TEXT NOT NULL, bucket TEXT NOT NULL, expires_at TEXT NOT NULL,
+      PRIMARY KEY (pool_slug, fp))`).run();
+    const idempRow = await env.DB.prepare(
+      "SELECT code_id, code, bucket FROM pool_idemp WHERE pool_slug=? AND fp=? AND expires_at > ?")
+      .bind(slug, fp, now).first();
+    if (idempRow) {
+      if (cfg.auto_exhaust_on_claim) return poolJson({ status: "OK", ...idempRow, is_cached: true });
+      const row = await env.DB.prepare("SELECT status FROM codes WHERE id = ?").bind(idempRow.code_id).first();
+      if (row && row.status === "active") return poolJson({ status: "OK", ...idempRow, is_cached: true });
+    }
     const idempKey = `idemp:${slug}:${fp}`;
     const cached = await env.POOL_KV.get(idempKey);
     if (cached) {
@@ -640,6 +654,11 @@ async function poolApiInner(request, env, slug, action) {
        status = CASE WHEN ? = 1 OR claim_count + 1 >= ? THEN 'exhausted' ELSE status END WHERE id = ?`)
       .bind(now, exhaust ? 1 : 0, cfg.max_claims_per_code, picked.id).run();
     const out = { code_id: picked.id, code: picked.code, bucket };
+    const exp = new Date(Date.now() + cfg.rate_limit.idempotent_window_minutes * 60000)
+      .toISOString().replace(/\.\d+Z$/, "Z");
+    await env.DB.prepare(
+      "INSERT OR REPLACE INTO pool_idemp (pool_slug, fp, code_id, code, bucket, expires_at) VALUES (?,?,?,?,?,?)")
+      .bind(slug, fp, out.code_id, out.code, out.bucket, exp).run();
     await env.POOL_KV.put(idempKey, JSON.stringify(out),
       { expirationTtl: cfg.rate_limit.idempotent_window_minutes * 60 });
     await env.POOL_KV.put(rlKey, String(rl + 1), { expirationTtl: 3600 });
