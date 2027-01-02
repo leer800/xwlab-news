@@ -573,6 +573,10 @@ const normCode = (cfg, raw) => {
 };
 
 async function poolApi(request, env, slug, action) {
+  try { return await poolApiInner(request, env, slug, action); }
+  catch (e) { return poolJson({ ok: false, error: "pool_exception", message: String(e && e.message || e).slice(0, 200) }, 500); }
+}
+async function poolApiInner(request, env, slug, action) {
   const cfg = POOLS[slug];
   if (!cfg) return poolJson({ ok: false, error: "pool_not_found" }, 404);
   if (!poolReady(env)) return poolJson({ ok: false, error: "pool_not_configured", message: "互助池配置中，稍后再来" }, 503);
