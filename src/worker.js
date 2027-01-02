@@ -534,7 +534,7 @@ async function seoSitemap(request, env) {
 const POOLS = {
   "demo-ai-2027": {
     name: "Demo AI 内测邀请码互助池",
-    status: "active",
+    status: "paused",
     tagline: "免登录即领即用，注册拿到新码记得丢回来接力",
     code_regex: "^[A-Z0-9]{6,12}$",
     extract_regex: "\\b[A-Z0-9]{6,12}\\b",
