@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>订阅 vs. API 回本计算器 · 熊窝实验室</title>
+<meta name="description" content="免费额度用完后，按量付费 API 和包月订阅哪个划算？输入月用量与单价，一算便知。">
+<link rel="canonical" href="https://xwlab.win/tools/ai-cost-calculator/">
+<style>
+body{margin:0;background:#faf8f4;color:#1c1917;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+.wrap{max-width:680px;margin:0 auto;padding:44px 20px 64px}
+a{color:#c2410c;text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:28px;margin:14px 0 6px}.sub{color:#78716c}
+.card{background:#fff;border:1px solid #e7e2da;border-radius:14px;padding:20px 22px;margin:16px 0}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 5px}
+input{width:100%;box-sizing:border-box;padding:11px 13px;border:1px solid #e7e2da;border-radius:10px;font-size:16px}
+.result{font-size:17px;font-weight:800;margin-top:18px;line-height:1.8}
+.hint{color:#78716c;font-size:13px}
+@media(prefers-color-scheme:dark){body{background:#16130f;color:#ece7e0}.card{background:#201c17;border-color:#37312a}input{background:#16130f;color:#ece7e0;border-color:#37312a}}
+</style></head><body><div class="wrap">
+<a href="/ai-deals/">← AI 优惠情报站</a>
+<h1>订阅 vs. API 回本计算器</h1>
+<p class="sub">免费额度用完后，按量付费和包月订阅哪个划算？填三个数：</p>
+<div class="card">
+<label>每月用量（百万 tokens）</label>
+<input id="tokens" type="number" min="0" step="0.1" value="10">
+<label>API 单价（元 / 百万 tokens，输入输出混合估算）</label>
+<input id="price" type="number" min="0" step="0.1" value="7">
+<label>订阅月费（元 / 月）</label>
+<input id="sub" type="number" min="0" step="1" value="140">
+<div class="result" id="out"></div>
+<p class="hint">口径：只比现金支出，不含订阅附带的额度上限、限速、模型差异与汇率。单价请以你实际用的模型官网价为准；先去 <a href="/ai-deals/">AI 优惠情报站</a> 看有没有免费额度能覆盖。</p>
+</div>
+<p class="hint">熊窝实验室 XW Lab · <a href="/">首页</a> · <a href="/news/">每日 AI 日报</a> · <a href="/podcast/">熊窝说播客</a></p>
+</div>
+<script>
+function calc(){
+  var t=+document.getElementById('tokens').value||0,
+      p=+document.getElementById('price').value||0,
+      s=+document.getElementById('sub').value||0,
+      api=t*p, out=document.getElementById('out');
+  if(p<=0){out.textContent='填上 API 单价再算。';return}
+  var breakeven=s/p;
+  out.innerHTML='按量付费每月约 <b>¥'+api.toFixed(0)+'</b>，订阅每月 <b>¥'+s.toFixed(0)+'</b>。<br>'+
+    (api<s?'你这个用量<b>按量付费更划算</b>，每月省约 ¥'+(s-api).toFixed(0)+'。'
+          :'你这个用量<b>订阅更划算</b>，每月省约 ¥'+(api-s).toFixed(0)+'。')+
+    '<br>回本点：月用量超过 <b>'+breakeven.toFixed(1)+' 百万 tokens</b> 后订阅开始占优。';
+}
+['tokens','price','sub'].forEach(function(id){document.getElementById(id).addEventListener('input',calc)});
+calc();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "90bfe97530044c6a8ab09a200c62e9f0"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

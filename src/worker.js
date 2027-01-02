@@ -25,6 +25,8 @@ export default {
       return poolPage(request, env, mPool[1]);
     if (url.pathname === "/pool" || url.pathname === "/pool/") return poolIndex();
 
+    if (url.pathname.startsWith("/tools/")) return env.ASSETS.fetch(request);
+
     if (url.pathname === "/podcast") {
       url.pathname = "/podcast/";
       return Response.redirect(url.toString(), 301);
@@ -500,8 +502,11 @@ async function seoDeal(request, env, slug) {
       description: deal.desc || "", url: `https://xwlab.win/ai-deals/d/${slug}/`,
       seller: { "@type": "Organization", name: "熊窝实验室" } },
     body: `<a class="back" href="/ai-deals/">← AI 优惠情报站</a><h1>${escH(deal.title)}</h1>
-<p class="meta">最后核验于 ${escH(a.updated || "")} · 标签：${escH((deal.tags || []).join("、"))}</p>
+<p class="meta">最后核验于 ${escH(deal.verified_at || a.updated || "")} · 标签：${escH((deal.tags || []).join("、"))}</p>
+${deal.benefit_headline ? `<p><b>${escH(deal.benefit_headline)}</b></p>` : ""}
+${deal.gotcha_warning ? `<p class="take">⚠️ ${escH(deal.gotcha_warning)}</p>` : ""}
 <div class="card"><p>${escH(deal.desc || "")}</p></div>
+${deal.official_url ? `<p><a href="${escH(deal.official_url)}" rel="noopener">直达官网 →</a></p>` : ""}
 <p>优惠条件与有效期以商家官网为准，领取前请在官网复核。本条由熊窝实验室逐条核对官网后收录，失效请回<a href="/ai-deals/">情报站</a>回报。</p>`,
   });
 }
@@ -513,7 +518,7 @@ async function seoSitemap(request, env) {
     assetJson(request, env, "/ai-deals/data.json"),
   ]);
   const urls = [["/", null], ["/news/", news?.date], ["/podcast/", eps?.[0]?.date],
-    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/llms.txt", news?.date]];
+    ["/ai-deals/", deals?.updated], ["/invest/", null], ["/skills/", null], ["/pool/", null], ["/tools/ai-cost-calculator/", null], ["/llms.txt", news?.date]];
   const dates = new Set((news?.archive || []).map((a) => a.date));
   (news?.items || []).forEach((i) => { const d = (i.published || "").slice(0, 10); if (d) dates.add(d); });
   dates.forEach((d) => urls.push([`/news/${d}/`, d]));
