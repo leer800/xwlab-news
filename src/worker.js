@@ -446,7 +446,7 @@ document.querySelectorAll('[data-count]').forEach(el=>{statEls[el.id.replace('st
     ja:['本日の日報','最新エピソード','最新の更新：','ニュースとポッドキャストは毎日更新']}[L];
   let dailyTitle=news&&news.daily&&news.daily.title, epTitle=Array.isArray(eps)&&eps.length&&eps[0].title;
   if(L!=='zh'){
-    try{const ln=await (await fetch('/data.'+L+'.json')).json(); if(ln.daily&&ln.daily.title)dailyTitle=ln.daily.title;}catch(e){}
+    try{const ln=await (await fetch('/news/data.'+L+'.json')).json(); if(ln.daily&&ln.daily.title)dailyTitle=ln.daily.title;}catch(e){}
     try{const meta=await (await fetch('/podcast/episodes.meta.'+L+'.json')).json();
       if(eps&&eps[0]&&meta[eps[0].date])epTitle=meta[eps[0].date].title;}catch(e){}
   }
