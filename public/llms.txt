@@ -10,6 +10,7 @@
 - [熊窝技能库](https://xwlab.win/skills/): 58 个 Muse 技能清单
 - [订阅 vs. API 回本计算器](https://xwlab.win/tools/ai-cost-calculator/): 按用量/上下文/缓存命中率算订阅月费与 API 按量计费谁划算，价格逐项标注核验日期
 - [Agent 规则文件拼装器](https://xwlab.win/tools/agent-rules-builder/): 勾选技术栈与协作纪律，本地生成 AGENTS.md/CLAUDE.md/Cursor/Trae 规则文件与长任务状态包，零 LLM 调用、实时 Token 估算、一键打包 zip
+- [Skill / MCP 静态安全体检器](https://xwlab.win/tools/skill-scanner/): 粘贴或拖入 SKILL.md/mcp.json/.cursorrules，24 条规则 100% 浏览器本地排查凭证窃取、隐藏 Prompt 注入与 MCP 越权配置，带行号定位与修复建议，内容绝不上传
 
 ## 独立详情页（服务端渲染，爬虫可直接读正文）
 - 每日日报: https://xwlab.win/news/YYYY-MM-DD/（如 https://xwlab.win/news/2027-01-02/）
