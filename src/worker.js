@@ -3,8 +3,47 @@
 //       /ai-deals 与 /ai-deals/* -> AI 优惠情报站静态资源（路径即资产路径，不剥前缀）；
 //       /podcast 与 /podcast/* -> 播客《熊窝说》页面静态资源（同上）；
 //       /skills 与 /skills/* -> 熊窝技能库页静态资源（同上）；其余 404
+import { parseLangPath, rewriteHtmlResponse, LANG_META, DEFAULT_LANG } from "./i18n.js";
+
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    // 多语言阶段一：解析 /zh-tw /en /ja 前缀，内层逻辑只看 innerPath；
+    // API 与静态资源不加前缀。绝不按 IP/Accept-Language 自动跳转。
+    const { lang, innerPath } = parseLangPath(url.pathname);
+    if (lang !== DEFAULT_LANG && innerPath.startsWith("/api/")) {
+      return new Response("Not Found", { status: 404 });
+    }
+    const innerUrl = new URL(request.url);
+    innerUrl.pathname = innerPath;
+    const innerReq = new Request(innerUrl.toString(), request);
+    const resp = await handle(innerReq, env);
+    // 3xx 保留语言前缀（无尾斜杠跳转不得回跳中文页）
+    if (lang !== DEFAULT_LANG && resp.status >= 300 && resp.status < 400) {
+      const loc = resp.headers.get("Location");
+      if (loc) {
+        const locUrl = new URL(loc, url.origin);
+        if (locUrl.origin === url.origin &&
+            !/^\/(zh-tw|en|ja)(?=\/|$)/.test(locUrl.pathname)) {
+          locUrl.pathname = LANG_META[lang].prefix + locUrl.pathname;
+          const headers = new Headers(resp.headers);
+          headers.set("Location", locUrl.toString());
+          return new Response(null, { status: resp.status, headers });
+        }
+      }
+      return resp;
+    }
+    const ct = resp.headers.get("content-type") || "";
+    if (ct.includes("text/html")) {
+      return rewriteHtmlResponse(resp, {
+        lang, origin: url.origin, innerPath, search: url.search,
+      });
+    }
+    return resp;
+  },
+};
+
+async function handle(request, env) {
     const url = new URL(request.url);
 
     // SEO_SSR 详情页服务端渲染（爬虫直接读到正文，见文件末尾）
@@ -102,8 +141,7 @@ export default {
     }
 
     return new Response("Not Found", { status: 404 });
-  },
-};
+}
 
 
 async function subscribe(request, env) {
@@ -173,7 +211,7 @@ const PORTAL_HTML = `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var t=localStorage.getItem("xw-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<title>熊窝实验室 · XW Lab</title>
+<title data-i18n="portal.title">熊窝实验室 · XW Lab</title>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"熊窝实验室","alternateName":"XW Lab","url":"https://xwlab.win/","sameAs":["https://github.com/leer800","https://github.com/XWLab-tools"]},{"@type":"WebSite","name":"熊窝实验室 · XW Lab","url":"https://xwlab.win/","inLanguage":"zh-CN"}]}</script>
 <meta name="description" content="熊窝实验室 XW Lab：在熊窝里折腾 AI 与未来科技。每日 AI 日报、播客《熊窝说》、AI 优惠情报与技能库。">
 <meta property="og:title" content="熊窝实验室 · XW Lab">
@@ -291,18 +329,18 @@ a.card b span:not(.tag){display:inline}
 <button id="themeBtn" title="切换深色 / 浅色"><svg xmlns="http://www.w3.org/2000/svg" class="lucide sm" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /> </svg> 深色</button>
 <div class="aurora a"></div><div class="aurora b"></div><div class="bg"></div>
 <div class="wrap">
-  <span class="eyebrow"><span class="dot"></span>XW LAB · 每日自动更新中</span>
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="portal.eyebrow">XW LAB · 每日自动更新中</span></span>
   <h1>
-    <span class="line"><span>熊窝实验室</span></span>
-    <span class="line"><span>在熊窝里折腾 <span class="shiny">AI 与未来</span></span></span>
+    <span class="line"><span data-i18n="portal.h1a">熊窝实验室</span></span>
+    <span class="line"><span><span data-i18n="portal.h1b">在熊窝里折腾 </span><span class="shiny" data-i18n="portal.h1c">AI 与未来</span></span></span>
   </h1>
-  <p class="grow">一套会自己长大的系统：资讯站每天早上筛一遍全网，播客跟着日报出新一期，优惠情报逐条核对官网——每多一个技能，熊窝能自己干的活就多一件。</p>
+  <p class="grow" data-i18n="portal.grow">一套会自己长大的系统：资讯站每天早上筛一遍全网，播客跟着日报出新一期，优惠情报逐条核对官网——每多一个技能，熊窝能自己干的活就多一件。</p>
 
   <div class="stats">
-    <div class="stat"><b><span id="stat-skills" data-count="58">0</span><i> 个</i></b><span>AI 技能</span></div>
-    <div class="stat"><b><span id="stat-episodes" data-count="27">0</span><i> 期</i></b><span>熊窝说播客</span></div>
-    <div class="stat"><b><span id="stat-deals" data-count="65">0</span><i> 条</i></b><span>优惠情报在册</span></div>
-    <div class="stat"><b><span id="stat-news" data-count="339">0</span><i> 条</i></b><span>近两周资讯</span></div>
+    <div class="stat"><b><span id="stat-skills" data-count="58">0</span><i> 个</i></b><span data-i18n="portal.stat.skills">AI 技能</span></div>
+    <div class="stat"><b><span id="stat-episodes" data-count="27">0</span><i> 期</i></b><span data-i18n="portal.stat.episodes">熊窝说播客</span></div>
+    <div class="stat"><b><span id="stat-deals" data-count="65">0</span><i> 条</i></b><span data-i18n="portal.stat.deals">优惠情报在册</span></div>
+    <div class="stat"><b><span id="stat-news" data-count="339">0</span><i> 条</i></b><span data-i18n="portal.stat.news">近两周资讯</span></div>
   </div>
 
   <p class="latest" id="latest">最近更新加载中…</p>
@@ -310,49 +348,49 @@ a.card b span:not(.tag){display:inline}
   <div class="bento">
     <a class="card span2 beam" href="/news/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>XW News 资讯站<span class="tag">每日 08:20 更新</span></b>
-      <span>AI、科技，每天替你筛一遍 — 每日日报 + 实时快讯，多源筛选、原创解读与熊窝点评。</span>
+      <b><span data-i18n="portal.card.news">XW News 资讯站</span><span class="tag" data-i18n="portal.card.news.tag">每日 08:20 更新</span></b>
+      <span data-i18n="portal.card.news.desc">AI、科技，每天替你筛一遍 — 每日日报 + 实时快讯，多源筛选、原创解读与熊窝点评。</span>
     </a>
     <a class="card span2" href="/podcast/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>熊窝说 · 播客</b>
-      <span>每天约四分钟，大熊和小窝聊透当天的 AI、科技日报。</span>
+      <b data-i18n="portal.card.podcast">熊窝说 · 播客</b>
+      <span data-i18n="portal.card.podcast.desc">每天约四分钟，大熊和小窝聊透当天的 AI、科技日报。</span>
       <span class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
     </a>
     <a class="card" href="/ai-deals/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>AI 优惠情报站</b>
-      <span>免费额度、限时活动与学生优惠，每天核对官网。</span>
+      <b data-i18n="portal.card.deals">AI 优惠情报站</b>
+      <span data-i18n="portal.card.deals.desc">免费额度、限时活动与学生优惠，每天核对官网。</span>
     </a>
     <a class="card" href="/skills/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>熊窝技能库</b>
-      <span><span id="skillCardCount">58</span> 个技能：内容、研究、投研、工程与核验。</span>
+      <b data-i18n="portal.card.skills">熊窝技能库</b>
+      <span><span id="skillCardCount">58</span><span data-i18n="portal.card.skills.desc"> 个技能：内容、研究、投研、工程与核验。</span></span>
     </a>
     <a class="card" href="/invest/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999" /> <path d="M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024" /> <path d="M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069" /> <path d="M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>股市挖掘机</b>
-      <span>XW Invest：主题、深挖与公开研究报告。</span>
+      <b data-i18n="portal.card.invest">股市挖掘机</b>
+      <span data-i18n="portal.card.invest.desc">XW Invest：主题、深挖与公开研究报告。</span>
     </a>
     <a class="card" href="https://pool.xwlab.win/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>股票池</b>
-      <span>ai-stock-pool 自托管，自动发现与快照。</span>
+      <b data-i18n="portal.card.pool">股票池</b>
+      <span data-i18n="portal.card.pool.desc">ai-stock-pool 自托管，自动发现与快照。</span>
     </a>
     <a class="card span2" href="/tools/ai-cost-calculator/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>订阅 vs. API 回本计算器<span class="tag">小工具</span></b>
-      <span>买 $20/$100 会员还是直连 API？按用量、上下文与缓存命中率，10 秒算出回本临界点。</span>
+      <b><span data-i18n="portal.card.calc">订阅 vs. API 回本计算器</span><span class="tag" data-i18n="portal.tag.tool">小工具</span></b>
+      <span data-i18n="portal.card.calc.desc">买 $20/$100 会员还是直连 API？按用量、上下文与缓存命中率，10 秒算出回本临界点。</span>
     </a>
     <a class="card span2" href="/tools/agent-rules-builder/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>Agent 规则文件拼装器<span class="tag">小工具</span></b>
-      <span>勾选积木，本地生成 AGENTS.md / CLAUDE.md / Cursor 规则包，零 LLM、即下即用。</span>
+      <b><span data-i18n="portal.card.rules">Agent 规则文件拼装器</span><span class="tag" data-i18n="portal.tag.tool">小工具</span></b>
+      <span data-i18n="portal.card.rules.desc">勾选积木，本地生成 AGENTS.md / CLAUDE.md / Cursor 规则包，零 LLM、即下即用。</span>
     </a>
     <a class="card span4" href="/tools/skill-scanner/">
       <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
-      <b>Skill / MCP 静态安全体检器<span class="tag">小工具</span></b>
-      <span>装陌生 Skill / MCP 前先扫一遍：24 条规则本地排查凭证窃取、隐藏注入与越权配置，内容绝不上传。</span>
+      <b><span data-i18n="portal.card.scanner">Skill / MCP 静态安全体检器</span><span class="tag" data-i18n="portal.tag.tool">小工具</span></b>
+      <span data-i18n="portal.card.scanner.desc">装陌生 Skill / MCP 前先扫一遍：24 条规则本地排查凭证窃取、隐藏注入与越权配置，内容绝不上传。</span>
     </a>
   </div>
 </div>

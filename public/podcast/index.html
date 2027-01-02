@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>熊窝说 · 播客 — 熊窝实验室</title>
-<meta name="description" content="熊窝实验室出品：每天约四分钟，大熊和小窝聊透当天的 XW News 日报。">
+<title data-i18n="podcast.title">熊窝说 · 播客 — 熊窝实验室</title>
+<meta name="description" data-i18n-content="podcast.desc" content="熊窝实验室出品：每天约四分钟，大熊和小窝聊透当天的 XW News 日报。">
 <link rel="canonical" href="https://xwlab.win/podcast/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="熊窝实验室">
 <meta property="og:title" content="熊窝说 · 播客 — 熊窝实验室">
-<meta property="og:description" content="每天约四分钟，大熊和小窝聊透当天的 XW News 日报。">
+<meta property="og:description" data-i18n-content="podcast.desc" content="每天约四分钟，大熊和小窝聊透当天的 XW News 日报。">
 <meta property="og:url" content="https://xwlab.win/podcast/">
 <meta property="og:image" content="https://xwlab.win/podcast/studio.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -61,28 +61,29 @@ body.playing .eq i{animation-play-state:running}
 #dl a,#pDaily a{color:#c2410c;text-decoration:none;font-weight:600}
 #dl a:hover,#pDaily a:hover{color:#ea580c;text-decoration:underline;text-underline-offset:3px}
 </style></head><body><div class="wrap">
-<a class="back" href="/">← 熊窝实验室</a>
+<a class="back" href="/" data-i18n="podcast.back">← 熊窝实验室</a>
 <img class="banner" src="studio.webp" alt="大熊和小窝在熊窝实验室演播室">
 <div class="head">
 <img src="cover.webp" alt="熊窝说封面">
-<div><h1>熊窝说</h1>
-<p class="sub">每天约四分钟，大熊和小窝聊透当天的 XW News 日报。<br>AI、科技、产品与研究，只讲跟你有关的。每期由当日日报自动生成。</p><div class="hosts"><figure><img src="daxiong.webp" alt="大熊"><figcaption>大熊</figcaption></figure><figure><img src="xiaowo.webp" alt="小窝"><figcaption>小窝</figcaption></figure></div></div>
+<div><h1 data-i18n="podcast.h1">熊窝说</h1>
+<p class="sub" data-i18n="podcast.sub">每天约四分钟，大熊和小窝聊透当天的 XW News 日报。AI、科技、产品与研究，只讲跟你有关的。每期由当日日报自动生成。</p><div class="hosts"><figure><img src="daxiong.webp" alt="大熊"><figcaption data-i18n="podcast.host.a">大熊</figcaption></figure><figure><img src="xiaowo.webp" alt="小窝"><figcaption data-i18n="podcast.host.b">小窝</figcaption></figure></div></div>
 </div>
-<div class="btns"><a href="feed.xml">📡 RSS 订阅</a><a href="/news/">📰 XW News 日报</a></div>
-<div class="card" id="player"><b id="pTitle">加载中…</b><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><div class="meta" id="pMeta"></div>
+<div class="btns"><a href="feed.xml" data-i18n="podcast.rss">📡 RSS 订阅</a><a href="/news/" data-i18n="podcast.daily">📰 XW News 日报</a></div>
+<p class="meta" data-i18n="podcast.notice"></p>
+<div class="card" id="player"><b id="pTitle" lang="zh-CN">加载中…</b><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><div class="meta" id="pMeta"></div>
 <p id="pDesc"></p><audio id="au" controls preload="metadata"></audio>
-<div class="ctrl"><button id="back15">⏪ 15 秒</button><button id="fwd30">30 秒 ⏩</button>
-<button id="speed">倍速 1×</button><span id="dl"></span></div>
+<div class="ctrl"><button id="back15" data-i18n="podcast.back15">⏪ 15 秒</button><button id="fwd30" data-i18n="podcast.fwd30">30 秒 ⏩</button>
+<button id="speed" data-i18n="podcast.speed">倍速 1×</button><span id="dl"></span></div>
 <p class="meta" id="pDaily"></p>
-<h3 style="margin:16px 0 4px">这期聊到</h3><div id="topics" class="meta">加载中…</div>
-<h3 style="margin:16px 0 4px">文字稿 <span class="meta" id="lineHint"></span></h3><div id="lines"></div></div>
-<h2 style="font-size:20px;margin:24px 0 4px">往期</h2><div id="list"></div>
+<h3 style="margin:16px 0 4px" data-i18n="podcast.topics">这期聊到</h3><div id="topics" class="meta">加载中…</div>
+<h3 style="margin:16px 0 4px"><span data-i18n="podcast.transcript">文字稿</span> <span class="meta" id="lineHint"></span></h3><div id="lines" lang="zh-CN"></div></div>
+<h2 style="font-size:20px;margin:24px 0 4px" data-i18n="podcast.archive">往期</h2><div id="list"></div>
 <div style="max-width:560px;margin:28px auto;padding:20px;border:1px solid rgba(128,128,128,.35);border-radius:14px;text-align:center;font-family:inherit">
-<div style="font-weight:700;font-size:17px;margin-bottom:6px">📬 订阅熊窝日报</div>
-<div style="opacity:.75;font-size:14px;margin-bottom:14px">每天一封：AI 日报要点 + 《熊窝说》播客更新。免费，随时退订。</div>
+<div style="font-weight:700;font-size:17px;margin-bottom:6px" data-i18n="podcast.sub.title">📬 订阅熊窝日报</div>
+<div style="opacity:.75;font-size:14px;margin-bottom:14px" data-i18n="podcast.sub.desc">每天一封：AI 日报要点 + 《熊窝说》播客更新。免费，随时退订。</div>
 <form id="xw-sub" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
-<input type="email" required placeholder="你的邮箱" style="flex:1;min-width:200px;padding:10px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.5);background:transparent;color:inherit;font-size:15px">
-<button type="submit" style="padding:10px 22px;border-radius:10px;border:0;background:#f59e0b;color:#111;font-weight:700;font-size:15px;cursor:pointer">订阅</button>
+<input type="email" required placeholder="你的邮箱" data-i18n-placeholder="podcast.sub.placeholder" style="flex:1;min-width:200px;padding:10px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.5);background:transparent;color:inherit;font-size:15px">
+<button type="submit" style="padding:10px 22px;border-radius:10px;border:0;background:#f59e0b;color:#111;font-weight:700;font-size:15px;cursor:pointer" data-i18n="podcast.sub.btn">订阅</button>
 </form>
 <div id="xw-sub-msg" style="font-size:14px;margin-top:10px;min-height:20px"></div>
 </div>
@@ -99,7 +100,7 @@ function parseSrt(t){return t.trim().split(/\n\s*\n/).map(b=>{const m=b.match(/(
  text:b.split("\n").slice(2).join(" ")};}).filter(Boolean);}
 async function select(ep,push=true){
  cur=ep;document.querySelectorAll(".ep").forEach(e=>e.classList.toggle("on",e.dataset.date===ep.date));
- $("#pTitle").textContent=ep.title;$("#pMeta").textContent=ep.date+" · "+ep.duration;
+ $("#pTitle").textContent=ep.title;$("#pMeta").textContent=(window.xwFormatDate?xwFormatDate(ep.date):ep.date)+" · "+ep.duration;
  $("#pDesc").textContent=ep.desc;au.src=ep.audio;
  const saved=+localStorage.getItem("xw-pod-"+ep.date)||0;
  au.onloadedmetadata=()=>{if(saved>5&&saved<au.duration-5)au.currentTime=saved;};

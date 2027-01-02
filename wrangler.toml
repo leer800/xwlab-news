@@ -10,8 +10,15 @@ routes = [
 [assets]
 directory = "./public"
 binding = "ASSETS"
-# Worker 先行：否则静态资源会抢先返回，根路径 / 的门户页代码永远轮不到执行（2026-12-06 首部署实测）
-run_worker_first = true
+# Worker 先行（2027-01-02 多语言阶段一改为数组）：HTML 进 Worker 做语言改写，
+# 静态资源排除规则直出边缘不耗 Worker 配额；否则静态资源抢先返回门户页轮不到执行
+run_worker_first = [
+  "/*",
+  "!/*.css", "!/*.js", "!/*.mjs", "!/*.json", "!/*.xml", "!/*.txt",
+  "!/*.png", "!/*.jpg", "!/*.jpeg", "!/*.webp", "!/*.avif", "!/*.gif",
+  "!/*.svg", "!/*.ico", "!/*.woff", "!/*.woff2", "!/*.mp3", "!/*.m4a",
+  "!/*.pdf", "!/*.map", "!/*.srt"
+]
 
 # 热点互助池绑定（2027-01-02 已启用）：D1 xwlab-pool + KV xwlab-pool-kv。
 # IP_HASH_SALT 为后台 Secret（Workers -> xwlab-news -> Settings -> Variables and Secrets）。
