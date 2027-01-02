@@ -18,6 +18,7 @@ llms = f"""# 熊窝实验室 XW Lab (xwlab.win)
 - [AI 优惠情报站](https://xwlab.win/ai-deals/): {len(deals['deals'])} 条经官网核对的 AI 免费额度/限时优惠，按场景筛选
 - [股市挖掘机 XW Invest](https://xwlab.win/invest/): A 股主题与候选信号每日快照
 - [熊窝技能库](https://xwlab.win/skills/): {skills_n} 个 Muse 技能清单
+- [订阅 vs. API 回本计算器](https://xwlab.win/tools/ai-cost-calculator/): 按用量/上下文/缓存命中率算订阅月费与 API 按量计费谁划算，价格逐项标注核验日期
 
 ## 独立详情页（服务端渲染，爬虫可直接读正文）
 - 每日日报: https://xwlab.win/news/YYYY-MM-DD/（如 https://xwlab.win/news/{news['date']}/）
@@ -85,7 +86,7 @@ try:
     eps = json.loads((PUB / 'podcast/episodes.json').read_text())
 except Exception:
     eps = []
-urls = ['/', '/news/', '/podcast/', '/ai-deals/', '/invest/', '/skills/', '/llms.txt']
+urls = ['/', '/news/', '/podcast/', '/ai-deals/', '/invest/', '/skills/', '/tools/ai-cost-calculator/', '/llms.txt']
 dates = {a['date'] for a in news.get('archive', [])}
 dates |= {(i.get('published') or '')[:10] for i in news.get('items', []) if i.get('published')}
 urls += [f'/news/{d}/' for d in sorted(dates, reverse=True)]
