@@ -272,8 +272,23 @@ footer .proto{border:1px dashed var(--line);border-radius:10px;padding:10px 14px
 @media (prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important}
  h1 .line>span{transform:none}a.card{opacity:1;translate:0 0}}
+
+/* Lucide 图标（ISC，内联 SVG 零依赖，2027-01-02 Frank 批准上门户；Lenis 不上） */
+a.card .ico{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;
+ border:1px solid var(--line);border-radius:13px;background:var(--card-solid);color:var(--acc);
+ transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s}
+a.card:hover .ico{transform:translateY(-2px) rotate(-4deg);border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
+.lucide{width:23px;height:23px}
+.lucide.sm{width:15px;height:15px;vertical-align:-2.5px}
+a.card .go .lucide{width:18px;height:18px}
+#themeBtn{display:inline-flex;align-items:center;gap:6px}
+/* span 块级误伤修复：统计数字/单位、卡片标签、技能数同行 */
+.stat b span{display:inline;font-size:inherit;color:inherit;letter-spacing:inherit}
+#skillCardCount{display:inline}
+a.card .tag{display:inline-block}
+a.card b span:not(.tag){display:inline}
 </style></head><body>
-<button id="themeBtn" title="切换深色 / 浅色">🌙 深色</button>
+<button id="themeBtn" title="切换深色 / 浅色"><svg xmlns="http://www.w3.org/2000/svg" class="lucide sm" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /> </svg> 深色</button>
 <div class="aurora a"></div><div class="aurora b"></div><div class="bg"></div>
 <div class="wrap">
   <span class="eyebrow"><span class="dot"></span>XW LAB · 每日自动更新中</span>
@@ -294,48 +309,48 @@ footer .proto{border:1px dashed var(--line);border-radius:10px;padding:10px 14px
 
   <div class="bento">
     <a class="card span2 beam" href="/news/">
-      <span class="ico">📰</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>XW News 资讯站<span class="tag">每日 08:20 更新</span></b>
       <span>AI、科技，每天替你筛一遍 — 每日日报 + 实时快讯，多源筛选、原创解读与熊窝点评。</span>
     </a>
     <a class="card span2" href="/podcast/">
-      <span class="ico">🎙️</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>熊窝说 · 播客</b>
       <span>每天约四分钟，大熊和小窝聊透当天的 AI、科技日报。</span>
       <span class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
     </a>
     <a class="card" href="/ai-deals/">
-      <span class="ico">🎁</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 7v14" /> <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" /> <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" /> <rect x="3" y="7" width="18" height="4" rx="1" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>AI 优惠情报站</b>
       <span>免费额度、限时活动与学生优惠，每天核对官网。</span>
     </a>
     <a class="card" href="/skills/">
-      <span class="ico">🧰</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>熊窝技能库</b>
       <span><span id="skillCardCount">58</span> 个技能：内容、研究、投研、工程与核验。</span>
     </a>
     <a class="card" href="/invest/">
-      <span class="ico">⛏️</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999" /> <path d="M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024" /> <path d="M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069" /> <path d="M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>股市挖掘机</b>
       <span>XW Invest：主题、深挖与公开研究报告。</span>
     </a>
     <a class="card" href="https://pool.xwlab.win/">
-      <span class="ico">📈</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>股票池</b>
       <span>ai-stock-pool 自托管，自动发现与快照。</span>
     </a>
     <a class="card span2" href="/tools/ai-cost-calculator/">
-      <span class="ico">🧮</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="16" height="20" x="4" y="2" rx="2" /> <line x1="8" x2="16" y1="6" y2="6" /> <line x1="16" x2="16" y1="14" y2="18" /> <path d="M16 10h.01" /> <path d="M12 10h.01" /> <path d="M8 10h.01" /> <path d="M12 14h.01" /> <path d="M8 14h.01" /> <path d="M12 18h.01" /> <path d="M8 18h.01" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>订阅 vs. API 回本计算器<span class="tag">小工具</span></b>
       <span>买 $20/$100 会员还是直连 API？按用量、上下文与缓存命中率，10 秒算出回本临界点。</span>
     </a>
     <a class="card span2" href="/tools/agent-rules-builder/">
-      <span class="ico">🧩</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>Agent 规则文件拼装器<span class="tag">小工具</span></b>
       <span>勾选积木，本地生成 AGENTS.md / CLAUDE.md / Cursor 规则包，零 LLM、即下即用。</span>
     </a>
     <a class="card span4" href="/tools/skill-scanner/">
-      <span class="ico">🛡️</span><span class="go">↗</span>
+      <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /> </svg></span><span class="go"><svg xmlns="http://www.w3.org/2000/svg" class="lucide" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></span>
       <b>Skill / MCP 静态安全体检器<span class="tag">小工具</span></b>
       <span>装陌生 Skill / MCP 前先扫一遍：24 条规则本地排查凭证窃取、隐藏注入与越权配置，内容绝不上传。</span>
     </a>
@@ -344,7 +359,7 @@ footer .proto{border:1px dashed var(--line);border-radius:10px;padding:10px 14px
 <script>
 const themeBtn=document.getElementById('themeBtn');
 function effTheme(){return document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
-function paintBtn(){themeBtn.textContent=effTheme()==='dark'?'☀️ 浅色':'🌙 深色'}
+function paintBtn(){themeBtn.innerHTML=effTheme()==='dark'?'<svg xmlns="http://www.w3.org/2000/svg" class="lucide sm" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /> </svg>'+' 浅色':'<svg xmlns="http://www.w3.org/2000/svg" class="lucide sm" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /> </svg>'+' 深色'}
 paintBtn();
 themeBtn.onclick=()=>{const next=effTheme()==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('xw-theme',next)}catch(e){}paintBtn()};
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
