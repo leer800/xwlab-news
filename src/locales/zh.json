@@ -62,5 +62,22 @@
  "shell.skills.title": "熊窝技能库 · 熊窝实验室",
  "shell.calc.title": "订阅 vs. API 回本计算器 · 熊窝实验室",
  "shell.pool.h1": "热点邀请码互助池",
- "nav.lang_switch": "语言"
+ "nav.lang_switch": "语言",
+ "news.nav.daily": "日报",
+ "news.nav.flash": "快讯",
+ "news.nav.podcast": "🎧 播客",
+ "news.hero.a": "AI、科技",
+ "news.hero.b": "每天替你",
+ "news.hero.c": "筛一遍",
+ "news.intro": "每天从 Hacker News、Product Hunt、Hugging Face 论文、AI 实验室博客、科技媒体和中文社区里捞一遍，先筛掉噪音，再写成中文要点和「熊窝解读」。每天早上，一期 XW 日报。",
+ "news.stat.today": "今日精选",
+ "news.stat.total": "两周收录",
+ "news.stat.src": "个来源",
+ "news.stat.upd": "上次更新",
+ "news.sec.daily": "XW DAILY · 今日日报",
+ "news.sec.flash": "实时快讯",
+ "news.more": "再看一批",
+ "news.archive": "ARCHIVE 往期日报",
+ "news.rss": "RSS 订阅",
+ "news.copy": "复制 RSS 地址"
 }

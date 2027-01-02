@@ -115,7 +115,7 @@ ol.daily-list li:nth-child(10){animation-delay:.45s}
 <header class="top"><div class="wrap top-in">
   <a class="logo" href="/news/">XW<em>NEWS</em></a>
   <nav class="main">
-    <a href="#daily">日报</a><a href="#feed">快讯</a><a href="/podcast/">🎧 播客</a>
+    <a href="#daily" data-i18n="news.nav.daily">日报</a><a href="#feed" data-i18n="news.nav.flash">快讯</a><a href="/podcast/" data-i18n="news.nav.podcast">🎧 播客</a>
     <a href="https://xwlab.win/">熊窝实验室</a>
     <a href="feed.xml">RSS</a>
   </nav>
@@ -126,13 +126,13 @@ ol.daily-list li:nth-child(10){animation-delay:.45s}
 <div class="wrap">
   <div class="hero">
     <p class="kicker">XW NEWS · DAILY</p>
-    <h1>AI、科技<span class="thin">每天替你<em style="font-style:normal;color:var(--accent)">筛一遍</em></span></h1>
-    <p class="sub">每天从 Hacker News、Product Hunt、Hugging Face 论文、AI 实验室博客、科技媒体和中文社区里捞一遍，先筛掉噪音，再写成中文要点和「熊窝解读」。每天早上，一期 XW 日报。</p>
+    <h1><span data-i18n="news.hero.a">AI、科技</span><span class="thin"><span data-i18n="news.hero.b">每天替你</span><em style="font-style:normal;color:var(--accent)" data-i18n="news.hero.c">筛一遍</em></span></h1>
+    <p data-i18n="news.intro" class="sub">每天从 Hacker News、Product Hunt、Hugging Face 论文、AI 实验室博客、科技媒体和中文社区里捞一遍，先筛掉噪音，再写成中文要点和「熊窝解读」。每天早上，一期 XW 日报。</p>
     <div class="stats">
-      <div><b id="stToday">–</b>今日精选</div>
-      <div><b id="stTotal">–</b>两周收录</div>
-      <div><b id="stSrc">–</b>个来源</div>
-      <div><b id="stUpd" style="font-size:15px;padding-top:6px">–</b>上次更新</div>
+      <div><b id="stToday">–</b><span data-i18n="news.stat.today">今日精选</span></div>
+      <div><b id="stTotal">–</b><span data-i18n="news.stat.total">两周收录</span></div>
+      <div><b id="stSrc">–</b><span data-i18n="news.stat.src">个来源</span></div>
+      <div><b id="stUpd" style="font-size:15px;padding-top:6px">–</b><span data-i18n="news.stat.upd">上次更新</span></div>
     </div>
   </div>
 
@@ -150,17 +150,17 @@ ol.daily-list li:nth-child(10){animation-delay:.45s}
 
   <div class="layout">
     <main id="feed">
-      <p class="sec-label">实时快讯</p>
+      <p class="sec-label" data-i18n="news.sec.flash">实时快讯</p>
       <div class="tabs" id="tabs"></div>
       <div id="cards"></div>
-      <button class="more" id="moreBtn" style="display:none">再看一批</button>
+      <button class="more" id="moreBtn" style="display:none" data-i18n="news.more">再看一批</button>
     </main>
     <aside>
-      <div class="box arch"><h4>ARCHIVE 往期日报</h4><div id="archive"></div></div>
-      <div class="box"><h4>RSS 订阅</h4>
+      <div class="box arch"><h4 data-i18n="news.archive">ARCHIVE 往期日报</h4><div id="archive"></div></div>
+      <div class="box"><h4 data-i18n="news.rss">RSS 订阅</h4>
         <p>放进你常用的 RSS 阅读器：日报和快讯都在里面。</p>
         <p style="word-break:break-all;font-family:var(--mono);font-size:12px">https://xwlab.win/news/feed.xml</p>
-        <button class="copybtn" id="copyRss">复制 RSS 地址</button>
+        <button class="copybtn" id="copyRss" data-i18n="news.copy">复制 RSS 地址</button>
       </div>
       <div class="box"><h4>APP 装到手机桌面</h4>
         <p>Chrome：点地址栏右边的安装图标，或菜单 →「添加到主屏幕」；iPhone Safari：分享 →「添加到主屏幕」。装好以后像 App 一样打开。</p>
@@ -180,7 +180,7 @@ ol.daily-list li:nth-child(10){animation-delay:.45s}
 </div></footer>
 
 <script>
-const CATS = ["全部","AI","科技","产品与工具","研究","自我成长"];
+let CATS = ["全部","AI","科技","产品与工具","研究","自我成长"];
 let DATA = null, curCat = "全部", shown = 12;
 const $ = s => document.querySelector(s);
 
@@ -254,7 +254,7 @@ function cardHTML(it){
     </div></article>`;
 }
 function renderCards(){
-  const items = DATA.items.filter(it => curCat==="全部" || it.category===curCat);
+  const items = DATA.items.filter(it => curCat===CATS[0] || it.category===curCat);
   const slice = items.slice(0, shown);
   let html = "", lastDay = "";
   for (const it of slice){
@@ -285,6 +285,9 @@ $("#copyRss").onclick = async e=>{
 
 fetch(window.__XW_LANG__&&window.__XW_LANG__!=="zh"?"data."+window.__XW_LANG__+".json":"data.json").then(r=>r.ok?r:fetch("data.json")).then(r=>r.json()).then(d=>{
   DATA = d;
+  const allLabel = {zh:"全部","zh-tw":"全部",en:"All",ja:"すべて"}[window.__XW_LANG__||"zh"] || "全部";
+  CATS = [allLabel, ...new Set((d.items||[]).map(i=>i.category).filter(Boolean))];
+  curCat = allLabel;
   $("#stToday").textContent = d.stats.today;
   $("#stTotal").textContent = d.stats.total;
   $("#stSrc").textContent = d.stats.sources;

@@ -62,5 +62,22 @@
  "shell.skills.title": "スキルライブラリ · XW Lab",
  "shell.calc.title": "サブスク vs. API 損益分岐計算機 · XW Lab",
  "shell.pool.h1": "招待コード互助プール",
- "nav.lang_switch": "言語"
+ "nav.lang_switch": "言語",
+ "news.nav.daily": "日報",
+ "news.nav.flash": "速報",
+ "news.nav.podcast": "🎧 ポッドキャスト",
+ "news.hero.a": "AIとテックを",
+ "news.hero.b": "毎日",
+ "news.hero.c": "ふるい分け",
+ "news.intro": "毎日 Hacker News、Product Hunt、Hugging Face 論文、AIラボのブログ、テックメディア、中国語コミュニティをさらい、ノイズを除いて要点と「熊の巣コメント」にまとめます。毎朝、XW日報を1号。",
+ "news.stat.today": "本日の厳選",
+ "news.stat.total": "直近2週間",
+ "news.stat.src": "ソース",
+ "news.stat.upd": "更新",
+ "news.sec.daily": "XW DAILY · 本日の日報",
+ "news.sec.flash": "速報",
+ "news.more": "もっと見る",
+ "news.archive": "ARCHIVE 過去の日報",
+ "news.rss": "RSS購読",
+ "news.copy": "RSS URLをコピー"
 }

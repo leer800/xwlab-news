@@ -62,5 +62,22 @@
  "shell.skills.title": "Skill Library · XW Lab",
  "shell.calc.title": "Subscription vs. API Break-even Calculator · XW Lab",
  "shell.pool.h1": "Invite Code Pool",
- "nav.lang_switch": "Language"
+ "nav.lang_switch": "Language",
+ "news.nav.daily": "Daily",
+ "news.nav.flash": "Flashes",
+ "news.nav.podcast": "🎧 Podcast",
+ "news.hero.a": "AI & tech,",
+ "news.hero.b": "screened for you ",
+ "news.hero.c": "daily",
+ "news.intro": "Every day we sweep Hacker News, Product Hunt, Hugging Face papers, AI lab blogs, tech media and Chinese communities, filter the noise, and write up the key points with a Den take. One XW briefing every morning.",
+ "news.stat.today": "Picked today",
+ "news.stat.total": "Last 2 weeks",
+ "news.stat.src": "sources",
+ "news.stat.upd": "Updated",
+ "news.sec.daily": "XW DAILY · TODAY",
+ "news.sec.flash": "Live flashes",
+ "news.more": "Show more",
+ "news.archive": "ARCHIVE Past briefings",
+ "news.rss": "RSS feed",
+ "news.copy": "Copy RSS URL"
 }

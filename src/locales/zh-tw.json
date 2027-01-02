@@ -62,5 +62,22 @@
  "shell.skills.title": "熊窩技能庫 · 熊窩實驗室",
  "shell.calc.title": "訂閱 vs. API 回本計算器 · 熊窩實驗室",
  "shell.pool.h1": "熱點邀請碼互助池",
- "nav.lang_switch": "語言"
+ "nav.lang_switch": "語言",
+ "news.nav.daily": "日報",
+ "news.nav.flash": "快訊",
+ "news.nav.podcast": "🎧 Podcast",
+ "news.hero.a": "AI、科技",
+ "news.hero.b": "每天替你",
+ "news.hero.c": "篩一遍",
+ "news.intro": "每天從 Hacker News、Product Hunt、Hugging Face 論文、AI 實驗室部落格、科技媒體和中文社群裡撈一遍，先篩掉噪音，再寫成要點和「熊窩解讀」。每天早上，一期 XW 日報。",
+ "news.stat.today": "今日精選",
+ "news.stat.total": "兩週收錄",
+ "news.stat.src": "個來源",
+ "news.stat.upd": "上次更新",
+ "news.sec.daily": "XW DAILY · 今日日報",
+ "news.sec.flash": "即時快訊",
+ "news.more": "再看一批",
+ "news.archive": "ARCHIVE 往期日報",
+ "news.rss": "RSS 訂閱",
+ "news.copy": "複製 RSS 地址"
 }
